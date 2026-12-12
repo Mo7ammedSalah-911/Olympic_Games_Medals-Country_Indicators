@@ -10,5 +10,5 @@
 | population_positive | PASSED | 0 | PASSED |
 | gdp_positive | PASSED | 0 | PASSED |
 | indicator_country_year_unique | PASSED | 0 | PASSED |
-| no_regional_aggregates | SKIPPED | 0 | SKIPPED (input missing: medals_by_games_team) |
+| no_regional_aggregates | PASSED | 0 | PASSED |
 | raw_final_rejected_balance | PASSED | 0 | PASSED |

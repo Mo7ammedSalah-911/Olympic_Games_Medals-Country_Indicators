@@ -2,10 +2,12 @@
 
 import csv
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.config import PROJECT_ROOT, get
 
 
@@ -123,10 +125,16 @@ def _limitations() -> str:
                     for value in rau["games_years"].dropna().astype(str)
                     for part in value.split(",")
                 )))
-                lines.append(
-                    f"United Arab Republic (RAU) remains no-current-country; its Games years ({years}) "
-                    "are not included in Egypt's mapped case study."
-                )
+                if rau["mapping_type"].eq("historical_to_current").any():
+                    lines.append(
+                        f"United Arab Republic (RAU) is mapped to Egypt as historical-to-current "
+                        f"for Games year(s) {years}."
+                    )
+                else:
+                    lines.append(
+                        f"United Arab Republic (RAU) remains no-current-country; its Games years ({years}) "
+                        "are not included in Egypt's mapped case study."
+                    )
     else:
         lines.append("Historical teams without current countries remain unmapped rather than being assigned successors.")
 

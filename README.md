@@ -5,7 +5,7 @@
 How do Olympic medal totals relate to participating countries' population and GDP, and what does the historical pattern look like for Egypt?
 
 <!-- configured-games-scope -->
-All held Summer Games from 1896 through 2024 are currently in scope because the instructor's personal twist range is not yet known; `config.yaml` has `twist.games_range.start` and `twist.games_range.end` set to `null`.
+Until the instructor supplies the personal twist, all 30 held Summer Games from 1896 through 2024 are in scope.
 <!-- /configured-games-scope -->
 
 ## Sources
@@ -38,13 +38,17 @@ Generated from `reports/row_counts.csv` by `python scripts/fill_readme.py`.
 <!-- row-counts-table -->
 | Source | Raw rows | Final rows | Rejected rows | Difference |
 |---|---:|---:|---:|---:|
-| Pending pipeline run | Pending | Pending | Pending | Pending |
+| wb_population | 266 | 218 | 48 | 0 |
+| wb_gdp | 266 | 218 | 48 | 0 |
+| countries_api | 254 | 250 | 4 | 0 |
+| medals_parsed | 1431 | 1431 | 0 | 0 |
+| medals_stacked | 1431 | 1431 | 0 | 0 |
 <!-- /row-counts-table -->
 
 <!-- final-table-contract
 path=data/final/medals_by_games_team.csv
-rows=pending
-columns=pending
+rows=1431
+columns=games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag,held_year,total_calc,indicator_available,name_common,region,subregion,population,gdp_usd
 -->
 
 ## Key cleaning decisions
@@ -67,12 +71,11 @@ The pipeline generates the cleaning missingness comparison, population-before/af
 ## Limitations
 
 <!-- generated-limitations -->
-- World Bank population and GDP coverage starts in 1960; Games before 1960 retain unavailable indicators.
-- Tokyo is labeled as the 2020 Games but was held in 2021, so indicator alignment uses held year 2021.
-- Historical teams without a current country are excluded from country-level rankings.
-- United Arab Republic (RAU, 1960) is configured as a historical-to-current mapping to Egypt; the Egypt case study includes it after successful country integration.
-- The 2024 Wikipedia parsed table contains 92 team rows while the totals row says 91 NOCs; the parsed source rows are retained.
-- REST Countries data was unavailable when this copy was verified, so the R2 integration and final publication are not complete.
+- World Bank population and GDP observations begin in 1960; earlier values remain missing.
+- Tokyo's Games-year label is 2020, but its held year is 2021.
+- 21 team mappings have no current country and are excluded from country-level rankings.
+- United Arab Republic (RAU) is mapped to Egypt as historical-to-current for Games year(s) 1960.
+- The 2024 Wikipedia table parsed 92 rows while the totals row says 91 NOCs; parsed source rows are retained.
 <!-- /generated-limitations -->
 
 ## Team roles

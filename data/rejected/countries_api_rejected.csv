@@ -1,0 +1,5 @@
+name_common,name_official,reject_reason
+Abkhazia,Republic of Abkhazia,missing real ISO 3166-1 alpha-3 cca3 code
+Northern Cyprus,Turkish Republic of Northern Cyprus,missing real ISO 3166-1 alpha-3 cca3 code
+Somaliland,Republic of Somaliland,missing real ISO 3166-1 alpha-3 cca3 code
+South Ossetia,Republic of South Ossetia,missing real ISO 3166-1 alpha-3 cca3 code

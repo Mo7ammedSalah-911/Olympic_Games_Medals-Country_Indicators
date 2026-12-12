@@ -51,6 +51,18 @@ def test_duplicate_cca3_rejected() -> None:
         frc.flatten_countries(PAYLOAD + [PAYLOAD[0]])
 
 
+def test_flatten_drops_records_without_real_cca3() -> None:
+    payload = PAYLOAD + [
+        {"name": {"common": "Abkhazia"}, "codes": {"alpha_2": "", "alpha_3": "", "cioc": ""},
+         "region": "", "subregion": ""}
+    ]
+
+    frame = frc.flatten_countries(payload)
+
+    assert len(frame) == len(PAYLOAD)
+    assert "Abkhazia" not in set(frame["name_common"])
+
+
 def test_crosswalk_flags_missing_and_duplicate_cioc() -> None:
     frame = frc.flatten_countries(PAYLOAD)
     frame.loc[frame["cca3"] == "ABW", "cioc"] = "EGY"

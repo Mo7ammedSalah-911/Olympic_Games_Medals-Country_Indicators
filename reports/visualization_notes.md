@@ -1,27 +1,25 @@
 # Visualization Notes
 
-The full notes could not be regenerated because offline ingest stops at the deprecated REST Countries v3 response. The existing PNGs are not treated as verified current-run figures.
+## Figure 1: Missing values before and after cleaning
 
-## Figure 1: Missingness before and after cleaning
-
-Pending regeneration from the current parsed and cleaned medal tables.
+Across 7 shared medal columns, mean missingness changed from 3.72% before cleaning to 3.72% after cleaning.
 
 ## Figure 2: Population before and after aggregate removal
 
-Pending regeneration from the current raw and cleaned population tables.
+For 2024, the raw population series has 265 values and the cleaned series has 217 values after aggregate removal.
 
 ## Figure 3: Main merge outcomes
 
-Pending a valid REST Countries v5 snapshot and the resulting main-merge log.
+The medals-to-countries merge preserved 1431 medal rows: 1365 matched, 66 were left-only, and 110 were right-only.
 
 ## Figure 4: Egypt medals
 
-Pending integration of the saved medal tables; RAU is configured to map to EGY as `historical_to_current`.
+Egypt has 41 mapped medals across 12 Games (1928–2024); 1960 United Arab Republic is included through the configured historical-to-current mapping.
 
 ## Figure 5: Medals versus GDP
 
-Pending the integrated medal and GDP table for the configured Games year.
+The log-log scatter plots 86 country rows and excludes 3 with missing, zero, negative or non-finite GDP/medal values.
 
 ## Figure 6: Medals per million
 
-Pending the real integrated efficiency ranking for the configured Games year.
+The selected Games' top country is New Zealand at 3.781 medals per million people; 15 eligible countries are shown.

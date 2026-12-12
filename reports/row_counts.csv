@@ -1,5 +1,6 @@
 source,raw,final,rejected,difference
 wb_population,266,218,48,0
 wb_gdp,266,218,48,0
+countries_api,254,250,4,0
 medals_parsed,1431,1431,0,0
 medals_stacked,1431,1431,0,0

@@ -89,8 +89,44 @@ def flatten_countries(payload: Any) -> pd.DataFrame:
             "subregion": _clean_code(item.get("subregion")),
         })
     frame = pd.DataFrame(rows, columns=CONTRACT_COLUMNS)
+    missing_count = int(frame["cca3"].isna().sum())
+    if missing_count:
+        missing_names = frame.loc[frame["cca3"].isna(), "name_common"].dropna().tolist()
+        LOGGER.warning(
+            "Excluded %d REST Countries records without a real cca3 code: %s",
+            missing_count,
+            ", ".join(str(name) for name in missing_names),
+        )
+        frame = frame.loc[frame["cca3"].notna()].copy()
     verify_cca3_unique(frame)
     return frame.sort_values("cca3").reset_index(drop=True)
+
+
+def write_missing_cca3_rejected(payload: Any, sample_n: int | None = None) -> int:
+    """Record v5 entities without a real alpha-3 code instead of silently losing rows."""
+    if sample_n is not None:
+        return 0
+    records = _country_records(payload)
+    rejected = []
+    for record in records:
+        codes = record.get("codes") or {}
+        cca3 = codes.get("alpha_3", record.get("cca3"))
+        if not str(cca3 or "").strip():
+            names = record.get("names") or record.get("name") or {}
+            rejected.append({
+                "name_common": _clean_code(names.get("common")),
+                "name_official": _clean_code(names.get("official")),
+                "reject_reason": "missing real ISO 3166-1 alpha-3 cca3 code",
+            })
+    if rejected:
+        rejected_dir = PROJECT_ROOT / str(get("paths", "rejected"))
+        rejected_dir.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(rejected).to_csv(
+            rejected_dir / "countries_api_rejected.csv",
+            index=False,
+            encoding="utf-8",
+        )
+    return len(rejected)
 
 
 def verify_cca3_unique(frame: pd.DataFrame) -> None:
@@ -259,6 +295,7 @@ def fetch_restcountries(offline: bool = False, download: bool = False,
             f"Offline mode has no saved REST Countries response. Expected {RAW_V5_PATH}. "
             "Run `python -m src.pipeline --download --stage ingest` after setting RESTCOUNTRIES_API_KEY."
         )
+    write_missing_cca3_rejected(payload, sample_n)
     countries = flatten_countries(payload)
     LOGGER.info("Flattened %d countries; %d without cioc", len(countries), int(countries["cioc"].isna().sum()))
     crosswalk = build_crosswalk(countries)
