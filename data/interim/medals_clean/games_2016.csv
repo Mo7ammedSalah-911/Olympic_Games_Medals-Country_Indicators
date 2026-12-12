@@ -1,0 +1,87 @@
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
+2016,United States,United States,,no_current_country,1.0,46,37,38,121,False
+2016,Great Britain,Great Britain,,no_current_country,2.0,27,23,17,67,False
+2016,China,China,,no_current_country,3.0,26,18,26,70,False
+2016,Russia,Russia,,no_current_country,4.0,19,17,20,56,True
+2016,Germany,Germany,,no_current_country,5.0,17,10,15,42,False
+2016,Japan,Japan,,no_current_country,6.0,12,8,21,41,False
+2016,France,France,,no_current_country,7.0,10,18,14,42,False
+2016,South Korea,South Korea,,no_current_country,8.0,9,3,9,21,False
+2016,Italy,Italy,,no_current_country,9.0,8,12,8,28,False
+2016,Australia,Australia,,no_current_country,10.0,8,11,10,29,False
+2016,Netherlands,Netherlands,,no_current_country,11.0,8,7,4,19,False
+2016,Hungary,Hungary,,no_current_country,12.0,8,3,4,15,False
+2016,Brazil,Brazil,,no_current_country,13.0,7,6,6,19,True
+2016,Spain,Spain,,no_current_country,14.0,7,4,6,17,False
+2016,Kenya,Kenya,,no_current_country,15.0,6,6,1,13,False
+2016,Jamaica,Jamaica,,no_current_country,16.0,6,3,2,11,False
+2016,Croatia,Croatia,,no_current_country,17.0,5,3,2,10,False
+2016,Cuba,Cuba,,no_current_country,18.0,5,2,4,11,False
+2016,New Zealand,New Zealand,,no_current_country,19.0,4,9,5,18,False
+2016,Canada,Canada,,no_current_country,20.0,4,3,15,22,False
+2016,Uzbekistan,Uzbekistan,,no_current_country,21.0,4,2,7,13,False
+2016,Colombia,Colombia,,no_current_country,22.0,3,2,3,8,True
+2016,Switzerland,Switzerland,,no_current_country,23.0,3,2,2,7,False
+2016,Iran,Iran,,no_current_country,24.0,3,1,4,8,False
+2016,Greece,Greece,,no_current_country,25.0,3,1,2,6,False
+2016,Argentina,Argentina,,no_current_country,26.0,3,1,0,4,False
+2016,Denmark,Denmark,,no_current_country,27.0,2,6,7,15,False
+2016,Sweden,Sweden,,no_current_country,28.0,2,6,3,11,False
+2016,South Africa,South Africa,,no_current_country,29.0,2,6,2,10,False
+2016,Kazakhstan,Kazakhstan,,no_current_country,30.0,2,5,10,17,True
+2016,Ukraine,Ukraine,,no_current_country,31.0,2,5,4,11,False
+2016,Serbia,Serbia,,no_current_country,32.0,2,4,2,8,False
+2016,Poland,Poland,,no_current_country,33.0,2,3,6,11,False
+2016,North Korea,North Korea,,no_current_country,34.0,2,3,2,7,False
+2016,Belgium,Belgium,,no_current_country,35.0,2,2,2,6,False
+2016,Thailand,Thailand,,no_current_country,,2,2,2,6,False
+2016,Slovakia,Slovakia,,no_current_country,37.0,2,2,0,4,False
+2016,Georgia,Georgia,,no_current_country,38.0,2,1,4,7,False
+2016,Azerbaijan,Azerbaijan,,no_current_country,39.0,1,7,10,18,False
+2016,Belarus,Belarus,,no_current_country,40.0,1,4,4,9,False
+2016,Turkey,Turkey,,no_current_country,41.0,1,3,4,8,False
+2016,Armenia,Armenia,,no_current_country,42.0,1,3,0,4,False
+2016,Czech Republic,Czech Republic,,no_current_country,43.0,1,2,7,10,False
+2016,Ethiopia,Ethiopia,,no_current_country,44.0,1,2,5,8,False
+2016,Slovenia,Slovenia,,no_current_country,45.0,1,2,1,4,False
+2016,Indonesia,Indonesia,,no_current_country,46.0,1,2,0,3,False
+2016,Romania,Romania,,no_current_country,47.0,1,1,2,4,True
+2016,Bahrain,Bahrain,,no_current_country,48.0,1,1,0,2,False
+2016,Vietnam,Vietnam,,no_current_country,,1,1,0,2,False
+2016,Chinese Taipei,Chinese Taipei,,no_current_country,50.0,1,0,2,3,False
+2016,Bahamas,Bahamas,,no_current_country,51.0,1,0,1,2,False
+2016,Independent Olympic Athletes,Independent Olympic Athletes,,no_current_country,,1,0,1,2,False
+2016,Ivory Coast,Ivory Coast,,no_current_country,,1,0,1,2,False
+2016,Fiji,Fiji,,no_current_country,54.0,1,0,0,1,False
+2016,Jordan,Jordan,,no_current_country,,1,0,0,1,False
+2016,Kosovo,Kosovo,,no_current_country,,1,0,0,1,False
+2016,Puerto Rico,Puerto Rico,,no_current_country,,1,0,0,1,False
+2016,Singapore,Singapore,,no_current_country,,1,0,0,1,False
+2016,Tajikistan,Tajikistan,,no_current_country,,1,0,0,1,False
+2016,Malaysia,Malaysia,,no_current_country,60.0,0,4,1,5,False
+2016,Mexico,Mexico,,no_current_country,61.0,0,3,2,5,False
+2016,Venezuela,Venezuela,,no_current_country,62.0,0,2,1,3,True
+2016,Algeria,Algeria,,no_current_country,63.0,0,2,0,2,False
+2016,Ireland,Ireland,,no_current_country,,0,2,0,2,False
+2016,Lithuania,Lithuania,,no_current_country,65.0,0,1,3,4,False
+2016,Bulgaria,Bulgaria,,no_current_country,66.0,0,1,2,3,False
+2016,India,India,,no_current_country,67.0,0,1,1,2,False
+2016,Mongolia,Mongolia,,no_current_country,,0,1,1,2,False
+2016,Burundi,Burundi,,no_current_country,69.0,0,1,0,1,False
+2016,Grenada,Grenada,,no_current_country,,0,1,0,1,False
+2016,Niger,Niger,,no_current_country,,0,1,0,1,False
+2016,Philippines,Philippines,,no_current_country,,0,1,0,1,False
+2016,Qatar,Qatar,,no_current_country,,0,1,0,1,False
+2016,Norway,Norway,,no_current_country,74.0,0,0,4,4,False
+2016,Egypt,Egypt,,no_current_country,75.0,0,0,3,3,False
+2016,Tunisia,Tunisia,,no_current_country,,0,0,3,3,False
+2016,Israel,Israel,,no_current_country,77.0,0,0,2,2,False
+2016,Austria,Austria,,no_current_country,78.0,0,0,1,1,False
+2016,Dominican Republic,Dominican Republic,,no_current_country,,0,0,1,1,False
+2016,Estonia,Estonia,,no_current_country,,0,0,1,1,False
+2016,Finland,Finland,,no_current_country,,0,0,1,1,False
+2016,Morocco,Morocco,,no_current_country,,0,0,1,1,False
+2016,Nigeria,Nigeria,,no_current_country,,0,0,1,1,False
+2016,Portugal,Portugal,,no_current_country,,0,0,1,1,False
+2016,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,0,1,1,False
+2016,United Arab Emirates,United Arab Emirates,,no_current_country,,0,0,1,1,False

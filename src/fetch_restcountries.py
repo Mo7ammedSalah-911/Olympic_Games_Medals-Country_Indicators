@@ -1,6 +1,7 @@
 """REST Countries ingestion, flattening and the cioc/cca3 crosswalk (R2, T2.2, T2.3, T2.5)."""
 
 import json
+import os
 from pathlib import Path
 from typing import Any
 
@@ -17,6 +18,7 @@ CONTRACT_COLUMNS = ["cca3", "cca2", "cioc", "name_common", "name_official", "reg
 CROSSWALK_COLUMNS = ["cioc", "cca3", "cca2", "name_common", "name_official", "status", "notes"]
 
 RAW_PATH = PROJECT_ROOT / str(get("paths", "raw")) / "restcountries_all.json"
+RAW_V5_PATH = PROJECT_ROOT / str(get("paths", "raw")) / "restcountries_v5_all.json"
 INTERIM = PROJECT_ROOT / str(get("paths", "interim"))
 
 
@@ -24,12 +26,17 @@ class MissingRawDataError(FileNotFoundError):
     """Raised when offline mode needs a saved REST Countries response that does not exist."""
 
 
-def countries_url() -> tuple[str, dict[str, str]]:
-    """Build the v3.1 ``/all`` URL; ``fields`` is mandatory there (max 10 fields)."""
-    fields = [str(field) for field in get("api", "fields")]
-    if not 1 <= len(fields) <= 10:
-        raise ValueError("REST Countries /all accepts between 1 and 10 fields")
-    return str(get("api", "base_url")).rstrip("/") + "/all", {"fields": ",".join(fields)}
+def countries_url(offset: int = 0) -> tuple[str, dict[str, Any]]:
+    """Build a bounded v5 list request using documented field projection and pagination."""
+    fields = [str(field) for field in get("api", "response_fields")]
+    page_size = int(get("api", "page_size"))
+    if not 1 <= page_size <= 100:
+        raise ValueError("REST Countries free-plan page_size must be between 1 and 100")
+    return str(get("api", "base_url")).rstrip("/"), {
+        "response_fields": ",".join(fields),
+        "limit": page_size,
+        "offset": offset,
+    }
 
 
 def output_path(sample_n: int | None = None, name: str = "countries_api") -> Path:
@@ -45,25 +52,81 @@ def _clean_code(value: Any) -> Any:
     return text if text else pd.NA
 
 
-def flatten_countries(payload: list[dict[str, Any]]) -> pd.DataFrame:
-    """Flatten the nested ``name`` object into the contract columns; missing values stay missing."""
-    if not isinstance(payload, list):
-        raise ValueError(f"Expected a JSON list of countries, got {type(payload).__name__}")
+def _country_records(payload: Any) -> list[dict[str, Any]]:
+    """Read the v5 envelope or a previously saved v3 list into one country-record list."""
+    if isinstance(payload, list):
+        return payload
+    if isinstance(payload, dict) and payload.get("errors"):
+        raise MissingRawDataError(
+            f"Saved REST Countries response contains API errors: {payload['errors']}. "
+            "Preserve the old raw file, set RESTCOUNTRIES_API_KEY, then run "
+            "`python -m src.pipeline --download --stage ingest` to create the v5 snapshot."
+        )
+    if isinstance(payload, dict) and isinstance(payload.get("data"), dict):
+        data = payload["data"]
+        if data.get("_demo"):
+            raise MissingRawDataError("REST Countries demo responses are samples, not a full dataset")
+        records = data.get("objects")
+        if isinstance(records, list):
+            return records
+    raise ValueError("Expected a country list or REST Countries v5 data.objects response")
+
+
+def flatten_countries(payload: Any) -> pd.DataFrame:
+    """Flatten v3/v5 country records into the project contract without filling missing values."""
+    records = _country_records(payload)
     rows = []
-    for item in payload:
-        name = item.get("name") or {}
+    for item in records:
+        name = item.get("names") or item.get("name") or {}
+        codes = item.get("codes") or {}
         rows.append({
-            "cca3": _clean_code(item.get("cca3")),
-            "cca2": _clean_code(item.get("cca2")),
-            "cioc": _clean_code(item.get("cioc")),
+            "cca3": _clean_code(codes.get("alpha_3", item.get("cca3"))),
+            "cca2": _clean_code(codes.get("alpha_2", item.get("cca2"))),
+            "cioc": _clean_code(codes.get("cioc", item.get("cioc"))),
             "name_common": _clean_code(name.get("common")),
             "name_official": _clean_code(name.get("official")),
             "region": _clean_code(item.get("region")),
             "subregion": _clean_code(item.get("subregion")),
         })
     frame = pd.DataFrame(rows, columns=CONTRACT_COLUMNS)
+    missing_count = int(frame["cca3"].isna().sum())
+    if missing_count:
+        missing_names = frame.loc[frame["cca3"].isna(), "name_common"].dropna().tolist()
+        LOGGER.warning(
+            "Excluded %d REST Countries records without a real cca3 code: %s",
+            missing_count,
+            ", ".join(str(name) for name in missing_names),
+        )
+        frame = frame.loc[frame["cca3"].notna()].copy()
     verify_cca3_unique(frame)
     return frame.sort_values("cca3").reset_index(drop=True)
+
+
+def write_missing_cca3_rejected(payload: Any, sample_n: int | None = None) -> int:
+    """Record v5 entities without a real alpha-3 code instead of silently losing rows."""
+    if sample_n is not None:
+        return 0
+    records = _country_records(payload)
+    rejected = []
+    for record in records:
+        codes = record.get("codes") or {}
+        cca3 = codes.get("alpha_3", record.get("cca3"))
+        if not str(cca3 or "").strip():
+            names = record.get("names") or record.get("name") or {}
+            rejected.append({
+                "name_common": _clean_code(names.get("common")),
+                "name_official": _clean_code(names.get("official")),
+                "reject_reason": "missing real ISO 3166-1 alpha-3 cca3 code",
+            })
+    if rejected:
+        rejected_dir = PROJECT_ROOT / str(get("paths", "rejected"))
+        rejected_dir.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(rejected).to_csv(
+            rejected_dir / "countries_api_rejected.csv",
+            index=False,
+            encoding="utf-8",
+        )
+    return len(rejected)
 
 
 def verify_cca3_unique(frame: pd.DataFrame) -> None:
@@ -166,17 +229,73 @@ def fetch_restcountries(offline: bool = False, download: bool = False,
     The full response is always stored raw. ``sample_n`` only limits the interim output, which then
     goes to ``countries_api_sample.csv`` so the production file is never replaced.
     """
-    if download or (not offline and not RAW_PATH.exists()):
-        url, params = countries_url()
-        payload = get_json(url, params=params, raw_path=RAW_PATH,
-                           notes="Original REST Countries v3.1 /all response")
+    if download:
+        key_name = str(get("api", "api_key_env"))
+        api_key = os.environ.get(key_name)
+        if not api_key:
+            raise MissingRawDataError(
+                f"REST Countries v5 requires an API key. Set {key_name} in the environment, "
+                "then rerun `python -m src.pipeline --download --stage ingest`."
+            )
+        if RAW_V5_PATH.exists():
+            raise MissingRawDataError(
+                f"Refusing to overwrite saved raw data: {RAW_V5_PATH}. Preserve it and choose a new raw filename first."
+            )
+        url, first_params = countries_url(0)
+        headers = {"Authorization": f"Bearer {api_key}"}
+        records: list[dict[str, Any]] = []
+        total: int | None = None
+        offset = 0
+        while True:
+            params = dict(first_params)
+            params["offset"] = offset
+            page = get_json(url, params=params, headers=headers)
+            if not isinstance(page, dict) or not isinstance(page.get("data"), dict):
+                raise MissingRawDataError("REST Countries v5 returned an unexpected response envelope")
+            page_data = page["data"]
+            if page_data.get("_demo"):
+                raise MissingRawDataError("REST Countries demo response is partial; use a full API key")
+            page_records = page_data.get("objects")
+            metadata = page_data.get("meta")
+            if not isinstance(page_records, list) or not isinstance(metadata, dict):
+                raise MissingRawDataError("REST Countries v5 response is missing objects or pagination metadata")
+            if total is None:
+                total = int(metadata["total"])
+            records.extend(page_records)
+            offset += len(page_records)
+            if not metadata.get("more", False):
+                break
+            if not page_records:
+                raise MissingRawDataError("REST Countries v5 pagination returned an empty page before completion")
+        if total != len(records):
+            raise MissingRawDataError(
+                f"REST Countries pagination was incomplete: received {len(records)} of {total} records"
+            )
+        payload = {"data": {"objects": records, "meta": {"total": total, "count": total}}}
+        RAW_V5_PATH.parent.mkdir(parents=True, exist_ok=True)
+        RAW_V5_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        from .http_utils import utc_now
+        from .manifest import register_file
+
+        register_file(
+            RAW_V5_PATH,
+            url,
+            utc_now(),
+            total,
+            "Paginated REST Countries v5 country list; raw file is a combined source response",
+        )
+    elif RAW_V5_PATH.exists():
+        LOGGER.info("Using saved raw REST Countries v5 response %s", RAW_V5_PATH)
+        payload = json.loads(RAW_V5_PATH.read_text(encoding="utf-8"))
     elif RAW_PATH.exists():
         LOGGER.info("Using saved raw REST Countries response %s", RAW_PATH)
         payload = json.loads(RAW_PATH.read_text(encoding="utf-8"))
     else:
         raise MissingRawDataError(
-            f"Offline mode has no saved REST Countries response: {RAW_PATH}. Run with --download first."
+            f"Offline mode has no saved REST Countries response. Expected {RAW_V5_PATH}. "
+            "Run `python -m src.pipeline --download --stage ingest` after setting RESTCOUNTRIES_API_KEY."
         )
+    write_missing_cca3_rejected(payload, sample_n)
     countries = flatten_countries(payload)
     LOGGER.info("Flattened %d countries; %d without cioc", len(countries), int(countries["cioc"].isna().sum()))
     crosswalk = build_crosswalk(countries)

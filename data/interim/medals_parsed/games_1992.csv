@@ -1,5 +1,5 @@
 games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
-1992,1,Unified Team ‡,Unified Team,EUN,45,38,29,112,True,type1
+1992,1,Unified Team ‡,Unified Team,EUN,45,38,29,112,False,type1
 1992,2,United States,United States,USA,37,34,37,108,False,type1
 1992,3,Germany,Germany,GER,33,21,28,82,False,type1
 1992,4,China,China,CHN,16,22,16,54,False,type1

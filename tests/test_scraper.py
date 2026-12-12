@@ -135,6 +135,20 @@ class TestParsedPage:
         row = parsed.loc[parsed["team_text_clean"] == team].iloc[0]
         assert bool(row["host_flag"])
 
+    def test_dagger_marker_is_not_a_host_and_raw_text_is_preserved(self):
+        html = """<table class='wikitable'>
+        <tr><th>Rank</th><th>NOC</th><th>Gold</th><th>Silver</th><th>Bronze</th></tr>
+        <tr><td>1</td><td>United States (USA)‡</td><td>1</td><td>0</td><td>0</td></tr>
+        <tr><td>2</td><td>France (FRA)*</td><td>0</td><td>1</td><td>0</td></tr>
+        </table>""".encode("utf-8")
+        parsed = parse_page(html, META[2024])
+
+        united_states = parsed.loc[parsed["team_text_clean"].eq("United States")].iloc[0]
+        france = parsed.loc[parsed["team_text_clean"].eq("France")].iloc[0]
+        assert united_states["team_raw"] == "United States (USA)‡"
+        assert not united_states["host_flag"]
+        assert france["host_flag"]
+
     def test_total_is_empty_when_source_has_no_total_column(self):
         html = b"""<table class='wikitable'>
         <tr><th>Rank</th><th>Team (NOC)</th><th>Gold</th><th>Silver</th><th>Bronze</th></tr>

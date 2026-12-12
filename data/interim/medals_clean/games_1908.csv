@@ -1,0 +1,20 @@
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
+1908,Great Britain,Great Britain,,no_current_country,1.0,56,51,39,146,True
+1908,United States,United States,,no_current_country,2.0,23,12,12,47,False
+1908,Sweden,Sweden,,no_current_country,3.0,8,6,11,25,False
+1908,France,France,,no_current_country,4.0,5,5,9,19,False
+1908,Germany,Germany,,no_current_country,5.0,3,5,5,13,False
+1908,Hungary,Hungary,,no_current_country,6.0,3,4,2,9,False
+1908,Canada,Canada,,no_current_country,7.0,3,3,10,16,False
+1908,Norway,Norway,,no_current_country,8.0,2,3,3,8,False
+1908,Italy,Italy,,no_current_country,9.0,2,2,0,4,False
+1908,Belgium,Belgium,,no_current_country,10.0,1,5,2,8,False
+1908,Australasia,Australasia,,no_current_country,11.0,1,2,2,5,False
+1908,Russian Empire,Russian Empire,,no_current_country,12.0,1,2,0,3,False
+1908,Finland,Finland,,no_current_country,13.0,1,1,3,5,False
+1908,South Africa,South Africa,,no_current_country,14.0,1,1,0,2,False
+1908,Greece,Greece,,no_current_country,15.0,0,3,1,4,False
+1908,Denmark,Denmark,,no_current_country,16.0,0,2,3,5,False
+1908,Bohemia,Bohemia,,no_current_country,17.0,0,0,2,2,False
+1908,Netherlands,Netherlands,,no_current_country,,0,0,2,2,False
+1908,Austria,Austria,,no_current_country,19.0,0,0,1,1,False

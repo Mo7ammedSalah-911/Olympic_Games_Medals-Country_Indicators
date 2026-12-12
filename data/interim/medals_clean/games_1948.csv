@@ -1,0 +1,39 @@
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
+1948,United States,United States,,no_current_country,1.0,38,27,19,84,False
+1948,Sweden,Sweden,,no_current_country,2.0,17,11,18,46,False
+1948,France,France,,no_current_country,3.0,11,6,15,32,False
+1948,Finland,Finland,,no_current_country,4.0,10,8,6,24,False
+1948,Hungary,Hungary,,no_current_country,5.0,10,5,13,28,False
+1948,Italy,Italy,,no_current_country,6.0,9,12,10,31,False
+1948,Turkey,Turkey,,no_current_country,7.0,6,4,2,12,False
+1948,Czechoslovakia,Czechoslovakia,,no_current_country,8.0,6,2,3,11,False
+1948,Switzerland,Switzerland,,no_current_country,9.0,5,12,6,23,False
+1948,Denmark,Denmark,,no_current_country,10.0,5,8,9,22,False
+1948,Netherlands,Netherlands,,no_current_country,11.0,5,2,9,16,False
+1948,Great Britain,Great Britain,,no_current_country,12.0,4,16,7,27,True
+1948,Argentina,Argentina,,no_current_country,13.0,3,3,1,7,False
+1948,Australia,Australia,,no_current_country,14.0,2,6,5,13,False
+1948,Belgium,Belgium,,no_current_country,15.0,2,2,3,7,False
+1948,South Africa,South Africa,,no_current_country,16.0,2,2,2,6,False
+1948,Egypt,Egypt,,no_current_country,17.0,2,2,1,5,False
+1948,Mexico,Mexico,,no_current_country,18.0,2,1,2,5,False
+1948,Norway,Norway,,no_current_country,19.0,1,3,3,7,False
+1948,Jamaica,Jamaica,,no_current_country,20.0,1,2,0,3,False
+1948,Austria,Austria,,no_current_country,21.0,1,0,3,4,False
+1948,Poland,Poland,,no_current_country,22.0,1,0,1,2,False
+1948,India,India,,no_current_country,23.0,1,0,0,1,False
+1948,Peru,Peru,,no_current_country,,1,0,0,1,False
+1948,Canada,Canada,,no_current_country,25.0,0,2,2,4,False
+1948,Yugoslavia,Yugoslavia,,no_current_country,26.0,0,2,0,2,False
+1948,Portugal,Portugal,,no_current_country,27.0,0,1,1,2,False
+1948,Uruguay,Uruguay,,no_current_country,,0,1,1,2,False
+1948,Ceylon,Ceylon,,no_current_country,29.0,0,1,0,1,False
+1948,Cuba,Cuba,,no_current_country,,0,1,0,1,False
+1948,Spain,Spain,,no_current_country,,0,1,0,1,False
+1948,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,1,0,1,False
+1948,Panama,Panama,,no_current_country,33.0,0,0,2,2,False
+1948,South Korea,South Korea,,no_current_country,,0,0,2,2,False
+1948,Brazil,Brazil,,no_current_country,35.0,0,0,1,1,False
+1948,Iran,Iran,,no_current_country,,0,0,1,1,False
+1948,Ireland,Ireland,,no_current_country,,0,0,1,1,False
+1948,Puerto Rico,Puerto Rico,,no_current_country,,0,0,1,1,False

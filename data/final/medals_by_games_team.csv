@@ -1,0 +1,1432 @@
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag,held_year,total_calc,indicator_available,name_common,region,subregion,population,gdp_usd
+1896,United States,United States,USA,same,1,1.0,11,7,2,20,False,1896,20,False,United States,Americas,North America,,
+1896,Greece,Greece,GRC,same,2,2.0,10,18,19,47,True,1896,47,False,Greece,Europe,Southern Europe,,
+1896,Germany,Germany,DEU,same,3,3.0,6,5,2,13,False,1896,13,False,Germany,Europe,Western Europe,,
+1896,France,France,FRA,same,4,4.0,5,4,2,11,False,1896,11,False,France,Europe,Western Europe,,
+1896,Great Britain,Great Britain,GBR,same,5,5.0,2,3,2,7,False,1896,7,False,United Kingdom,Europe,Northern Europe,,
+1896,Hungary,Hungary,HUN,same,6,6.0,2,1,3,6,False,1896,6,False,Hungary,Europe,Central Europe,,
+1896,Austria,Austria,AUT,same,7,7.0,2,1,2,5,False,1896,5,False,Austria,Europe,Central Europe,,
+1896,Australia,Australia,AUS,same,8,8.0,2,0,0,2,False,1896,2,False,Australia,Oceania,Australia and New Zealand,,
+1896,Denmark,Denmark,DNK,same,9,9.0,1,2,3,6,False,1896,6,False,Denmark,Europe,Northern Europe,,
+1896,Switzerland,Switzerland,CHE,same,10,10.0,1,2,0,3,False,1896,3,False,Switzerland,Europe,Western Europe,,
+1896,Mixed team,Mixed team,,no_current_country,11,11.0,1,0,1,2,False,1896,2,False,,,,,
+1900,France,France,FRA,same,1.0,1.0,31,41,40,112,True,1900,112,False,France,Europe,Western Europe,,
+1900,United States,United States,USA,same,2.0,2.0,20,13,15,48,False,1900,48,False,United States,Americas,North America,,
+1900,Great Britain,Great Britain,GBR,same,3.0,3.0,20,8,9,37,False,1900,37,False,United Kingdom,Europe,Northern Europe,,
+1900,Belgium,Belgium,BEL,same,4.0,4.0,6,6,6,18,False,1900,18,False,Belgium,Europe,Western Europe,,
+1900,Switzerland,Switzerland,CHE,same,5.0,5.0,6,3,1,10,False,1900,10,False,Switzerland,Europe,Western Europe,,
+1900,Germany,Germany,DEU,same,6.0,6.0,4,3,2,9,False,1900,9,False,Germany,Europe,Western Europe,,
+1900,Italy,Italy,ITA,same,7.0,7.0,3,2,0,5,False,1900,5,False,Italy,Europe,Southern Europe,,
+1900,Denmark,Denmark,DNK,same,8.0,8.0,1,3,2,6,False,1900,6,False,Denmark,Europe,Northern Europe,,
+1900,Mixed team,Mixed team,,no_current_country,9.0,9.0,1,2,3,6,False,1900,6,False,,,,,
+1900,Netherlands,Netherlands,NLD,same,,9.0,1,2,3,6,False,1900,6,False,Netherlands,Europe,Western Europe,,
+1900,Hungary,Hungary,HUN,same,11.0,11.0,1,2,2,5,False,1900,5,False,Hungary,Europe,Central Europe,,
+1900,Cuba,Cuba,CUB,same,12.0,12.0,1,1,0,2,False,1900,2,False,Cuba,Americas,Caribbean,,
+1900,Spain,Spain,ESP,same,13.0,13.0,1,0,0,1,False,1900,1,False,Spain,Europe,Southern Europe,,
+1900,Austria,Austria,AUT,same,14.0,14.0,0,3,3,6,False,1900,6,False,Austria,Europe,Central Europe,,
+1900,Norway,Norway,NOR,same,15.0,15.0,0,2,3,5,False,1900,5,False,Norway,Europe,Northern Europe,,
+1900,India,India,IND,same,16.0,16.0,0,2,0,2,False,1900,2,False,India,Asia,Southern Asia,,
+1900,Bohemia,Bohemia,,no_current_country,17.0,17.0,0,1,1,2,False,1900,2,False,,,,,
+1900,Australia,Australia,AUS,same,18.0,18.0,0,0,3,3,False,1900,3,False,Australia,Oceania,Australia and New Zealand,,
+1900,Sweden,Sweden,SWE,same,19.0,19.0,0,0,1,1,False,1900,1,False,Sweden,Europe,Northern Europe,,
+1904,United States,United States,USA,same,1,1.0,80,85,83,248,True,1904,248,False,United States,Americas,North America,,
+1904,Germany,Germany,DEU,same,2,2.0,5,4,5,14,False,1904,14,False,Germany,Europe,Western Europe,,
+1904,Canada,Canada,CAN,same,3,3.0,4,1,1,6,False,1904,6,False,Canada,Americas,North America,,
+1904,Cuba,Cuba,CUB,same,4,4.0,3,0,0,3,False,1904,3,False,Cuba,Americas,Caribbean,,
+1904,Hungary,Hungary,HUN,same,5,5.0,2,1,1,4,False,1904,4,False,Hungary,Europe,Central Europe,,
+1904,Great Britain,Great Britain,GBR,same,6,6.0,1,1,0,2,False,1904,2,False,United Kingdom,Europe,Northern Europe,,
+1904,Greece,Greece,GRC,same,7,7.0,1,0,1,2,False,1904,2,False,Greece,Europe,Southern Europe,,
+1904,Mixed team,Mixed team,,no_current_country,8,8.0,1,0,0,1,False,1904,1,False,,,,,
+1908,Great Britain,Great Britain,GBR,same,1.0,1.0,56,51,39,146,True,1908,146,False,United Kingdom,Europe,Northern Europe,,
+1908,United States,United States,USA,same,2.0,2.0,23,12,12,47,False,1908,47,False,United States,Americas,North America,,
+1908,Sweden,Sweden,SWE,same,3.0,3.0,8,6,11,25,False,1908,25,False,Sweden,Europe,Northern Europe,,
+1908,France,France,FRA,same,4.0,4.0,5,5,9,19,False,1908,19,False,France,Europe,Western Europe,,
+1908,Germany,Germany,DEU,same,5.0,5.0,3,5,5,13,False,1908,13,False,Germany,Europe,Western Europe,,
+1908,Hungary,Hungary,HUN,same,6.0,6.0,3,4,2,9,False,1908,9,False,Hungary,Europe,Central Europe,,
+1908,Canada,Canada,CAN,same,7.0,7.0,3,3,10,16,False,1908,16,False,Canada,Americas,North America,,
+1908,Norway,Norway,NOR,same,8.0,8.0,2,3,3,8,False,1908,8,False,Norway,Europe,Northern Europe,,
+1908,Italy,Italy,ITA,same,9.0,9.0,2,2,0,4,False,1908,4,False,Italy,Europe,Southern Europe,,
+1908,Belgium,Belgium,BEL,same,10.0,10.0,1,5,2,8,False,1908,8,False,Belgium,Europe,Western Europe,,
+1908,Australasia,Australasia,,no_current_country,11.0,11.0,1,2,2,5,False,1908,5,False,,,,,
+1908,Russian Empire,Russian Empire,,no_current_country,12.0,12.0,1,2,0,3,False,1908,3,False,,,,,
+1908,Finland,Finland,FIN,same,13.0,13.0,1,1,3,5,False,1908,5,False,Finland,Europe,Northern Europe,,
+1908,South Africa,South Africa,ZAF,same,14.0,14.0,1,1,0,2,False,1908,2,False,South Africa,Africa,Southern Africa,,
+1908,Greece,Greece,GRC,same,15.0,15.0,0,3,1,4,False,1908,4,False,Greece,Europe,Southern Europe,,
+1908,Denmark,Denmark,DNK,same,16.0,16.0,0,2,3,5,False,1908,5,False,Denmark,Europe,Northern Europe,,
+1908,Bohemia,Bohemia,,no_current_country,17.0,17.0,0,0,2,2,False,1908,2,False,,,,,
+1908,Netherlands,Netherlands,NLD,same,,17.0,0,0,2,2,False,1908,2,False,Netherlands,Europe,Western Europe,,
+1908,Austria,Austria,AUT,same,19.0,19.0,0,0,1,1,False,1908,1,False,Austria,Europe,Central Europe,,
+1912,United States,United States,USA,same,1.0,1.0,26,19,19,64,False,1912,64,False,United States,Americas,North America,,
+1912,Sweden,Sweden,SWE,same,2.0,2.0,23,25,17,65,True,1912,65,False,Sweden,Europe,Northern Europe,,
+1912,Great Britain,Great Britain,GBR,same,3.0,3.0,10,15,16,41,False,1912,41,False,United Kingdom,Europe,Northern Europe,,
+1912,Finland,Finland,FIN,same,4.0,4.0,9,8,9,26,False,1912,26,False,Finland,Europe,Northern Europe,,
+1912,France,France,FRA,same,5.0,5.0,7,5,3,15,False,1912,15,False,France,Europe,Western Europe,,
+1912,Germany,Germany,DEU,same,6.0,6.0,6,13,7,26,False,1912,26,False,Germany,Europe,Western Europe,,
+1912,South Africa,South Africa,ZAF,same,7.0,7.0,4,2,0,6,False,1912,6,False,South Africa,Africa,Southern Africa,,
+1912,Norway,Norway,NOR,same,8.0,8.0,3,2,5,10,False,1912,10,False,Norway,Europe,Northern Europe,,
+1912,Canada,Canada,CAN,same,9.0,9.0,3,2,3,8,False,1912,8,False,Canada,Americas,North America,,
+1912,Hungary,Hungary,HUN,same,,9.0,3,2,3,8,False,1912,8,False,Hungary,Europe,Central Europe,,
+1912,Italy,Italy,ITA,same,11.0,11.0,3,1,2,6,False,1912,6,False,Italy,Europe,Southern Europe,,
+1912,Australasia,Australasia,,no_current_country,12.0,12.0,2,2,3,7,False,1912,7,False,,,,,
+1912,Belgium,Belgium,BEL,same,13.0,13.0,2,1,3,6,False,1912,6,False,Belgium,Europe,Western Europe,,
+1912,Denmark,Denmark,DNK,same,14.0,14.0,1,6,5,12,False,1912,12,False,Denmark,Europe,Northern Europe,,
+1912,Greece,Greece,GRC,same,15.0,15.0,1,0,1,2,False,1912,2,False,Greece,Europe,Southern Europe,,
+1912,Switzerland,Switzerland,CHE,same,16.0,16.0,1,0,0,1,False,1912,1,False,Switzerland,Europe,Western Europe,,
+1912,Russian Empire,Russian Empire,,no_current_country,17.0,17.0,0,2,3,5,False,1912,5,False,,,,,
+1912,Austria,Austria,AUT,same,18.0,18.0,0,2,2,4,False,1912,4,False,Austria,Europe,Central Europe,,
+1912,Netherlands,Netherlands,NLD,same,19.0,19.0,0,0,3,3,False,1912,3,False,Netherlands,Europe,Western Europe,,
+1920,United States,United States,USA,same,1.0,1.0,41,27,27,95,False,1920,95,False,United States,Americas,North America,,
+1920,Sweden,Sweden,SWE,same,2.0,2.0,19,20,25,64,False,1920,64,False,Sweden,Europe,Northern Europe,,
+1920,Finland,Finland,FIN,same,3.0,3.0,15,10,9,34,False,1920,34,False,Finland,Europe,Northern Europe,,
+1920,Great Britain,Great Britain,GBR,same,4.0,4.0,14,15,13,42,False,1920,42,False,United Kingdom,Europe,Northern Europe,,
+1920,Belgium,Belgium,BEL,same,5.0,5.0,14,11,11,36,True,1920,36,False,Belgium,Europe,Western Europe,,
+1920,Norway,Norway,NOR,same,6.0,6.0,13,9,9,31,False,1920,31,False,Norway,Europe,Northern Europe,,
+1920,Italy,Italy,ITA,same,7.0,7.0,13,5,5,23,False,1920,23,False,Italy,Europe,Southern Europe,,
+1920,France,France,FRA,same,8.0,8.0,9,19,13,41,False,1920,41,False,France,Europe,Western Europe,,
+1920,Netherlands,Netherlands,NLD,same,9.0,9.0,4,2,5,11,False,1920,11,False,Netherlands,Europe,Western Europe,,
+1920,Denmark,Denmark,DNK,same,10.0,10.0,3,9,1,13,False,1920,13,False,Denmark,Europe,Northern Europe,,
+1920,South Africa,South Africa,ZAF,same,11.0,11.0,3,4,3,10,False,1920,10,False,South Africa,Africa,Southern Africa,,
+1920,Canada,Canada,CAN,same,12.0,12.0,3,3,3,9,False,1920,9,False,Canada,Americas,North America,,
+1920,Switzerland,Switzerland,CHE,same,13.0,13.0,2,2,7,11,False,1920,11,False,Switzerland,Europe,Western Europe,,
+1920,Estonia,Estonia,EST,same,14.0,14.0,1,2,0,3,False,1920,3,False,Estonia,Europe,Northern Europe,,
+1920,Brazil,Brazil,BRA,same,15.0,15.0,1,1,1,3,False,1920,3,False,Brazil,Americas,South America,,
+1920,Australia,Australia,AUS,same,16.0,16.0,0,2,1,3,False,1920,3,False,Australia,Oceania,Australia and New Zealand,,
+1920,Japan,Japan,JPN,same,17.0,17.0,0,2,0,2,False,1920,2,False,Japan,Asia,Eastern Asia,,
+1920,Spain,Spain,ESP,same,,17.0,0,2,0,2,False,1920,2,False,Spain,Europe,Southern Europe,,
+1920,Greece,Greece,GRC,same,19.0,19.0,0,1,0,1,False,1920,1,False,Greece,Europe,Southern Europe,,
+1920,Luxembourg,Luxembourg,LUX,same,,19.0,0,1,0,1,False,1920,1,False,Luxembourg,Europe,Western Europe,,
+1920,Czechoslovakia,Czechoslovakia,,no_current_country,21.0,21.0,0,0,2,2,False,1920,2,False,,,,,
+1920,New Zealand,New Zealand,NZL,same,22.0,22.0,0,0,1,1,False,1920,1,False,New Zealand,Oceania,Australia and New Zealand,,
+1924,United States,United States,USA,same,1.0,1.0,45,27,27,99,False,1924,99,False,United States,Americas,North America,,
+1924,Finland,Finland,FIN,same,2.0,2.0,14,13,10,37,False,1924,37,False,Finland,Europe,Northern Europe,,
+1924,France,France,FRA,same,3.0,3.0,13,15,10,38,True,1924,38,False,France,Europe,Western Europe,,
+1924,Great Britain,Great Britain,GBR,same,4.0,4.0,9,13,12,34,False,1924,34,False,United Kingdom,Europe,Northern Europe,,
+1924,Italy,Italy,ITA,same,5.0,5.0,8,3,5,16,False,1924,16,False,Italy,Europe,Southern Europe,,
+1924,Switzerland,Switzerland,CHE,same,6.0,6.0,7,8,10,25,False,1924,25,False,Switzerland,Europe,Western Europe,,
+1924,Norway,Norway,NOR,same,7.0,7.0,5,2,3,10,False,1924,10,False,Norway,Europe,Northern Europe,,
+1924,Sweden,Sweden,SWE,same,8.0,8.0,4,13,12,29,False,1924,29,False,Sweden,Europe,Northern Europe,,
+1924,Netherlands,Netherlands,NLD,same,9.0,9.0,4,1,5,10,False,1924,10,False,Netherlands,Europe,Western Europe,,
+1924,Belgium,Belgium,BEL,same,10.0,10.0,3,7,3,13,False,1924,13,False,Belgium,Europe,Western Europe,,
+1924,Australia,Australia,AUS,same,11.0,11.0,3,1,2,6,False,1924,6,False,Australia,Oceania,Australia and New Zealand,,
+1924,Denmark,Denmark,DNK,same,12.0,12.0,2,5,2,9,False,1924,9,False,Denmark,Europe,Northern Europe,,
+1924,Hungary,Hungary,HUN,same,13.0,13.0,2,3,4,9,False,1924,9,False,Hungary,Europe,Central Europe,,
+1924,Yugoslavia,Yugoslavia,,no_current_country,14.0,14.0,2,0,0,2,False,1924,2,False,,,,,
+1924,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,15.0,1,4,5,10,False,1924,10,False,,,,,
+1924,Argentina,Argentina,ARG,same,16.0,16.0,1,3,2,6,False,1924,6,False,Argentina,Americas,South America,,
+1924,Estonia,Estonia,EST,same,17.0,17.0,1,1,4,6,False,1924,6,False,Estonia,Europe,Northern Europe,,
+1924,South Africa,South Africa,ZAF,same,18.0,18.0,1,1,1,3,False,1924,3,False,South Africa,Africa,Southern Africa,,
+1924,Uruguay,Uruguay,URY,same,19.0,19.0,1,0,0,1,False,1924,1,False,Uruguay,Americas,South America,,
+1924,Austria,Austria,AUT,same,20.0,20.0,0,3,1,4,False,1924,4,False,Austria,Europe,Central Europe,,
+1924,Canada,Canada,CAN,same,,20.0,0,3,1,4,False,1924,4,False,Canada,Americas,North America,,
+1924,Poland,Poland,POL,same,22.0,22.0,0,1,1,2,False,1924,2,False,Poland,Europe,Central Europe,,
+1924,Haiti,Haiti,HTI,same,23.0,23.0,0,0,1,1,False,1924,1,False,Haiti,Americas,Caribbean,,
+1924,Japan,Japan,JPN,same,,23.0,0,0,1,1,False,1924,1,False,Japan,Asia,Eastern Asia,,
+1924,New Zealand,New Zealand,NZL,same,,23.0,0,0,1,1,False,1924,1,False,New Zealand,Oceania,Australia and New Zealand,,
+1924,Portugal,Portugal,PRT,same,,23.0,0,0,1,1,False,1924,1,False,Portugal,Europe,Southern Europe,,
+1924,Romania,Romania,ROU,same,,23.0,0,0,1,1,False,1924,1,False,Romania,Europe,Southeast Europe,,
+1928,United States,United States,USA,same,1.0,1.0,22,18,16,56,False,1928,56,False,United States,Americas,North America,,
+1928,Germany,Germany,DEU,same,2.0,2.0,10,7,14,31,False,1928,31,False,Germany,Europe,Western Europe,,
+1928,Finland,Finland,FIN,same,3.0,3.0,8,8,9,25,False,1928,25,False,Finland,Europe,Northern Europe,,
+1928,Sweden,Sweden,SWE,same,4.0,4.0,7,6,12,25,False,1928,25,False,Sweden,Europe,Northern Europe,,
+1928,Italy,Italy,ITA,same,5.0,5.0,7,5,7,19,False,1928,19,False,Italy,Europe,Southern Europe,,
+1928,Switzerland,Switzerland,CHE,same,6.0,6.0,7,4,4,15,False,1928,15,False,Switzerland,Europe,Western Europe,,
+1928,France,France,FRA,same,7.0,7.0,6,10,5,21,False,1928,21,False,France,Europe,Western Europe,,
+1928,Netherlands,Netherlands,NLD,same,8.0,8.0,6,9,4,19,True,1928,19,False,Netherlands,Europe,Western Europe,,
+1928,Hungary,Hungary,HUN,same,9.0,9.0,4,5,0,9,False,1928,9,False,Hungary,Europe,Central Europe,,
+1928,Canada,Canada,CAN,same,10.0,10.0,4,4,7,15,False,1928,15,False,Canada,Americas,North America,,
+1928,Great Britain,Great Britain,GBR,same,11.0,11.0,3,10,7,20,False,1928,20,False,United Kingdom,Europe,Northern Europe,,
+1928,Argentina,Argentina,ARG,same,12.0,12.0,3,3,1,7,False,1928,7,False,Argentina,Americas,South America,,
+1928,Denmark,Denmark,DNK,same,13.0,13.0,3,1,2,6,False,1928,6,False,Denmark,Europe,Northern Europe,,
+1928,Czechoslovakia,Czechoslovakia,,no_current_country,14.0,14.0,2,5,2,9,False,1928,9,False,,,,,
+1928,Japan,Japan,JPN,same,15.0,15.0,2,2,1,5,False,1928,5,False,Japan,Asia,Eastern Asia,,
+1928,Estonia,Estonia,EST,same,16.0,16.0,2,1,2,5,False,1928,5,False,Estonia,Europe,Northern Europe,,
+1928,Egypt,Egypt,EGY,same,17.0,17.0,2,1,1,4,False,1928,4,False,Egypt,Africa,Northern Africa,,
+1928,Austria,Austria,AUT,same,18.0,18.0,2,0,1,3,False,1928,3,False,Austria,Europe,Central Europe,,
+1928,Australia,Australia,AUS,same,19.0,19.0,1,2,1,4,False,1928,4,False,Australia,Oceania,Australia and New Zealand,,
+1928,Norway,Norway,NOR,same,,19.0,1,2,1,4,False,1928,4,False,Norway,Europe,Northern Europe,,
+1928,Poland,Poland,POL,same,21.0,21.0,1,1,3,5,False,1928,5,False,Poland,Europe,Central Europe,,
+1928,Yugoslavia,Yugoslavia,,no_current_country,,21.0,1,1,3,5,False,1928,5,False,,,,,
+1928,South Africa,South Africa,ZAF,same,23.0,23.0,1,0,2,3,False,1928,3,False,South Africa,Africa,Southern Africa,,
+1928,India,India,IND,same,24.0,24.0,1,0,0,1,False,1928,1,False,India,Asia,Southern Asia,,
+1928,Ireland,Ireland,IRL,same,,24.0,1,0,0,1,False,1928,1,False,Ireland,Europe,Northern Europe,,
+1928,New Zealand,New Zealand,NZL,same,,24.0,1,0,0,1,False,1928,1,False,New Zealand,Oceania,Australia and New Zealand,,
+1928,Spain,Spain,ESP,same,,24.0,1,0,0,1,False,1928,1,False,Spain,Europe,Southern Europe,,
+1928,Uruguay,Uruguay,URY,same,,24.0,1,0,0,1,False,1928,1,False,Uruguay,Americas,South America,,
+1928,Belgium,Belgium,BEL,same,29.0,29.0,0,1,2,3,False,1928,3,False,Belgium,Europe,Western Europe,,
+1928,Chile,Chile,CHL,same,30.0,30.0,0,1,0,1,False,1928,1,False,Chile,Americas,South America,,
+1928,Haiti,Haiti,HTI,same,,30.0,0,1,0,1,False,1928,1,False,Haiti,Americas,Caribbean,,
+1928,Philippines,Philippines,PHL,same,32.0,32.0,0,0,1,1,False,1928,1,False,Philippines,Asia,South-Eastern Asia,,
+1928,Portugal,Portugal,PRT,same,,32.0,0,0,1,1,False,1928,1,False,Portugal,Europe,Southern Europe,,
+1932,United States,United States,USA,same,1.0,1.0,44,36,30,110,True,1932,110,False,United States,Americas,North America,,
+1932,Italy,Italy,ITA,same,2.0,2.0,12,12,12,36,False,1932,36,False,Italy,Europe,Southern Europe,,
+1932,France,France,FRA,same,3.0,3.0,11,5,4,20,False,1932,20,False,France,Europe,Western Europe,,
+1932,Sweden,Sweden,SWE,same,4.0,4.0,10,5,9,24,False,1932,24,False,Sweden,Europe,Northern Europe,,
+1932,Japan,Japan,JPN,same,5.0,5.0,7,7,4,18,False,1932,18,False,Japan,Asia,Eastern Asia,,
+1932,Hungary,Hungary,HUN,same,6.0,6.0,6,5,5,16,False,1932,16,False,Hungary,Europe,Central Europe,,
+1932,Germany,Germany,DEU,same,7.0,7.0,5,12,7,24,False,1932,24,False,Germany,Europe,Western Europe,,
+1932,Finland,Finland,FIN,same,8.0,8.0,5,8,12,25,False,1932,25,False,Finland,Europe,Northern Europe,,
+1932,Great Britain,Great Britain,GBR,same,9.0,9.0,5,7,5,17,False,1932,17,False,United Kingdom,Europe,Northern Europe,,
+1932,Poland,Poland,POL,same,10.0,10.0,3,2,4,9,False,1932,9,False,Poland,Europe,Central Europe,,
+1932,Australia,Australia,AUS,same,11.0,11.0,3,1,1,5,False,1932,5,False,Australia,Oceania,Australia and New Zealand,,
+1932,Argentina,Argentina,ARG,same,12.0,12.0,3,1,0,4,False,1932,4,False,Argentina,Americas,South America,,
+1932,Canada,Canada,CAN,same,13.0,13.0,2,5,9,16,False,1932,16,False,Canada,Americas,North America,,
+1932,Netherlands,Netherlands,NLD,same,14.0,14.0,2,5,1,8,False,1932,8,False,Netherlands,Europe,Western Europe,,
+1932,South Africa,South Africa,ZAF,same,15.0,15.0,2,0,3,5,False,1932,5,False,South Africa,Africa,Southern Africa,,
+1932,Ireland,Ireland,IRL,same,16.0,16.0,2,0,0,2,False,1932,2,False,Ireland,Europe,Northern Europe,,
+1932,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17.0,1,3,2,6,False,1932,6,False,,,,,
+1932,Austria,Austria,AUT,same,18.0,18.0,1,1,3,5,False,1932,5,False,Austria,Europe,Central Europe,,
+1932,India,India,IND,same,19.0,19.0,1,0,0,1,False,1932,1,False,India,Asia,Southern Asia,,
+1932,Denmark,Denmark,DNK,same,20.0,20.0,0,5,3,8,False,1932,8,False,Denmark,Europe,Northern Europe,,
+1932,Mexico,Mexico,MEX,same,21.0,21.0,0,2,0,2,False,1932,2,False,Mexico,Americas,North America,,
+1932,Latvia,Latvia,LVA,same,22.0,22.0,0,1,0,1,False,1932,1,False,Latvia,Europe,Northern Europe,,
+1932,New Zealand,New Zealand,NZL,same,,22.0,0,1,0,1,False,1932,1,False,New Zealand,Oceania,Australia and New Zealand,,
+1932,Switzerland,Switzerland,CHE,same,,22.0,0,1,0,1,False,1932,1,False,Switzerland,Europe,Western Europe,,
+1932,Philippines,Philippines,PHL,same,25.0,25.0,0,0,3,3,False,1932,3,False,Philippines,Asia,South-Eastern Asia,,
+1932,Belgium,Belgium,BEL,same,26.0,26.0,0,0,1,1,False,1932,1,False,Belgium,Europe,Western Europe,,
+1932,Spain,Spain,ESP,same,,26.0,0,0,1,1,False,1932,1,False,Spain,Europe,Southern Europe,,
+1932,Uruguay,Uruguay,URY,same,,26.0,0,0,1,1,False,1932,1,False,Uruguay,Americas,South America,,
+1936,Germany,Germany,DEU,same,1.0,1.0,38,31,32,101,True,1936,101,False,Germany,Europe,Western Europe,,
+1936,United States,United States,USA,same,2.0,2.0,24,21,12,57,False,1936,57,False,United States,Americas,North America,,
+1936,Hungary,Hungary,HUN,same,3.0,3.0,10,1,5,16,False,1936,16,False,Hungary,Europe,Central Europe,,
+1936,Italy,Italy,ITA,same,4.0,4.0,9,13,5,27,False,1936,27,False,Italy,Europe,Southern Europe,,
+1936,Finland,Finland,FIN,same,5.0,5.0,8,6,6,20,False,1936,20,False,Finland,Europe,Northern Europe,,
+1936,France,France,FRA,same,6.0,6.0,7,6,6,19,False,1936,19,False,France,Europe,Western Europe,,
+1936,Sweden,Sweden,SWE,same,7.0,7.0,6,5,10,21,False,1936,21,False,Sweden,Europe,Northern Europe,,
+1936,Japan,Japan,JPN,same,8.0,8.0,6,4,10,20,False,1936,20,False,Japan,Asia,Eastern Asia,,
+1936,Netherlands,Netherlands,NLD,same,9.0,9.0,6,4,7,17,False,1936,17,False,Netherlands,Europe,Western Europe,,
+1936,Austria,Austria,AUT,same,10.0,10.0,5,7,5,17,False,1936,17,False,Austria,Europe,Central Europe,,
+1936,Switzerland,Switzerland,CHE,same,11.0,11.0,4,9,5,18,False,1936,18,False,Switzerland,Europe,Western Europe,,
+1936,Great Britain,Great Britain,GBR,same,12.0,12.0,4,7,3,14,False,1936,14,False,United Kingdom,Europe,Northern Europe,,
+1936,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,13.0,3,5,1,9,False,1936,9,False,,,,,
+1936,Argentina,Argentina,ARG,same,14.0,14.0,2,2,3,7,False,1936,7,False,Argentina,Americas,South America,,
+1936,Estonia,Estonia,EST,same,,14.0,2,2,3,7,False,1936,7,False,Estonia,Europe,Northern Europe,,
+1936,Egypt,Egypt,EGY,same,16.0,16.0,2,1,2,5,False,1936,5,False,Egypt,Africa,Northern Africa,,
+1936,Canada,Canada,CAN,same,17.0,17.0,1,3,5,9,False,1936,9,False,Canada,Americas,North America,,
+1936,Norway,Norway,NOR,same,18.0,18.0,1,3,2,6,False,1936,6,False,Norway,Europe,Northern Europe,,
+1936,Turkey,Turkey,TUR,same,19.0,19.0,1,0,1,2,False,1936,2,False,Turkey,Asia,Western Asia,,
+1936,India,India,IND,same,20.0,20.0,1,0,0,1,False,1936,1,False,India,Asia,Southern Asia,,
+1936,New Zealand,New Zealand,NZL,same,,20.0,1,0,0,1,False,1936,1,False,New Zealand,Oceania,Australia and New Zealand,,
+1936,Poland,Poland,POL,same,22.0,22.0,0,4,5,9,False,1936,9,False,Poland,Europe,Central Europe,,
+1936,Denmark,Denmark,DNK,same,23.0,23.0,0,2,3,5,False,1936,5,False,Denmark,Europe,Northern Europe,,
+1936,Latvia,Latvia,LVA,same,24.0,24.0,0,1,1,2,False,1936,2,False,Latvia,Europe,Northern Europe,,
+1936,Romania,Romania,ROU,same,25.0,25.0,0,1,0,1,False,1936,1,False,Romania,Europe,Southeast Europe,,
+1936,South Africa,South Africa,ZAF,same,,25.0,0,1,0,1,False,1936,1,False,South Africa,Africa,Southern Africa,,
+1936,Yugoslavia,Yugoslavia,,no_current_country,,25.0,0,1,0,1,False,1936,1,False,,,,,
+1936,Belgium,Belgium,BEL,same,28.0,28.0,0,0,3,3,False,1936,3,False,Belgium,Europe,Western Europe,,
+1936,Mexico,Mexico,MEX,same,,28.0,0,0,3,3,False,1936,3,False,Mexico,Americas,North America,,
+1936,Australia,Australia,AUS,same,30.0,30.0,0,0,1,1,False,1936,1,False,Australia,Oceania,Australia and New Zealand,,
+1936,Philippines,Philippines,PHL,same,,30.0,0,0,1,1,False,1936,1,False,Philippines,Asia,South-Eastern Asia,,
+1936,Portugal,Portugal,PRT,same,,30.0,0,0,1,1,False,1936,1,False,Portugal,Europe,Southern Europe,,
+1948,United States,United States,USA,same,1.0,1.0,38,27,19,84,False,1948,84,False,United States,Americas,North America,,
+1948,Sweden,Sweden,SWE,same,2.0,2.0,17,11,18,46,False,1948,46,False,Sweden,Europe,Northern Europe,,
+1948,France,France,FRA,same,3.0,3.0,11,6,15,32,False,1948,32,False,France,Europe,Western Europe,,
+1948,Finland,Finland,FIN,same,4.0,4.0,10,8,6,24,False,1948,24,False,Finland,Europe,Northern Europe,,
+1948,Hungary,Hungary,HUN,same,5.0,5.0,10,5,13,28,False,1948,28,False,Hungary,Europe,Central Europe,,
+1948,Italy,Italy,ITA,same,6.0,6.0,9,12,10,31,False,1948,31,False,Italy,Europe,Southern Europe,,
+1948,Turkey,Turkey,TUR,same,7.0,7.0,6,4,2,12,False,1948,12,False,Turkey,Asia,Western Asia,,
+1948,Czechoslovakia,Czechoslovakia,,no_current_country,8.0,8.0,6,2,3,11,False,1948,11,False,,,,,
+1948,Switzerland,Switzerland,CHE,same,9.0,9.0,5,12,6,23,False,1948,23,False,Switzerland,Europe,Western Europe,,
+1948,Denmark,Denmark,DNK,same,10.0,10.0,5,8,9,22,False,1948,22,False,Denmark,Europe,Northern Europe,,
+1948,Netherlands,Netherlands,NLD,same,11.0,11.0,5,2,9,16,False,1948,16,False,Netherlands,Europe,Western Europe,,
+1948,Great Britain,Great Britain,GBR,same,12.0,12.0,4,16,7,27,True,1948,27,False,United Kingdom,Europe,Northern Europe,,
+1948,Argentina,Argentina,ARG,same,13.0,13.0,3,3,1,7,False,1948,7,False,Argentina,Americas,South America,,
+1948,Australia,Australia,AUS,same,14.0,14.0,2,6,5,13,False,1948,13,False,Australia,Oceania,Australia and New Zealand,,
+1948,Belgium,Belgium,BEL,same,15.0,15.0,2,2,3,7,False,1948,7,False,Belgium,Europe,Western Europe,,
+1948,South Africa,South Africa,ZAF,same,16.0,16.0,2,2,2,6,False,1948,6,False,South Africa,Africa,Southern Africa,,
+1948,Egypt,Egypt,EGY,same,17.0,17.0,2,2,1,5,False,1948,5,False,Egypt,Africa,Northern Africa,,
+1948,Mexico,Mexico,MEX,same,18.0,18.0,2,1,2,5,False,1948,5,False,Mexico,Americas,North America,,
+1948,Norway,Norway,NOR,same,19.0,19.0,1,3,3,7,False,1948,7,False,Norway,Europe,Northern Europe,,
+1948,Jamaica,Jamaica,JAM,same,20.0,20.0,1,2,0,3,False,1948,3,False,Jamaica,Americas,Caribbean,,
+1948,Austria,Austria,AUT,same,21.0,21.0,1,0,3,4,False,1948,4,False,Austria,Europe,Central Europe,,
+1948,Poland,Poland,POL,same,22.0,22.0,1,0,1,2,False,1948,2,False,Poland,Europe,Central Europe,,
+1948,India,India,IND,same,23.0,23.0,1,0,0,1,False,1948,1,False,India,Asia,Southern Asia,,
+1948,Peru,Peru,PER,same,,23.0,1,0,0,1,False,1948,1,False,Peru,Americas,South America,,
+1948,Canada,Canada,CAN,same,25.0,25.0,0,2,2,4,False,1948,4,False,Canada,Americas,North America,,
+1948,Yugoslavia,Yugoslavia,,no_current_country,26.0,26.0,0,2,0,2,False,1948,2,False,,,,,
+1948,Portugal,Portugal,PRT,same,27.0,27.0,0,1,1,2,False,1948,2,False,Portugal,Europe,Southern Europe,,
+1948,Uruguay,Uruguay,URY,same,,27.0,0,1,1,2,False,1948,2,False,Uruguay,Americas,South America,,
+1948,Ceylon,Ceylon,,no_current_country,29.0,29.0,0,1,0,1,False,1948,1,False,,,,,
+1948,Cuba,Cuba,CUB,same,,29.0,0,1,0,1,False,1948,1,False,Cuba,Americas,Caribbean,,
+1948,Spain,Spain,ESP,same,,29.0,0,1,0,1,False,1948,1,False,Spain,Europe,Southern Europe,,
+1948,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,29.0,0,1,0,1,False,1948,1,False,Trinidad and Tobago,Americas,Caribbean,,
+1948,Panama,Panama,PAN,same,33.0,33.0,0,0,2,2,False,1948,2,False,Panama,Americas,Central America,,
+1948,South Korea,South Korea,KOR,same,,33.0,0,0,2,2,False,1948,2,False,South Korea,Asia,Eastern Asia,,
+1948,Brazil,Brazil,BRA,same,35.0,35.0,0,0,1,1,False,1948,1,False,Brazil,Americas,South America,,
+1948,Iran,Iran,IRN,same,,35.0,0,0,1,1,False,1948,1,False,Iran,Asia,Southern Asia,,
+1948,Ireland,Ireland,IRL,same,,35.0,0,0,1,1,False,1948,1,False,Ireland,Europe,Northern Europe,,
+1948,Puerto Rico,Puerto Rico,PRI,same,,35.0,0,0,1,1,False,1948,1,False,Puerto Rico,Americas,Caribbean,,
+1952,United States,United States,USA,same,1.0,1.0,40,19,17,76,False,1952,76,False,United States,Americas,North America,,
+1952,Soviet Union,Soviet Union,,no_current_country,2.0,2.0,22,30,19,71,False,1952,71,False,,,,,
+1952,Hungary,Hungary,HUN,same,3.0,3.0,16,10,16,42,False,1952,42,False,Hungary,Europe,Central Europe,,
+1952,Sweden,Sweden,SWE,same,4.0,4.0,12,13,10,35,False,1952,35,False,Sweden,Europe,Northern Europe,,
+1952,Italy,Italy,ITA,same,5.0,5.0,8,9,4,21,False,1952,21,False,Italy,Europe,Southern Europe,,
+1952,Czechoslovakia,Czechoslovakia,,no_current_country,6.0,6.0,7,3,3,13,False,1952,13,False,,,,,
+1952,France,France,FRA,same,7.0,7.0,6,6,6,18,False,1952,18,False,France,Europe,Western Europe,,
+1952,Finland,Finland,FIN,same,8.0,8.0,6,3,13,22,True,1952,22,False,Finland,Europe,Northern Europe,,
+1952,Australia,Australia,AUS,same,9.0,9.0,6,2,3,11,False,1952,11,False,Australia,Oceania,Australia and New Zealand,,
+1952,Norway,Norway,NOR,same,10.0,10.0,3,2,0,5,False,1952,5,False,Norway,Europe,Northern Europe,,
+1952,Switzerland,Switzerland,CHE,same,11.0,11.0,2,6,6,14,False,1952,14,False,Switzerland,Europe,Western Europe,,
+1952,South Africa,South Africa,ZAF,same,12.0,12.0,2,4,4,10,False,1952,10,False,South Africa,Africa,Southern Africa,,
+1952,Jamaica,Jamaica,JAM,same,13.0,13.0,2,3,0,5,False,1952,5,False,Jamaica,Americas,Caribbean,,
+1952,Belgium,Belgium,BEL,same,14.0,14.0,2,2,0,4,False,1952,4,False,Belgium,Europe,Western Europe,,
+1952,Denmark,Denmark,DNK,same,15.0,15.0,2,1,3,6,False,1952,6,False,Denmark,Europe,Northern Europe,,
+1952,Turkey,Turkey,TUR,same,16.0,16.0,2,0,1,3,False,1952,3,False,Turkey,Asia,Western Asia,,
+1952,Japan,Japan,JPN,same,17.0,17.0,1,6,2,9,False,1952,9,False,Japan,Asia,Eastern Asia,,
+1952,Great Britain,Great Britain,GBR,same,18.0,18.0,1,2,8,11,False,1952,11,False,United Kingdom,Europe,Northern Europe,,
+1952,Argentina,Argentina,ARG,same,19.0,19.0,1,2,2,5,False,1952,5,False,Argentina,Americas,South America,,
+1952,Poland,Poland,POL,same,20.0,20.0,1,2,1,4,False,1952,4,False,Poland,Europe,Central Europe,,
+1952,Canada,Canada,CAN,same,21.0,21.0,1,2,0,3,False,1952,3,False,Canada,Americas,North America,,
+1952,Yugoslavia,Yugoslavia,,no_current_country,,21.0,1,2,0,3,False,1952,3,False,,,,,
+1952,Romania,Romania,ROU,same,23.0,23.0,1,1,2,4,False,1952,4,False,Romania,Europe,Southeast Europe,,
+1952,Brazil,Brazil,BRA,same,24.0,24.0,1,0,2,3,False,1952,3,False,Brazil,Americas,South America,,
+1952,New Zealand,New Zealand,NZL,same,,24.0,1,0,2,3,False,1952,3,False,New Zealand,Oceania,Australia and New Zealand,,
+1952,India,India,IND,same,26.0,26.0,1,0,1,2,False,1952,2,False,India,Asia,Southern Asia,,
+1952,Luxembourg,Luxembourg,LUX,same,27.0,27.0,1,0,0,1,False,1952,1,False,Luxembourg,Europe,Western Europe,,
+1952,Germany,Germany,DEU,same,28.0,28.0,0,7,17,24,False,1952,24,False,Germany,Europe,Western Europe,,
+1952,Netherlands,Netherlands,NLD,same,29.0,29.0,0,5,0,5,False,1952,5,False,Netherlands,Europe,Western Europe,,
+1952,Iran,Iran,IRN,same,30.0,30.0,0,3,4,7,False,1952,7,False,Iran,Asia,Southern Asia,,
+1952,Chile,Chile,CHL,same,31.0,31.0,0,2,0,2,False,1952,2,False,Chile,Americas,South America,,
+1952,Austria,Austria,AUT,same,32.0,32.0,0,1,1,2,False,1952,2,False,Austria,Europe,Central Europe,,
+1952,Lebanon,Lebanon,LBN,same,,32.0,0,1,1,2,False,1952,2,False,Lebanon,Asia,Western Asia,,
+1952,Ireland,Ireland,IRL,same,34.0,34.0,0,1,0,1,False,1952,1,False,Ireland,Europe,Northern Europe,,
+1952,Mexico,Mexico,MEX,same,,34.0,0,1,0,1,False,1952,1,False,Mexico,Americas,North America,,
+1952,Spain,Spain,ESP,same,,34.0,0,1,0,1,False,1952,1,False,Spain,Europe,Southern Europe,,
+1952,South Korea,South Korea,KOR,same,37.0,37.0,0,0,2,2,False,1952,2,False,South Korea,Asia,Eastern Asia,,
+1952,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,37.0,0,0,2,2,False,1952,2,False,Trinidad and Tobago,Americas,Caribbean,,
+1952,Uruguay,Uruguay,URY,same,,37.0,0,0,2,2,False,1952,2,False,Uruguay,Americas,South America,,
+1952,Bulgaria,Bulgaria,BGR,same,40.0,40.0,0,0,1,1,False,1952,1,False,Bulgaria,Europe,Southeast Europe,,
+1952,Egypt,Egypt,EGY,same,,40.0,0,0,1,1,False,1952,1,False,Egypt,Africa,Northern Africa,,
+1952,Portugal,Portugal,PRT,same,,40.0,0,0,1,1,False,1952,1,False,Portugal,Europe,Southern Europe,,
+1952,Venezuela,Venezuela,VEN,same,,40.0,0,0,1,1,False,1952,1,False,Venezuela,Americas,South America,,
+1956,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,37,29,32,98,False,1956,98,False,,,,,
+1956,United States,United States,USA,same,2.0,2.0,32,25,17,74,False,1956,74,False,United States,Americas,North America,,
+1956,Australia,Australia,AUS,same,3.0,3.0,13,8,14,35,True,1956,35,False,Australia,Oceania,Australia and New Zealand,,
+1956,Hungary,Hungary,HUN,same,4.0,4.0,9,10,7,26,False,1956,26,False,Hungary,Europe,Central Europe,,
+1956,Italy,Italy,ITA,same,5.0,5.0,8,8,9,25,False,1956,25,False,Italy,Europe,Southern Europe,,
+1956,Sweden,Sweden,SWE,same,6.0,6.0,8,5,6,19,False,1956,19,False,Sweden,Europe,Northern Europe,,
+1956,United Team of Germany,United Team of Germany,DEU,successor,7.0,7.0,6,13,7,26,False,1956,26,False,Germany,Europe,Western Europe,,
+1956,Great Britain,Great Britain,GBR,same,8.0,8.0,6,7,11,24,False,1956,24,False,United Kingdom,Europe,Northern Europe,,
+1956,Romania,Romania,ROU,same,9.0,9.0,5,3,5,13,False,1956,13,False,Romania,Europe,Southeast Europe,,
+1956,Japan,Japan,JPN,same,10.0,10.0,4,10,5,19,False,1956,19,False,Japan,Asia,Eastern Asia,,
+1956,France,France,FRA,same,11.0,11.0,4,4,6,14,False,1956,14,False,France,Europe,Western Europe,,
+1956,Turkey,Turkey,TUR,same,12.0,12.0,3,2,2,7,False,1956,7,False,Turkey,Asia,Western Asia,,
+1956,Finland,Finland,FIN,same,13.0,13.0,3,1,11,15,False,1956,15,False,Finland,Europe,Northern Europe,,
+1956,Iran,Iran,IRN,same,14.0,14.0,2,2,1,5,False,1956,5,False,Iran,Asia,Southern Asia,,
+1956,Canada,Canada,CAN,same,15.0,15.0,2,1,3,6,False,1956,6,False,Canada,Americas,North America,,
+1956,New Zealand,New Zealand,NZL,same,16.0,16.0,2,0,0,2,False,1956,2,False,New Zealand,Oceania,Australia and New Zealand,,
+1956,Poland,Poland,POL,same,17.0,17.0,1,4,4,9,False,1956,9,False,Poland,Europe,Central Europe,,
+1956,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,18.0,1,4,1,6,False,1956,6,False,,,,,
+1956,Bulgaria,Bulgaria,BGR,same,19.0,19.0,1,3,1,5,False,1956,5,False,Bulgaria,Europe,Southeast Europe,,
+1956,Denmark,Denmark,DNK,same,20.0,20.0,1,2,1,4,False,1956,4,False,Denmark,Europe,Northern Europe,,
+1956,Ireland,Ireland,IRL,same,21.0,21.0,1,1,3,5,False,1956,5,False,Ireland,Europe,Northern Europe,,
+1956,Norway,Norway,NOR,same,22.0,22.0,1,0,2,3,False,1956,3,False,Norway,Europe,Northern Europe,,
+1956,Mexico,Mexico,MEX,same,23.0,23.0,1,0,1,2,False,1956,2,False,Mexico,Americas,North America,,
+1956,Brazil,Brazil,BRA,same,24.0,24.0,1,0,0,1,False,1956,1,False,Brazil,Americas,South America,,
+1956,India,India,IND,same,,24.0,1,0,0,1,False,1956,1,False,India,Asia,Southern Asia,,
+1956,Yugoslavia,Yugoslavia,,no_current_country,26.0,26.0,0,3,0,3,False,1956,3,False,,,,,
+1956,Chile,Chile,CHL,same,27.0,27.0,0,2,2,4,False,1956,4,False,Chile,Americas,South America,,
+1956,Belgium,Belgium,BEL,same,28.0,28.0,0,2,0,2,False,1956,2,False,Belgium,Europe,Western Europe,,
+1956,Argentina,Argentina,ARG,same,29.0,29.0,0,1,1,2,False,1956,2,False,Argentina,Americas,South America,,
+1956,South Korea,South Korea,KOR,same,,29.0,0,1,1,2,False,1956,2,False,South Korea,Asia,Eastern Asia,,
+1956,Iceland,Iceland,ISL,same,31.0,31.0,0,1,0,1,False,1956,1,False,Iceland,Europe,Northern Europe,,
+1956,Pakistan,Pakistan,PAK,same,,31.0,0,1,0,1,False,1956,1,False,Pakistan,Asia,Southern Asia,,
+1956,South Africa,South Africa,ZAF,same,33.0,33.0,0,0,4,4,False,1956,4,False,South Africa,Africa,Southern Africa,,
+1956,Austria,Austria,AUT,same,34.0,34.0,0,0,2,2,False,1956,2,False,Austria,Europe,Central Europe,,
+1956,Bahamas,Bahamas,BHS,same,35.0,35.0,0,0,1,1,False,1956,1,False,Bahamas,Americas,Caribbean,,
+1956,Greece,Greece,GRC,same,,35.0,0,0,1,1,False,1956,1,False,Greece,Europe,Southern Europe,,
+1956,Switzerland,Switzerland,CHE,same,,35.0,0,0,1,1,False,1956,1,False,Switzerland,Europe,Western Europe,,
+1956,Uruguay,Uruguay,URY,same,,35.0,0,0,1,1,False,1956,1,False,Uruguay,Americas,South America,,
+1960,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,43,29,31,103,False,1960,103,False,,,,,
+1960,United States,United States,USA,same,2.0,2.0,34,21,16,71,False,1960,71,True,United States,Americas,North America,180671000.0,541988586206.897
+1960,Italy,Italy,ITA,same,3.0,3.0,13,10,13,36,True,1960,36,True,Italy,Europe,Southern Europe,50199700.0,42012422612.3955
+1960,United Team of Germany,United Team of Germany,DEU,successor,4.0,4.0,12,19,11,42,False,1960,42,True,Germany,Europe,Western Europe,72814900.0,84619845881.2608
+1960,Australia,Australia,AUS,same,5.0,5.0,8,8,6,22,False,1960,22,True,Australia,Oceania,Australia and New Zealand,10276477.0,18635682981.7093
+1960,Turkey,Turkey,TUR,same,6.0,6.0,7,2,0,9,False,1960,9,True,Turkey,Asia,Western Asia,28329898.0,7566666666.66667
+1960,Hungary,Hungary,HUN,same,7.0,7.0,6,8,7,21,False,1960,21,True,Hungary,Europe,Central Europe,9983512.0,
+1960,Japan,Japan,JPN,same,8.0,8.0,4,7,7,18,False,1960,18,True,Japan,Asia,Eastern Asia,93216000.0,48417804544.9319
+1960,Poland,Poland,POL,same,9.0,9.0,4,6,11,21,False,1960,21,True,Poland,Europe,Central Europe,29637450.0,
+1960,Czechoslovakia,Czechoslovakia,,no_current_country,10.0,10.0,3,2,3,8,False,1960,8,False,,,,,
+1960,Romania,Romania,ROU,same,11.0,11.0,3,1,6,10,False,1960,10,True,Romania,Europe,Southeast Europe,18406905.0,
+1960,Great Britain,Great Britain,GBR,same,12.0,12.0,2,6,12,20,False,1960,20,True,United Kingdom,Europe,Northern Europe,52400000.0,73233967692.1028
+1960,Denmark,Denmark,DNK,same,13.0,13.0,2,3,1,6,False,1960,6,True,Denmark,Europe,Northern Europe,4579603.0,6361166544.50349
+1960,New Zealand,New Zealand,NZL,same,14.0,14.0,2,0,1,3,False,1960,3,True,New Zealand,Oceania,Australia and New Zealand,2371800.0,5536098360.49526
+1960,Bulgaria,Bulgaria,BGR,same,15.0,15.0,1,3,3,7,False,1960,7,True,Bulgaria,Europe,Southeast Europe,7867374.0,
+1960,Sweden,Sweden,SWE,same,16.0,16.0,1,2,3,6,False,1960,6,True,Sweden,Europe,Northern Europe,7484656.0,15930075466.8898
+1960,Finland,Finland,FIN,same,17.0,17.0,1,1,3,5,False,1960,5,True,Finland,Europe,Northern Europe,4429634.0,5279481824.12983
+1960,Austria,Austria,AUT,same,18.0,18.0,1,1,0,2,False,1960,2,True,Austria,Europe,Central Europe,7047539.0,6624086313.14334
+1960,Yugoslavia,Yugoslavia,,no_current_country,,18.0,1,1,0,2,False,1960,2,False,,,,,
+1960,Pakistan,Pakistan,PAK,same,20.0,20.0,1,0,1,2,False,1960,2,True,Pakistan,Asia,Southern Asia,45709310.0,3749265014.69971
+1960,Ethiopia,Ethiopia,ETH,same,21.0,21.0,1,0,0,1,False,1960,1,True,Ethiopia,Africa,Eastern Africa,21376693.0,1610511693.84215
+1960,Greece,Greece,GRC,same,,21.0,1,0,0,1,False,1960,1,True,Greece,Europe,Southern Europe,8331725.0,4274890306.82895
+1960,Norway,Norway,NOR,same,,21.0,1,0,0,1,False,1960,1,True,Norway,Europe,Northern Europe,3581239.0,5172811442.41911
+1960,Switzerland,Switzerland,CHE,same,24.0,24.0,0,3,3,6,False,1960,6,True,Switzerland,Europe,Western Europe,5327827.0,10569129805.9937
+1960,France,France,FRA,same,25.0,25.0,0,2,3,5,False,1960,5,True,France,Europe,Western Europe,47412964.0,61959085885.3427
+1960,Belgium,Belgium,BEL,same,26.0,26.0,0,2,2,4,False,1960,4,True,Belgium,Europe,Western Europe,9153489.0,11810619368.3874
+1960,Iran,Iran,IRN,same,27.0,27.0,0,1,3,4,False,1960,4,True,Iran,Asia,Southern Asia,21470434.0,4199134389.9037
+1960,Netherlands,Netherlands,NLD,same,28.0,28.0,0,1,2,3,False,1960,3,True,Netherlands,Europe,Western Europe,11486631.0,13282979014.563
+1960,South Africa,South Africa,ZAF,same,,28.0,0,1,2,3,False,1960,3,True,South Africa,Africa,Southern Africa,16440172.0,8748596500.5614
+1960,Argentina,Argentina,ARG,same,30.0,30.0,0,1,1,2,False,1960,2,True,Argentina,Americas,South America,20386045.0,15865474315.4056
+1960,United Arab Republic,United Arab Republic,EGY,historical_to_current,,30.0,0,1,1,2,False,1960,2,True,Egypt,Africa,Northern Africa,26896479.0,4206270352.22633
+1960,Canada,Canada,CAN,same,32.0,32.0,0,1,0,1,False,1960,1,True,Canada,Americas,North America,17909356.0,40563768946.9503
+1960,Formosa,Formosa,,no_current_country,,32.0,0,1,0,1,False,1960,1,False,,,,,
+1960,Ghana,Ghana,GHA,same,,32.0,0,1,0,1,False,1960,1,True,Ghana,Africa,Western Africa,6961215.0,1217230094.97205
+1960,India,India,IND,same,,32.0,0,1,0,1,False,1960,1,True,India,Asia,Southern Asia,435990338.0,37029883876.1839
+1960,Morocco,Morocco,MAR,same,,32.0,0,1,0,1,False,1960,1,True,Morocco,Africa,Northern Africa,11624933.0,2037154741.93211
+1960,Portugal,Portugal,PRT,same,,32.0,0,1,0,1,False,1960,1,True,Portugal,Europe,Southern Europe,8857716.0,3339150157.85605
+1960,Singapore,Singapore,SGP,same,,32.0,0,1,0,1,False,1960,1,True,Singapore,Asia,South-Eastern Asia,1646400.0,704751700.302494
+1960,Brazil,Brazil,BRA,same,39.0,39.0,0,0,2,2,False,1960,2,True,Brazil,Americas,South America,72388126.0,17030465539.3906
+1960,British West Indies,British West Indies,,no_current_country,,39.0,0,0,2,2,False,1960,2,False,,,,,
+1960,Iraq,Iraq,IRQ,same,41.0,41.0,0,0,1,1,False,1960,1,True,Iraq,Asia,Western Asia,7022052.0,1537252193.09912
+1960,Mexico,Mexico,MEX,same,,41.0,0,0,1,1,False,1960,1,True,Mexico,Americas,North America,36724615.0,13040000000.0
+1960,Spain,Spain,ESP,same,,41.0,0,0,1,1,False,1960,1,True,Spain,Europe,Southern Europe,30455000.0,12424514013.7604
+1960,Venezuela,Venezuela,VEN,same,,41.0,0,0,1,1,False,1960,1,True,Venezuela,Americas,South America,8160090.0,7663938303.07171
+1964,United States,United States,USA,same,1.0,1.0,36,26,28,90,False,1964,90,True,United States,Americas,North America,191889000.0,684144620689.655
+1964,Soviet Union,Soviet Union,,no_current_country,2.0,2.0,30,31,35,96,False,1964,96,False,,,,,
+1964,Japan,Japan,JPN,same,3.0,3.0,16,5,8,29,True,1964,29,True,Japan,Asia,Eastern Asia,96903000.0,89332989729.3394
+1964,United Team of Germany,United Team of Germany,DEU,successor,4.0,4.0,10,22,18,50,False,1964,50,True,Germany,Europe,Western Europe,75318337.0,123330404665.086
+1964,Italy,Italy,ITA,same,5.0,5.0,10,10,7,27,False,1964,27,True,Italy,Europe,Southern Europe,51675350.0,65720771779.4768
+1964,Hungary,Hungary,HUN,same,6.0,6.0,10,7,5,22,False,1964,22,True,Hungary,Europe,Central Europe,10119835.0,
+1964,Poland,Poland,POL,same,7.0,7.0,7,6,10,23,False,1964,23,True,Poland,Europe,Central Europe,31139450.0,
+1964,Australia,Australia,AUS,same,8.0,8.0,6,2,10,18,False,1964,18,True,Australia,Oceania,Australia and New Zealand,11167000.0,23835843813.735
+1964,Czechoslovakia,Czechoslovakia,,no_current_country,9.0,9.0,5,6,3,14,False,1964,14,False,,,,,
+1964,Great Britain,Great Britain,GBR,same,10.0,10.0,4,12,2,18,False,1964,18,True,United Kingdom,Europe,Northern Europe,54000000.0,94407558351.1616
+1964,Bulgaria,Bulgaria,BGR,same,11.0,11.0,3,5,2,10,False,1964,10,True,Bulgaria,Europe,Southeast Europe,8144340.0,
+1964,Finland,Finland,FIN,same,12.0,12.0,3,0,2,5,False,1964,5,True,Finland,Europe,Northern Europe,4548543.0,7848987792.54261
+1964,New Zealand,New Zealand,NZL,same,,12.0,3,0,2,5,False,1964,5,True,New Zealand,Oceania,Australia and New Zealand,2585400.0,7340766415.01868
+1964,Romania,Romania,ROU,same,14.0,14.0,2,4,6,12,False,1964,12,True,Romania,Europe,Southeast Europe,18919126.0,
+1964,Netherlands,Netherlands,NLD,same,15.0,15.0,2,4,4,10,False,1964,10,True,Netherlands,Europe,Western Europe,12127120.0,20232048552.8327
+1964,Turkey,Turkey,TUR,same,16.0,16.0,2,3,1,6,False,1964,6,True,Turkey,Asia,Western Asia,31543072.0,11177777777.7778
+1964,Sweden,Sweden,SWE,same,17.0,17.0,2,2,4,8,False,1964,8,True,Sweden,Europe,Northern Europe,7661354.0,22685490195.3119
+1964,Denmark,Denmark,DNK,same,18.0,18.0,2,1,3,6,False,1964,6,True,Denmark,Europe,Northern Europe,4722072.0,9677401337.17309
+1964,Yugoslavia,Yugoslavia,,no_current_country,19.0,19.0,2,1,2,5,False,1964,5,False,,,,,
+1964,Belgium,Belgium,BEL,same,20.0,20.0,2,0,1,3,False,1964,3,True,Belgium,Europe,Western Europe,9378113.0,16168044450.2523
+1964,France,France,FRA,same,21.0,21.0,1,8,6,15,False,1964,15,True,France,Europe,Western Europe,49401492.0,93424179943.3453
+1964,Canada,Canada,CAN,same,22.0,22.0,1,2,1,4,False,1964,4,True,Canada,Americas,North America,19325000.0,49503663836.3665
+1964,Switzerland,Switzerland,CHE,same,,22.0,1,2,1,4,False,1964,4,True,Switzerland,Europe,Western Europe,5789228.0,16071715835.0474
+1964,Bahamas,Bahamas,BHS,same,24.0,24.0,1,0,0,1,False,1964,1,True,Bahamas,Americas,Caribbean,141528.0,266560042.649607
+1964,Ethiopia,Ethiopia,ETH,same,,24.0,1,0,0,1,False,1964,1,True,Ethiopia,Africa,Eastern Africa,23666548.0,1984129185.6
+1964,India,India,IND,same,,24.0,1,0,0,1,False,1964,1,True,India,Asia,Southern Asia,479229598.0,56480289940.9899
+1964,South Korea,South Korea,KOR,same,27.0,27.0,0,2,1,3,False,1964,3,True,South Korea,Asia,Eastern Asia,27984155.0,3476789681.58031
+1964,Trinidad and Tobago,Trinidad and Tobago,TTO,same,28.0,28.0,0,1,2,3,False,1964,3,True,Trinidad and Tobago,Americas,Caribbean,912963.0,711897520.256199
+1964,Tunisia,Tunisia,TUN,same,29.0,29.0,0,1,1,2,False,1964,2,True,Tunisia,Africa,Northern Africa,4489869.0,1025866792.15686
+1964,Argentina,Argentina,ARG,same,30.0,30.0,0,1,0,1,False,1964,1,True,Argentina,Americas,South America,21769453.0,25605249381.7597
+1964,Cuba,Cuba,CUB,same,,30.0,0,1,0,1,False,1964,1,True,Cuba,Americas,Caribbean,7866020.0,
+1964,Pakistan,Pakistan,PAK,same,,30.0,0,1,0,1,False,1964,1,True,Pakistan,Asia,Southern Asia,50799999.0,5204955900.88198
+1964,Philippines,Philippines,PHL,same,,30.0,0,1,0,1,False,1964,1,True,Philippines,Asia,South-Eastern Asia,31643032.0,5953756194.80988
+1964,Iran,Iran,IRN,same,34.0,34.0,0,0,2,2,False,1964,2,True,Iran,Asia,Southern Asia,24262859.0,5379845647.70139
+1964,Brazil,Brazil,BRA,same,35.0,35.0,0,0,1,1,False,1964,1,True,Brazil,Americas,South America,81488595.0,20963733694.9749
+1964,Ghana,Ghana,GHA,same,,35.0,0,0,1,1,False,1964,1,True,Ghana,Africa,Western Africa,7695739.0,1731296199.52296
+1964,Ireland,Ireland,IRL,same,,35.0,0,0,1,1,False,1964,1,True,Ireland,Europe,Northern Europe,2866550.0,2851091646.43165
+1964,Kenya,Kenya,KEN,same,,35.0,0,0,1,1,False,1964,1,True,Kenya,Africa,Eastern Africa,8973535.0,998759334.496266
+1964,Mexico,Mexico,MEX,same,,35.0,0,0,1,1,False,1964,1,True,Mexico,Americas,North America,41772049.0,20080000000.0
+1964,Nigeria,Nigeria,NGA,same,,35.0,0,0,1,1,False,1964,1,True,Nigeria,Africa,Western Africa,49012016.0,5552931318.82747
+1964,Uruguay,Uruguay,URY,same,,35.0,0,0,1,1,False,1964,1,True,Uruguay,Americas,South America,2653180.0,1975701816.46615
+1968,United States,United States,USA,same,1.0,1.0,45,28,34,107,False,1968,107,True,United States,Americas,North America,200706000.0,940225000000.0
+1968,Soviet Union,Soviet Union,,no_current_country,2.0,2.0,29,32,30,91,False,1968,91,False,,,,,
+1968,Japan,Japan,JPN,same,3.0,3.0,11,7,7,25,False,1968,25,True,Japan,Asia,Eastern Asia,101011000.0,160201483788.149
+1968,Hungary,Hungary,HUN,same,4.0,4.0,10,10,12,32,False,1968,32,True,Hungary,Europe,Central Europe,10255815.0,4886222554.66355
+1968,East Germany,East Germany,DEU,successor,5.0,5.0,9,9,7,25,False,1968,25,True,Germany,Europe,Western Europe,77294314.0,156527292653.157
+1968,France,France,FRA,same,6.0,6.0,7,3,5,15,False,1968,15,True,France,Europe,Western Europe,51112980.0,128710572572.436
+1968,Czechoslovakia,Czechoslovakia,,no_current_country,7.0,7.0,7,2,4,13,False,1968,13,False,,,,,
+1968,West Germany,West Germany,DEU,successor,8.0,8.0,5,11,10,26,False,1968,26,True,Germany,Europe,Western Europe,77294314.0,156527292653.157
+1968,Australia,Australia,AUS,same,9.0,9.0,5,7,5,17,False,1968,17,True,Australia,Oceania,Australia and New Zealand,12009000.0,32763365242.1384
+1968,Great Britain,Great Britain,GBR,same,10.0,10.0,5,5,3,13,False,1968,13,True,United Kingdom,Europe,Northern Europe,55211700.0,107759910067.889
+1968,Poland,Poland,POL,same,11.0,11.0,5,2,11,18,False,1968,18,True,Poland,Europe,Central Europe,32294655.0,
+1968,Romania,Romania,ROU,same,12.0,12.0,4,6,5,15,False,1968,15,True,Romania,Europe,Southeast Europe,19799831.0,
+1968,Italy,Italy,ITA,same,13.0,13.0,3,4,9,16,False,1968,16,True,Italy,Europe,Southern Europe,53235750.0,91485448147.84
+1968,Kenya,Kenya,KEN,same,14.0,14.0,3,4,2,9,False,1968,9,True,Kenya,Africa,Eastern Africa,10518823.0,1353295458.68182
+1968,Mexico,Mexico,MEX,same,15.0,15.0,3,3,3,9,True,1968,9,True,Mexico,Americas,North America,47668303.0,29360000000.0
+1968,Yugoslavia,Yugoslavia,,no_current_country,16.0,16.0,3,3,2,8,False,1968,8,False,,,,,
+1968,Netherlands,Netherlands,NLD,same,17.0,17.0,3,3,1,7,False,1968,7,True,Netherlands,Europe,Western Europe,12729721.0,30097635750.982
+1968,Bulgaria,Bulgaria,BGR,same,18.0,18.0,2,4,3,9,False,1968,9,True,Bulgaria,Europe,Southeast Europe,8369603.0,
+1968,Iran,Iran,IRN,same,19.0,19.0,2,1,2,5,False,1968,5,True,Iran,Asia,Southern Asia,27437391.0,8623172959.89803
+1968,Sweden,Sweden,SWE,same,20.0,20.0,2,1,1,4,False,1968,4,True,Sweden,Europe,Northern Europe,7912273.0,31277871668.8452
+1968,Turkey,Turkey,TUR,same,21.0,21.0,2,0,0,2,False,1968,2,True,Turkey,Asia,Western Asia,34921684.0,17500000000.0
+1968,Denmark,Denmark,DNK,same,22.0,22.0,1,4,3,8,False,1968,8,True,Denmark,Europe,Northern Europe,4864883.0,13505574133.3333
+1968,Canada,Canada,CAN,same,23.0,23.0,1,3,1,5,False,1968,5,True,Canada,Americas,North America,20744000.0,72048833006.1602
+1968,Finland,Finland,FIN,same,24.0,24.0,1,2,1,4,False,1968,4,True,Finland,Europe,Northern Europe,4626469.0,8916565040.54632
+1968,Ethiopia,Ethiopia,ETH,same,25.0,25.0,1,1,0,2,False,1968,2,True,Ethiopia,Africa,Eastern Africa,26337930.0,2619948864.8
+1968,Norway,Norway,NOR,same,,25.0,1,1,0,2,False,1968,2,True,Norway,Europe,Northern Europe,3816486.0,10178705992.4833
+1968,New Zealand,New Zealand,NZL,same,27.0,27.0,1,0,2,3,False,1968,3,True,New Zealand,Oceania,Australia and New Zealand,2748100.0,5228045415.27318
+1968,Tunisia,Tunisia,TUN,same,28.0,28.0,1,0,1,2,False,1968,2,True,Tunisia,Africa,Northern Africa,4879899.0,1214666666.66667
+1968,Pakistan,Pakistan,PAK,same,29.0,29.0,1,0,0,1,False,1968,1,True,Pakistan,Asia,Southern Asia,56810507.0,8041999160.0168
+1968,Venezuela,Venezuela,VEN,same,,29.0,1,0,0,1,False,1968,1,True,Venezuela,Americas,South America,10697530.0,10034444444.4444
+1968,Cuba,Cuba,CUB,same,31.0,31.0,0,4,0,4,False,1968,4,True,Cuba,Americas,Caribbean,8509522.0,
+1968,Austria,Austria,AUT,same,32.0,32.0,0,2,2,4,False,1968,4,True,Austria,Europe,Central Europe,7415403.0,12499863917.1003
+1968,Switzerland,Switzerland,CHE,same,33.0,33.0,0,1,4,5,False,1968,5,True,Switzerland,Europe,Western Europe,6067714.0,21024203656.3496
+1968,Mongolia,Mongolia,MNG,same,34.0,34.0,0,1,3,4,False,1968,4,True,Mongolia,Asia,Eastern Asia,1229930.0,
+1968,Brazil,Brazil,BRA,same,35.0,35.0,0,1,2,3,False,1968,3,True,Brazil,Americas,South America,90741240.0,33930457425.2613
+1968,Belgium,Belgium,BEL,same,36.0,36.0,0,1,1,2,False,1968,2,True,Belgium,Europe,Western Europe,9618756.0,21654856965.4281
+1968,South Korea,South Korea,KOR,same,,36.0,0,1,1,2,False,1968,2,True,South Korea,Asia,Eastern Asia,30838302.0,6167109472.42856
+1968,Uganda,Uganda,UGA,same,,36.0,0,1,1,2,False,1968,2,True,Uganda,Africa,Eastern Africa,9708632.0,1037379252.41495
+1968,Cameroon,Cameroon,CMR,same,39.0,39.0,0,1,0,1,False,1968,1,True,Cameroon,Africa,Middle Africa,6125863.0,1046191217.79942
+1968,Jamaica,Jamaica,JAM,same,,39.0,0,1,0,1,False,1968,1,True,Jamaica,Americas,Caribbean,1833765.0,1083839132.92869
+1968,Argentina,Argentina,ARG,same,41.0,41.0,0,0,2,2,False,1968,2,True,Argentina,Americas,South America,23150583.0,26436857247.4982
+1968,Greece,Greece,GRC,same,42.0,42.0,0,0,1,1,False,1968,1,True,Greece,Europe,Southern Europe,8740765.0,9950331205.83108
+1968,India,India,IND,same,,42.0,0,0,1,1,False,1968,1,True,India,Asia,Southern Asia,522716889.0,53085455870.6667
+1968,Taiwan,Taiwan,,no_current_country,,42.0,0,0,1,1,False,1968,1,False,,,,,
+1972,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,50,27,22,99,False,1972,99,False,,,,,
+1972,United States,United States,USA,same,2.0,2.0,33,31,30,94,False,1972,94,True,United States,Americas,North America,209896000.0,1279110000000.0
+1972,East Germany,East Germany,DEU,successor,3.0,3.0,20,23,23,66,False,1972,66,True,Germany,Europe,Western Europe,78688452.0,300899944795.436
+1972,West Germany,West Germany,DEU,successor,4.0,4.0,13,11,16,40,True,1972,40,True,Germany,Europe,Western Europe,78688452.0,300899944795.436
+1972,Japan,Japan,JPN,same,5.0,5.0,13,8,8,29,False,1972,29,True,Japan,Asia,Eastern Asia,107188000.0,331776379991.589
+1972,Australia,Australia,AUS,same,6.0,6.0,8,7,2,17,False,1972,17,True,Australia,Oceania,Australia and New Zealand,13177000.0,52117990654.2056
+1972,Poland,Poland,POL,same,7.0,7.0,7,5,9,21,False,1972,21,True,Poland,Europe,Central Europe,33055650.0,
+1972,Hungary,Hungary,HUN,same,8.0,8.0,6,13,16,35,False,1972,35,True,Hungary,Europe,Central Europe,10398489.0,7379313742.13684
+1972,Bulgaria,Bulgaria,BGR,same,9.0,9.0,6,10,5,21,False,1972,21,True,Bulgaria,Europe,Southeast Europe,8576200.0,
+1972,Italy,Italy,ITA,same,10.0,10.0,5,3,10,18,False,1972,18,True,Italy,Europe,Southern Europe,54381345.0,145594833997.344
+1972,Sweden,Sweden,SWE,same,11.0,11.0,4,6,6,16,False,1972,16,True,Sweden,Europe,Northern Europe,8122300.0,48883173399.9664
+1972,Great Britain,Great Britain,GBR,same,12.0,12.0,4,5,9,18,False,1972,18,True,United Kingdom,Europe,Northern Europe,56086065.0,169965034965.035
+1972,Romania,Romania,ROU,same,13.0,13.0,3,6,7,16,False,1972,16,True,Romania,Europe,Southeast Europe,20657957.0,
+1972,Cuba,Cuba,CUB,same,14.0,14.0,3,1,4,8,False,1972,8,True,Cuba,Americas,Caribbean,9123891.0,8135150891.92025
+1972,Finland,Finland,FIN,same,,14.0,3,1,4,8,False,1972,8,True,Finland,Europe,Northern Europe,4639657.0,14744499569.8308
+1972,Netherlands,Netherlands,NLD,same,16.0,16.0,3,1,1,5,False,1972,5,True,Netherlands,Europe,Western Europe,13328593.0,54787070173.0294
+1972,France,France,FRA,same,17.0,17.0,2,4,7,13,False,1972,13,True,France,Europe,Western Europe,52962356.0,201738881664.499
+1972,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,18.0,2,4,2,8,False,1972,8,False,,,,,
+1972,Kenya,Kenya,KEN,same,19.0,19.0,2,3,4,9,False,1972,9,True,Kenya,Africa,Eastern Africa,12206060.0,2107279157.08834
+1972,Yugoslavia,Yugoslavia,,no_current_country,20.0,20.0,2,1,2,5,False,1972,5,False,,,,,
+1972,Norway,Norway,NOR,same,21.0,21.0,2,1,1,4,False,1972,4,True,Norway,Europe,Northern Europe,3933004.0,17283931878.2065
+1972,North Korea,North Korea,PRK,same,22.0,22.0,1,1,3,5,False,1972,5,True,North Korea,Asia,Eastern Asia,15975069.0,
+1972,New Zealand,New Zealand,NZL,same,23.0,23.0,1,1,1,3,False,1972,3,True,New Zealand,Oceania,Australia and New Zealand,2903900.0,9567331064.65727
+1972,Uganda,Uganda,UGA,same,24.0,24.0,1,1,0,2,False,1972,2,True,Uganda,Africa,Eastern Africa,10885796.0,1490970180.59639
+1972,Denmark,Denmark,DNK,same,25.0,25.0,1,0,0,1,False,1972,1,True,Denmark,Europe,Northern Europe,4991596.0,23230667549.2496
+1972,Switzerland,Switzerland,CHE,same,26.0,26.0,0,3,0,3,False,1972,3,True,Switzerland,Europe,Western Europe,6260956.0,37399508286.8588
+1972,Canada,Canada,CAN,same,27.0,27.0,0,2,3,5,False,1972,5,True,Canada,Americas,North America,22218463.0,113463848873.624
+1972,Iran,Iran,IRN,same,28.0,28.0,0,2,1,3,False,1972,3,True,Iran,Asia,Southern Asia,30921179.0,17153463263.1086
+1972,Belgium,Belgium,BEL,same,29.0,29.0,0,2,0,2,False,1972,2,True,Belgium,Europe,Western Europe,9711115.0,37209418018.5134
+1972,Greece,Greece,GRC,same,,29.0,0,2,0,2,False,1972,2,True,Greece,Europe,Southern Europe,8888628.0,16650659090.9091
+1972,Austria,Austria,AUT,same,31.0,31.0,0,1,2,3,False,1972,3,True,Austria,Europe,Central Europe,7544201.0,21973207929.0434
+1972,Colombia,Colombia,COL,same,,31.0,0,1,2,3,False,1972,3,True,Colombia,Americas,South America,21819563.0,8671358732.68486
+1972,Argentina,Argentina,ARG,same,33.0,33.0,0,1,0,1,False,1972,1,True,Argentina,Americas,South America,24644328.0,34733000536.2862
+1972,Lebanon,Lebanon,LBN,same,,33.0,0,1,0,1,False,1972,1,True,Lebanon,Asia,Western Asia,2509729.0,
+1972,Mexico,Mexico,MEX,same,,33.0,0,1,0,1,False,1972,1,True,Mexico,Americas,North America,54030168.0,45200000000.0
+1972,Mongolia,Mongolia,MNG,same,,33.0,0,1,0,1,False,1972,1,True,Mongolia,Asia,Eastern Asia,1366821.0,
+1972,Pakistan,Pakistan,PAK,same,,33.0,0,1,0,1,False,1972,1,True,Pakistan,Asia,Southern Asia,63583194.0,9415016359.56604
+1972,South Korea,South Korea,KOR,same,,33.0,0,1,0,1,False,1972,1,True,South Korea,Asia,Eastern Asia,33505406.0,10990490569.7259
+1972,Tunisia,Tunisia,TUN,same,,33.0,0,1,0,1,False,1972,1,True,Tunisia,Africa,Northern Africa,5396557.0,2237556148.51085
+1972,Turkey,Turkey,TUR,same,,33.0,0,1,0,1,False,1972,1,True,Turkey,Asia,Western Asia,38430221.0,20650000000.0
+1972,Brazil,Brazil,BRA,same,41.0,41.0,0,0,2,2,False,1972,2,True,Brazil,Americas,South America,100146797.0,58434858374.8696
+1972,Ethiopia,Ethiopia,ETH,same,,41.0,0,0,2,2,False,1972,2,True,Ethiopia,Africa,Eastern Africa,29374608.0,3520252938.26087
+1972,Ghana,Ghana,GHA,same,43.0,43.0,0,0,1,1,False,1972,1,True,Ghana,Africa,Western Africa,9438187.0,2112293279.98507
+1972,India,India,IND,same,,43.0,0,0,1,1,False,1972,1,True,India,Asia,Southern Asia,570482142.0,71464700666.9869
+1972,Jamaica,Jamaica,JAM,same,,43.0,0,0,1,1,False,1972,1,True,Jamaica,Americas,Caribbean,1931542.0,1875146587.4443
+1972,Niger,Niger,NER,same,,43.0,0,0,1,1,False,1972,1,True,Niger,Africa,Western Africa,4904845.0,742779660.818693
+1972,Nigeria,Nigeria,NGA,same,,43.0,0,0,1,1,False,1972,1,True,Nigeria,Africa,Western Africa,58601748.0,12274416017.7976
+1972,Spain,Spain,ESP,same,,43.0,0,0,1,1,False,1972,1,True,Spain,Europe,Southern Europe,34604469.0,59090176028.993
+1976,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,49,41,35,125,False,1976,125,False,,,,,
+1976,East Germany,East Germany,DEU,successor,2.0,2.0,40,25,25,90,False,1976,90,True,Germany,Europe,Western Europe,78336950.0,521658712132.981
+1976,United States,United States,USA,same,3.0,3.0,34,35,25,94,False,1976,94,True,United States,Americas,North America,218035000.0,1873412000000.0
+1976,West Germany,West Germany,DEU,successor,4.0,4.0,10,12,17,39,False,1976,39,True,Germany,Europe,Western Europe,78336950.0,521658712132.981
+1976,Japan,Japan,JPN,same,5.0,5.0,9,6,10,25,False,1976,25,True,Japan,Asia,Eastern Asia,112775000.0,611495350303.909
+1976,Poland,Poland,POL,same,6.0,6.0,7,6,13,26,False,1976,26,True,Poland,Europe,Central Europe,34356300.0,
+1976,Bulgaria,Bulgaria,BGR,same,7.0,7.0,6,9,7,22,False,1976,22,True,Bulgaria,Europe,Southeast Europe,8758599.0,
+1976,Cuba,Cuba,CUB,same,8.0,8.0,6,4,3,13,False,1976,13,True,Cuba,Americas,Caribbean,9571242.0,13789579902.5579
+1976,Romania,Romania,ROU,same,9.0,9.0,4,9,14,27,False,1976,27,True,Romania,Europe,Southeast Europe,21551634.0,
+1976,Hungary,Hungary,HUN,same,10.0,10.0,4,5,13,22,False,1976,22,True,Hungary,Europe,Central Europe,10598677.0,13235612078.8396
+1976,Finland,Finland,FIN,same,11.0,11.0,4,2,0,6,False,1976,6,True,Finland,Europe,Northern Europe,4725664.0,31852352669.6415
+1976,Sweden,Sweden,SWE,same,12.0,12.0,4,1,0,5,False,1976,5,True,Sweden,Europe,Northern Europe,8222286.0,89232517045.8459
+1976,Great Britain,Great Britain,GBR,same,13.0,13.0,3,5,5,13,False,1976,13,True,United Kingdom,Europe,Northern Europe,56211968.0,232614555256.065
+1976,Italy,Italy,ITA,same,14.0,14.0,2,7,4,13,False,1976,13,True,Italy,Europe,Southern Europe,55718260.0,225235205861.828
+1976,France,France,FRA,same,15.0,15.0,2,3,4,9,False,1976,9,True,France,Europe,Western Europe,54232383.0,368363152144.223
+1976,Yugoslavia,Yugoslavia,,no_current_country,16.0,16.0,2,3,3,8,False,1976,8,False,,,,,
+1976,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17.0,2,2,4,8,False,1976,8,False,,,,,
+1976,New Zealand,New Zealand,NZL,same,18.0,18.0,2,1,1,4,False,1976,4,True,New Zealand,Oceania,Australia and New Zealand,3110500.0,13604832424.0062
+1976,South Korea,South Korea,KOR,same,19.0,19.0,1,1,4,6,False,1976,6,True,South Korea,Asia,Eastern Asia,35848523.0,30371074380.1653
+1976,Switzerland,Switzerland,CHE,same,20.0,20.0,1,1,2,4,False,1976,4,True,Switzerland,Europe,Western Europe,6302504.0,69508364538.3261
+1976,Jamaica,Jamaica,JAM,same,21.0,21.0,1,1,0,2,False,1976,2,True,Jamaica,Americas,Caribbean,2045578.0,2966042856.04286
+1976,North Korea,North Korea,PRK,same,,21.0,1,1,0,2,False,1976,2,True,North Korea,Asia,Eastern Asia,17243450.0,
+1976,Norway,Norway,NOR,same,,21.0,1,1,0,2,False,1976,2,True,Norway,Europe,Northern Europe,4026152.0,35815449463.9421
+1976,Denmark,Denmark,DNK,same,24.0,24.0,1,0,2,3,False,1976,3,True,Denmark,Europe,Northern Europe,5072596.0,44503607444.1687
+1976,Mexico,Mexico,MEX,same,25.0,25.0,1,0,1,2,False,1976,2,True,Mexico,Americas,North America,60645512.0,88875923765.072
+1976,Trinidad and Tobago,Trinidad and Tobago,TTO,same,26.0,26.0,1,0,0,1,False,1976,1,True,Trinidad and Tobago,Americas,Caribbean,1066311.0,2500424955.23006
+1976,Canada,Canada,CAN,same,27.0,27.0,0,5,6,11,True,1976,11,True,Canada,Americas,North America,23449808.0,207271612576.065
+1976,Belgium,Belgium,BEL,same,28.0,28.0,0,3,3,6,False,1976,6,True,Belgium,Europe,Western Europe,9818227.0,71113882967.6071
+1976,Netherlands,Netherlands,NLD,same,29.0,29.0,0,2,3,5,False,1976,5,True,Netherlands,Europe,Western Europe,13774037.0,109329386564.427
+1976,Portugal,Portugal,PRT,same,30.0,30.0,0,2,0,2,False,1976,2,True,Portugal,Europe,Southern Europe,9355810.0,20332831564.9867
+1976,Spain,Spain,ESP,same,,30.0,0,2,0,2,False,1976,2,True,Spain,Europe,Southern Europe,36137812.0,118422534195.474
+1976,Australia,Australia,AUS,same,32.0,32.0,0,1,4,5,False,1976,5,True,Australia,Oceania,Australia and New Zealand,14033000.0,105209354855.787
+1976,Iran,Iran,IRN,same,33.0,33.0,0,1,1,2,False,1976,2,True,Iran,Asia,Southern Asia,34837271.0,68055295080.7538
+1976,Mongolia,Mongolia,MNG,same,34.0,34.0,0,1,0,1,False,1976,1,True,Mongolia,Asia,Eastern Asia,1531945.0,
+1976,Venezuela,Venezuela,VEN,same,,34.0,0,1,0,1,False,1976,1,True,Venezuela,Americas,South America,13606284.0,31419534883.7209
+1976,Brazil,Brazil,BRA,same,36.0,36.0,0,0,2,2,False,1976,2,True,Brazil,Americas,South America,110213349.0,153168949208.207
+1976,Austria,Austria,AUT,same,37.0,37.0,0,0,1,1,False,1976,1,True,Austria,Europe,Central Europe,7565525.0,42791707448.0325
+1976,Bermuda,Bermuda,BMU,same,,37.0,0,0,1,1,False,1976,1,True,Bermuda,Americas,North America,53210.0,386300000.0
+1976,Pakistan,Pakistan,PAK,same,,37.0,0,0,1,1,False,1976,1,True,Pakistan,Asia,Southern Asia,71620254.0,13168080808.0808
+1976,Puerto Rico,Puerto Rico,PRI,same,,37.0,0,0,1,1,False,1976,1,True,Puerto Rico,Americas,Caribbean,3043854.0,8968600000.0
+1976,Thailand,Thailand,THA,same,,37.0,0,0,1,1,False,1976,1,True,Thailand,Asia,South-Eastern Asia,41896504.0,16985208648.2112
+1980,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,80,69,46,195,True,1980,195,False,,,,,
+1980,East Germany,East Germany,DEU,successor,2.0,2.0,47,37,42,126,False,1980,126,True,Germany,Europe,Western Europe,78288576.0,953772499462.019
+1980,Bulgaria,Bulgaria,BGR,same,3.0,3.0,8,16,17,41,False,1980,41,True,Bulgaria,Europe,Southeast Europe,8861535.0,20039544133.0458
+1980,Cuba,Cuba,CUB,same,4.0,4.0,8,7,5,20,False,1980,20,True,Cuba,Americas,Caribbean,9804796.0,19912889861.1111
+1980,Italy,Italy,ITA,same,5.0,5.0,8,3,4,15,False,1980,15,True,Italy,Europe,Southern Europe,56433883.0,478356755595.749
+1980,Hungary,Hungary,HUN,same,6.0,6.0,7,10,15,32,False,1980,32,True,Hungary,Europe,Central Europe,10711122.0,23116977148.0216
+1980,Romania,Romania,ROU,same,7.0,7.0,6,6,13,25,False,1980,25,True,Romania,Europe,Southeast Europe,22207282.0,
+1980,France,France,FRA,same,8.0,8.0,6,5,3,14,False,1980,14,True,France,Europe,Western Europe,55274184.0,694529183483.39
+1980,Great Britain,Great Britain,GBR,same,9.0,9.0,5,7,9,21,False,1980,21,True,United Kingdom,Europe,Northern Europe,56314216.0,564947710899.373
+1980,Poland,Poland,POL,same,10.0,10.0,3,14,15,32,False,1980,32,True,Poland,Europe,Central Europe,35574150.0,
+1980,Sweden,Sweden,SWE,same,11.0,11.0,3,3,6,12,False,1980,12,True,Sweden,Europe,Northern Europe,8310531.0,141886067003.972
+1980,Finland,Finland,FIN,same,12.0,12.0,3,1,4,8,False,1980,8,True,Finland,Europe,Northern Europe,4779535.0,53649984061.205
+1980,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,13.0,2,3,9,14,False,1980,14,False,,,,,
+1980,Yugoslavia,Yugoslavia,,no_current_country,14.0,14.0,2,3,4,9,False,1980,9,False,,,,,
+1980,Australia,Australia,AUS,same,15.0,15.0,2,2,5,9,False,1980,9,True,Australia,Oceania,Australia and New Zealand,14692000.0,150200557103.064
+1980,Denmark,Denmark,DNK,same,16.0,16.0,2,1,2,5,False,1980,5,True,Denmark,Europe,Northern Europe,5123027.0,70811287815.6106
+1980,Brazil,Brazil,BRA,same,17.0,17.0,2,0,2,4,False,1980,4,True,Brazil,Americas,South America,121207461.0,237393489892.637
+1980,Ethiopia,Ethiopia,ETH,same,,17.0,2,0,2,4,False,1980,4,True,Ethiopia,Africa,Eastern Africa,34428514.0,7012585454.10628
+1980,Switzerland,Switzerland,CHE,same,19.0,19.0,2,0,0,2,False,1980,2,True,Switzerland,Europe,Western Europe,6319408.0,124404609416.96
+1980,Spain,Spain,ESP,same,20.0,20.0,1,3,2,6,False,1980,6,True,Spain,Europe,Southern Europe,37491165.0,232600556973.776
+1980,Austria,Austria,AUT,same,21.0,21.0,1,2,1,4,False,1980,4,True,Austria,Europe,Central Europe,7549433.0,81737498404.5948
+1980,Greece,Greece,GRC,same,22.0,22.0,1,0,2,3,False,1980,3,True,Greece,Europe,Southern Europe,9642505.0,56039256594.7242
+1980,Belgium,Belgium,BEL,same,23.0,23.0,1,0,0,1,False,1980,1,True,Belgium,Europe,Western Europe,9859242.0,126829314388.191
+1980,India,India,IND,same,,23.0,1,0,0,1,False,1980,1,True,India,Asia,Southern Asia,687354025.0,186328579302.068
+1980,Zimbabwe,Zimbabwe,ZWE,same,,23.0,1,0,0,1,False,1980,1,True,Zimbabwe,Africa,Southern Africa,7041303.0,6682278300.2622
+1980,North Korea,North Korea,PRK,same,26.0,26.0,0,3,2,5,False,1980,5,True,North Korea,Asia,Eastern Asia,18236786.0,
+1980,Mongolia,Mongolia,MNG,same,27.0,27.0,0,2,2,4,False,1980,4,True,Mongolia,Asia,Eastern Asia,1701335.0,2101394100.0
+1980,Tanzania,Tanzania,TZA,same,28.0,28.0,0,2,0,2,False,1980,2,True,Tanzania,Africa,Eastern Africa,19189769.0,11409228086.7463
+1980,Mexico,Mexico,MEX,same,29.0,29.0,0,1,3,4,False,1980,4,True,Mexico,Americas,North America,67300334.0,205577055465.993
+1980,Netherlands,Netherlands,NLD,same,30.0,30.0,0,1,2,3,False,1980,3,True,Netherlands,Europe,Western Europe,14149800.0,195439301706.939
+1980,Ireland,Ireland,IRL,same,31.0,31.0,0,1,1,2,False,1980,2,True,Ireland,Europe,Northern Europe,3412800.0,21747855640.0712
+1980,Uganda,Uganda,UGA,same,32.0,32.0,0,1,0,1,False,1980,1,True,Uganda,Africa,Eastern Africa,13275741.0,1244610000.0
+1980,Venezuela,Venezuela,VEN,same,,32.0,0,1,0,1,False,1980,1,True,Venezuela,Americas,South America,15258218.0,59116511627.907
+1980,Jamaica,Jamaica,JAM,same,34.0,34.0,0,0,3,3,False,1980,3,True,Jamaica,Americas,Caribbean,2145658.0,2679379371.51261
+1980,Guyana,Guyana,GUY,same,35.0,35.0,0,0,1,1,False,1980,1,True,Guyana,Americas,South America,774367.0,603200000.0
+1980,Lebanon,Lebanon,LBN,same,,35.0,0,0,1,1,False,1980,1,True,Lebanon,Asia,Western Asia,2944763.0,
+1984,United States,United States,USA,same,1.0,1.0,83,61,30,174,True,1984,174,True,United States,Americas,North America,235825000.0,4037613000000.0
+1984,Romania,Romania,ROU,same,2.0,2.0,20,16,17,53,False,1984,53,True,Romania,Europe,Southeast Europe,22640547.0,
+1984,West Germany,West Germany,DEU,successor,3.0,3.0,17,19,23,59,False,1984,59,True,Germany,Europe,Western Europe,77858685.0,727767760978.627
+1984,China,China,CHN,same,4.0,4.0,15,8,9,32,False,1984,32,True,China,Asia,Eastern Asia,1036825000.0,260442857142.857
+1984,Italy,Italy,ITA,same,5.0,5.0,14,6,12,32,False,1984,32,True,Italy,Europe,Southern Europe,56576718.0,438896930791.272
+1984,Canada,Canada,CAN,same,6.0,6.0,10,18,16,44,False,1984,44,True,Canada,Americas,North America,25607053.0,356718400123.543
+1984,Japan,Japan,JPN,same,7.0,7.0,10,8,14,32,False,1984,32,True,Japan,Asia,Eastern Asia,120083000.0,1374165212365.14
+1984,New Zealand,New Zealand,NZL,same,8.0,8.0,8,1,2,11,False,1984,11,True,New Zealand,Oceania,Australia and New Zealand,3227100.0,21665975318.8842
+1984,Yugoslavia,Yugoslavia,,no_current_country,9.0,9.0,7,4,7,18,False,1984,18,False,,,,,
+1984,South Korea,South Korea,KOR,same,10.0,10.0,6,6,7,19,False,1984,19,True,South Korea,Asia,Eastern Asia,40405956.0,99749645088.5994
+1984,Great Britain,Great Britain,GBR,same,11.0,11.0,5,11,21,37,False,1984,37,True,United Kingdom,Europe,Northern Europe,56422072.0,461487097632.349
+1984,France,France,FRA,same,12.0,12.0,5,7,16,28,False,1984,28,True,France,Europe,Western Europe,56383085.0,525033325827.516
+1984,Netherlands,Netherlands,NLD,same,13.0,13.0,5,2,6,13,False,1984,13,True,Netherlands,Europe,Western Europe,14424211.0,144124462912.088
+1984,Australia,Australia,AUS,same,14.0,14.0,4,8,12,24,False,1984,24,True,Australia,Oceania,Australia and New Zealand,15579391.0,193749932078.26
+1984,Finland,Finland,FIN,same,15.0,15.0,4,2,6,12,False,1984,12,True,Finland,Europe,Northern Europe,4881803.0,52870993272.6553
+1984,Sweden,Sweden,SWE,same,16.0,16.0,2,11,6,19,False,1984,19,True,Sweden,Europe,Northern Europe,8336605.0,109043045407.287
+1984,Mexico,Mexico,MEX,same,17.0,17.0,2,3,1,6,False,1984,6,True,Mexico,Americas,North America,73506846.0,184230754105.394
+1984,Morocco,Morocco,MAR,same,18.0,18.0,2,0,0,2,False,1984,2,True,Morocco,Africa,Northern Africa,21593778.0,14824667954.3674
+1984,Brazil,Brazil,BRA,same,19.0,19.0,1,5,2,8,False,1984,8,True,Brazil,Americas,South America,132658864.0,188339974086.58
+1984,Spain,Spain,ESP,same,20.0,20.0,1,2,2,5,False,1984,5,True,Spain,Europe,Southern Europe,38330364.0,171979977230.387
+1984,Belgium,Belgium,BEL,same,21.0,21.0,1,1,2,4,False,1984,4,True,Belgium,Europe,Western Europe,9855372.0,83349530159.1734
+1984,Austria,Austria,AUT,same,22.0,22.0,1,1,1,3,False,1984,3,True,Austria,Europe,Central Europe,7561434.0,67719055773.3306
+1984,Kenya,Kenya,KEN,same,23.0,23.0,1,0,2,3,False,1984,3,True,Kenya,Africa,Eastern Africa,18514906.0,6191437070.18411
+1984,Portugal,Portugal,PRT,same,,23.0,1,0,2,3,False,1984,3,True,Portugal,Europe,Southern Europe,9996232.0,25217969049.5755
+1984,Pakistan,Pakistan,PAK,same,25.0,25.0,1,0,0,1,False,1984,1,True,Pakistan,Asia,Southern Asia,95164936.0,31151825467.4978
+1984,Switzerland,Switzerland,CHE,same,26.0,26.0,0,4,4,8,False,1984,8,True,Switzerland,Europe,Western Europe,6441865.0,111104641869.175
+1984,Denmark,Denmark,DNK,same,27.0,27.0,0,3,3,6,False,1984,6,True,Denmark,Europe,Northern Europe,5111619.0,58868891334.9941
+1984,Jamaica,Jamaica,JAM,same,28.0,28.0,0,1,2,3,False,1984,3,True,Jamaica,Americas,Caribbean,2264562.0,2373564549.4932
+1984,Norway,Norway,NOR,same,,28.0,0,1,2,3,False,1984,3,True,Norway,Europe,Northern Europe,4140099.0,61866078539.4842
+1984,Greece,Greece,GRC,same,30.0,30.0,0,1,1,2,False,1984,2,True,Greece,Europe,Southern Europe,9895801.0,47352146311.971
+1984,Nigeria,Nigeria,NGA,same,,30.0,0,1,1,2,False,1984,2,True,Nigeria,Africa,Western Africa,82526443.0,73484359521.4887
+1984,Puerto Rico,Puerto Rico,PRI,same,,30.0,0,1,1,2,False,1984,2,True,Puerto Rico,Americas,Caribbean,3344190.0,19162600000.0
+1984,Colombia,Colombia,COL,same,33.0,33.0,0,1,0,1,False,1984,1,True,Colombia,Americas,South America,28642690.0,38253120737.9671
+1984,Egypt,Egypt,EGY,same,,33.0,0,1,0,1,False,1984,1,True,Egypt,Africa,Northern Africa,49247334.0,33971188991.6147
+1984,Ireland,Ireland,IRL,same,,33.0,0,1,0,1,False,1984,1,True,Ireland,Europe,Northern Europe,3532423.0,20106648454.8404
+1984,Ivory Coast,Ivory Coast,CIV,same,,33.0,0,1,0,1,False,1984,1,True,Ivory Coast,Africa,Western Africa,9650516.0,6841639246.8996
+1984,Peru,Peru,PER,same,,33.0,0,1,0,1,False,1984,1,True,Peru,Americas,South America,19174716.0,17600400384.5073
+1984,Syria,Syria,SYR,same,,33.0,0,1,0,1,False,1984,1,True,Syria,Asia,Western Asia,10258398.0,17503078174.0039
+1984,Thailand,Thailand,THA,same,,33.0,0,1,0,1,False,1984,1,True,Thailand,Asia,South-Eastern Asia,49351708.0,41797647775.6238
+1984,Turkey,Turkey,TUR,same,40.0,40.0,0,0,3,3,False,1984,3,True,Turkey,Asia,Western Asia,49574069.0,59937602179.8365
+1984,Venezuela,Venezuela,VEN,same,,40.0,0,0,3,3,False,1984,3,True,Venezuela,Americas,South America,17008841.0,59867743467.9335
+1984,Algeria,Algeria,DZA,same,42.0,42.0,0,0,2,2,False,1984,2,True,Algeria,Africa,Northern Africa,21271969.0,53698548293.0745
+1984,Cameroon,Cameroon,CMR,same,43.0,43.0,0,0,1,1,False,1984,1,True,Cameroon,Africa,Middle Africa,9475078.0,7311938026.36713
+1984,Chinese Taipei,Chinese Taipei,TWN,same,,43.0,0,0,1,1,False,1984,1,False,Taiwan,Asia,Eastern Asia,,
+1984,Dominican Republic,Dominican Republic,DOM,same,,43.0,0,0,1,1,False,1984,1,True,Dominican Republic,Americas,Caribbean,6289040.0,11594000000.0
+1984,Iceland,Iceland,ISL,same,,43.0,0,0,1,1,False,1984,1,True,Iceland,Europe,Northern Europe,239511.0,2964568005.62888
+1984,Zambia,Zambia,ZMB,same,,43.0,0,0,1,1,False,1984,1,True,Zambia,Africa,Eastern Africa,6580490.0,2719518932.99541
+1988,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,55,31,46,132,False,1988,132,False,,,,,
+1988,East Germany,East Germany,DEU,successor,2.0,2.0,37,35,30,102,False,1988,102,True,Germany,Europe,Western Europe,78144619.0,1406367016371.53
+1988,United States,United States,USA,same,3.0,3.0,36,31,27,94,False,1988,94,True,United States,Americas,North America,244499000.0,5236438000000.0
+1988,South Korea,South Korea,KOR,same,4.0,4.0,12,10,11,33,True,1988,33,True,South Korea,Asia,Eastern Asia,42031247.0,205477530605.222
+1988,West Germany,West Germany,DEU,successor,5.0,5.0,11,14,15,40,False,1988,40,True,Germany,Europe,Western Europe,78144619.0,1406367016371.53
+1988,Hungary,Hungary,HUN,same,6.0,6.0,11,6,6,23,False,1988,23,True,Hungary,Europe,Central Europe,10596487.0,29799838597.4079
+1988,Bulgaria,Bulgaria,BGR,same,7.0,7.0,10,12,13,35,False,1988,35,True,Bulgaria,Europe,Southeast Europe,8981446.0,23003003707.7017
+1988,Romania,Romania,ROU,same,8.0,8.0,7,11,6,24,False,1988,24,True,Romania,Europe,Southeast Europe,23057662.0,40424528301.8868
+1988,France,France,FRA,same,9.0,9.0,6,4,6,16,False,1988,16,True,France,Europe,Western Europe,57598186.0,1010827662151.75
+1988,Italy,Italy,ITA,same,10.0,10.0,6,4,4,14,False,1988,14,True,Italy,Europe,Southern Europe,56629288.0,893663934840.821
+1988,China,China,CHN,same,11.0,11.0,5,11,12,28,False,1988,28,True,China,Asia,Eastern Asia,1101630000.0,312888888888.889
+1988,Great Britain,Great Britain,GBR,same,12.0,12.0,5,10,9,24,False,1988,24,True,United Kingdom,Europe,Northern Europe,56928327.0,910122732123.799
+1988,Kenya,Kenya,KEN,same,13.0,13.0,5,2,2,9,False,1988,9,True,Kenya,Africa,Eastern Africa,21356219.0,8355380879.12955
+1988,Japan,Japan,JPN,same,14.0,14.0,4,3,7,14,False,1988,14,True,Japan,Asia,Eastern Asia,122578000.0,3191546727316.14
+1988,Australia,Australia,AUS,same,15.0,15.0,3,6,5,14,False,1988,14,True,Australia,Oceania,Australia and New Zealand,16532164.0,236461079970.431
+1988,Yugoslavia,Yugoslavia,,no_current_country,16.0,16.0,3,4,5,12,False,1988,12,False,,,,,
+1988,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17.0,3,3,2,8,False,1988,8,False,,,,,
+1988,New Zealand,New Zealand,NZL,same,18.0,18.0,3,2,8,13,False,1988,13,True,New Zealand,Oceania,Australia and New Zealand,3283400.0,45176811594.2029
+1988,Canada,Canada,CAN,same,19.0,19.0,3,2,5,10,False,1988,10,True,Canada,Americas,North America,26791747.0,509380027626.554
+1988,Poland,Poland,POL,same,20.0,20.0,2,5,9,16,False,1988,16,True,Poland,Europe,Central Europe,37824487.0,
+1988,Norway,Norway,NOR,same,21.0,21.0,2,3,0,5,False,1988,5,True,Norway,Europe,Northern Europe,4209488.0,101497621605.033
+1988,Netherlands,Netherlands,NLD,same,22.0,22.0,2,2,5,9,False,1988,9,True,Netherlands,Europe,Western Europe,14760094.0,262295966105.474
+1988,Denmark,Denmark,DNK,same,23.0,23.0,2,1,1,4,False,1988,4,True,Denmark,Europe,Northern Europe,5129516.0,115540189705.118
+1988,Brazil,Brazil,BRA,same,24.0,24.0,1,2,3,6,False,1988,6,True,Brazil,Americas,South America,143826357.0,307881930752.268
+1988,Finland,Finland,FIN,same,25.0,25.0,1,1,2,4,False,1988,4,True,Finland,Europe,Northern Europe,4946481.0,109039090262.971
+1988,Spain,Spain,ESP,same,,25.0,1,1,2,4,False,1988,4,True,Spain,Europe,Southern Europe,38766939.0,375891716897.586
+1988,Turkey,Turkey,TUR,same,27.0,27.0,1,1,0,2,False,1988,2,True,Turkey,Asia,Western Asia,53909626.0,90875175808.7201
+1988,Morocco,Morocco,MAR,same,28.0,28.0,1,0,2,3,False,1988,3,True,Morocco,Africa,Northern Africa,23500524.0,25705296183.5037
+1988,Austria,Austria,AUT,same,29.0,29.0,1,0,0,1,False,1988,1,True,Austria,Europe,Central Europe,7585317.0,132817124707.456
+1988,Portugal,Portugal,PRT,same,,29.0,1,0,0,1,False,1988,1,True,Portugal,Europe,Southern Europe,10019610.0,56347250696.3788
+1988,Suriname,Suriname,SUR,same,,29.0,1,0,0,1,False,1988,1,True,Suriname,Americas,South America,402227.0,1161000000.0
+1988,Sweden,Sweden,SWE,same,32.0,32.0,0,4,7,11,False,1988,11,True,Sweden,Europe,Northern Europe,8436489.0,206686590775.558
+1988,Switzerland,Switzerland,CHE,same,33.0,33.0,0,2,2,4,False,1988,4,True,Switzerland,Europe,Western Europe,6593386.0,218788504066.152
+1988,Jamaica,Jamaica,JAM,same,34.0,34.0,0,2,0,2,False,1988,2,True,Jamaica,Americas,Caribbean,2345777.0,3828342820.3494
+1988,Argentina,Argentina,ARG,same,35.0,35.0,0,1,1,2,False,1988,2,True,Argentina,Americas,South America,31780532.0,126890235049.092
+1988,Chile,Chile,CHL,same,36.0,36.0,0,1,0,1,False,1988,1,True,Chile,Americas,South America,12999424.0,26174858613.8456
+1988,Costa Rica,Costa Rica,CRI,same,,36.0,0,1,0,1,False,1988,1,True,Costa Rica,Americas,Central America,2968103.0,4614629898.40348
+1988,Indonesia,Indonesia,IDN,same,,36.0,0,1,0,1,False,1988,1,True,Indonesia,Asia,South-Eastern Asia,176855065.0,84300174485.7973
+1988,Iran,Iran,IRN,same,,36.0,0,1,0,1,False,1988,1,True,Iran,Asia,Southern Asia,55072694.0,123057861333.908
+1988,Netherlands Antilles,Netherlands Antilles,,no_current_country,,36.0,0,1,0,1,False,1988,1,False,,,,,
+1988,Peru,Peru,PER,same,,36.0,0,1,0,1,False,1988,1,True,Peru,Americas,South America,21054702.0,15439408447.2
+1988,Senegal,Senegal,SEN,same,,36.0,0,1,0,1,False,1988,1,True,Senegal,Africa,Western Africa,7289618.0,6418419388.63499
+1988,Virgin Islands,Virgin Islands,VIR,same,,36.0,0,1,0,1,False,1988,1,True,United States Virgin Islands,Americas,Caribbean,100952.0,
+1988,Belgium,Belgium,BEL,same,44.0,44.0,0,0,2,2,False,1988,2,True,Belgium,Europe,Western Europe,9901664.0,162299103675.261
+1988,Mexico,Mexico,MEX,same,,44.0,0,0,2,2,False,1988,2,True,Mexico,Americas,North America,79695531.0,181611150496.787
+1988,Colombia,Colombia,COL,same,46.0,46.0,0,0,1,1,False,1988,1,True,Colombia,Americas,South America,31130524.0,39212550050.4223
+1988,Djibouti,Djibouti,DJI,same,,46.0,0,0,1,1,False,1988,1,True,Djibouti,Africa,Eastern Africa,484523.0,395794538.630775
+1988,Greece,Greece,GRC,same,,46.0,0,0,1,1,False,1988,1,True,Greece,Europe,Southern Europe,10036983.0,75200610136.9205
+1988,Mongolia,Mongolia,MNG,same,,46.0,0,0,1,1,False,1988,1,True,Mongolia,Asia,Eastern Asia,2076322.0,3204461566.66667
+1988,Pakistan,Pakistan,PAK,same,,46.0,0,0,1,1,False,1988,1,True,Pakistan,Asia,Southern Asia,108724739.0,38472742808.3167
+1988,Philippines,Philippines,PHL,same,,46.0,0,0,1,1,False,1988,1,True,Philippines,Asia,South-Eastern Asia,59739052.0,43152128958.6116
+1988,Thailand,Thailand,THA,same,,46.0,0,0,1,1,False,1988,1,True,Thailand,Asia,South-Eastern Asia,52969595.0,61667253471.3736
+1992,Unified Team,Unified Team,,no_current_country,1.0,1.0,45,38,29,112,False,1992,112,False,,,,,
+1992,United States,United States,USA,same,2.0,2.0,37,34,37,108,False,1992,108,True,United States,Americas,North America,256514000.0,6520327000000.0
+1992,Germany,Germany,DEU,same,3.0,3.0,33,21,28,82,False,1992,82,True,Germany,Europe,Western Europe,80624598.0,2141377582968.07
+1992,China,China,CHN,same,4.0,4.0,16,22,16,54,False,1992,54,True,China,Asia,Eastern Asia,1164970000.0,428502354788.069
+1992,Cuba,Cuba,CUB,same,5.0,5.0,14,6,11,31,False,1992,31,True,Cuba,Americas,Caribbean,10785801.0,22085858243.2432
+1992,Spain,Spain,ESP,same,6.0,6.0,13,7,2,22,True,1992,22,True,Spain,Europe,Southern Europe,39157685.0,630465353486.104
+1992,South Korea,South Korea,KOR,same,7.0,7.0,12,5,12,29,False,1992,29,True,South Korea,Asia,Eastern Asia,43747962.0,366921291824.719
+1992,Hungary,Hungary,HUN,same,8.0,8.0,11,12,7,30,False,1992,30,True,Hungary,Europe,Central Europe,10369341.0,38857339124.9084
+1992,France,France,FRA,same,9.0,9.0,8,5,16,29,False,1992,29,True,France,Europe,Western Europe,58846584.0,1389663073110.28
+1992,Australia,Australia,AUS,same,10.0,10.0,7,9,11,27,False,1992,27,True,Australia,Oceania,Australia and New Zealand,17478635.0,325982966981.415
+1992,Canada,Canada,CAN,same,11.0,11.0,7,4,7,18,False,1992,18,True,Canada,Americas,North America,28371264.0,594387358318.855
+1992,Italy,Italy,ITA,same,12.0,12.0,6,5,8,19,False,1992,19,True,Italy,Europe,Southern Europe,56797087.0,1323204350353.5
+1992,Great Britain,Great Britain,GBR,same,13.0,13.0,5,3,12,20,False,1992,20,True,United Kingdom,Europe,Northern Europe,57580402.0,1179659529659.53
+1992,Romania,Romania,ROU,same,14.0,14.0,4,6,8,18,False,1992,18,True,Romania,Europe,Southeast Europe,22794284.0,25121666666.6667
+1992,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,15.0,4,2,1,7,False,1992,7,False,,,,,
+1992,North Korea,North Korea,PRK,same,16.0,16.0,4,0,5,9,False,1992,9,True,North Korea,Asia,Eastern Asia,21750911.0,
+1992,Japan,Japan,JPN,same,17.0,17.0,3,8,11,22,False,1992,22,True,Japan,Asia,Eastern Asia,124425000.0,4064529567505.43
+1992,Bulgaria,Bulgaria,BGR,same,18.0,18.0,3,7,6,16,False,1992,16,True,Bulgaria,Europe,Southeast Europe,8540164.0,8602874120.17193
+1992,Poland,Poland,POL,same,19.0,19.0,3,6,10,19,False,1992,19,True,Poland,Europe,Central Europe,38363667.0,94337050693.2727
+1992,Netherlands,Netherlands,NLD,same,20.0,20.0,2,6,7,15,False,1992,15,True,Netherlands,Europe,Western Europe,15184166.0,363497050125.313
+1992,Kenya,Kenya,KEN,same,21.0,21.0,2,4,2,8,False,1992,8,True,Kenya,Africa,Eastern Africa,24382460.0,8209120763.04955
+1992,Norway,Norway,NOR,same,22.0,22.0,2,4,1,7,False,1992,7,True,Norway,Europe,Northern Europe,4286401.0,129998873602.06
+1992,Turkey,Turkey,TUR,same,23.0,23.0,2,2,2,6,False,1992,6,True,Turkey,Asia,Western Asia,57990118.0,159104772991.851
+1992,Indonesia,Indonesia,IDN,same,24.0,24.0,2,2,1,5,False,1992,5,True,Indonesia,Asia,South-Eastern Asia,190043744.0,128026966579.964
+1992,Brazil,Brazil,BRA,same,25.0,25.0,2,1,0,3,False,1992,3,True,Brazil,Americas,South America,154275079.0,328191909882.232
+1992,Greece,Greece,GRC,same,26.0,26.0,2,0,0,2,False,1992,2,True,Greece,Europe,Southern Europe,10399061.0,114608178405.434
+1992,Sweden,Sweden,SWE,same,27.0,27.0,1,7,4,12,False,1992,12,True,Sweden,Europe,Northern Europe,8668067.0,283908914454.48
+1992,New Zealand,New Zealand,NZL,same,28.0,28.0,1,4,5,10,False,1992,10,True,New Zealand,Oceania,Australia and New Zealand,3531700.0,41649829859.6342
+1992,Finland,Finland,FIN,same,29.0,29.0,1,2,2,5,False,1992,5,True,Finland,Europe,Northern Europe,5041992.0,112537828510.751
+1992,Denmark,Denmark,DNK,same,30.0,30.0,1,1,4,6,False,1992,6,True,Denmark,Europe,Northern Europe,5171370.0,152966494259.538
+1992,Morocco,Morocco,MAR,same,31.0,31.0,1,1,1,3,False,1992,3,True,Morocco,Africa,Northern Africa,25212468.0,33711069430.78
+1992,Ireland,Ireland,IRL,same,32.0,32.0,1,1,0,2,False,1992,2,True,Ireland,Europe,Northern Europe,3558430.0,55918538121.3989
+1992,Ethiopia,Ethiopia,ETH,same,33.0,33.0,1,0,2,3,False,1992,3,True,Ethiopia,Africa,Eastern Africa,51853747.0,10754799036.5745
+1992,Algeria,Algeria,DZA,same,34.0,34.0,1,0,1,2,False,1992,2,True,Algeria,Africa,Northern Africa,26628568.0,48003133346.9957
+1992,Estonia,Estonia,EST,same,,34.0,1,0,1,2,False,1992,2,True,Estonia,Europe,Northern Europe,1533091.0,
+1992,Lithuania,Lithuania,LTU,same,,34.0,1,0,1,2,False,1992,2,True,Lithuania,Europe,Northern Europe,3700114.0,
+1992,Switzerland,Switzerland,CHE,same,37.0,37.0,1,0,0,1,False,1992,1,True,Switzerland,Europe,Western Europe,6875364.0,284139428246.338
+1992,Jamaica,Jamaica,JAM,same,38.0,38.0,0,3,1,4,False,1992,4,True,Jamaica,Americas,Caribbean,2424701.0,3535460089.80719
+1992,Nigeria,Nigeria,NGA,same,,38.0,0,3,1,4,False,1992,4,True,Nigeria,Africa,Western Africa,102372770.0,52058181853.8055
+1992,Latvia,Latvia,LVA,same,40.0,40.0,0,2,1,3,False,1992,3,True,Latvia,Europe,Northern Europe,2614338.0,
+1992,Austria,Austria,AUT,same,41.0,41.0,0,2,0,2,False,1992,2,True,Austria,Europe,Central Europe,7840709.0,194314032056.098
+1992,Namibia,Namibia,NAM,same,,41.0,0,2,0,2,False,1992,2,True,Namibia,Africa,Southern Africa,1461322.0,3429521699.4026
+1992,South Africa,South Africa,ZAF,same,,41.0,0,2,0,2,False,1992,2,True,South Africa,Africa,Southern Africa,42443509.0,146956150986.636
+1992,Belgium,Belgium,BEL,same,44.0,44.0,0,1,2,3,False,1992,3,True,Belgium,Europe,Western Europe,10045158.0,234781652446.675
+1992,Croatia,Croatia,HRV,same,,44.0,0,1,2,3,False,1992,3,True,Croatia,Europe,Southeast Europe,4575818.0,10621169290.9986
+1992,Independent Olympic Participants,Independent Olympic Participants,,no_current_country,,44.0,0,1,2,3,False,1992,3,False,,,,,
+1992,Iran,Iran,IRN,same,,44.0,0,1,2,3,False,1992,3,True,Iran,Asia,Southern Asia,61184983.0,119768691216.667
+1992,Israel,Israel,ISR,same,48.0,48.0,0,1,1,2,False,1992,2,True,Israel,Asia,Western Asia,5123000.0,79408652426.2417
+1992,Chinese Taipei,Chinese Taipei,TWN,same,49.0,49.0,0,1,0,1,False,1992,1,False,Taiwan,Asia,Eastern Asia,,
+1992,Mexico,Mexico,MEX,same,,49.0,0,1,0,1,False,1992,1,True,Mexico,Americas,North America,86044809.0,363157832923.734
+1992,Peru,Peru,PER,same,,49.0,0,1,0,1,False,1992,1,True,Peru,Americas,South America,22946340.0,35966302303.263
+1992,Mongolia,Mongolia,MNG,same,52.0,52.0,0,0,2,2,False,1992,2,True,Mongolia,Asia,Eastern Asia,2167790.0,1317611863.84977
+1992,Slovenia,Slovenia,SVN,same,,52.0,0,0,2,2,False,1992,2,True,Slovenia,Europe,Central Europe,1996498.0,14277261540.7456
+1992,Argentina,Argentina,ARG,same,54.0,54.0,0,0,1,1,False,1992,1,True,Argentina,Americas,South America,33693527.0,228778917308.17
+1992,Bahamas,Bahamas,BHS,same,,54.0,0,0,1,1,False,1992,1,True,Bahamas,Americas,Caribbean,285927.0,3109000000.0
+1992,Colombia,Colombia,COL,same,,54.0,0,0,1,1,False,1992,1,True,Colombia,Americas,South America,33760571.0,58418985443.3172
+1992,Ghana,Ghana,GHA,same,,54.0,0,0,1,1,False,1992,1,True,Ghana,Africa,Western Africa,16184855.0,6416103925.83267
+1992,Malaysia,Malaysia,MYS,same,,54.0,0,0,1,1,False,1992,1,True,Malaysia,Asia,South-Eastern Asia,18834572.0,59167550162.956
+1992,Pakistan,Pakistan,PAK,same,,54.0,0,0,1,1,False,1992,1,True,Pakistan,Asia,Southern Asia,123546848.0,48884671947.4657
+1992,Philippines,Philippines,PHL,same,,54.0,0,0,1,1,False,1992,1,True,Philippines,Asia,South-Eastern Asia,65926125.0,60422328242.1803
+1992,Puerto Rico,Puerto Rico,PRI,same,,54.0,0,0,1,1,False,1992,1,True,Puerto Rico,Americas,Caribbean,3585176.0,34630430000.0
+1992,Qatar,Qatar,QAT,same,,54.0,0,0,1,1,False,1992,1,True,Qatar,Asia,Western Asia,469657.0,7646153846.15385
+1992,Suriname,Suriname,SUR,same,,54.0,0,0,1,1,False,1992,1,True,Suriname,Americas,South America,417589.0,404600000.0
+1992,Thailand,Thailand,THA,same,,54.0,0,0,1,1,False,1992,1,True,Thailand,Asia,South-Eastern Asia,56528834.0,111452746517.655
+1996,United States,United States,USA,same,1.0,1.0,44,32,25,101,True,1996,101,True,United States,Americas,North America,269394000.0,8073122000000.0
+1996,Russia,Russia,RUS,same,2.0,2.0,26,21,16,63,False,1996,63,True,Russia,Europe,Eastern Europe,148160129.0,391724890744.498
+1996,Germany,Germany,DEU,same,3.0,3.0,20,18,27,65,False,1996,65,True,Germany,Europe,Western Europe,81914831.0,2506576553158.31
+1996,China,China,CHN,same,4.0,4.0,16,22,12,50,False,1996,50,True,China,Asia,Eastern Asia,1217550000.0,868523936530.083
+1996,France,France,FRA,same,5.0,5.0,15,7,15,37,False,1996,37,True,France,Europe,Western Europe,59754504.0,1598889216566.23
+1996,Italy,Italy,ITA,same,6.0,6.0,13,10,12,35,False,1996,35,True,Italy,Europe,Southern Europe,56860281.0,1314776508972.27
+1996,Australia,Australia,AUS,same,7.0,7.0,9,9,23,41,False,1996,41,True,Australia,Oceania,Australia and New Zealand,18224767.0,401962517479.122
+1996,Cuba,Cuba,CUB,same,8.0,8.0,9,8,8,25,False,1996,25,True,Cuba,Americas,Caribbean,10962010.0,25017368700.0
+1996,Ukraine,Ukraine,UKR,same,9.0,9.0,9,2,12,23,False,1996,23,True,Ukraine,Europe,Eastern Europe,51226109.0,44558831005.0621
+1996,South Korea,South Korea,KOR,same,10.0,10.0,7,15,5,27,False,1996,27,True,South Korea,Asia,Eastern Asia,45524681.0,631196863758.281
+1996,Poland,Poland,POL,same,11.0,11.0,7,5,5,17,False,1996,17,True,Poland,Europe,Central Europe,38624370.0,160813026223.063
+1996,Hungary,Hungary,HUN,same,12.0,12.0,7,4,10,21,False,1996,21,True,Hungary,Europe,Central Europe,10311238.0,46833767123.6915
+1996,Spain,Spain,ESP,same,13.0,13.0,5,6,6,17,False,1996,17,True,Spain,Europe,Southern Europe,39889852.0,642251412058.321
+1996,Romania,Romania,ROU,same,14.0,14.0,4,7,9,20,False,1996,20,True,Romania,Europe,Southeast Europe,22619004.0,36937074278.3004
+1996,Netherlands,Netherlands,NLD,same,15.0,15.0,4,5,10,19,False,1996,19,True,Netherlands,Europe,Western Europe,15530498.0,451372549019.608
+1996,Greece,Greece,GRC,same,16.0,16.0,4,4,0,8,False,1996,8,True,Greece,Europe,Southern Europe,10608800.0,142502984144.96
+1996,Czech Republic,Czech Republic,CZE,same,17.0,17.0,4,3,4,11,False,1996,11,True,Czechia,Europe,Central Europe,10315241.0,67804105329.8557
+1996,Switzerland,Switzerland,CHE,same,18.0,18.0,4,3,0,7,False,1996,7,True,Switzerland,Europe,Western Europe,7071850.0,345373647249.191
+1996,Denmark,Denmark,DNK,same,19.0,19.0,4,1,1,6,False,1996,6,True,Denmark,Europe,Northern Europe,5263074.0,187481157845.724
+1996,Turkey,Turkey,TUR,same,,19.0,4,1,1,6,False,1996,6,True,Turkey,Asia,Western Asia,61951134.0,250366965174.129
+1996,Canada,Canada,CAN,same,21.0,21.0,3,11,8,22,False,1996,22,True,Canada,Americas,North America,29610218.0,630607994132.747
+1996,Bulgaria,Bulgaria,BGR,same,22.0,22.0,3,7,5,15,False,1996,15,True,Bulgaria,Europe,Southeast Europe,8362826.0,12295588923.8007
+1996,Japan,Japan,JPN,same,23.0,23.0,3,6,5,14,False,1996,14,True,Japan,Asia,Eastern Asia,125757000.0,5021441618840.38
+1996,Kazakhstan,Kazakhstan,KAZ,same,24.0,24.0,3,4,4,11,False,1996,11,True,Kazakhstan,Asia,Central Asia,16416027.0,21035357936.8796
+1996,Brazil,Brazil,BRA,same,25.0,25.0,3,3,9,15,False,1996,15,True,Brazil,Americas,South America,164202549.0,850426432991.742
+1996,New Zealand,New Zealand,NZL,same,26.0,26.0,3,2,1,6,False,1996,6,True,New Zealand,Oceania,Australia and New Zealand,3732000.0,70140835299.0148
+1996,South Africa,South Africa,ZAF,same,27.0,27.0,3,1,1,5,False,1996,5,True,South Africa,Africa,Southern Africa,45123018.0,163234925380.563
+1996,Ireland,Ireland,IRL,same,28.0,28.0,3,0,1,4,False,1996,4,True,Ireland,Europe,Northern Europe,3637510.0,75790786290.3226
+1996,Sweden,Sweden,SWE,same,29.0,29.0,2,4,2,8,False,1996,8,True,Sweden,Europe,Northern Europe,8840998.0,291949597375.485
+1996,Norway,Norway,NOR,same,30.0,30.0,2,2,3,7,False,1996,7,True,Norway,Europe,Northern Europe,4381336.0,162427517132.314
+1996,Belgium,Belgium,BEL,same,31.0,31.0,2,2,2,6,False,1996,6,True,Belgium,Europe,Western Europe,10156637.0,279201433224.756
+1996,Nigeria,Nigeria,NGA,same,32.0,32.0,2,1,3,6,False,1996,6,True,Nigeria,Africa,Western Africa,113754779.0,185730236700.0
+1996,North Korea,North Korea,PRK,same,33.0,33.0,2,1,2,5,False,1996,5,True,North Korea,Asia,Eastern Asia,22895746.0,
+1996,Algeria,Algeria,DZA,same,34.0,34.0,2,0,1,3,False,1996,3,True,Algeria,Africa,Northern Africa,29033044.0,46941554225.3581
+1996,Ethiopia,Ethiopia,ETH,same,,34.0,2,0,1,3,False,1996,3,True,Ethiopia,Africa,Eastern Africa,59467635.0,8761215548.48614
+1996,Great Britain,Great Britain,GBR,same,36.0,36.0,1,8,6,15,False,1996,15,True,United Kingdom,Europe,Northern Europe,58166950.0,1425287051482.06
+1996,Belarus,Belarus,BLR,same,37.0,37.0,1,6,8,15,False,1996,15,True,Belarus,Europe,Eastern Europe,10159569.0,14500437519.8258
+1996,Kenya,Kenya,KEN,same,38.0,38.0,1,4,3,8,False,1996,8,True,Kenya,Africa,Eastern Africa,27344211.0,12045865396.1323
+1996,Jamaica,Jamaica,JAM,same,39.0,39.0,1,3,2,6,False,1996,6,True,Jamaica,Americas,Caribbean,2524463.0,7393891920.80358
+1996,Finland,Finland,FIN,same,40.0,40.0,1,2,1,4,False,1996,4,True,Finland,Europe,Northern Europe,5124573.0,131991975148.848
+1996,FR Yugoslavia,FR Yugoslavia,,no_current_country,41.0,41.0,1,1,2,4,False,1996,4,False,,,,,
+1996,Indonesia,Indonesia,IDN,same,,41.0,1,1,2,4,False,1996,4,True,Indonesia,Asia,South-Eastern Asia,203204348.0,227369679374.973
+1996,Iran,Iran,IRN,same,43.0,43.0,1,1,1,3,False,1996,3,True,Iran,Asia,Southern Asia,62881300.0,120403931885.441
+1996,Slovakia,Slovakia,SVK,same,,43.0,1,1,1,3,False,1996,3,True,Slovakia,Europe,Central Europe,5373361.0,21864845213.7406
+1996,Armenia,Armenia,ARM,same,45.0,45.0,1,1,0,2,False,1996,2,True,Armenia,Asia,Western Asia,3278735.0,1596968946.23708
+1996,Croatia,Croatia,HRV,same,,45.0,1,1,0,2,False,1996,2,True,Croatia,Europe,Southeast Europe,4557097.0,24151469716.5173
+1996,Portugal,Portugal,PRT,same,47.0,47.0,1,0,1,2,False,1996,2,True,Portugal,Europe,Southern Europe,10063945.0,122630089680.27
+1996,Thailand,Thailand,THA,same,,47.0,1,0,1,2,False,1996,2,True,Thailand,Asia,South-Eastern Asia,59920064.0,183035237429.281
+1996,Burundi,Burundi,BDI,same,49.0,49.0,1,0,0,1,False,1996,1,True,Burundi,Africa,Eastern Africa,6070506.0,869033856.317093
+1996,Costa Rica,Costa Rica,CRI,same,,49.0,1,0,0,1,False,1996,1,True,Costa Rica,Americas,Central America,3619013.0,11678424726.7825
+1996,Ecuador,Ecuador,ECU,same,,49.0,1,0,0,1,False,1996,1,True,Ecuador,Americas,South America,11810950.0,25226393196.5983
+1996,Hong Kong,Hong Kong,HKG,same,,49.0,1,0,0,1,False,1996,1,True,Hong Kong,Asia,Eastern Asia,6435500.0,159718183550.734
+1996,Syria,Syria,SYR,same,,49.0,1,0,0,1,False,1996,1,True,Syria,Asia,Western Asia,15018104.0,13789560878.2435
+1996,Argentina,Argentina,ARG,same,54.0,54.0,0,2,1,3,False,1996,3,True,Argentina,Americas,South America,35513793.0,272149750000.0
+1996,Namibia,Namibia,NAM,same,55.0,55.0,0,2,0,2,False,1996,2,True,Namibia,Africa,Southern Africa,1646103.0,3989163196.56767
+1996,Slovenia,Slovenia,SVN,same,,55.0,0,2,0,2,False,1996,2,True,Slovenia,Europe,Central Europe,1988628.0,21470699362.6062
+1996,Austria,Austria,AUT,same,57.0,57.0,0,1,2,3,False,1996,3,True,Austria,Europe,Central Europe,7959017.0,235952581232.129
+1996,Malaysia,Malaysia,MYS,same,58.0,58.0,0,1,1,2,False,1996,2,True,Malaysia,Asia,South-Eastern Asia,20850087.0,100855393910.486
+1996,Moldova,Moldova,MDA,same,,58.0,0,1,1,2,False,1996,2,True,Moldova,Europe,Eastern Europe,2947293.0,1695122173.91304
+1996,Uzbekistan,Uzbekistan,UZB,same,,58.0,0,1,1,2,False,1996,2,True,Uzbekistan,Asia,Central Asia,23351981.0,13948892215.5689
+1996,Azerbaijan,Azerbaijan,AZE,same,61.0,61.0,0,1,0,1,False,1996,1,True,Azerbaijan,Asia,Western Asia,7763000.0,3176507376.31836
+1996,Bahamas,Bahamas,BHS,same,,61.0,0,1,0,1,False,1996,1,True,Bahamas,Americas,Caribbean,306268.0,3609000000.0
+1996,Chinese Taipei,Chinese Taipei,TWN,same,,61.0,0,1,0,1,False,1996,1,False,Taiwan,Asia,Eastern Asia,,
+1996,Latvia,Latvia,LVA,same,,61.0,0,1,0,1,False,1996,1,True,Latvia,Europe,Northern Europe,2457222.0,5799465288.41246
+1996,Philippines,Philippines,PHL,same,,61.0,0,1,0,1,False,1996,1,True,Philippines,Asia,South-Eastern Asia,72190242.0,94648084429.0341
+1996,Tonga,Tonga,TON,same,,61.0,0,1,0,1,False,1996,1,True,Tonga,Oceania,Polynesia,100275.0,222100576.345483
+1996,Zambia,Zambia,ZMB,same,,61.0,0,1,0,1,False,1996,1,True,Zambia,Africa,Eastern Africa,9004053.0,3597220962.00017
+1996,Georgia,Georgia,GEO,same,68.0,68.0,0,0,2,2,False,1996,2,True,Georgia,Asia,Western Asia,4491699.0,3094936177.1918
+1996,Morocco,Morocco,MAR,same,,68.0,0,0,2,2,False,1996,2,True,Morocco,Africa,Northern Africa,26808107.0,43161571527.6353
+1996,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,68.0,0,0,2,2,False,1996,2,True,Trinidad and Tobago,Americas,Caribbean,1300928.0,5759570336.11287
+1996,India,India,IND,same,71.0,71.0,0,0,1,1,False,1996,1,True,India,Asia,Southern Asia,979678458.0,392896866204.516
+1996,Israel,Israel,ISR,same,,71.0,0,0,1,1,False,1996,1,True,Israel,Asia,Western Asia,5692000.0,115051957577.467
+1996,Lithuania,Lithuania,LTU,same,,71.0,0,0,1,1,False,1996,1,True,Lithuania,Europe,Northern Europe,3601613.0,8430207164.43677
+1996,Mexico,Mexico,MEX,same,,71.0,0,0,1,1,False,1996,1,True,Mexico,Americas,North America,92452702.0,432157945024.428
+1996,Mongolia,Mongolia,MNG,same,,71.0,0,0,1,1,False,1996,1,True,Mongolia,Asia,Eastern Asia,2259507.0,1345719472.35883
+1996,Mozambique,Mozambique,MOZ,same,,71.0,0,0,1,1,False,1996,1,True,Mozambique,Africa,Eastern Africa,16492480.0,4030146134.5706
+1996,Puerto Rico,Puerto Rico,PRI,same,,71.0,0,0,1,1,False,1996,1,True,Puerto Rico,Americas,Caribbean,3724655.0,45340835000.0
+1996,Tunisia,Tunisia,TUN,same,,71.0,0,0,1,1,False,1996,1,True,Tunisia,Africa,Northern Africa,9294432.0,19587161806.7655
+1996,Uganda,Uganda,UGA,same,,71.0,0,0,1,1,False,1996,1,True,Uganda,Africa,Eastern Africa,21231550.0,6044585326.938
+2000,United States,United States,USA,same,1.0,1.0,37,24,32,93,False,2000,93,True,United States,Americas,North America,282162411.0,10250952000000.0
+2000,Russia,Russia,RUS,same,2.0,2.0,32,28,29,89,False,2000,89,True,Russia,Europe,Eastern Europe,146596869.0,259710142196.943
+2000,China,China,CHN,same,3.0,3.0,28,16,14,58,False,2000,58,True,China,Asia,Eastern Asia,1262645000.0,1223754919971.05
+2000,Australia,Australia,AUS,same,4.0,4.0,16,25,17,58,True,2000,58,True,Australia,Oceania,Australia and New Zealand,19028802.0,416901962163.479
+2000,Germany,Germany,DEU,same,5.0,5.0,13,17,26,56,False,2000,56,True,Germany,Europe,Western Europe,82211508.0,1966980701145.1
+2000,France,France,FRA,same,6.0,6.0,13,14,11,38,False,2000,38,True,France,Europe,Western Europe,60918661.0,1360959069477.49
+2000,Italy,Italy,ITA,same,7.0,7.0,13,8,13,34,False,2000,34,True,Italy,Europe,Southern Europe,56942108.0,1149661363439.38
+2000,Netherlands,Netherlands,NLD,same,8.0,8.0,12,9,4,25,False,2000,25,True,Netherlands,Europe,Western Europe,15925513.0,417649282153.726
+2000,Cuba,Cuba,CUB,same,9.0,9.0,11,11,7,29,False,2000,29,True,Cuba,Americas,Caribbean,11109109.0,30565400000.0
+2000,Great Britain,Great Britain,GBR,same,10.0,10.0,11,10,7,28,False,2000,28,True,United Kingdom,Europe,Northern Europe,58892514.0,1671597821152.97
+2000,Romania,Romania,ROU,same,11.0,11.0,11,6,9,26,False,2000,26,True,Romania,Europe,Southeast Europe,22442971.0,37253739511.1273
+2000,South Korea,South Korea,KOR,same,12.0,12.0,8,10,10,28,False,2000,28,True,South Korea,Asia,Eastern Asia,47008111.0,597487173479.109
+2000,Hungary,Hungary,HUN,same,13.0,13.0,8,6,3,17,False,2000,17,True,Hungary,Europe,Central Europe,10210971.0,47275954428.9586
+2000,Poland,Poland,POL,same,14.0,14.0,6,5,3,14,False,2000,14,True,Poland,Europe,Central Europe,38258629.0,172953527033.013
+2000,Japan,Japan,JPN,same,15.0,15.0,5,8,5,18,False,2000,18,True,Japan,Asia,Eastern Asia,126843000.0,5042381838343.44
+2000,Bulgaria,Bulgaria,BGR,same,16.0,16.0,5,6,2,13,False,2000,13,True,Bulgaria,Europe,Southeast Europe,8170172.0,13246669553.9701
+2000,Greece,Greece,GRC,same,17.0,17.0,4,6,3,13,False,2000,13,True,Greece,Europe,Southern Europe,10805808.0,125760166224.805
+2000,Sweden,Sweden,SWE,same,18.0,18.0,4,5,3,12,False,2000,12,True,Sweden,Europe,Northern Europe,8872109.0,262903560280.282
+2000,Norway,Norway,NOR,same,19.0,19.0,4,3,3,10,False,2000,10,True,Norway,Europe,Northern Europe,4490967.0,170620327660.251
+2000,Ethiopia,Ethiopia,ETH,same,20.0,20.0,4,1,3,8,False,2000,8,True,Ethiopia,Africa,Eastern Africa,67411494.0,8242349617.8638
+2000,Ukraine,Ukraine,UKR,same,21.0,21.0,3,10,10,23,False,2000,23,True,Ukraine,Europe,Eastern Europe,49556660.0,32375083934.8241
+2000,Kazakhstan,Kazakhstan,KAZ,same,22.0,22.0,3,4,0,7,False,2000,7,True,Kazakhstan,Asia,Central Asia,15501103.0,18291990662.0356
+2000,Belarus,Belarus,BLR,same,23.0,23.0,3,3,11,17,False,2000,17,True,Belarus,Europe,Eastern Europe,9979610.0,12736856827.9847
+2000,Canada,Canada,CAN,same,24.0,24.0,3,3,8,14,False,2000,14,True,Canada,Americas,North America,30685730.0,744773415931.587
+2000,Spain,Spain,ESP,same,25.0,25.0,3,3,5,11,False,2000,11,True,Spain,Europe,Southern Europe,40567864.0,598102854756.08
+2000,Turkey,Turkey,TUR,same,26.0,26.0,3,0,2,5,False,2000,5,True,Turkey,Asia,Western Asia,65425961.0,274748463178.502
+2000,Iran,Iran,IRN,same,27.0,27.0,3,0,1,4,False,2000,4,True,Iran,Asia,Southern Asia,66418659.0,109591707802.216
+2000,Czech Republic,Czech Republic,CZE,same,28.0,28.0,2,3,3,8,False,2000,8,True,Czechia,Europe,Central Europe,10255063.0,62175642238.0847
+2000,Kenya,Kenya,KEN,same,29.0,29.0,2,3,2,7,False,2000,7,True,Kenya,Africa,Eastern Africa,30642890.0,12705350097.8044
+2000,Denmark,Denmark,DNK,same,30.0,30.0,2,3,1,6,False,2000,6,True,Denmark,Europe,Northern Europe,5339616.0,164043817223.59
+2000,Finland,Finland,FIN,same,31.0,31.0,2,1,1,4,False,2000,4,True,Finland,Europe,Northern Europe,5176209.0,125967821110.589
+2000,Austria,Austria,AUT,same,32.0,32.0,2,1,0,3,False,2000,3,True,Austria,Europe,Central Europe,8011566.0,196181599831.287
+2000,Lithuania,Lithuania,LTU,same,33.0,33.0,2,0,3,5,False,2000,5,True,Lithuania,Europe,Northern Europe,3499536.0,11550695727.2335
+2000,Azerbaijan,Azerbaijan,AZE,same,34.0,34.0,2,0,1,3,False,2000,3,True,Azerbaijan,Asia,Western Asia,8048600.0,5272615722.96892
+2000,Bahamas,Bahamas,BHS,same,,34.0,2,0,1,3,False,2000,3,True,Bahamas,Americas,Caribbean,323835.0,8076470000.0
+2000,Slovenia,Slovenia,SVN,same,36.0,36.0,2,0,0,2,False,2000,2,True,Slovenia,Europe,Central Europe,1988925.0,20159190701.6789
+2000,Switzerland,Switzerland,CHE,same,37.0,37.0,1,6,2,9,False,2000,9,True,Switzerland,Europe,Western Europe,7184250.0,282327351965.893
+2000,Indonesia,Indonesia,IDN,same,38.0,38.0,1,3,2,6,False,2000,6,True,Indonesia,Asia,South-Eastern Asia,216077790.0,165021012077.81
+2000,Slovakia,Slovakia,SVK,same,39.0,39.0,1,3,1,5,False,2000,5,True,Slovakia,Europe,Central Europe,5388720.0,20626538612.3376
+2000,Mexico,Mexico,MEX,same,40.0,40.0,1,2,3,6,False,2000,6,True,Mexico,Americas,North America,98625552.0,742061329749.127
+2000,Nigeria,Nigeria,NGA,same,41.0,41.0,1,2,0,3,False,2000,3,True,Nigeria,Africa,Western Africa,126382494.0,69171451627.2465
+2000,Algeria,Algeria,DZA,same,42.0,42.0,1,1,3,5,False,2000,5,True,Algeria,Africa,Northern Africa,30903893.0,54790398570.3282
+2000,Uzbekistan,Uzbekistan,UZB,same,43.0,43.0,1,1,2,4,False,2000,4,True,Uzbekistan,Asia,Central Asia,24787054.0,13760513969.314
+2000,FR Yugoslavia,FR Yugoslavia,,no_current_country,44.0,44.0,1,1,1,3,False,2000,3,False,,,,,
+2000,Latvia,Latvia,LVA,same,,44.0,1,1,1,3,False,2000,3,True,Latvia,Europe,Northern Europe,2367550.0,7761252607.18424
+2000,New Zealand,New Zealand,NZL,same,46.0,46.0,1,0,3,4,False,2000,4,True,New Zealand,Oceania,Australia and New Zealand,3857700.0,52623281956.7031
+2000,Estonia,Estonia,EST,same,47.0,47.0,1,0,2,3,False,2000,3,True,Estonia,Europe,Northern Europe,1396985.0,5686579747.53524
+2000,Thailand,Thailand,THA,same,,47.0,1,0,2,3,False,2000,3,True,Thailand,Asia,South-Eastern Asia,63007815.0,126392224253.794
+2000,Croatia,Croatia,HRV,same,49.0,49.0,1,0,1,2,False,2000,2,True,Croatia,Europe,Southeast Europe,4468302.0,22134069750.2586
+2000,Cameroon,Cameroon,CMR,same,50.0,50.0,1,0,0,1,False,2000,1,True,Cameroon,Africa,Middle Africa,14912631.0,10566579294.9831
+2000,Colombia,Colombia,COL,same,,50.0,1,0,0,1,False,2000,1,True,Colombia,Americas,South America,39089934.0,99875074951.0278
+2000,Mozambique,Mozambique,MOZ,same,,50.0,1,0,0,1,False,2000,1,True,Mozambique,Africa,Eastern Africa,18129653.0,5930685214.61595
+2000,Brazil,Brazil,BRA,same,53.0,53.0,0,6,6,12,False,2000,12,True,Brazil,Americas,South America,174018282.0,655448231983.527
+2000,Jamaica,Jamaica,JAM,same,54.0,54.0,0,6,3,9,False,2000,9,True,Jamaica,Americas,Caribbean,2607826.0,9005064474.93003
+2000,Belgium,Belgium,BEL,same,55.0,55.0,0,2,3,5,False,2000,5,True,Belgium,Europe,Western Europe,10251250.0,236792460312.471
+2000,South Africa,South Africa,ZAF,same,,55.0,0,2,3,5,False,2000,5,True,South Africa,Africa,Southern Africa,47159719.0,151752757215.309
+2000,Argentina,Argentina,ARG,same,57.0,57.0,0,2,2,4,False,2000,4,True,Argentina,Americas,South America,37213984.0,284203750000.0
+2000,Chinese Taipei,Chinese Taipei,TWN,same,58.0,58.0,0,1,4,5,False,2000,5,False,Taiwan,Asia,Eastern Asia,,
+2000,Morocco,Morocco,MAR,same,,58.0,0,1,4,5,False,2000,5,True,Morocco,Africa,Northern Africa,28423435.0,43017455401.8445
+2000,North Korea,North Korea,PRK,same,60.0,60.0,0,1,3,4,False,2000,4,True,North Korea,Asia,Eastern Asia,23665910.0,
+2000,Moldova,Moldova,MDA,same,61.0,61.0,0,1,1,2,False,2000,2,True,Moldova,Europe,Eastern Europe,2924668.0,1288429391.79951
+2000,Saudi Arabia,Saudi Arabia,SAU,same,,61.0,0,1,1,2,False,2000,2,True,Saudi Arabia,Asia,Western Asia,16177722.0,189514933333.333
+2000,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,61.0,0,1,1,2,False,2000,2,True,Trinidad and Tobago,Americas,Caribbean,1319774.0,8154342116.10311
+2000,Ireland,Ireland,IRL,same,64.0,64.0,0,1,0,1,False,2000,1,True,Ireland,Europe,Northern Europe,3805174.0,100207610429.909
+2000,Sri Lanka,Sri Lanka,LKA,same,,64.0,0,1,0,1,False,2000,1,True,Sri Lanka,Asia,Southern Asia,19293054.0,16595882818.6857
+2000,Uruguay,Uruguay,URY,same,,64.0,0,1,0,1,False,2000,1,True,Uruguay,Americas,South America,3266206.0,22823270892.1094
+2000,Vietnam,Vietnam,VNM,same,,64.0,0,1,0,1,False,2000,1,True,Vietnam,Asia,South-Eastern Asia,77154011.0,31172518403.3162
+2000,Georgia,Georgia,GEO,same,68.0,68.0,0,0,6,6,False,2000,6,True,Georgia,Asia,Western Asia,4077131.0,3057475335.18846
+2000,Costa Rica,Costa Rica,CRI,same,69.0,69.0,0,0,2,2,False,2000,2,True,Costa Rica,Americas,Central America,3937739.0,15013629579.1557
+2000,Portugal,Portugal,PRT,same,,69.0,0,0,2,2,False,2000,2,True,Portugal,Europe,Southern Europe,10289898.0,118605192877.388
+2000,Armenia,Armenia,ARM,same,71.0,71.0,0,0,1,1,False,2000,1,True,Armenia,Asia,Western Asia,3221100.0,1911563668.85006
+2000,Barbados,Barbados,BRB,same,,71.0,0,0,1,1,False,2000,1,True,Barbados,Americas,Caribbean,262063.0,3059500000.0
+2000,Chile,Chile,CHL,same,,71.0,0,0,1,1,False,2000,1,True,Chile,Americas,South America,15503635.0,78339750721.364
+2000,Iceland,Iceland,ISL,same,,71.0,0,0,1,1,False,2000,1,True,Iceland,Europe,Northern Europe,281205.0,9140168922.35677
+2000,India,India,IND,same,,71.0,0,0,1,1,False,2000,1,True,India,Asia,Southern Asia,1057922733.0,468395521654.458
+2000,Israel,Israel,ISR,same,,71.0,0,0,1,1,False,2000,1,True,Israel,Asia,Western Asia,6289000.0,136409902631.643
+2000,Kuwait,Kuwait,KWT,same,,71.0,0,0,1,1,False,2000,1,True,Kuwait,Asia,Western Asia,1954709.0,37718743480.0751
+2000,Kyrgyzstan,Kyrgyzstan,KGZ,same,,71.0,0,0,1,1,False,2000,1,True,Kyrgyzstan,Asia,Central Asia,4898362.0,1369688498.06778
+2000,Macedonia,Macedonia,MKD,same,,71.0,0,0,1,1,False,2000,1,True,North Macedonia,Europe,Southeast Europe,2026350.0,3772859034.20508
+2000,Qatar,Qatar,QAT,same,,71.0,0,0,1,1,False,2000,1,True,Qatar,Asia,Western Asia,644989.0,17759890109.8901
+2004,United States,United States,USA,same,1.0,1.0,36,39,26,101,False,2004,101,True,United States,Americas,North America,292805298.0,12217196000000.0
+2004,China,China,CHN,same,2.0,2.0,32,17,14,63,False,2004,63,True,China,Asia,Eastern Asia,1296075000.0,1984196551300.44
+2004,Russia,Russia,RUS,same,3.0,3.0,28,26,36,90,False,2004,90,True,Russia,Europe,Eastern Europe,144067316.0,591016690732.385
+2004,Australia,Australia,AUS,same,4.0,4.0,17,16,17,50,False,2004,50,True,Australia,Oceania,Australia and New Zealand,19932722.0,615643050220.515
+2004,Japan,Japan,JPN,same,5.0,5.0,16,9,12,37,False,2004,37,True,Japan,Asia,Eastern Asia,127761000.0,4941485123806.53
+2004,Germany,Germany,DEU,same,6.0,6.0,13,16,20,49,False,2004,49,True,Germany,Europe,Western Europe,82516260.0,2852317768061.78
+2004,France,France,FRA,same,7.0,7.0,11,9,13,33,False,2004,33,True,France,Europe,Western Europe,62707588.0,2109792297237.03
+2004,Italy,Italy,ITA,same,8.0,8.0,10,11,11,32,False,2004,32,True,Italy,Europe,Southern Europe,57828179.0,1812808753294.75
+2004,South Korea,South Korea,KOR,same,9.0,9.0,9,12,9,30,False,2004,30,True,South Korea,Asia,Eastern Asia,48082519.0,823251107638.814
+2004,Great Britain,Great Britain,GBR,same,10.0,10.0,9,9,12,30,False,2004,30,True,United Kingdom,Europe,Northern Europe,59987905.0,2429774807762.72
+2004,Cuba,Cuba,CUB,same,11.0,11.0,9,7,11,27,False,2004,27,True,Cuba,Americas,Caribbean,11238756.0,38203000000.0
+2004,Hungary,Hungary,HUN,same,12.0,12.0,8,6,3,17,False,2004,17,True,Hungary,Europe,Central Europe,10107146.0,104015363080.271
+2004,Ukraine,Ukraine,UKR,same,13.0,13.0,8,5,9,22,False,2004,22,True,Ukraine,Europe,Eastern Europe,47979507.0,67220154164.3166
+2004,Romania,Romania,ROU,same,14.0,14.0,8,5,6,19,False,2004,19,True,Romania,Europe,Southeast Europe,21451748.0,74973656851.8076
+2004,Greece,Greece,GRC,same,15.0,15.0,6,6,4,16,True,2004,16,True,Greece,Europe,Southern Europe,10955141.0,234979615898.225
+2004,Brazil,Brazil,BRA,same,16.0,16.0,5,2,3,10,False,2004,10,True,Brazil,Americas,South America,182675143.0,669289424806.307
+2004,Norway,Norway,NOR,same,17.0,17.0,5,0,1,6,False,2004,6,True,Norway,Europe,Northern Europe,4591910.0,265662977688.108
+2004,Netherlands,Netherlands,NLD,same,18.0,18.0,4,9,9,22,False,2004,22,True,Netherlands,Europe,Western Europe,16281779.0,661224886143.245
+2004,Sweden,Sweden,SWE,same,19.0,19.0,4,2,1,7,False,2004,7,True,Sweden,Europe,Northern Europe,8993531.0,384545442175.019
+2004,Spain,Spain,ESP,same,20.0,20.0,3,11,6,20,False,2004,20,True,Spain,Europe,Southern Europe,42921895.0,1069829382514.67
+2004,Canada,Canada,CAN,same,21.0,21.0,3,6,3,12,False,2004,12,True,Canada,Americas,North America,31938807.0,1026691006917.76
+2004,Turkey,Turkey,TUR,same,22.0,22.0,3,3,4,10,False,2004,10,True,Turkey,Asia,Western Asia,68592617.0,410156784495.948
+2004,Poland,Poland,POL,same,23.0,23.0,3,2,5,10,False,2004,10,True,Poland,Europe,Central Europe,38182222.0,256268656145.134
+2004,New Zealand,New Zealand,NZL,same,24.0,24.0,3,2,0,5,False,2004,5,True,New Zealand,Oceania,Australia and New Zealand,4087500.0,103905210084.034
+2004,Thailand,Thailand,THA,same,25.0,25.0,3,1,4,8,False,2004,8,True,Thailand,Asia,South-Eastern Asia,65452047.0,172895685154.658
+2004,Belarus,Belarus,BLR,same,26.0,26.0,2,5,6,13,False,2004,13,True,Belarus,Europe,Eastern Europe,9730146.0,23141566292.9462
+2004,Austria,Austria,AUT,same,27.0,27.0,2,4,1,7,False,2004,7,True,Austria,Europe,Central Europe,8171966.0,299210411454.823
+2004,Ethiopia,Ethiopia,ETH,same,28.0,28.0,2,3,2,7,False,2004,7,True,Ethiopia,Africa,Eastern Africa,76077206.0,10131187261.4421
+2004,Iran,Iran,IRN,same,29.0,29.0,2,2,2,6,False,2004,6,True,Iran,Asia,Southern Asia,70256316.0,187754571247.666
+2004,Slovakia,Slovakia,SVK,same,,29.0,2,2,2,6,False,2004,6,True,Slovakia,Europe,Central Europe,5372280.0,42960730480.0495
+2004,Chinese Taipei,Chinese Taipei,TWN,same,31.0,31.0,2,2,1,5,False,2004,5,False,Taiwan,Asia,Eastern Asia,,
+2004,Georgia,Georgia,GEO,same,32.0,32.0,2,2,0,4,False,2004,4,True,Georgia,Asia,Western Asia,3927340.0,5125365191.98664
+2004,Bulgaria,Bulgaria,BGR,same,33.0,33.0,2,1,9,12,False,2004,12,True,Bulgaria,Europe,Southeast Europe,7716860.0,26159078743.1056
+2004,Denmark,Denmark,DNK,same,34.0,34.0,2,1,5,8,False,2004,8,True,Denmark,Europe,Northern Europe,5404523.0,251986155630.852
+2004,Jamaica,Jamaica,JAM,same,35.0,35.0,2,1,2,5,False,2004,5,True,Jamaica,Americas,Caribbean,2672225.0,10174664853.9476
+2004,Uzbekistan,Uzbekistan,UZB,same,,35.0,2,1,2,5,False,2004,5,True,Uzbekistan,Asia,Central Asia,26029350.0,12030023547.8807
+2004,Morocco,Morocco,MAR,same,37.0,37.0,2,1,0,3,False,2004,3,True,Morocco,Africa,Northern Africa,29953018.0,66114145451.0067
+2004,Argentina,Argentina,ARG,same,38.0,38.0,2,0,4,6,False,2004,6,True,Argentina,Americas,South America,38815916.0,164657930452.787
+2004,Chile,Chile,CHL,same,39.0,39.0,2,0,1,3,False,2004,3,True,Chile,Americas,South America,16187322.0,99075985773.6682
+2004,Kazakhstan,Kazakhstan,KAZ,same,40.0,40.0,1,4,3,8,False,2004,8,True,Kazakhstan,Asia,Central Asia,15850159.0,43151647002.6096
+2004,Kenya,Kenya,KEN,same,41.0,41.0,1,4,2,7,False,2004,7,True,Kenya,Africa,Eastern Africa,34713455.0,16095337093.8366
+2004,Czech Republic,Czech Republic,CZE,same,42.0,42.0,1,3,5,9,False,2004,9,True,Czechia,Europe,Central Europe,10197101.0,120147899983.657
+2004,South Africa,South Africa,ZAF,same,43.0,43.0,1,3,2,6,False,2004,6,True,South Africa,Africa,Southern Africa,48991421.0,255806908594.573
+2004,Croatia,Croatia,HRV,same,44.0,44.0,1,2,2,5,False,2004,5,True,Croatia,Europe,Southeast Europe,4304600.0,41836096243.0481
+2004,Lithuania,Lithuania,LTU,same,45.0,45.0,1,2,0,3,False,2004,3,True,Lithuania,Europe,Northern Europe,3377075.0,22743164431.1972
+2004,Egypt,Egypt,EGY,same,46.0,46.0,1,1,3,5,False,2004,5,True,Egypt,Africa,Northern Africa,79477443.0,78782467532.4675
+2004,Switzerland,Switzerland,CHE,same,,46.0,1,1,3,5,False,2004,5,True,Switzerland,Europe,Western Europe,7389625.0,409012909529.554
+2004,Indonesia,Indonesia,IDN,same,48.0,48.0,1,1,2,4,False,2004,4,True,Indonesia,Asia,South-Eastern Asia,227926649.0,256836875295.452
+2004,Zimbabwe,Zimbabwe,ZWE,same,49.0,49.0,1,1,1,3,False,2004,3,True,Zimbabwe,Africa,Southern Africa,12365896.0,5808500000.0
+2004,Azerbaijan,Azerbaijan,AZE,same,50.0,50.0,1,0,4,5,False,2004,5,True,Azerbaijan,Asia,Western Asia,8306500.0,8680405740.94125
+2004,Belgium,Belgium,BEL,same,51.0,51.0,1,0,2,3,False,2004,3,True,Belgium,Europe,Western Europe,10421137.0,369214712443.206
+2004,Bahamas,Bahamas,BHS,same,52.0,52.0,1,0,1,2,False,2004,2,True,Bahamas,Americas,Caribbean,339782.0,9055290000.0
+2004,Israel,Israel,ISR,same,,52.0,1,0,1,2,False,2004,2,True,Israel,Asia,Western Asia,6809000.0,139925423025.435
+2004,Cameroon,Cameroon,CMR,same,54.0,54.0,1,0,0,1,False,2004,1,True,Cameroon,Africa,Middle Africa,16610487.0,18826214135.6419
+2004,Dominican Republic,Dominican Republic,DOM,same,,54.0,1,0,0,1,False,2004,1,True,Dominican Republic,Americas,Caribbean,9104892.0,22322387382.494
+2004,United Arab Emirates,United Arab Emirates,ARE,same,,54.0,1,0,0,1,False,2004,1,True,United Arab Emirates,Asia,Western Asia,4428967.0,147824249957.985
+2004,North Korea,North Korea,PRK,same,57.0,57.0,0,4,1,5,False,2004,5,True,North Korea,Asia,Eastern Asia,24254943.0,
+2004,Latvia,Latvia,LVA,same,58.0,58.0,0,4,0,4,False,2004,4,True,Latvia,Europe,Northern Europe,2263122.0,13827070378.5612
+2004,Mexico,Mexico,MEX,same,59.0,59.0,0,3,1,4,False,2004,4,True,Mexico,Americas,North America,104394131.0,819459227375.022
+2004,Portugal,Portugal,PRT,same,60.0,60.0,0,2,1,3,False,2004,3,True,Portugal,Europe,Southern Europe,10483861.0,189382122532.169
+2004,Finland,Finland,FIN,same,61.0,61.0,0,2,0,2,False,2004,2,True,Finland,Europe,Northern Europe,5228172.0,197458297639.769
+2004,Serbia and Montenegro,Serbia and Montenegro,,no_current_country,,61.0,0,2,0,2,False,2004,2,False,,,,,
+2004,Slovenia,Slovenia,SVN,same,63.0,63.0,0,1,3,4,False,2004,4,True,Slovenia,Europe,Central Europe,1997012.0,34156553313.4031
+2004,Estonia,Estonia,EST,same,64.0,64.0,0,1,2,3,False,2004,3,True,Estonia,Europe,Northern Europe,1362550.0,12148595031.0559
+2004,Hong Kong,Hong Kong,HKG,same,65.0,65.0,0,1,0,1,False,2004,1,True,Hong Kong,Asia,Eastern Asia,6783500.0,169099768875.193
+2004,India,India,IND,same,,65.0,0,1,0,1,False,2004,1,True,India,Asia,Southern Asia,1135991513.0,709152728830.775
+2004,Paraguay,Paraguay,PRY,same,,65.0,0,1,0,1,False,2004,1,True,Paraguay,Americas,South America,5388175.0,9624440836.29309
+2004,Colombia,Colombia,COL,same,68.0,68.0,0,0,2,2,False,2004,2,True,Colombia,Americas,South America,41543171.0,117092416666.245
+2004,Nigeria,Nigeria,NGA,same,,68.0,0,0,2,2,False,2004,2,True,Nigeria,Africa,Western Africa,141057045.0,135764731645.611
+2004,Venezuela,Venezuela,VEN,same,,68.0,0,0,2,2,False,2004,2,True,Venezuela,Americas,South America,26340838.0,112451400424.964
+2004,Eritrea,Eritrea,ERI,same,71.0,71.0,0,0,1,1,False,2004,1,True,Eritrea,Africa,Eastern Africa,2598284.0,1109054005.43971
+2004,Mongolia,Mongolia,MNG,same,,71.0,0,0,1,1,False,2004,1,True,Mongolia,Asia,Eastern Asia,2508412.0,1992066808.09598
+2004,Syria,Syria,SYR,same,,71.0,0,0,1,1,False,2004,1,True,Syria,Asia,Western Asia,18336875.0,25086910447.9968
+2004,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,71.0,0,0,1,1,False,2004,1,True,Trinidad and Tobago,Americas,Caribbean,1345380.0,13280291989.5755
+2008,China,China,CHN,same,1.0,1.0,48,22,30,100,True,2008,100,True,China,Asia,Eastern Asia,1324655000.0,4667346414521.95
+2008,United States,United States,USA,same,2.0,2.0,36,39,37,112,False,2008,112,True,United States,Americas,North America,304093966.0,14769862000000.0
+2008,Russia,Russia,RUS,same,3.0,3.0,24,13,23,60,False,2008,60,True,Russia,Europe,Eastern Europe,142742366.0,1660848058303.11
+2008,Great Britain,Great Britain,GBR,same,4.0,4.0,19,13,19,51,False,2008,51,True,United Kingdom,Europe,Northern Europe,61806995.0,2945251838235.29
+2008,Germany,Germany,DEU,same,5.0,5.0,16,11,14,41,False,2008,41,True,Germany,Europe,Western Europe,82110097.0,3808197720125.0
+2008,Australia,Australia,AUS,same,6.0,6.0,14,15,17,46,False,2008,46,True,Australia,Oceania,Australia and New Zealand,21249199.0,1058448244063.77
+2008,South Korea,South Korea,KOR,same,7.0,7.0,13,11,8,32,False,2008,32,True,South Korea,Asia,Eastern Asia,49054708.0,1091580692542.34
+2008,Japan,Japan,JPN,same,8.0,8.0,9,8,8,25,False,2008,25,True,Japan,Asia,Eastern Asia,128063000.0,5160197175876.43
+2008,Italy,Italy,ITA,same,9.0,9.0,8,9,10,27,False,2008,27,True,Italy,Europe,Southern Europe,59211181.0,2417508414187.19
+2008,France,France,FRA,same,10.0,10.0,7,16,20,43,False,2008,43,True,France,Europe,Western Europe,64375116.0,2926802941585.86
+2008,Netherlands,Netherlands,NLD,same,11.0,11.0,7,5,4,16,False,2008,16,True,Netherlands,Europe,Western Europe,16445593.0,957901566041.406
+2008,Ukraine,Ukraine,UKR,same,12.0,12.0,7,4,11,22,False,2008,22,True,Ukraine,Europe,Eastern Europe,46819175.0,188110390659.515
+2008,Kenya,Kenya,KEN,same,13.0,13.0,6,4,6,16,False,2008,16,True,Kenya,Africa,Eastern Africa,39206351.0,35895153327.8497
+2008,Spain,Spain,ESP,same,14.0,14.0,5,11,3,19,False,2008,19,True,Spain,Europe,Southern Europe,45954106.0,1636115447612.5
+2008,Jamaica,Jamaica,JAM,same,15.0,15.0,5,4,2,11,False,2008,11,True,Jamaica,Americas,Caribbean,2725635.0,13709401520.0326
+2008,Poland,Poland,POL,same,16.0,16.0,4,5,2,11,False,2008,11,True,Poland,Europe,Central Europe,38125759.0,535612030671.888
+2008,Ethiopia,Ethiopia,ETH,same,17.0,17.0,4,2,1,7,False,2008,7,True,Ethiopia,Africa,Eastern Africa,85543668.0,27066912635.2228
+2008,Romania,Romania,ROU,same,18.0,18.0,4,1,4,9,False,2008,9,True,Romania,Europe,Southeast Europe,20537875.0,214315932061.275
+2008,Cuba,Cuba,CUB,same,19.0,19.0,3,10,17,30,False,2008,30,True,Cuba,Americas,Caribbean,11291762.0,56302129629.6296
+2008,Canada,Canada,CAN,same,20.0,20.0,3,9,8,20,False,2008,20,True,Canada,Americas,North America,33247298.0,1552993439550.14
+2008,Hungary,Hungary,HUN,same,21.0,21.0,3,5,2,10,False,2008,10,True,Hungary,Europe,Central Europe,10038188.0,158228265915.534
+2008,Norway,Norway,NOR,same,22.0,22.0,3,5,1,9,False,2008,9,True,Norway,Europe,Northern Europe,4768212.0,472060283687.943
+2008,Brazil,Brazil,BRA,same,23.0,23.0,3,4,10,17,False,2008,17,True,Brazil,Americas,South America,190367302.0,1695855083497.52
+2008,Belarus,Belarus,BLR,same,24.0,24.0,3,4,7,14,False,2008,14,True,Belarus,Europe,Eastern Europe,9527985.0,60752106347.126
+2008,Czech Republic,Czech Republic,CZE,same,25.0,25.0,3,3,1,7,False,2008,7,True,Czechia,Europe,Central Europe,10384603.0,236506264753.95
+2008,Slovakia,Slovakia,SVK,same,26.0,26.0,3,3,0,6,False,2008,6,True,Slovakia,Europe,Central Europe,5379233.0,96685492864.2317
+2008,New Zealand,New Zealand,NZL,same,27.0,27.0,3,2,4,9,False,2008,9,True,New Zealand,Oceania,Australia and New Zealand,4259800.0,133437126590.286
+2008,Georgia,Georgia,GEO,same,28.0,28.0,3,2,2,7,False,2008,7,True,Georgia,Asia,Western Asia,3848449.0,12795145130.9103
+2008,Kazakhstan,Kazakhstan,KAZ,same,29.0,29.0,2,3,4,9,False,2008,9,True,Kazakhstan,Asia,Central Asia,16426525.0,133441648851.982
+2008,Denmark,Denmark,DNK,same,30.0,30.0,2,2,3,7,False,2008,7,True,Denmark,Europe,Northern Europe,5493621.0,354979471960.142
+2008,North Korea,North Korea,PRK,same,31.0,31.0,2,2,2,6,False,2008,6,True,North Korea,Asia,Eastern Asia,24764618.0,
+2008,Thailand,Thailand,THA,same,,31.0,2,2,2,6,False,2008,6,True,Thailand,Asia,South-Eastern Asia,67619830.0,291382982430.951
+2008,Mongolia,Mongolia,MNG,same,33.0,33.0,2,2,0,4,False,2008,4,True,Mongolia,Asia,Eastern Asia,2643201.0,5623216608.04288
+2008,Switzerland,Switzerland,CHE,same,34.0,34.0,2,1,4,7,False,2008,7,True,Switzerland,Europe,Western Europe,7647675.0,574703945157.419
+2008,Argentina,Argentina,ARG,same,35.0,35.0,2,0,4,6,False,2008,6,True,Argentina,Americas,South America,40424148.0,361558037110.419
+2008,Mexico,Mexico,MEX,same,36.0,36.0,2,0,2,4,False,2008,4,True,Mexico,Americas,North America,110374288.0,1161553459984.65
+2008,Belgium,Belgium,BEL,same,37.0,37.0,2,0,0,2,False,2008,2,True,Belgium,Europe,Western Europe,10709973.0,517328087920.078
+2008,Zimbabwe,Zimbabwe,ZWE,same,38.0,38.0,1,3,0,4,False,2008,4,True,Zimbabwe,Africa,Southern Africa,12959149.0,4418000000.0
+2008,Slovenia,Slovenia,SVN,same,39.0,39.0,1,2,2,5,False,2008,5,True,Slovenia,Europe,Central Europe,2021316.0,55509332322.3578
+2008,Azerbaijan,Azerbaijan,AZE,same,40.0,40.0,1,1,4,6,False,2008,6,True,Azerbaijan,Asia,Western Asia,8763400.0,48851293785.4483
+2008,Indonesia,Indonesia,IDN,same,,40.0,1,1,4,6,False,2008,6,True,Indonesia,Asia,South-Eastern Asia,240157903.0,510228634992.258
+2008,Bulgaria,Bulgaria,BGR,same,42.0,42.0,1,1,3,5,False,2008,5,True,Bulgaria,Europe,Southeast Europe,7492561.0,54483464293.1671
+2008,Turkey,Turkey,TUR,same,,42.0,1,1,3,5,False,2008,5,True,Turkey,Asia,Western Asia,71051678.0,775415944332.866
+2008,Chinese Taipei,Chinese Taipei,TWN,same,44.0,44.0,1,1,2,4,False,2008,4,False,Taiwan,Asia,Eastern Asia,,
+2008,Finland,Finland,FIN,same,,44.0,1,1,2,4,False,2008,4,True,Finland,Europe,Northern Europe,5313399.0,285698662071.094
+2008,Latvia,Latvia,LVA,same,46.0,46.0,1,1,1,3,False,2008,3,True,Latvia,Europe,Northern Europe,2177322.0,34135200994.0067
+2008,Dominican Republic,Dominican Republic,DOM,same,47.0,47.0,1,1,0,2,False,2008,2,True,Dominican Republic,Americas,Caribbean,9573130.0,48091433554.186
+2008,Estonia,Estonia,EST,same,,47.0,1,1,0,2,False,2008,2,True,Estonia,Europe,Northern Europe,1337090.0,24342935403.5447
+2008,Portugal,Portugal,PRT,same,,47.0,1,1,0,2,False,2008,2,True,Portugal,Europe,Southern Europe,10558177.0,263416394624.084
+2008,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,47.0,1,1,0,2,False,2008,2,True,Trinidad and Tobago,Americas,Caribbean,1308587.0,27871587349.5413
+2008,India,India,IND,same,51.0,51.0,1,0,2,3,False,2008,3,True,India,Asia,Southern Asia,1207930964.0,1198895139005.92
+2008,Iran,Iran,IRN,same,52.0,52.0,1,0,1,2,False,2008,2,True,Iran,Asia,Southern Asia,75514204.0,406070949553.875
+2008,Cameroon,Cameroon,CMR,same,53.0,53.0,1,0,0,1,False,2008,1,True,Cameroon,Africa,Middle Africa,18574056.0,27715142032.913
+2008,Panama,Panama,PAN,same,,53.0,1,0,0,1,False,2008,1,True,Panama,Americas,Central America,3500648.0,25721328000.0
+2008,Tunisia,Tunisia,TUN,same,,53.0,1,0,0,1,False,2008,1,True,Tunisia,Africa,Northern Africa,10542635.0,44859439902.2191
+2008,Sweden,Sweden,SWE,same,56.0,56.0,0,4,1,5,False,2008,5,True,Sweden,Europe,Northern Europe,9219637.0,514614100832.941
+2008,Lithuania,Lithuania,LTU,same,57.0,57.0,0,3,2,5,False,2008,5,True,Lithuania,Europe,Northern Europe,3198231.0,47831254207.5223
+2008,Nigeria,Nigeria,NGA,same,,57.0,0,3,2,5,False,2008,5,True,Nigeria,Africa,Western Africa,157595014.0,339476276257.793
+2008,Croatia,Croatia,HRV,same,59.0,59.0,0,2,3,5,False,2008,5,True,Croatia,Europe,Southeast Europe,4309705.0,68473103476.6775
+2008,Colombia,Colombia,COL,same,60.0,60.0,0,2,1,3,False,2008,3,True,Colombia,Americas,South America,43758808.0,242504150472.931
+2008,Greece,Greece,GRC,same,,60.0,0,2,1,3,False,2008,3,True,Greece,Europe,Southern Europe,11077841.0,351121399546.485
+2008,Armenia,Armenia,ARM,same,62.0,62.0,0,1,4,5,False,2008,5,True,Armenia,Asia,Western Asia,3087100.0,11662040713.8753
+2008,Uzbekistan,Uzbekistan,UZB,same,63.0,63.0,0,1,3,4,False,2008,4,True,Uzbekistan,Asia,Central Asia,27494774.0,29549438883.8338
+2008,Austria,Austria,AUT,same,64.0,64.0,0,1,2,3,False,2008,3,True,Austria,Europe,Central Europe,8321496.0,429234399096.173
+2008,Ireland,Ireland,IRL,same,,64.0,0,1,2,3,False,2008,3,True,Ireland,Europe,Northern Europe,4489544.0,275447471451.063
+2008,Kyrgyzstan,Kyrgyzstan,KGZ,same,,64.0,0,1,2,3,False,2008,3,True,Kyrgyzstan,Asia,Central Asia,5318729.0,5139958909.17936
+2008,Serbia,Serbia,SRB,same,,64.0,0,1,2,3,False,2008,3,True,Serbia,Europe,Southeast Europe,7350222.0,54220641201.6474
+2008,Algeria,Algeria,DZA,same,68.0,68.0,0,1,1,2,False,2008,2,True,Algeria,Africa,Northern Africa,34816961.0,180383848331.135
+2008,Bahamas,Bahamas,BHS,same,,68.0,0,1,1,2,False,2008,2,True,Bahamas,Americas,Caribbean,358120.0,10526000000.0
+2008,Morocco,Morocco,MAR,same,,68.0,0,1,1,2,False,2008,2,True,Morocco,Africa,Northern Africa,31606767.0,101822906949.063
+2008,Tajikistan,Tajikistan,TJK,same,,68.0,0,1,1,2,False,2008,2,True,Tajikistan,Asia,Central Asia,7338403.0,5161299725.27673
+2008,Chile,Chile,CHL,same,72.0,72.0,0,1,0,1,False,2008,1,True,Chile,Americas,South America,16838988.0,179894594475.405
+2008,Ecuador,Ecuador,ECU,same,,72.0,0,1,0,1,False,2008,1,True,Ecuador,Americas,South America,14575202.0,61139438000.0
+2008,Iceland,Iceland,ISL,same,,72.0,0,1,0,1,False,2008,1,True,Iceland,Europe,Northern Europe,317414.0,18247921360.2599
+2008,Malaysia,Malaysia,MYS,same,,72.0,0,1,0,1,False,2008,1,True,Malaysia,Asia,South-Eastern Asia,27570059.0,230811614370.384
+2008,Samoa,Samoa,WSM,same,,72.0,0,1,0,1,False,2008,1,True,Samoa,Oceania,Polynesia,190107.0,641346191.664776
+2008,Singapore,Singapore,SGP,same,,72.0,0,1,0,1,False,2008,1,True,Singapore,Asia,South-Eastern Asia,4839396.0,193617323539.203
+2008,South Africa,South Africa,ZAF,same,,72.0,0,1,0,1,False,2008,1,True,South Africa,Africa,Southern Africa,51114599.0,316131258616.309
+2008,Sudan,Sudan,SDN,same,,72.0,0,1,0,1,False,2008,1,True,Sudan,Africa,Northern Africa,33623980.0,64833083257.1431
+2008,Vietnam,Vietnam,VNM,same,,72.0,0,1,0,1,False,2008,1,True,Vietnam,Asia,South-Eastern Asia,85175788.0,99130304099.1274
+2008,Egypt,Egypt,EGY,same,81.0,81.0,0,0,2,2,False,2008,2,True,Egypt,Africa,Northern Africa,85864789.0,162818181818.182
+2008,Afghanistan,Afghanistan,AFG,same,82.0,82.0,0,0,1,1,False,2008,1,True,Afghanistan,Asia,Southern Asia,26482622.0,10109297047.5432
+2008,Israel,Israel,ISR,same,,82.0,0,0,1,1,False,2008,1,True,Israel,Asia,Western Asia,7308800.0,220952472408.027
+2008,Mauritius,Mauritius,MUS,same,,82.0,0,0,1,1,False,2008,1,True,Mauritius,Africa,Eastern Africa,1244121.0,10127741914.5324
+2008,Moldova,Moldova,MDA,same,,82.0,0,0,1,1,False,2008,1,True,Moldova,Europe,Eastern Europe,2868833.0,6054824248.24221
+2008,Togo,Togo,TGO,same,,82.0,0,0,1,1,False,2008,1,True,Togo,Africa,Western Africa,5936138.0,4578847112.70688
+2008,Venezuela,Venezuela,VEN,same,,82.0,0,0,1,1,False,2008,1,True,Venezuela,Americas,South America,28053696.0,315953388510.678
+2012,United States,United States,USA,same,1.0,1.0,48,26,32,106,False,2012,106,True,United States,Americas,North America,314339099.0,16253970000000.0
+2012,China,China,CHN,same,2.0,2.0,39,31,22,92,False,2012,92,True,China,Asia,Eastern Asia,1354190000.0,8673664713189.24
+2012,Great Britain,Great Britain,GBR,same,3.0,3.0,29,18,18,65,True,2012,65,True,United Kingdom,Europe,Northern Europe,63711000.0,2719715961539.83
+2012,Russia,Russia,RUS,same,4.0,4.0,18,19,26,63,False,2012,63,True,Russia,Europe,Eastern Europe,143378447.0,2208293553878.42
+2012,South Korea,South Korea,KOR,same,5.0,5.0,13,9,9,31,False,2012,31,True,South Korea,Asia,Eastern Asia,50199853.0,1335343586437.67
+2012,Germany,Germany,DEU,same,6.0,6.0,11,20,13,44,False,2012,44,True,Germany,Europe,Western Europe,80425823.0,3596483233406.25
+2012,France,France,FRA,same,7.0,7.0,11,11,13,35,False,2012,35,True,France,Europe,Western Europe,65657659.0,2683007095787.23
+2012,Australia,Australia,AUS,same,8.0,8.0,8,15,12,35,False,2012,35,True,Australia,Oceania,Australia and New Zealand,22733465.0,1552728401401.58
+2012,Italy,Italy,ITA,same,9.0,9.0,8,9,11,28,False,2012,28,True,Italy,Europe,Southern Europe,60191247.0,2097929495121.68
+2012,Hungary,Hungary,HUN,same,10.0,10.0,8,4,6,18,False,2012,18,True,Hungary,Europe,Central Europe,9920362.0,128470269689.958
+2012,Japan,Japan,JPN,same,11.0,11.0,7,14,17,38,False,2012,38,True,Japan,Asia,Eastern Asia,127629000.0,6333803928787.76
+2012,Iran,Iran,IRN,same,12.0,12.0,7,5,1,13,False,2012,13,True,Iran,Asia,Southern Asia,79370580.0,644019315003.54
+2012,Netherlands,Netherlands,NLD,same,13.0,13.0,6,6,8,20,False,2012,20,True,Netherlands,Europe,Western Europe,16754962.0,845689017065.625
+2012,New Zealand,New Zealand,NZL,same,14.0,14.0,6,2,5,13,False,2012,13,True,New Zealand,Oceania,Australia and New Zealand,4408100.0,176508049114.249
+2012,Ukraine,Ukraine,UKR,same,15.0,15.0,5,4,10,19,False,2012,19,True,Ukraine,Europe,Eastern Europe,46210056.0,182591753827.949
+2012,Cuba,Cuba,CUB,same,16.0,16.0,5,3,7,15,False,2012,15,True,Cuba,Americas,Caribbean,11303175.0,73141000000.0
+2012,Spain,Spain,ESP,same,17.0,17.0,4,10,6,20,False,2012,20,True,Spain,Europe,Southern Europe,46773055.0,1330994811670.31
+2012,Jamaica,Jamaica,JAM,same,18.0,18.0,4,5,4,13,False,2012,13,True,Jamaica,Americas,Caribbean,2772430.0,14807086555.5283
+2012,Czech Republic,Czech Republic,CZE,same,19.0,19.0,4,4,3,11,False,2012,11,True,Czechia,Europe,Central Europe,10510785.0,210363223087.728
+2012,South Africa,South Africa,ZAF,same,20.0,20.0,4,1,1,6,False,2012,6,True,South Africa,Africa,Southern Africa,53782567.0,434400545085.811
+2012,North Korea,North Korea,PRK,same,21.0,21.0,4,0,3,7,False,2012,7,True,North Korea,Asia,Eastern Asia,25211728.0,
+2012,Brazil,Brazil,BRA,same,22.0,22.0,3,5,9,17,False,2012,17,True,Brazil,Americas,South America,196876111.0,2465227802806.76
+2012,Ethiopia,Ethiopia,ETH,same,23.0,23.0,3,3,2,8,False,2012,8,True,Ethiopia,Africa,Eastern Africa,95798767.0,43310721414.0829
+2012,Kazakhstan,Kazakhstan,KAZ,same,24.0,24.0,3,2,6,11,False,2012,11,True,Kazakhstan,Asia,Central Asia,17306106.0,207998568865.789
+2012,Poland,Poland,POL,same,,24.0,3,2,6,11,False,2012,11,True,Poland,Europe,Central Europe,38063164.0,498148649702.66
+2012,Croatia,Croatia,HRV,same,26.0,26.0,3,1,2,6,False,2012,6,True,Croatia,Europe,Southeast Europe,4260368.0,57547495859.7306
+2012,Canada,Canada,CAN,same,27.0,27.0,2,6,10,18,False,2012,18,True,Canada,Americas,North America,34713395.0,1828359477071.97
+2012,Kenya,Kenya,KEN,same,28.0,28.0,2,5,6,13,False,2012,13,True,Kenya,Africa,Eastern Africa,43888303.0,56396704671.5777
+2012,Belarus,Belarus,BLR,same,29.0,29.0,2,5,3,10,False,2012,10,True,Belarus,Europe,Eastern Europe,9446836.0,65685890438.8922
+2012,Denmark,Denmark,DNK,same,30.0,30.0,2,4,3,9,False,2012,9,True,Denmark,Europe,Northern Europe,5591572.0,326792574244.963
+2012,Romania,Romania,ROU,same,31.0,31.0,2,4,1,7,False,2012,7,True,Romania,Europe,Southeast Europe,20058035.0,179117323107.087
+2012,Azerbaijan,Azerbaijan,AZE,same,32.0,32.0,2,2,5,9,False,2012,9,True,Azerbaijan,Asia,Western Asia,9295784.0,69679944504.1972
+2012,Switzerland,Switzerland,CHE,same,33.0,33.0,2,2,0,4,False,2012,4,True,Switzerland,Europe,Western Europe,7996861.0,697882536676.898
+2012,Norway,Norway,NOR,same,34.0,34.0,2,1,1,4,False,2012,4,True,Norway,Europe,Northern Europe,5018573.0,525082939406.962
+2012,Lithuania,Lithuania,LTU,same,35.0,35.0,2,0,3,5,False,2012,5,True,Lithuania,Europe,Northern Europe,2989139.0,42709372066.8627
+2012,Tunisia,Tunisia,TUN,same,36.0,36.0,2,0,1,3,False,2012,3,True,Tunisia,Africa,Northern Africa,11009647.0,47311401812.6733
+2012,Sweden,Sweden,SWE,same,37.0,37.0,1,4,3,8,False,2012,8,True,Sweden,Europe,Northern Europe,9519374.0,549739674655.127
+2012,Colombia,Colombia,COL,same,38.0,38.0,1,3,5,9,False,2012,9,True,Colombia,Americas,South America,45715810.0,370691143018.039
+2012,Mexico,Mexico,MEX,same,39.0,39.0,1,3,4,8,False,2012,8,True,Mexico,Americas,North America,116818208.0,1255110424741.85
+2012,Georgia,Georgia,GEO,same,40.0,40.0,1,2,3,6,False,2012,6,True,Georgia,Asia,Western Asia,3728874.0,16894392033.2256
+2012,Ireland,Ireland,IRL,same,41.0,41.0,1,1,4,6,False,2012,6,True,Ireland,Europe,Northern Europe,4599533.0,226921827888.137
+2012,Argentina,Argentina,ARG,same,42.0,42.0,1,1,2,4,False,2012,4,True,Argentina,Americas,South America,42161721.0,545982375701.128
+2012,Serbia,Serbia,SRB,same,,42.0,1,1,2,4,False,2012,4,True,Serbia,Europe,Southeast Europe,7201497.0,45103269969.4112
+2012,Slovenia,Slovenia,SVN,same,,42.0,1,1,2,4,False,2012,4,True,Slovenia,Europe,Central Europe,2057159.0,46167053954.3367
+2012,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,42.0,1,1,2,4,False,2012,4,True,Trinidad and Tobago,Americas,Caribbean,1335194.0,27147349937.4689
+2012,Turkey,Turkey,TUR,same,46.0,46.0,1,1,1,3,False,2012,3,True,Turkey,Asia,Western Asia,75175827.0,885327622479.052
+2012,Dominican Republic,Dominican Republic,DOM,same,47.0,47.0,1,1,0,2,False,2012,2,True,Dominican Republic,Americas,Caribbean,10070411.0,60561635555.6383
+2012,Chinese Taipei,Chinese Taipei,TWN,same,48.0,48.0,1,0,1,2,False,2012,2,False,Taiwan,Asia,Eastern Asia,,
+2012,Latvia,Latvia,LVA,same,,48.0,1,0,1,2,False,2012,2,True,Latvia,Europe,Northern Europe,2034319.0,27116149948.6683
+2012,Algeria,Algeria,DZA,same,50.0,50.0,1,0,0,1,False,2012,1,True,Algeria,Africa,Northern Africa,37646166.0,227143746075.934
+2012,Bahamas,Bahamas,BHS,same,,50.0,1,0,0,1,False,2012,1,True,Bahamas,Americas,Caribbean,375469.0,10720400000.0
+2012,Bahrain,Bahrain,,no_current_country,,50.0,1,0,0,1,False,2012,1,False,,,,,
+2012,Grenada,Grenada,GRD,same,,50.0,1,0,0,1,False,2012,1,True,Grenada,Americas,Caribbean,112775.0,799881481.481481
+2012,Uganda,Uganda,UGA,same,,50.0,1,0,0,1,False,2012,1,True,Uganda,Africa,Eastern Africa,34337438.0,27305915910.7877
+2012,Venezuela,Venezuela,VEN,same,,50.0,1,0,0,1,False,2012,1,True,Venezuela,Americas,South America,29553826.0,371846610182.327
+2012,Egypt,Egypt,EGY,same,56.0,56.0,0,3,1,4,False,2012,4,True,Egypt,Africa,Northern Africa,93161001.0,279116666666.667
+2012,India,India,IND,same,57.0,57.0,0,2,4,6,False,2012,6,True,India,Asia,Southern Asia,1278674502.0,1827637590410.41
+2012,Mongolia,Mongolia,MNG,same,58.0,58.0,0,2,3,5,False,2012,5,True,Mongolia,Asia,Eastern Asia,2839705.0,12292770631.565
+2012,Thailand,Thailand,THA,same,59.0,59.0,0,2,2,4,False,2012,4,True,Thailand,Asia,South-Eastern Asia,69436098.0,397558325278.579
+2012,Bulgaria,Bulgaria,BGR,same,60.0,60.0,0,2,1,3,False,2012,3,True,Bulgaria,Europe,Southeast Europe,7305888.0,54299825600.0647
+2012,Finland,Finland,FIN,same,,60.0,0,2,1,3,False,2012,3,True,Finland,Europe,Northern Europe,5413971.0,257443384492.969
+2012,Indonesia,Indonesia,IDN,same,,60.0,0,2,1,3,False,2012,3,True,Indonesia,Asia,South-Eastern Asia,252698525.0,917869913332.649
+2012,Slovakia,Slovakia,SVK,same,63.0,63.0,0,1,3,4,False,2012,4,True,Slovakia,Europe,Central Europe,5407579.0,94724394278.052
+2012,Belgium,Belgium,BEL,same,64.0,64.0,0,1,2,3,False,2012,3,True,Belgium,Europe,Western Europe,11106932.0,498414364944.961
+2012,Armenia,Armenia,ARM,same,65.0,65.0,0,1,1,2,False,2012,2,True,Armenia,Asia,Western Asia,3024100.0,10619320682.9474
+2012,Estonia,Estonia,EST,same,,65.0,0,1,1,2,False,2012,2,True,Estonia,Europe,Northern Europe,1322696.0,23237406116.3988
+2012,Malaysia,Malaysia,MYS,same,,65.0,0,1,1,2,False,2012,2,True,Malaysia,Asia,South-Eastern Asia,29662831.0,314443047642.111
+2012,Puerto Rico,Puerto Rico,PRI,same,,65.0,0,1,1,2,False,2012,2,True,Puerto Rico,Americas,Caribbean,3661045.0,101564800000.0
+2012,Qatar,Qatar,QAT,same,,65.0,0,1,1,2,False,2012,2,True,Qatar,Asia,Western Asia,1722438.0,186833502362.637
+2012,Botswana,Botswana,BWA,same,70.0,70.0,0,1,0,1,False,2012,1,True,Botswana,Africa,Southern Africa,2108617.0,13907464500.1489
+2012,Cyprus,Cyprus,CYP,same,,70.0,0,1,0,1,False,2012,1,True,Cyprus,Europe,Southern Europe,1165397.0,25047433099.5891
+2012,Gabon,Gabon,GAB,same,,70.0,0,1,0,1,False,2012,1,True,Gabon,Africa,Middle Africa,1846889.0,17170464016.0593
+2012,Guatemala,Guatemala,GTM,same,,70.0,0,1,0,1,False,2012,1,True,Guatemala,Americas,Central America,15089647.0,49593929487.1263
+2012,Montenegro,Montenegro,MNE,same,,70.0,0,1,0,1,False,2012,1,True,Montenegro,Europe,Southeast Europe,621418.0,4071828832.31109
+2012,Portugal,Portugal,PRT,same,,70.0,0,1,0,1,False,2012,1,True,Portugal,Europe,Southern Europe,10514844.0,216536676771.973
+2012,Uzbekistan,Uzbekistan,UZB,same,76.0,76.0,0,0,3,3,False,2012,3,True,Uzbekistan,Asia,Central Asia,29261903.0,75318846931.3239
+2012,Greece,Greece,GRC,same,77.0,77.0,0,0,2,2,False,2012,2,True,Greece,Europe,Southern Europe,11045011.0,238841140018.233
+2012,Singapore,Singapore,SGP,same,,77.0,0,0,2,2,False,2012,2,True,Singapore,Asia,South-Eastern Asia,5312437.0,295092888076.589
+2012,Afghanistan,Afghanistan,AFG,same,79.0,79.0,0,0,1,1,False,2012,1,True,Afghanistan,Asia,Southern Asia,30560034.0,19907329777.5872
+2012,Cameroon,Cameroon,CMR,same,,79.0,0,0,1,1,False,2012,1,True,Cameroon,Africa,Middle Africa,20809529.0,30155062329.2821
+2012,Hong Kong,Hong Kong,HKG,same,,79.0,0,0,1,1,False,2012,1,True,Hong Kong,Asia,Eastern Asia,7150100.0,262628865879.697
+2012,Kuwait,Kuwait,KWT,same,,79.0,0,0,1,1,False,2012,1,True,Kuwait,Asia,Western Asia,3337109.0,174047662680.041
+2012,Morocco,Morocco,MAR,same,,79.0,0,0,1,1,False,2012,1,True,Morocco,Africa,Northern Africa,33355241.0,106937392311.129
+2012,Saudi Arabia,Saudi Arabia,SAU,same,,79.0,0,0,1,1,False,2012,1,True,Saudi Arabia,Asia,Western Asia,26168861.0,751921333333.333
+2012,Tajikistan,Tajikistan,TJK,same,,79.0,0,0,1,1,False,2012,1,True,Tajikistan,Asia,Central Asia,8014084.0,7633036903.07634
+2012,Vietnam,Vietnam,VNM,same,,79.0,0,0,1,1,False,2012,1,True,Vietnam,Asia,South-Eastern Asia,89510356.0,195590661129.249
+2016,United States,United States,USA,same,1.0,1.0,46,37,38,121,False,2016,121,True,United States,Americas,North America,324353340.0,18804913000000.0
+2016,Great Britain,Great Britain,GBR,same,2.0,2.0,27,23,17,67,False,2016,67,True,United Kingdom,Europe,Northern Europe,65606000.0,2706807606538.73
+2016,China,China,CHN,same,3.0,3.0,26,18,26,70,False,2016,70,True,China,Asia,Eastern Asia,1387790000.0,11456024084962.0
+2016,Russia,Russia,RUS,same,4.0,4.0,19,17,20,56,False,2016,56,True,Russia,Europe,Eastern Europe,145015460.0,1276786350881.14
+2016,Germany,Germany,DEU,same,5.0,5.0,17,10,15,42,False,2016,42,True,Germany,Europe,Western Europe,82348669.0,3536787895179.0
+2016,Japan,Japan,JPN,same,6.0,6.0,12,8,21,41,False,2016,41,True,Japan,Asia,Eastern Asia,127076000.0,5110357383254.44
+2016,France,France,FRA,same,7.0,7.0,10,18,14,42,False,2016,42,True,France,Europe,Western Europe,66724104.0,2470407619777.13
+2016,South Korea,South Korea,KOR,same,8.0,8.0,9,3,9,21,False,2016,21,True,South Korea,Asia,Eastern Asia,51217803.0,1579150518945.44
+2016,Italy,Italy,ITA,same,9.0,9.0,8,12,8,28,False,2016,28,True,Italy,Europe,Southern Europe,60115223.0,1887111188176.93
+2016,Australia,Australia,AUS,same,10.0,10.0,8,11,10,29,False,2016,29,True,Australia,Oceania,Australia and New Zealand,24190907.0,1211588128417.61
+2016,Netherlands,Netherlands,NLD,same,11.0,11.0,8,7,4,19,False,2016,19,True,Netherlands,Europe,Western Europe,17030314.0,797163949289.885
+2016,Hungary,Hungary,HUN,same,12.0,12.0,8,3,4,15,False,2016,15,True,Hungary,Europe,Central Europe,9759755.0,128983560865.293
+2016,Brazil,Brazil,BRA,same,13.0,13.0,7,6,6,19,True,2016,19,True,Brazil,Americas,South America,203218114.0,1795693482853.01
+2016,Spain,Spain,ESP,same,14.0,14.0,7,4,6,17,False,2016,17,True,Spain,Europe,Southern Europe,46458139.0,1243015667917.12
+2016,Kenya,Kenya,KEN,same,15.0,15.0,6,6,1,13,False,2016,13,True,Kenya,Africa,Eastern Africa,48139687.0,74815144163.8931
+2016,Jamaica,Jamaica,JAM,same,16.0,16.0,6,3,2,11,False,2016,11,True,Jamaica,Americas,Caribbean,2809915.0,14898999754.1229
+2016,Croatia,Croatia,HRV,same,17.0,17.0,5,3,2,10,False,2016,10,True,Croatia,Europe,Southeast Europe,4106867.0,52650804052.1394
+2016,Cuba,Cuba,CUB,same,18.0,18.0,5,2,4,11,False,2016,11,True,Cuba,Americas,Caribbean,11265612.0,91370407900.0
+2016,New Zealand,New Zealand,NZL,same,19.0,19.0,4,9,5,18,False,2016,18,True,New Zealand,Oceania,Australia and New Zealand,4714100.0,188980351890.848
+2016,Canada,Canada,CAN,same,20.0,20.0,4,3,15,22,False,2016,22,True,Canada,Americas,North America,36110803.0,1527996250640.92
+2016,Uzbekistan,Uzbekistan,UZB,same,21.0,21.0,4,2,7,13,False,2016,13,True,Uzbekistan,Asia,Central Asia,31284568.0,97871364319.3985
+2016,Colombia,Colombia,COL,same,22.0,22.0,3,2,3,8,False,2016,8,True,Colombia,Americas,South America,47437512.0,282720100286.228
+2016,Switzerland,Switzerland,CHE,same,23.0,23.0,3,2,2,7,False,2016,7,True,Switzerland,Europe,Western Europe,8373338.0,698607778794.566
+2016,Iran,Iran,IRN,same,24.0,24.0,3,1,4,8,False,2016,8,True,Iran,Asia,Southern Asia,83812228.0,478618064870.999
+2016,Greece,Greece,GRC,same,25.0,25.0,3,1,2,6,False,2016,6,True,Greece,Europe,Southern Europe,10775971.0,193097239005.87
+2016,Argentina,Argentina,ARG,same,26.0,26.0,3,1,0,4,False,2016,4,True,Argentina,Americas,South America,43900313.0,557532320662.955
+2016,Denmark,Denmark,DNK,same,27.0,27.0,2,6,7,15,False,2016,15,True,Denmark,Europe,Northern Europe,5728010.0,312181849372.233
+2016,Sweden,Sweden,SWE,same,28.0,28.0,2,6,3,11,False,2016,11,True,Sweden,Europe,Northern Europe,9923085.0,513058312950.939
+2016,South Africa,South Africa,ZAF,same,29.0,29.0,2,6,2,10,False,2016,10,True,South Africa,Africa,Southern Africa,57259551.0,323585509674.481
+2016,Kazakhstan,Kazakhstan,KAZ,same,30.0,30.0,2,5,10,17,False,2016,17,True,Kazakhstan,Asia,Central Asia,18363600.0,137278320084.171
+2016,Ukraine,Ukraine,UKR,same,31.0,31.0,2,5,4,11,False,2016,11,True,Ukraine,Europe,Eastern Europe,45616832.0,93355869403.9223
+2016,Serbia,Serbia,SRB,same,32.0,32.0,2,4,2,8,False,2016,8,True,Serbia,Europe,Southeast Europe,7058322.0,42225495909.5633
+2016,Poland,Poland,POL,same,33.0,33.0,2,3,6,11,False,2016,11,True,Poland,Europe,Central Europe,37970087.0,473259623976.262
+2016,North Korea,North Korea,PRK,same,34.0,34.0,2,3,2,7,False,2016,7,True,North Korea,Asia,Eastern Asia,25698326.0,
+2016,Belgium,Belgium,BEL,same,35.0,35.0,2,2,2,6,False,2016,6,True,Belgium,Europe,Western Europe,11331422.0,474271566739.729
+2016,Thailand,Thailand,THA,same,,35.0,2,2,2,6,False,2016,6,True,Thailand,Asia,South-Eastern Asia,70859841.0,413366349747.508
+2016,Slovakia,Slovakia,SVK,same,37.0,37.0,2,2,0,4,False,2016,4,True,Slovakia,Europe,Central Europe,5430798.0,90347173228.6356
+2016,Georgia,Georgia,GEO,same,38.0,38.0,2,1,4,7,False,2016,7,True,Georgia,Asia,Western Asia,3727505.0,15444548901.9637
+2016,Azerbaijan,Azerbaijan,AZE,same,39.0,39.0,1,7,10,18,False,2016,18,True,Azerbaijan,Asia,Western Asia,9757812.0,37866996882.9157
+2016,Belarus,Belarus,BLR,same,40.0,40.0,1,4,4,9,False,2016,9,True,Belarus,Europe,Eastern Europe,9469379.0,47723545321.259
+2016,Turkey,Turkey,TUR,same,41.0,41.0,1,3,4,8,False,2016,8,True,Turkey,Asia,Western Asia,79277962.0,870818016909.84
+2016,Armenia,Armenia,ARM,same,42.0,42.0,1,3,0,4,False,2016,4,True,Armenia,Asia,Western Asia,2992300.0,10546136235.5219
+2016,Czech Republic,Czech Republic,CZE,same,43.0,43.0,1,2,7,10,False,2016,10,True,Czechia,Europe,Central Europe,10566332.0,198160659303.939
+2016,Ethiopia,Ethiopia,ETH,same,44.0,44.0,1,2,5,8,False,2016,8,True,Ethiopia,Africa,Eastern Africa,106718162.0,68475871209.607
+2016,Slovenia,Slovenia,SVN,same,45.0,45.0,1,2,1,4,False,2016,4,True,Slovenia,Europe,Central Europe,2065042.0,44290685824.0682
+2016,Indonesia,Indonesia,IDN,same,46.0,46.0,1,2,0,3,False,2016,3,True,Indonesia,Asia,South-Eastern Asia,264627418.0,931877364037.698
+2016,Romania,Romania,ROU,same,47.0,47.0,1,1,2,4,False,2016,4,True,Romania,Europe,Southeast Europe,19702267.0,185290759248.844
+2016,Bahrain,Bahrain,,no_current_country,48.0,48.0,1,1,0,2,False,2016,2,False,,,,,
+2016,Vietnam,Vietnam,VNM,same,,48.0,1,1,0,2,False,2016,2,True,Vietnam,Asia,South-Eastern Asia,94000117.0,257096001177.982
+2016,Chinese Taipei,Chinese Taipei,TWN,same,50.0,50.0,1,0,2,3,False,2016,3,False,Taiwan,Asia,Eastern Asia,,
+2016,Bahamas,Bahamas,BHS,same,51.0,51.0,1,0,1,2,False,2016,2,True,Bahamas,Americas,Caribbean,388055.0,11880900000.0
+2016,Independent Olympic Athletes,Independent Olympic Athletes,,no_current_country,,51.0,1,0,1,2,False,2016,2,False,,,,,
+2016,Ivory Coast,Ivory Coast,CIV,same,,51.0,1,0,1,2,False,2016,2,True,Ivory Coast,Africa,Western Africa,25989405.0,48407761036.8238
+2016,Fiji,Fiji,FJI,same,54.0,54.0,1,0,0,1,False,2016,1,True,Fiji,Oceania,Melanesia,919166.0,4930213644.36653
+2016,Jordan,Jordan,JOR,same,,54.0,1,0,0,1,False,2016,1,True,Jordan,Asia,Western Asia,10006367.0,43688498732.3944
+2016,Kosovo,Kosovo,UNK,same,,54.0,1,0,0,1,False,2016,1,True,Kosovo,Europe,Southeast Europe,1777568.0,6682674062.9615
+2016,Puerto Rico,Puerto Rico,PRI,same,,54.0,1,0,0,1,False,2016,1,True,Puerto Rico,Americas,Caribbean,3480432.0,104336700000.0
+2016,Singapore,Singapore,SGP,same,,54.0,1,0,0,1,False,2016,1,True,Singapore,Asia,South-Eastern Asia,5607283.0,320759207438.623
+2016,Tajikistan,Tajikistan,TJK,same,,54.0,1,0,0,1,False,2016,1,True,Tajikistan,Asia,Central Asia,8865631.0,6992416096.89018
+2016,Malaysia,Malaysia,MYS,same,60.0,60.0,0,4,1,5,False,2016,5,True,Malaysia,Asia,South-Eastern Asia,31789685.0,301256033870.334
+2016,Mexico,Mexico,MEX,same,61.0,61.0,0,3,2,5,False,2016,5,True,Mexico,Americas,North America,122251351.0,1112233497452.7
+2016,Venezuela,Venezuela,VEN,same,62.0,62.0,0,2,1,3,False,2016,3,True,Venezuela,Americas,South America,30765720.0,112948035494.959
+2016,Algeria,Algeria,DZA,same,63.0,63.0,0,2,0,2,False,2016,2,True,Algeria,Africa,Northern Africa,40850721.0,180763839522.151
+2016,Ireland,Ireland,IRL,same,,63.0,0,2,0,2,False,2016,2,True,Ireland,Europe,Northern Europe,4762722.0,305431252708.748
+2016,Lithuania,Lithuania,LTU,same,65.0,65.0,0,1,3,4,False,2016,4,True,Lithuania,Europe,Northern Europe,2877325.0,42970749245.0336
+2016,Bulgaria,Bulgaria,BGR,same,66.0,66.0,0,1,2,3,False,2016,3,True,Bulgaria,Europe,Southeast Europe,6894139.0,53932152153.5457
+2016,India,India,IND,same,67.0,67.0,0,1,1,2,False,2016,2,True,India,Asia,Southern Asia,1343944296.0,2294796885663.16
+2016,Mongolia,Mongolia,MNG,same,,67.0,0,1,1,2,False,2016,2,True,Mongolia,Asia,Eastern Asia,3088856.0,11181350649.3573
+2016,Burundi,Burundi,BDI,same,69.0,69.0,0,1,0,1,False,2016,1,True,Burundi,Africa,Eastern Africa,11239451.0,2618093125.14687
+2016,Grenada,Grenada,GRD,same,,69.0,0,1,0,1,False,2016,1,True,Grenada,Americas,Caribbean,115130.0,1061640740.74074
+2016,Niger,Niger,NER,same,,69.0,0,1,0,1,False,2016,1,True,Niger,Africa,Western Africa,20685753.0,10341025540.2322
+2016,Philippines,Philippines,PHL,same,,69.0,0,1,0,1,False,2016,1,True,Philippines,Asia,South-Eastern Asia,106735719.0,318627003016.731
+2016,Qatar,Qatar,QAT,same,,69.0,0,1,0,1,False,2016,1,True,Qatar,Asia,Western Asia,2477113.0,151732181868.132
+2016,Norway,Norway,NOR,same,74.0,74.0,0,0,4,4,False,2016,4,True,Norway,Europe,Northern Europe,5234519.0,383284047619.048
+2016,Egypt,Egypt,EGY,same,75.0,75.0,0,0,3,3,False,2016,3,True,Egypt,Africa,Northern Africa,101644589.0,332441717791.411
+2016,Tunisia,Tunisia,TUN,same,,75.0,0,0,3,3,False,2016,3,True,Tunisia,Africa,Northern Africa,11528674.0,44360072680.4476
+2016,Israel,Israel,ISR,same,77.0,77.0,0,0,2,2,False,2016,2,True,Israel,Asia,Western Asia,8546000.0,321083954798.337
+2016,Austria,Austria,AUT,same,78.0,78.0,0,0,1,1,False,2016,1,True,Austria,Europe,Central Europe,8736668.0,393687359770.273
+2016,Dominican Republic,Dominican Republic,DOM,same,,78.0,0,0,1,1,False,2016,1,True,Dominican Republic,Americas,Caribbean,10551430.0,75552902635.7075
+2016,Estonia,Estonia,EST,same,,78.0,0,0,1,1,False,2016,1,True,Estonia,Europe,Northern Europe,1315790.0,24561027787.7896
+2016,Finland,Finland,FIN,same,,78.0,0,0,1,1,False,2016,1,True,Finland,Europe,Northern Europe,5495303.0,238777818792.608
+2016,Morocco,Morocco,MAR,same,,78.0,0,0,1,1,False,2016,1,True,Morocco,Africa,Northern Africa,35023457.0,111572947004.917
+2016,Nigeria,Nigeria,NGA,same,,78.0,0,0,1,1,False,2016,1,True,Nigeria,Africa,Western Africa,195443700.0,404649125252.16
+2016,Portugal,Portugal,PRT,same,,78.0,0,0,1,1,False,2016,1,True,Portugal,Europe,Southern Europe,10325452.0,206305431241.638
+2016,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,78.0,0,0,1,1,False,2016,1,True,Trinidad and Tobago,Americas,Caribbean,1353895.0,23624322192.6274
+2016,United Arab Emirates,United Arab Emirates,ARE,same,,78.0,0,0,1,1,False,2016,1,True,United Arab Emirates,Asia,Western Asia,8935095.0,381717208620.964
+2020,United States,United States,USA,same,1.0,1.0,39,41,33,113,False,2021,113,True,United States,Americas,North America,332100166.0,23725645000000.0
+2020,China,China,CHN,same,2.0,2.0,38,32,19,89,False,2021,89,True,China,Asia,Eastern Asia,1412360000.0,18201698719564.0
+2020,Japan,Japan,JPN,same,3.0,3.0,27,14,17,58,True,2021,58,True,Japan,Asia,Eastern Asia,125681593.0,5225933520753.1
+2020,Great Britain,Great Britain,GBR,same,4.0,4.0,22,20,22,64,False,2021,64,True,United Kingdom,Europe,Northern Europe,66978000.0,3194559188925.93
+2020,ROC,ROC,,no_current_country,5.0,5.0,20,28,23,71,False,2021,71,False,,,,,
+2020,Australia,Australia,AUS,same,6.0,6.0,17,7,22,46,False,2021,46,True,Australia,Oceania,Australia and New Zealand,25685412.0,1560617493202.69
+2020,Netherlands,Netherlands,NLD,same,7.0,7.0,10,12,14,36,False,2021,36,True,Netherlands,Europe,Western Europe,17533044.0,1054472123449.6
+2020,France,France,FRA,same,8.0,8.0,10,12,11,33,False,2021,33,True,France,Europe,Western Europe,67842811.0,2966433692008.09
+2020,Germany,Germany,DEU,same,9.0,9.0,10,11,16,37,False,2021,37,True,Germany,Europe,Western Europe,83196078.0,4355251953410.78
+2020,Italy,Italy,ITA,same,10.0,10.0,10,10,20,40,False,2021,40,True,Italy,Europe,Southern Europe,59133173.0,2179207773596.09
+2020,Canada,Canada,CAN,same,11.0,11.0,7,7,10,24,False,2021,24,True,Canada,Americas,North America,38239864.0,2022377950896.78
+2020,Brazil,Brazil,BRA,same,12.0,12.0,7,6,8,21,False,2021,21,True,Brazil,Americas,South America,209550294.0,1670647398904.9
+2020,New Zealand,New Zealand,NZL,same,13.0,13.0,7,6,7,20,False,2021,20,True,New Zealand,Oceania,Australia and New Zealand,5084600.0,253732493987.834
+2020,Cuba,Cuba,CUB,same,14.0,14.0,7,3,5,15,False,2021,15,True,Cuba,Americas,Caribbean,11122168.0,
+2020,Hungary,Hungary,HUN,same,15.0,15.0,6,7,7,20,False,2021,20,True,Hungary,Europe,Central Europe,9630932.0,183282685440.486
+2020,South Korea,South Korea,KOR,same,16.0,16.0,6,4,10,20,False,2021,20,True,South Korea,Asia,Eastern Asia,51769539.0,1942313560965.9
+2020,Poland,Poland,POL,same,17.0,17.0,4,5,5,14,False,2021,14,True,Poland,Europe,Central Europe,36981559.0,689170230665.35
+2020,Czech Republic,Czech Republic,CZE,same,18.0,18.0,4,4,3,11,False,2021,11,True,Czechia,Europe,Central Europe,10505772.0,290972714482.313
+2020,Kenya,Kenya,KEN,same,19.0,19.0,4,4,2,10,False,2021,10,True,Kenya,Africa,Eastern Africa,53219166.0,109703658904.994
+2020,Norway,Norway,NOR,same,20.0,20.0,4,2,2,8,False,2021,8,True,Norway,Europe,Northern Europe,5408320.0,521592200232.829
+2020,Jamaica,Jamaica,JAM,same,21.0,21.0,4,1,4,9,False,2021,9,True,Jamaica,Americas,Caribbean,2837682.0,15963885376.3537
+2020,Spain,Spain,ESP,same,22.0,22.0,3,8,6,17,False,2021,17,True,Spain,Europe,Southern Europe,47443821.0,1461244901852.69
+2020,Sweden,Sweden,SWE,same,23.0,23.0,3,6,0,9,False,2021,9,True,Sweden,Europe,Northern Europe,10415811.0,631693331300.776
+2020,Switzerland,Switzerland,CHE,same,24.0,24.0,3,4,6,13,False,2021,13,True,Switzerland,Europe,Western Europe,8704546.0,840710023481.35
+2020,Denmark,Denmark,DNK,same,25.0,25.0,3,4,4,11,False,2021,11,True,Denmark,Europe,Northern Europe,5856733.0,406110162088.054
+2020,Croatia,Croatia,HRV,same,26.0,26.0,3,3,3,9,False,2021,9,True,Croatia,Europe,Southeast Europe,3878981.0,69002262504.9821
+2020,Iran,Iran,IRN,same,27.0,27.0,3,2,2,7,False,2021,7,True,Iran,Asia,Southern Asia,88455488.0,407350685583.335
+2020,Serbia,Serbia,SRB,same,28.0,28.0,3,1,4,8,False,2021,8,True,Serbia,Europe,Southeast Europe,6834326.0,66159884072.5308
+2020,Belgium,Belgium,BEL,same,29.0,29.0,3,1,3,7,False,2021,7,True,Belgium,Europe,Western Europe,11586195.0,598522422241.851
+2020,Bulgaria,Bulgaria,BGR,same,30.0,30.0,3,1,2,6,False,2021,6,True,Bulgaria,Europe,Southeast Europe,6507301.0,84378926047.3002
+2020,Slovenia,Slovenia,SVN,same,31.0,31.0,3,1,1,5,False,2021,5,True,Slovenia,Europe,Central Europe,2108079.0,61540813361.8556
+2020,Uzbekistan,Uzbekistan,UZB,same,32.0,32.0,3,0,2,5,False,2021,5,True,Uzbekistan,Asia,Central Asia,34243696.0,81170051810.5825
+2020,Georgia,Georgia,GEO,same,33.0,33.0,2,5,1,8,False,2021,8,True,Georgia,Asia,Western Asia,3708610.0,18853115588.8106
+2020,Chinese Taipei,Chinese Taipei,TWN,same,34.0,34.0,2,4,6,12,False,2021,12,False,Taiwan,Asia,Eastern Asia,,
+2020,Turkey,Turkey,TUR,same,35.0,35.0,2,2,9,13,False,2021,13,True,Turkey,Asia,Western Asia,84147318.0,839938668172.134
+2020,Greece,Greece,GRC,same,36.0,36.0,2,1,1,4,False,2021,4,True,Greece,Europe,Southern Europe,10570130.0,218303801895.326
+2020,Uganda,Uganda,UGA,same,,36.0,2,1,1,4,False,2021,4,True,Uganda,Africa,Eastern Africa,45910930.0,40529788748.6737
+2020,Ecuador,Ecuador,ECU,same,38.0,38.0,2,1,0,3,False,2021,3,True,Ecuador,Americas,South America,17682454.0,107179074000.0
+2020,Ireland,Ireland,IRL,same,39.0,39.0,2,0,2,4,False,2021,4,True,Ireland,Europe,Northern Europe,5110585.0,530394123829.763
+2020,Israel,Israel,ISR,same,,39.0,2,0,2,4,False,2021,4,True,Israel,Asia,Western Asia,9371400.0,489735019666.026
+2020,Qatar,Qatar,QAT,same,41.0,41.0,2,0,1,3,False,2021,3,True,Qatar,Asia,Western Asia,2504910.0,179732009560.44
+2020,Bahamas,Bahamas,BHS,same,42.0,42.0,2,0,0,2,False,2021,2,True,Bahamas,Americas,Caribbean,396373.0,12037000000.0
+2020,Kosovo,Kosovo,UNK,same,,42.0,2,0,0,2,False,2021,2,True,Kosovo,Europe,Southeast Europe,1786079.0,9412099545.05799
+2020,Ukraine,Ukraine,UKR,same,44.0,44.0,1,6,12,19,False,2021,19,True,Ukraine,Europe,Eastern Europe,44298640.0,199765859570.935
+2020,Belarus,Belarus,BLR,same,45.0,45.0,1,3,3,7,False,2021,7,True,Belarus,Europe,Eastern Europe,9302585.0,69673747131.87
+2020,Romania,Romania,ROU,same,46.0,46.0,1,3,0,4,False,2021,4,True,Romania,Europe,Southeast Europe,19122059.0,285072444957.216
+2020,Venezuela,Venezuela,VEN,same,,46.0,1,3,0,4,False,2021,4,True,Venezuela,Americas,South America,28237826.0,56615026262.6535
+2020,India,India,IND,same,48.0,48.0,1,2,4,7,False,2021,7,True,India,Asia,Southern Asia,1414203896.0,3167270623260.47
+2020,Hong Kong,Hong Kong,HKG,same,49.0,49.0,1,2,3,6,False,2021,6,True,Hong Kong,Asia,Eastern Asia,7413100.0,368954169748.818
+2020,Philippines,Philippines,PHL,same,50.0,50.0,1,2,1,4,False,2021,4,True,Philippines,Asia,South-Eastern Asia,113100950.0,394087359848.11
+2020,Slovakia,Slovakia,SVK,same,,50.0,1,2,1,4,False,2021,4,True,Slovakia,Europe,Central Europe,5447247.0,120511265913.343
+2020,South Africa,South Africa,ZAF,same,52.0,52.0,1,2,0,3,False,2021,3,True,South Africa,Africa,Southern Africa,61502603.0,419986284375.368
+2020,Austria,Austria,AUT,same,53.0,53.0,1,1,5,7,False,2021,7,True,Austria,Europe,Central Europe,8955797.0,480466363176.806
+2020,Egypt,Egypt,EGY,same,54.0,54.0,1,1,4,6,False,2021,6,True,Egypt,Africa,Northern Africa,110957008.0,424671765455.704
+2020,Indonesia,Indonesia,IDN,same,55.0,55.0,1,1,3,5,False,2021,5,True,Indonesia,Asia,South-Eastern Asia,276758053.0,1186509691086.73
+2020,Ethiopia,Ethiopia,ETH,same,56.0,56.0,1,1,2,4,False,2021,4,True,Ethiopia,Africa,Eastern Africa,122138588.0,109070960370.972
+2020,Portugal,Portugal,PRT,same,,56.0,1,1,2,4,False,2021,4,True,Portugal,Europe,Southern Europe,10361831.0,256055879091.139
+2020,Tunisia,Tunisia,TUN,same,58.0,58.0,1,1,0,2,False,2021,2,True,Tunisia,Africa,Northern Africa,12048622.0,47073234359.1819
+2020,Estonia,Estonia,EST,same,59.0,59.0,1,0,1,2,False,2021,2,True,Estonia,Europe,Northern Europe,1330932.0,37201101170.5847
+2020,Fiji,Fiji,FJI,same,,59.0,1,0,1,2,False,2021,2,True,Fiji,Oceania,Melanesia,916711.0,4158873156.17978
+2020,Latvia,Latvia,LVA,same,,59.0,1,0,1,2,False,2021,2,True,Latvia,Europe,Northern Europe,1884490.0,38183326784.9335
+2020,Thailand,Thailand,THA,same,,59.0,1,0,1,2,False,2021,2,True,Thailand,Asia,South-Eastern Asia,71727332.0,506049783824.94
+2020,Bermuda,Bermuda,BMU,same,63.0,63.0,1,0,0,1,False,2021,1,True,Bermuda,Americas,North America,64648.0,7290037000.0
+2020,Morocco,Morocco,MAR,same,,63.0,1,0,0,1,False,2021,1,True,Morocco,Africa,Northern Africa,36954442.0,142022058447.231
+2020,Puerto Rico,Puerto Rico,PRI,same,,63.0,1,0,0,1,False,2021,1,True,Puerto Rico,Americas,Caribbean,3262731.0,106426600000.0
+2020,Colombia,Colombia,COL,same,66.0,66.0,0,4,1,5,False,2021,5,True,Colombia,Americas,South America,51188173.0,318524633225.395
+2020,Azerbaijan,Azerbaijan,AZE,same,67.0,67.0,0,3,4,7,False,2021,7,True,Azerbaijan,Asia,Western Asia,10137750.0,54825411764.7059
+2020,Dominican Republic,Dominican Republic,DOM,same,68.0,68.0,0,3,2,5,False,2021,5,True,Dominican Republic,Americas,Caribbean,11123476.0,94850719516.7127
+2020,Armenia,Armenia,ARM,same,69.0,69.0,0,2,2,4,False,2021,4,True,Armenia,Asia,Western Asia,2962300.0,13878908628.9378
+2020,Kyrgyzstan,Kyrgyzstan,KGZ,same,70.0,70.0,0,2,1,3,False,2021,3,True,Kyrgyzstan,Asia,Central Asia,6851224.0,9249133946.26531
+2020,Mongolia,Mongolia,MNG,same,71.0,71.0,0,1,3,4,False,2021,4,True,Mongolia,Asia,Eastern Asia,3383741.0,15286441737.6686
+2020,Argentina,Argentina,ARG,same,72.0,72.0,0,1,2,3,False,2021,3,True,Argentina,Americas,South America,45312281.0,486564085480.036
+2020,San Marino,San Marino,SMR,same,,72.0,0,1,2,3,False,2021,3,True,San Marino,Europe,Southern Europe,34252.0,1855395712.2147
+2020,Jordan,Jordan,JOR,same,74.0,74.0,0,1,1,2,False,2021,2,True,Jordan,Asia,Western Asia,11066356.0,50702940985.9155
+2020,Malaysia,Malaysia,MYS,same,,74.0,0,1,1,2,False,2021,2,True,Malaysia,Asia,South-Eastern Asia,34282399.0,373784553029.978
+2020,Nigeria,Nigeria,NGA,same,,74.0,0,1,1,2,False,2021,2,True,Nigeria,Africa,Western Africa,218529286.0,609147716965.348
+2020,Bahrain,Bahrain,,no_current_country,77.0,77.0,0,1,0,1,False,2021,1,False,,,,,
+2020,Lithuania,Lithuania,LTU,same,,77.0,0,1,0,1,False,2021,1,True,Lithuania,Europe,Northern Europe,2808380.0,67072165721.2431
+2020,Namibia,Namibia,NAM,same,,77.0,0,1,0,1,False,2021,1,True,Namibia,Africa,Southern Africa,2810548.0,12402486183.6396
+2020,North Macedonia,North Macedonia,MKD,same,,77.0,0,1,0,1,False,2021,1,True,North Macedonia,Europe,Southeast Europe,1837114.0,14000283827.0154
+2020,Saudi Arabia,Saudi Arabia,SAU,same,,77.0,0,1,0,1,False,2021,1,True,Saudi Arabia,Asia,Western Asia,30784383.0,982661066666.667
+2020,Turkmenistan,Turkmenistan,TKM,same,,77.0,0,1,0,1,False,2021,1,True,Turkmenistan,Asia,Central Asia,7092043.0,26334182093.7903
+2020,Kazakhstan,Kazakhstan,KAZ,same,83.0,83.0,0,0,8,8,False,2021,8,True,Kazakhstan,Asia,Central Asia,19743603.0,197112255360.612
+2020,Mexico,Mexico,MEX,same,84.0,84.0,0,0,4,4,False,2021,4,True,Mexico,Americas,North America,127648148.0,1316569466833.94
+2020,Finland,Finland,FIN,same,85.0,85.0,0,0,2,2,False,2021,2,True,Finland,Europe,Northern Europe,5541017.0,294223210496.119
+2020,Botswana,Botswana,BWA,same,86.0,86.0,0,0,1,1,False,2021,1,True,Botswana,Africa,Southern Africa,2401441.0,18750182236.2211
+2020,Burkina Faso,Burkina Faso,BFA,same,,86.0,0,0,1,1,False,2021,1,True,Burkina Faso,Africa,Western Africa,21995243.0,19697516284.3787
+2020,Ghana,Ghana,GHA,same,,86.0,0,0,1,1,False,2021,1,True,Ghana,Africa,Western Africa,32518665.0,79514204730.3979
+2020,Grenada,Grenada,GRD,same,,86.0,0,0,1,1,False,2021,1,True,Grenada,Americas,Caribbean,116688.0,1122222222.22222
+2020,Ivory Coast,Ivory Coast,CIV,same,,86.0,0,0,1,1,False,2021,1,True,Ivory Coast,Africa,Western Africa,29639736.0,72794636653.7793
+2020,Kuwait,Kuwait,KWT,same,,86.0,0,0,1,1,False,2021,1,True,Kuwait,Asia,Western Asia,4360865.0,148350671489.144
+2020,Moldova,Moldova,MDA,same,,86.0,0,0,1,1,False,2021,1,True,Moldova,Europe,Eastern Europe,2595809.0,13691869264.0794
+2020,Syria,Syria,SYR,same,,86.0,0,0,1,1,False,2021,1,True,Syria,Asia,Western Asia,21628839.0,14892885528.1402
+2024,United States,United States,USA,same,1,1.0,40,44,42,126,False,2024,126,True,United States,Americas,North America,340003797.0,29298013000000.0
+2024,China,China,CHN,same,2,2.0,40,27,24,91,False,2024,91,True,China,Asia,Eastern Asia,1408975000.0,18729668435848.0
+2024,Japan,Japan,JPN,same,3,3.0,20,12,13,45,False,2024,45,True,Japan,Asia,Eastern Asia,123975371.0,4190008188358.57
+2024,Australia,Australia,AUS,same,4,4.0,18,19,16,53,False,2024,53,True,Australia,Oceania,Australia and New Zealand,27194286.0,1757022451652.83
+2024,France,France,FRA,same,5,5.0,16,26,22,64,True,2024,64,True,France,Europe,Western Europe,68551653.0,3160442622465.08
+2024,Netherlands,Netherlands,NLD,same,6,6.0,15,7,12,34,False,2024,34,True,Netherlands,Europe,Western Europe,17993485.0,1213936238063.28
+2024,Great Britain,Great Britain,GBR,same,7,7.0,14,22,29,65,False,2024,65,True,United Kingdom,Europe,Northern Europe,69281000.0,3695539513534.15
+2024,South Korea,South Korea,KOR,same,8,8.0,13,9,10,32,False,2024,32,True,South Korea,Asia,Eastern Asia,51751065.0,1875388209406.8
+2024,Italy,Italy,ITA,same,9,9.0,12,13,15,40,False,2024,40,True,Italy,Europe,Southern Europe,58952704.0,2383435562458.12
+2024,Germany,Germany,DEU,same,10,10.0,12,13,8,33,False,2024,33,True,Germany,Europe,Western Europe,83516593.0,4685592577804.69
+2024,New Zealand,New Zealand,NZL,same,11,11.0,10,7,3,20,False,2024,20,True,New Zealand,Oceania,Australia and New Zealand,5290000.0,261497198363.906
+2024,Canada,Canada,CAN,same,12,12.0,9,7,11,27,False,2024,27,True,Canada,Americas,North America,41262329.0,2270076189683.46
+2024,Uzbekistan,Uzbekistan,UZB,same,13,13.0,8,2,3,13,False,2024,13,True,Uzbekistan,Asia,Central Asia,36361859.0,121356065241.228
+2024,Hungary,Hungary,HUN,same,14,14.0,6,7,6,19,False,2024,19,True,Hungary,Europe,Central Europe,9562065.0,222848211034.367
+2024,Spain,Spain,ESP,same,15,15.0,5,4,9,18,False,2024,18,True,Spain,Europe,Southern Europe,48848840.0,1725671652742.19
+2024,Sweden,Sweden,SWE,same,16,16.0,4,4,3,11,False,2024,11,True,Sweden,Europe,Northern Europe,10569709.0,604827393488.582
+2024,Kenya,Kenya,KEN,same,17,17.0,4,2,5,11,False,2024,11,True,Kenya,Africa,Eastern Africa,56432944.0,120397537849.826
+2024,Norway,Norway,NOR,same,18,18.0,4,1,3,8,False,2024,8,True,Norway,Europe,Northern Europe,5572279.0,500886328034.123
+2024,Ireland,Ireland,IRL,same,19,19.0,4,0,3,7,False,2024,7,True,Ireland,Europe,Northern Europe,5395790.0,609157459747.205
+2024,Brazil,Brazil,BRA,same,20,20.0,3,7,10,20,False,2024,20,True,Brazil,Americas,South America,211998573.0,2185821610689.31
+2024,Iran,Iran,IRN,same,21,21.0,3,6,3,12,False,2024,12,True,Iran,Asia,Southern Asia,91567738.0,475252089215.416
+2024,Ukraine,Ukraine,UKR,same,22,22.0,3,5,4,12,False,2024,12,True,Ukraine,Europe,Eastern Europe,37860221.0,190833835445.1
+2024,Romania,Romania,ROU,same,23,23.0,3,4,2,9,False,2024,9,True,Romania,Europe,Southeast Europe,19051804.0,382564217988.866
+2024,Georgia,Georgia,GEO,same,24,24.0,3,3,1,7,False,2024,7,True,Georgia,Asia,Western Asia,3812518.0,34189423333.141
+2024,Belgium,Belgium,BEL,same,25,25.0,3,1,6,10,False,2024,10,True,Belgium,Europe,Western Europe,11858610.0,670983130618.828
+2024,Bulgaria,Bulgaria,BGR,same,26,26.0,3,1,3,7,False,2024,7,True,Bulgaria,Europe,Southeast Europe,6441421.0,113349149166.793
+2024,Serbia,Serbia,SRB,same,27,27.0,3,1,1,5,False,2024,5,True,Serbia,Europe,Southeast Europe,6586476.0,90088366320.4062
+2024,Czech Republic,Czech Republic,CZE,same,28,28.0,3,0,2,5,False,2024,5,True,Czechia,Europe,Central Europe,10905028.0,347082562221.377
+2024,Denmark,Denmark,DNK,same,29,29.0,2,2,5,9,False,2024,9,True,Denmark,Europe,Northern Europe,5976992.0,424524722037.047
+2024,Azerbaijan,Azerbaijan,AZE,same,30,30.0,2,2,3,7,False,2024,7,True,Azerbaijan,Asia,Western Asia,10202830.0,74426000000.0
+2024,Croatia,Croatia,HRV,same,,30.0,2,2,3,7,False,2024,7,True,Croatia,Europe,Southeast Europe,3866200.0,92981894167.9687
+2024,Cuba,Cuba,CUB,same,32,32.0,2,1,6,9,False,2024,9,True,Cuba,Americas,Caribbean,10979783.0,
+2024,Bahrain,Bahrain,,no_current_country,33,33.0,2,1,1,4,False,2024,4,False,,,,,
+2024,Slovenia,Slovenia,SVN,same,34,34.0,2,1,0,3,False,2024,3,True,Slovenia,Europe,Central Europe,2127400.0,72972015197.3859
+2024,Chinese Taipei,Chinese Taipei,TWN,same,35,35.0,2,0,5,7,False,2024,7,False,Taiwan,Asia,Eastern Asia,,
+2024,Austria,Austria,AUT,same,36,36.0,2,0,3,5,False,2024,5,True,Austria,Europe,Central Europe,9177982.0,534790720466.822
+2024,Hong Kong,Hong Kong,HKG,same,37,37.0,2,0,2,4,False,2024,4,True,Hong Kong,Asia,Eastern Asia,7524100.0,408368682415.423
+2024,Philippines,Philippines,PHL,same,,37.0,2,0,2,4,False,2024,4,True,Philippines,Asia,South-Eastern Asia,115843670.0,461671157904.74
+2024,Algeria,Algeria,DZA,same,39,39.0,2,0,1,3,False,2024,3,True,Algeria,Africa,Northern Africa,46814308.0,269322281664.773
+2024,Indonesia,Indonesia,IDN,same,,39.0,2,0,1,3,False,2024,3,True,Indonesia,Asia,South-Eastern Asia,283487931.0,1396301788461.69
+2024,Israel,Israel,ISR,same,41,41.0,1,5,1,7,False,2024,7,True,Israel,Asia,Western Asia,10002200.0,542284494490.778
+2024,Poland,Poland,POL,same,42,42.0,1,4,5,10,False,2024,10,True,Poland,Europe,Central Europe,36559233.0,917767106146.761
+2024,Kazakhstan,Kazakhstan,KAZ,same,43,43.0,1,3,3,7,False,2024,7,True,Kazakhstan,Asia,Central Asia,20592571.0,291480274648.826
+2024,Jamaica,Jamaica,JAM,same,44,44.0,1,3,2,6,False,2024,6,True,Jamaica,Americas,Caribbean,2839175.0,22014429050.9995
+2024,South Africa,South Africa,ZAF,same,,44.0,1,3,2,6,False,2024,6,True,South Africa,Africa,Southern Africa,64007187.0,401144998373.585
+2024,Thailand,Thailand,THA,same,,44.0,1,3,2,6,False,2024,6,True,Thailand,Asia,South-Eastern Asia,71668011.0,529385520941.539
+2024,Individual Neutral Athletes,Individual Neutral Athletes,,no_current_country,–,,1,3,1,5,False,2024,5,False,,,,,
+2024,Ethiopia,Ethiopia,ETH,same,47,47.0,1,3,0,4,False,2024,4,True,Ethiopia,Africa,Eastern Africa,132059767.0,149740297952.375
+2024,Switzerland,Switzerland,CHE,same,48,48.0,1,2,5,8,False,2024,8,True,Switzerland,Europe,Western Europe,9005582.0,969919786394.884
+2024,Ecuador,Ecuador,ECU,same,49,49.0,1,2,2,5,False,2024,5,True,Ecuador,Americas,South America,18135478.0,123802374000.0
+2024,Portugal,Portugal,PRT,same,50,50.0,1,2,1,4,False,2024,4,True,Portugal,Europe,Southern Europe,10694681.0,313656884870.859
+2024,Greece,Greece,GRC,same,51,51.0,1,1,6,8,False,2024,8,True,Greece,Europe,Southern Europe,10405134.0,256238371778.118
+2024,Argentina,Argentina,ARG,same,52,52.0,1,1,1,3,False,2024,3,True,Argentina,Americas,South America,45696159.0,638365455340.04
+2024,Egypt,Egypt,EGY,same,,52.0,1,1,1,3,False,2024,3,True,Egypt,Africa,Northern Africa,116538258.0,389059910593.1
+2024,Tunisia,Tunisia,TUN,same,,52.0,1,1,1,3,False,2024,3,True,Tunisia,Africa,Northern Africa,12277109.0,51412122479.8468
+2024,Botswana,Botswana,BWA,same,55,55.0,1,1,0,2,False,2024,2,True,Botswana,Africa,Southern Africa,2521139.0,19286251067.5078
+2024,Chile,Chile,CHL,same,,55.0,1,1,0,2,False,2024,2,True,Chile,Americas,South America,19764771.0,329260633698.726
+2024,Saint Lucia,Saint Lucia,LCA,same,,55.0,1,1,0,2,False,2024,2,True,Saint Lucia,Americas,Caribbean,179744.0,2605148148.14815
+2024,Uganda,Uganda,UGA,same,,55.0,1,1,0,2,False,2024,2,True,Uganda,Africa,Eastern Africa,50015092.0,53911907079.0485
+2024,Dominican Republic,Dominican Republic,DOM,same,59,59.0,1,0,2,3,False,2024,3,True,Dominican Republic,Americas,Caribbean,11427557.0,124282245638.568
+2024,Guatemala,Guatemala,GTM,same,60,60.0,1,0,1,2,False,2024,2,True,Guatemala,Americas,Central America,18406359.0,113215575150.885
+2024,Morocco,Morocco,MAR,same,,60.0,1,0,1,2,False,2024,2,True,Morocco,Africa,Northern Africa,38081173.0,160610994054.734
+2024,Dominica,Dominica,DMA,same,62,62.0,1,0,0,1,False,2024,1,True,Dominica,Americas,Caribbean,66205.0,688881481.481481
+2024,Pakistan,Pakistan,PAK,same,,62.0,1,0,0,1,False,2024,1,True,Pakistan,Asia,Southern Asia,251269164.0,371747087751.306
+2024,Turkey,Turkey,TUR,same,64,64.0,0,3,5,8,False,2024,8,True,Turkey,Asia,Western Asia,85518661.0,1359123768774.12
+2024,Mexico,Mexico,MEX,same,65,65.0,0,3,2,5,False,2024,5,True,Mexico,Americas,North America,130861007.0,1830489311088.89
+2024,Armenia,Armenia,ARM,same,66,66.0,0,3,1,4,False,2024,4,True,Armenia,Asia,Western Asia,3033500.0,25955275380.0321
+2024,Colombia,Colombia,COL,same,,66.0,0,3,1,4,False,2024,4,True,Colombia,Americas,South America,52886363.0,420504033143.211
+2024,Kyrgyzstan,Kyrgyzstan,KGZ,same,68,68.0,0,2,4,6,False,2024,6,True,Kyrgyzstan,Asia,Central Asia,7221868.0,18161630698.9052
+2024,North Korea,North Korea,PRK,same,,68.0,0,2,4,6,False,2024,6,True,North Korea,Asia,Eastern Asia,26498823.0,
+2024,Lithuania,Lithuania,LTU,same,70,70.0,0,2,2,4,False,2024,4,True,Lithuania,Europe,Northern Europe,2888278.0,85503938573.5664
+2024,India,India,IND,same,71,71.0,0,1,5,6,False,2024,6,True,India,Asia,Southern Asia,1450935791.0,3760813470500.86
+2024,Moldova,Moldova,MDA,same,72,72.0,0,1,3,4,False,2024,4,True,Moldova,Europe,Eastern Europe,2402306.0,18206842140.7615
+2024,Kosovo,Kosovo,UNK,same,73,73.0,0,1,1,2,False,2024,2,True,Kosovo,Europe,Southeast Europe,1594353.0,11203038332.3359
+2024,Cyprus,Cyprus,CYP,same,74,74.0,0,1,0,1,False,2024,1,True,Cyprus,Europe,Southern Europe,1358282.0,37634551820.7367
+2024,Fiji,Fiji,FJI,same,,74.0,0,1,0,1,False,2024,1,True,Fiji,Oceania,Melanesia,928784.0,5968125909.27126
+2024,Jordan,Jordan,JOR,same,,74.0,0,1,0,1,False,2024,1,True,Jordan,Asia,Western Asia,11552876.0,58618380563.3803
+2024,Mongolia,Mongolia,MNG,same,,74.0,0,1,0,1,False,2024,1,True,Mongolia,Asia,Eastern Asia,3524788.0,23794540024.5132
+2024,Panama,Panama,PAN,same,,74.0,0,1,0,1,False,2024,1,True,Panama,Americas,Central America,4515577.0,86523959100.0
+2024,Tajikistan,Tajikistan,TJK,same,79,79.0,0,0,3,3,False,2024,3,True,Tajikistan,Asia,Central Asia,10590927.0,14425113699.7925
+2024,Albania,Albania,ALB,same,80,80.0,0,0,2,2,False,2024,2,True,Albania,Europe,Southeast Europe,2377128.0,27037474263.2977
+2024,Grenada,Grenada,GRD,same,,80.0,0,0,2,2,False,2024,2,True,Grenada,Americas,Caribbean,117207.0,1351270370.37037
+2024,Malaysia,Malaysia,MYS,same,,80.0,0,0,2,2,False,2024,2,True,Malaysia,Asia,South-Eastern Asia,35557673.0,422227005428.688
+2024,Puerto Rico,Puerto Rico,PRI,same,,80.0,0,0,2,2,False,2024,2,True,Puerto Rico,Americas,Caribbean,3202521.0,126029527033.705
+2024,Cape Verde,Cape Verde,CPV,same,84,84.0,0,0,1,1,False,2024,1,True,Cabo Verde,Africa,Western Africa,524877.0,2713721857.39153
+2024,Ivory Coast,Ivory Coast,CIV,same,,84.0,0,0,1,1,False,2024,1,True,Ivory Coast,Africa,Western Africa,31934230.0,87113179149.284
+2024,Peru,Peru,PER,same,,84.0,0,0,1,1,False,2024,1,True,Peru,Americas,South America,34217848.0,291751523018.903
+2024,Qatar,Qatar,QAT,same,,84.0,0,0,1,1,False,2024,1,True,Qatar,Asia,Western Asia,2857822.0,216294505494.505
+2024,Refugee Olympic Team,Refugee Olympic Team,,no_current_country,,84.0,0,0,1,1,False,2024,1,False,,,,,
+2024,Singapore,Singapore,SGP,same,,84.0,0,0,1,1,False,2024,1,True,Singapore,Asia,South-Eastern Asia,6036860.0,572877260178.427
+2024,Slovakia,Slovakia,SVK,same,,84.0,0,0,1,1,False,2024,1,True,Slovakia,Europe,Central Europe,5422069.0,140934076532.375
+2024,Zambia,Zambia,ZMB,same,,84.0,0,0,1,1,False,2024,1,True,Zambia,Africa,Eastern Africa,21314956.0,25303185342.2511

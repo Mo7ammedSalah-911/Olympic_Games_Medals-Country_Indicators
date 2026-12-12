@@ -34,7 +34,18 @@
 
 ## countries_api
 
-- Profile unavailable: input file is pending.
+- Shape: 250 rows x 7 columns
+- Duplicate rows: 0
+
+### Columns with highest missing share
+
+| Column | Missing | Missing share |
+|---|---:|---:|
+| cioc | 44 | 17.6% |
+| subregion | 5 | 2.0% |
+| cca2 | 1 | 0.4% |
+| cca3 | 0 | 0.0% |
+| name_common | 0 | 0.0% |
 
 ## medals_parsed
 

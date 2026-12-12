@@ -1,0 +1,49 @@
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
+1972,Soviet Union,Soviet Union,,no_current_country,1.0,50,27,22,99,False
+1972,United States,United States,,no_current_country,2.0,33,31,30,94,True
+1972,East Germany,East Germany,DEU,successor,3.0,20,23,23,66,False
+1972,West Germany,West Germany,DEU,successor,4.0,13,11,16,40,True
+1972,Japan,Japan,,no_current_country,5.0,13,8,8,29,False
+1972,Australia,Australia,,no_current_country,6.0,8,7,2,17,True
+1972,Poland,Poland,,no_current_country,7.0,7,5,9,21,False
+1972,Hungary,Hungary,,no_current_country,8.0,6,13,16,35,False
+1972,Bulgaria,Bulgaria,,no_current_country,9.0,6,10,5,21,False
+1972,Italy,Italy,,no_current_country,10.0,5,3,10,18,False
+1972,Sweden,Sweden,,no_current_country,11.0,4,6,6,16,False
+1972,Great Britain,Great Britain,,no_current_country,12.0,4,5,9,18,False
+1972,Romania,Romania,,no_current_country,13.0,3,6,7,16,False
+1972,Cuba,Cuba,,no_current_country,14.0,3,1,4,8,False
+1972,Finland,Finland,,no_current_country,,3,1,4,8,False
+1972,Netherlands,Netherlands,,no_current_country,16.0,3,1,1,5,True
+1972,France,France,,no_current_country,17.0,2,4,7,13,False
+1972,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,2,4,2,8,False
+1972,Kenya,Kenya,,no_current_country,19.0,2,3,4,9,False
+1972,Yugoslavia,Yugoslavia,,no_current_country,20.0,2,1,2,5,False
+1972,Norway,Norway,,no_current_country,21.0,2,1,1,4,False
+1972,North Korea,North Korea,,no_current_country,22.0,1,1,3,5,False
+1972,New Zealand,New Zealand,,no_current_country,23.0,1,1,1,3,False
+1972,Uganda,Uganda,,no_current_country,24.0,1,1,0,2,False
+1972,Denmark,Denmark,,no_current_country,25.0,1,0,0,1,False
+1972,Switzerland,Switzerland,,no_current_country,26.0,0,3,0,3,False
+1972,Canada,Canada,,no_current_country,27.0,0,2,3,5,False
+1972,Iran,Iran,,no_current_country,28.0,0,2,1,3,False
+1972,Belgium,Belgium,,no_current_country,29.0,0,2,0,2,False
+1972,Greece,Greece,,no_current_country,,0,2,0,2,False
+1972,Austria,Austria,,no_current_country,31.0,0,1,2,3,False
+1972,Colombia,Colombia,,no_current_country,,0,1,2,3,False
+1972,Argentina,Argentina,,no_current_country,33.0,0,1,0,1,False
+1972,Lebanon,Lebanon,,no_current_country,,0,1,0,1,False
+1972,Mexico,Mexico,,no_current_country,,0,1,0,1,False
+1972,Mongolia,Mongolia,,no_current_country,,0,1,0,1,True
+1972,Pakistan,Pakistan,,no_current_country,,0,1,0,1,False
+1972,South Korea,South Korea,,no_current_country,,0,1,0,1,False
+1972,Tunisia,Tunisia,,no_current_country,,0,1,0,1,False
+1972,Turkey,Turkey,,no_current_country,,0,1,0,1,False
+1972,Brazil,Brazil,,no_current_country,41.0,0,0,2,2,False
+1972,Ethiopia,Ethiopia,,no_current_country,,0,0,2,2,False
+1972,Ghana,Ghana,,no_current_country,43.0,0,0,1,1,False
+1972,India,India,,no_current_country,,0,0,1,1,False
+1972,Jamaica,Jamaica,,no_current_country,,0,0,1,1,False
+1972,Niger,Niger,,no_current_country,,0,0,1,1,False
+1972,Nigeria,Nigeria,,no_current_country,,0,0,1,1,False
+1972,Spain,Spain,,no_current_country,,0,0,1,1,True
