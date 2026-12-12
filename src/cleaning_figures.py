@@ -1,5 +1,6 @@
 """Generate R4's missingness and aggregate-removal figures from saved data."""
 
+from pathlib import Path
 from typing import Any
 
 import pandas as pd
@@ -13,23 +14,29 @@ from .plot_utils import save_box_plot, save_grouped_bar_plot
 LOGGER = get_logger("cleaning_figures")
 
 
-def _read_required(path: str) -> pd.DataFrame:
+def _read_required(path: Path) -> pd.DataFrame:
     """Fail clearly when a figure's source table is unavailable instead of drawing sample data."""
-    file_path = PROJECT_ROOT / path
-    if not file_path.exists():
-        raise MissingDependencyError(f"Cleaning figure input is missing: {file_path}")
-    return pd.read_csv(file_path)
+    if not path.exists():
+        raise MissingDependencyError(f"Cleaning figure input is missing: {path}")
+    return pd.read_csv(path)
 
 
-def make_cleaning_figures() -> dict[str, Any]:
+def make_cleaning_figures(sample_n: int | None = None) -> dict[str, Any]:
     """Draw the two R4 figures from actual parsed/cleaned inputs for reproducible comparisons."""
-    interim = str(get("paths", "interim"))
-    parsed_files = sorted((PROJECT_ROOT / interim / "medals_parsed").glob("games_*.csv"))
-    clean_files = sorted((PROJECT_ROOT / interim / "medals_clean").glob("games_*.csv"))
-    if not parsed_files or not clean_files:
-        raise MissingDependencyError("Figure 1 needs parsed and cleaned per-Games medal files")
+    interim = PROJECT_ROOT / str(get("paths", "interim"))
+    output_dir = PROJECT_ROOT / str(get("paths", "figures"))
+    if sample_n is not None:
+        parsed_dir = interim / "medals_parsed" / "sample"
+        interim = interim / "sample"
+        output_dir = PROJECT_ROOT / str(get("paths", "reports")) / "sample" / "figures"
+    else:
+        parsed_dir = interim / "medals_parsed"
+    parsed_files = sorted(parsed_dir.glob("games_*.csv"))
+    clean_path = interim / "medals_clean.csv"
+    if not parsed_files or not clean_path.exists():
+        raise MissingDependencyError("Figure 1 needs parsed and cleaned medal tables")
     parsed = pd.concat([pd.read_csv(path) for path in parsed_files], ignore_index=True)
-    cleaned = pd.concat([pd.read_csv(path) for path in clean_files], ignore_index=True)
+    cleaned = pd.read_csv(clean_path)
     shared = [
         column for column in ["games_year", "rank_raw", "gold", "silver", "bronze", "total_raw", "host_flag"]
         if column in parsed.columns and column in cleaned.columns
@@ -43,11 +50,17 @@ def make_cleaning_figures() -> dict[str, Any]:
         missingness, "column", "figure_1_missingness_before_after.png",
         "Missing values before and after cleaning",
         "Share of missing values (%)", "Medal-table column",
+        sort_by="before",
+        ascending=True,
+        output_dir=output_dir,
     )
 
     figure_year = int(get("figure_games_year"))
-    raw_population = _read_required(f"{interim}\\wb_population_raw.csv")
-    clean_population = _read_required(f"{interim}\\wb_population_clean_wide.csv")
+    raw_population_path = PROJECT_ROOT / str(get("paths", "interim")) / "wb_population_raw.csv"
+    if sample_n is not None:
+        raw_population_path = raw_population_path.with_name("wb_population_raw_sample.csv")
+    raw_population = _read_required(raw_population_path)
+    clean_population = _read_required(interim / "wb_population_clean_wide.csv")
     year_column = str(figure_year)
     if year_column not in raw_population or year_column not in clean_population:
         raise KeyError(f"Population tables do not contain configured year {figure_year}")
@@ -62,6 +75,7 @@ def make_cleaning_figures() -> dict[str, Any]:
         f"Population before and after aggregate removal ({figure_year})",
         "Cleaning stage",
         "Population (people)",
+        output_dir=output_dir,
     )
     result = {
         "figure_1_path": missing_path,

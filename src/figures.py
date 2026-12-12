@@ -15,9 +15,12 @@ from .plot_utils import save_bar_plot, save_scatter_plot
 LOGGER = get_logger("figures")
 
 
-def _configured_path(section: str, filename: str) -> Path:
+def _configured_path(section: str, filename: str, sample_n: int | None = None) -> Path:
     """Resolve data paths from config so figure generation uses the same pipeline outputs."""
-    return PROJECT_ROOT / str(get("paths", section)) / filename
+    path = PROJECT_ROOT / str(get("paths", section))
+    if sample_n is not None and section == "interim":
+        path = path / "sample"
+    return path / filename
 
 
 def _read_required(path: Path) -> pd.DataFrame:
@@ -31,11 +34,11 @@ def _missingness_summary() -> tuple[int, float, float]:
     """Compare missing-value shares on fields present in both parsed and cleaned medal tables."""
     interim = PROJECT_ROOT / str(get("paths", "interim"))
     parsed_files = sorted((interim / "medals_parsed").glob("games_*.csv"))
-    clean_files = sorted((interim / "medals_clean").glob("games_*.csv"))
-    if not parsed_files or not clean_files:
-        raise MissingDependencyError("Figure 1 needs parsed and cleaned Games files")
+    clean_path = interim / "medals_clean.csv"
+    if not parsed_files or not clean_path.exists():
+        raise MissingDependencyError("Figure 1 needs parsed and cleaned medal tables")
     parsed = pd.concat([pd.read_csv(path) for path in parsed_files], ignore_index=True)
-    clean = pd.concat([pd.read_csv(path) for path in clean_files], ignore_index=True)
+    clean = pd.read_csv(clean_path)
     columns = [
         column for column in ["games_year", "rank_raw", "gold", "silver", "bronze", "total_raw", "host_flag"]
         if column in parsed and column in clean
@@ -45,7 +48,7 @@ def _missingness_summary() -> tuple[int, float, float]:
     return len(columns), sum(before) / len(before) if before else 0.0, sum(after) / len(after) if after else 0.0
 
 
-def _make_egypt_figure(final_dir: Path) -> dict[str, Any]:
+def _make_egypt_figure(final_dir: Path, output_dir: Path) -> dict[str, Any]:
     """Aggregate mapped Egypt team rows per Games so each bar represents one event."""
     egypt = _read_required(final_dir / "egypt_case_study.csv")
     medals = egypt.groupby("games_year", as_index=False).agg(total_calc=("total_calc", "sum"))
@@ -55,18 +58,23 @@ def _make_egypt_figure(final_dir: Path) -> dict[str, Any]:
         "total_calc",
         "figure_4_egypt_medals.png",
         "Egypt medals across Summer Olympic Games",
-        "Games year",
-        "Medals (count)",
+        "Games year (year)",
+        "Total medals (count)",
+        sort_by="games_year",
+        output_dir=output_dir,
     )
     return {
         "games": len(medals),
         "medals": int(medals["total_calc"].sum()),
         "first_year": int(medals["games_year"].min()) if len(medals) else None,
         "last_year": int(medals["games_year"].max()) if len(medals) else None,
+        "uar_included": bool(
+            egypt["team_original"].astype(str).str.contains("Arab Republic", case=False).any()
+        ) if "team_original" in egypt else False,
     }
 
 
-def _make_gdp_figure(final_dir: Path, games_year: int) -> dict[str, Any]:
+def _make_gdp_figure(final_dir: Path, games_year: int, output_dir: Path) -> dict[str, Any]:
     """Sum team medals by country before plotting against the same held-year GDP value."""
     final = _read_required(final_dir / "medals_by_games_team.csv")
     year = pd.to_numeric(final["games_year"], errors="coerce")
@@ -86,10 +94,13 @@ def _make_gdp_figure(final_dir: Path, games_year: int) -> dict[str, Any]:
         "total_calc",
         "figure_5_medals_vs_gdp.png",
         f"Medals and GDP at the {games_year} Summer Olympics",
-        "GDP (current US dollars; log scale)",
+        "GDP (current US$; log scale)",
         "Medals (count; log scale)",
         log_x=True,
         log_y=True,
+        label_column="name_common",
+        label_top_n=5,
+        output_dir=output_dir,
     )
     return {
         "path": path,
@@ -99,7 +110,7 @@ def _make_gdp_figure(final_dir: Path, games_year: int) -> dict[str, Any]:
     }
 
 
-def _make_efficiency_figure(final_dir: Path, games_year: int) -> dict[str, Any]:
+def _make_efficiency_figure(final_dir: Path, games_year: int, output_dir: Path) -> dict[str, Any]:
     """Show the top configured number of eligible countries in descending per-million order."""
     ranking_path = final_dir / "efficiency_ranking.csv"
     ranking = _read_required(ranking_path)
@@ -109,8 +120,10 @@ def _make_efficiency_figure(final_dir: Path, games_year: int) -> dict[str, Any]:
     ].copy()
     top_n = int(get("analysis", "ranking_top_n"))
     top = selected.sort_values("medals_per_million", ascending=False, kind="stable").head(top_n)
-    if top.empty:
-        raise MissingDependencyError(f"No eligible efficiency ranking for Games year {games_year}")
+    if len(top) != top_n:
+        raise MissingDependencyError(
+            f"Expected {top_n} eligible countries for Games year {games_year}, found {len(top)}"
+        )
     save_bar_plot(
         top,
         "name_common",
@@ -121,6 +134,7 @@ def _make_efficiency_figure(final_dir: Path, games_year: int) -> dict[str, Any]:
         "Country",
         horizontal=True,
         ascending=True,
+        output_dir=output_dir,
     )
     first = top.sort_values("medals_per_million", ascending=False, kind="stable").iloc[0]
     return {
@@ -144,6 +158,7 @@ def write_visualization_notes(
     egypt: dict[str, Any],
     gdp: dict[str, Any],
     efficiency: dict[str, Any],
+    output_path: Path | None = None,
 ) -> Path:
     """Generate short figure findings from measured dataframe values rather than typed results."""
     main = next(
@@ -170,12 +185,18 @@ def write_visualization_notes(
         "## Figure 3: Main merge outcomes",
         "",
         f"The medals-to-countries merge preserved {main['rows_after']} medal rows: "
-        f"{main['matched_rows']} matched country metadata and {main['left_only_rows']} had no match.",
+        f"{main['matched_rows']} matched, {main['left_only_rows']} were left-only, and "
+        f"{main['right_only_rows']} were right-only.",
         "",
         "## Figure 4: Egypt medals",
         "",
         f"Egypt has {egypt['medals']} mapped medals across {egypt['games']} Games "
-        f"({egypt['first_year']}–{egypt['last_year']}); 1960 UAR remains unmapped and is not included.",
+        f"({egypt['first_year']}–{egypt['last_year']}); "
+        + (
+            "1960 United Arab Republic is included through the configured historical-to-current mapping."
+            if egypt["uar_included"]
+            else "1960 United Arab Republic is not included because its mapping is still unresolved."
+        ),
         "",
         "## Figure 5: Medals versus GDP",
         "",
@@ -188,7 +209,7 @@ def write_visualization_notes(
         f"{efficiency['top_value']:.3f} medals per million people; {efficiency['top_n']} eligible countries are shown.",
         "",
     ]
-    path = PROJECT_ROOT / str(get("paths", "reports")) / "visualization_notes.md"
+    path = output_path or (PROJECT_ROOT / str(get("paths", "reports")) / "visualization_notes.md")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(lines), encoding="utf-8")
     return path
@@ -197,22 +218,31 @@ def write_visualization_notes(
 def make_all_figures(sample_n: int | None = None, **_: object) -> None:
     """Regenerate R4, R2 and R5 figures when their saved upstream datasets are available."""
     final_dir = PROJECT_ROOT / str(get("paths", "final"))
+    output_dir = PROJECT_ROOT / str(get("paths", "figures"))
+    notes_path = PROJECT_ROOT / str(get("paths", "reports")) / "visualization_notes.md"
     if sample_n is not None:
         final_dir = final_dir / "sample"
+        output_dir = PROJECT_ROOT / str(get("paths", "reports")) / "sample" / "figures"
+        notes_path = PROJECT_ROOT / str(get("paths", "reports")) / "sample" / "visualization_notes.md"
     from .cleaning_figures import make_cleaning_figures
 
-    cleaning = make_cleaning_figures()
-    merge_log = _read_merge_log()
-    merge_figure = PROJECT_ROOT / str(get("paths", "figures")) / "figure_3_merge_counts.png"
+    cleaning = make_cleaning_figures(sample_n)
+    merge_path = _configured_path("interim", "merge_log.json", sample_n)
+    if not merge_path.exists():
+        raise MissingDependencyError(f"Integration merge log is missing: {merge_path}")
+    merge_log = json.loads(merge_path.read_text(encoding="utf-8"))
+    merge_figure = output_dir / "figure_3_merge_counts.png"
     if not merge_figure.exists():
         from .integration_report import write_figure_3
 
         write_figure_3(merge_log, merge_figure)
     games_year = int(get("figure_games_year"))
-    egypt = _make_egypt_figure(final_dir)
-    gdp = _make_gdp_figure(final_dir, games_year)
-    efficiency = _make_efficiency_figure(final_dir, games_year)
-    notes_path = write_visualization_notes(cleaning, merge_log, egypt, gdp, efficiency)
+    egypt = _make_egypt_figure(final_dir, output_dir)
+    gdp = _make_gdp_figure(final_dir, games_year, output_dir)
+    efficiency = _make_efficiency_figure(final_dir, games_year, output_dir)
+    notes_path = write_visualization_notes(
+        cleaning, merge_log, egypt, gdp, efficiency, output_path=notes_path
+    )
     LOGGER.info("Generated all six project figures and notes at %s", notes_path)
 
 
