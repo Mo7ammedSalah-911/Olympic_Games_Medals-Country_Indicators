@@ -1,0 +1,81 @@
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
+2000,United States,United States,,no_current_country,1.0,37,24,32,93,True
+2000,Russia,Russia,,no_current_country,2.0,32,28,29,89,True
+2000,China,China,,no_current_country,3.0,28,16,14,58,False
+2000,Australia,Australia,,no_current_country,4.0,16,25,17,58,True
+2000,Germany,Germany,,no_current_country,5.0,13,17,26,56,True
+2000,France,France,,no_current_country,6.0,13,14,11,38,False
+2000,Italy,Italy,,no_current_country,7.0,13,8,13,34,False
+2000,Netherlands,Netherlands,,no_current_country,8.0,12,9,4,25,False
+2000,Cuba,Cuba,,no_current_country,9.0,11,11,7,29,False
+2000,Great Britain,Great Britain,,no_current_country,10.0,11,10,7,28,False
+2000,Romania,Romania,,no_current_country,11.0,11,6,9,26,True
+2000,South Korea,South Korea,,no_current_country,12.0,8,10,10,28,True
+2000,Hungary,Hungary,,no_current_country,13.0,8,6,3,17,False
+2000,Poland,Poland,,no_current_country,14.0,6,5,3,14,False
+2000,Japan,Japan,,no_current_country,15.0,5,8,5,18,False
+2000,Bulgaria,Bulgaria,,no_current_country,16.0,5,6,2,13,False
+2000,Greece,Greece,,no_current_country,17.0,4,6,3,13,False
+2000,Sweden,Sweden,,no_current_country,18.0,4,5,3,12,False
+2000,Norway,Norway,,no_current_country,19.0,4,3,3,10,False
+2000,Ethiopia,Ethiopia,,no_current_country,20.0,4,1,3,8,False
+2000,Ukraine,Ukraine,,no_current_country,21.0,3,10,10,23,False
+2000,Kazakhstan,Kazakhstan,,no_current_country,22.0,3,4,0,7,False
+2000,Belarus,Belarus,,no_current_country,23.0,3,3,11,17,False
+2000,Canada,Canada,,no_current_country,24.0,3,3,8,14,False
+2000,Spain,Spain,,no_current_country,25.0,3,3,5,11,False
+2000,Turkey,Turkey,,no_current_country,26.0,3,0,2,5,True
+2000,Iran,Iran,,no_current_country,27.0,3,0,1,4,False
+2000,Czech Republic,Czech Republic,,no_current_country,28.0,2,3,3,8,False
+2000,Kenya,Kenya,,no_current_country,29.0,2,3,2,7,False
+2000,Denmark,Denmark,,no_current_country,30.0,2,3,1,6,False
+2000,Finland,Finland,,no_current_country,31.0,2,1,1,4,False
+2000,Austria,Austria,,no_current_country,32.0,2,1,0,3,False
+2000,Lithuania,Lithuania,,no_current_country,33.0,2,0,3,5,False
+2000,Azerbaijan,Azerbaijan,,no_current_country,34.0,2,0,1,3,False
+2000,Bahamas,Bahamas,,no_current_country,,2,0,1,3,True
+2000,Slovenia,Slovenia,,no_current_country,36.0,2,0,0,2,False
+2000,Switzerland,Switzerland,,no_current_country,37.0,1,6,2,9,False
+2000,Indonesia,Indonesia,,no_current_country,38.0,1,3,2,6,False
+2000,Slovakia,Slovakia,,no_current_country,39.0,1,3,1,5,False
+2000,Mexico,Mexico,,no_current_country,40.0,1,2,3,6,False
+2000,Nigeria,Nigeria,,no_current_country,41.0,1,2,0,3,True
+2000,Algeria,Algeria,,no_current_country,42.0,1,1,3,5,False
+2000,Uzbekistan,Uzbekistan,,no_current_country,43.0,1,1,2,4,False
+2000,FR Yugoslavia,FR Yugoslavia,,no_current_country,44.0,1,1,1,3,False
+2000,Latvia,Latvia,,no_current_country,,1,1,1,3,False
+2000,New Zealand,New Zealand,,no_current_country,46.0,1,0,3,4,False
+2000,Estonia,Estonia,,no_current_country,47.0,1,0,2,3,False
+2000,Thailand,Thailand,,no_current_country,,1,0,2,3,False
+2000,Croatia,Croatia,,no_current_country,49.0,1,0,1,2,False
+2000,Cameroon,Cameroon,,no_current_country,50.0,1,0,0,1,False
+2000,Colombia,Colombia,,no_current_country,,1,0,0,1,False
+2000,Mozambique,Mozambique,,no_current_country,,1,0,0,1,False
+2000,Brazil,Brazil,,no_current_country,53.0,0,6,6,12,False
+2000,Jamaica,Jamaica,,no_current_country,54.0,0,6,3,9,True
+2000,Belgium,Belgium,,no_current_country,55.0,0,2,3,5,False
+2000,South Africa,South Africa,,no_current_country,,0,2,3,5,False
+2000,Argentina,Argentina,,no_current_country,57.0,0,2,2,4,False
+2000,Chinese Taipei,Chinese Taipei,,no_current_country,58.0,0,1,4,5,False
+2000,Morocco,Morocco,,no_current_country,,0,1,4,5,False
+2000,North Korea,North Korea,,no_current_country,60.0,0,1,3,4,False
+2000,Moldova,Moldova,,no_current_country,61.0,0,1,1,2,False
+2000,Saudi Arabia,Saudi Arabia,,no_current_country,,0,1,1,2,False
+2000,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,1,1,2,False
+2000,Ireland,Ireland,,no_current_country,64.0,0,1,0,1,False
+2000,Sri Lanka,Sri Lanka,,no_current_country,,0,1,0,1,True
+2000,Uruguay,Uruguay,,no_current_country,,0,1,0,1,False
+2000,Vietnam,Vietnam,,no_current_country,,0,1,0,1,False
+2000,Georgia,Georgia,,no_current_country,68.0,0,0,6,6,False
+2000,Costa Rica,Costa Rica,,no_current_country,69.0,0,0,2,2,False
+2000,Portugal,Portugal,,no_current_country,,0,0,2,2,False
+2000,Armenia,Armenia,,no_current_country,71.0,0,0,1,1,False
+2000,Barbados,Barbados,,no_current_country,,0,0,1,1,False
+2000,Chile,Chile,,no_current_country,,0,0,1,1,False
+2000,Iceland,Iceland,,no_current_country,,0,0,1,1,False
+2000,India,India,,no_current_country,,0,0,1,1,False
+2000,Israel,Israel,,no_current_country,,0,0,1,1,False
+2000,Kuwait,Kuwait,,no_current_country,,0,0,1,1,False
+2000,Kyrgyzstan,Kyrgyzstan,,no_current_country,,0,0,1,1,False
+2000,Macedonia,Macedonia,,no_current_country,,0,0,1,1,False
+2000,Qatar,Qatar,,no_current_country,,0,0,1,1,False

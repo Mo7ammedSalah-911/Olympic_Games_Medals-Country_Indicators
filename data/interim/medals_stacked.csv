@@ -1,0 +1,1432 @@
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag,held_year,total_calc,indicator_available
+1896,United States,United States,,no_current_country,1,11,7,2,20,False,1896,20,False
+1896,Greece,Greece,,no_current_country,2,10,18,19,47,True,1896,47,False
+1896,Germany,Germany,,no_current_country,3,6,5,2,13,False,1896,13,False
+1896,France,France,,no_current_country,4,5,4,2,11,False,1896,11,False
+1896,Great Britain,Great Britain,,no_current_country,5,2,3,2,7,False,1896,7,False
+1896,Hungary,Hungary,,no_current_country,6,2,1,3,6,False,1896,6,False
+1896,Austria,Austria,,no_current_country,7,2,1,2,5,False,1896,5,False
+1896,Australia,Australia,,no_current_country,8,2,0,0,2,False,1896,2,False
+1896,Denmark,Denmark,,no_current_country,9,1,2,3,6,False,1896,6,False
+1896,Switzerland,Switzerland,,no_current_country,10,1,2,0,3,False,1896,3,False
+1896,Mixed team,Mixed team,,no_current_country,11,1,0,1,2,False,1896,2,False
+1900,France,France,,no_current_country,1.0,31,41,40,112,True,1900,112,False
+1900,United States,United States,,no_current_country,2.0,20,13,15,48,False,1900,48,False
+1900,Great Britain,Great Britain,,no_current_country,3.0,20,8,9,37,True,1900,37,False
+1900,Belgium,Belgium,,no_current_country,4.0,6,6,6,18,False,1900,18,False
+1900,Switzerland,Switzerland,,no_current_country,5.0,6,3,1,10,False,1900,10,False
+1900,Germany,Germany,,no_current_country,6.0,4,3,2,9,False,1900,9,False
+1900,Italy,Italy,,no_current_country,7.0,3,2,0,5,False,1900,5,False
+1900,Denmark,Denmark,,no_current_country,8.0,1,3,2,6,False,1900,6,False
+1900,Mixed team,Mixed team,,no_current_country,9.0,1,2,3,6,False,1900,6,False
+1900,Netherlands,Netherlands,,no_current_country,,1,2,3,6,False,1900,6,False
+1900,Hungary,Hungary,,no_current_country,11.0,1,2,2,5,False,1900,5,False
+1900,Cuba,Cuba,,no_current_country,12.0,1,1,0,2,False,1900,2,False
+1900,Spain,Spain,,no_current_country,13.0,1,0,0,1,False,1900,1,False
+1900,Austria,Austria,,no_current_country,14.0,0,3,3,6,False,1900,6,False
+1900,Norway,Norway,,no_current_country,15.0,0,2,3,5,False,1900,5,False
+1900,India,India,,no_current_country,16.0,0,2,0,2,False,1900,2,False
+1900,Bohemia,Bohemia,,no_current_country,17.0,0,1,1,2,False,1900,2,False
+1900,Australia,Australia,,no_current_country,18.0,0,0,3,3,False,1900,3,False
+1900,Sweden,Sweden,,no_current_country,19.0,0,0,1,1,False,1900,1,False
+1904,United States,United States,,no_current_country,1,80,85,83,248,True,1904,248,False
+1904,Germany,Germany,,no_current_country,2,5,4,5,14,False,1904,14,False
+1904,Canada,Canada,,no_current_country,3,4,1,1,6,False,1904,6,False
+1904,Cuba,Cuba,,no_current_country,4,3,0,0,3,False,1904,3,False
+1904,Hungary,Hungary,,no_current_country,5,2,1,1,4,False,1904,4,False
+1904,Great Britain,Great Britain,,no_current_country,6,1,1,0,2,False,1904,2,False
+1904,Greece,Greece,,no_current_country,7,1,0,1,2,False,1904,2,False
+1904,Mixed team,Mixed team,,no_current_country,8,1,0,0,1,False,1904,1,False
+1908,Great Britain,Great Britain,,no_current_country,1.0,56,51,39,146,True,1908,146,False
+1908,United States,United States,,no_current_country,2.0,23,12,12,47,False,1908,47,False
+1908,Sweden,Sweden,,no_current_country,3.0,8,6,11,25,False,1908,25,False
+1908,France,France,,no_current_country,4.0,5,5,9,19,False,1908,19,False
+1908,Germany,Germany,,no_current_country,5.0,3,5,5,13,False,1908,13,False
+1908,Hungary,Hungary,,no_current_country,6.0,3,4,2,9,False,1908,9,False
+1908,Canada,Canada,,no_current_country,7.0,3,3,10,16,False,1908,16,False
+1908,Norway,Norway,,no_current_country,8.0,2,3,3,8,False,1908,8,False
+1908,Italy,Italy,,no_current_country,9.0,2,2,0,4,False,1908,4,False
+1908,Belgium,Belgium,,no_current_country,10.0,1,5,2,8,False,1908,8,False
+1908,Australasia,Australasia,,no_current_country,11.0,1,2,2,5,False,1908,5,False
+1908,Russian Empire,Russian Empire,,no_current_country,12.0,1,2,0,3,False,1908,3,False
+1908,Finland,Finland,,no_current_country,13.0,1,1,3,5,False,1908,5,False
+1908,South Africa,South Africa,,no_current_country,14.0,1,1,0,2,False,1908,2,False
+1908,Greece,Greece,,no_current_country,15.0,0,3,1,4,False,1908,4,False
+1908,Denmark,Denmark,,no_current_country,16.0,0,2,3,5,False,1908,5,False
+1908,Bohemia,Bohemia,,no_current_country,17.0,0,0,2,2,False,1908,2,False
+1908,Netherlands,Netherlands,,no_current_country,,0,0,2,2,False,1908,2,False
+1908,Austria,Austria,,no_current_country,19.0,0,0,1,1,False,1908,1,False
+1912,United States,United States,,no_current_country,1.0,26,19,19,64,False,1912,64,False
+1912,Sweden,Sweden,,no_current_country,2.0,23,25,17,65,True,1912,65,False
+1912,Great Britain,Great Britain,,no_current_country,3.0,10,15,16,41,False,1912,41,False
+1912,Finland,Finland,,no_current_country,4.0,9,8,9,26,False,1912,26,False
+1912,France,France,,no_current_country,5.0,7,5,3,15,False,1912,15,False
+1912,Germany,Germany,,no_current_country,6.0,6,13,7,26,False,1912,26,False
+1912,South Africa,South Africa,,no_current_country,7.0,4,2,0,6,False,1912,6,False
+1912,Norway,Norway,,no_current_country,8.0,3,2,5,10,False,1912,10,False
+1912,Canada,Canada,,no_current_country,9.0,3,2,3,8,False,1912,8,False
+1912,Hungary,Hungary,,no_current_country,,3,2,3,8,False,1912,8,False
+1912,Italy,Italy,,no_current_country,11.0,3,1,2,6,False,1912,6,False
+1912,Australasia,Australasia,,no_current_country,12.0,2,2,3,7,False,1912,7,False
+1912,Belgium,Belgium,,no_current_country,13.0,2,1,3,6,False,1912,6,False
+1912,Denmark,Denmark,,no_current_country,14.0,1,6,5,12,False,1912,12,False
+1912,Greece,Greece,,no_current_country,15.0,1,0,1,2,False,1912,2,False
+1912,Switzerland,Switzerland,,no_current_country,16.0,1,0,0,1,False,1912,1,False
+1912,Russian Empire,Russian Empire,,no_current_country,17.0,0,2,3,5,False,1912,5,False
+1912,Austria,Austria,,no_current_country,18.0,0,2,2,4,False,1912,4,False
+1912,Netherlands,Netherlands,,no_current_country,19.0,0,0,3,3,False,1912,3,False
+1920,United States,United States,,no_current_country,1.0,41,27,27,95,False,1920,95,False
+1920,Sweden,Sweden,,no_current_country,2.0,19,20,25,64,False,1920,64,False
+1920,Finland,Finland,,no_current_country,3.0,15,10,9,34,False,1920,34,False
+1920,Great Britain,Great Britain,,no_current_country,4.0,14,15,13,42,False,1920,42,False
+1920,Belgium,Belgium,,no_current_country,5.0,14,11,11,36,True,1920,36,False
+1920,Norway,Norway,,no_current_country,6.0,13,9,9,31,False,1920,31,False
+1920,Italy,Italy,,no_current_country,7.0,13,5,5,23,False,1920,23,False
+1920,France,France,,no_current_country,8.0,9,19,13,41,False,1920,41,False
+1920,Netherlands,Netherlands,,no_current_country,9.0,4,2,5,11,False,1920,11,False
+1920,Denmark,Denmark,,no_current_country,10.0,3,9,1,13,False,1920,13,False
+1920,South Africa,South Africa,,no_current_country,11.0,3,4,3,10,False,1920,10,False
+1920,Canada,Canada,,no_current_country,12.0,3,3,3,9,False,1920,9,False
+1920,Switzerland,Switzerland,,no_current_country,13.0,2,2,7,11,False,1920,11,False
+1920,Estonia,Estonia,,no_current_country,14.0,1,2,0,3,False,1920,3,False
+1920,Brazil,Brazil,,no_current_country,15.0,1,1,1,3,False,1920,3,False
+1920,Australia,Australia,,no_current_country,16.0,0,2,1,3,False,1920,3,False
+1920,Japan,Japan,,no_current_country,17.0,0,2,0,2,False,1920,2,False
+1920,Spain,Spain,,no_current_country,,0,2,0,2,False,1920,2,False
+1920,Greece,Greece,,no_current_country,19.0,0,1,0,1,False,1920,1,False
+1920,Luxembourg,Luxembourg,,no_current_country,,0,1,0,1,False,1920,1,False
+1920,Czechoslovakia,Czechoslovakia,,no_current_country,21.0,0,0,2,2,False,1920,2,False
+1920,New Zealand,New Zealand,,no_current_country,22.0,0,0,1,1,False,1920,1,False
+1924,United States,United States,,no_current_country,1.0,45,27,27,99,False,1924,99,False
+1924,Finland,Finland,,no_current_country,2.0,14,13,10,37,False,1924,37,False
+1924,France,France,,no_current_country,3.0,13,15,10,38,True,1924,38,False
+1924,Great Britain,Great Britain,,no_current_country,4.0,9,13,12,34,False,1924,34,False
+1924,Italy,Italy,,no_current_country,5.0,8,3,5,16,False,1924,16,False
+1924,Switzerland,Switzerland,,no_current_country,6.0,7,8,10,25,False,1924,25,False
+1924,Norway,Norway,,no_current_country,7.0,5,2,3,10,False,1924,10,False
+1924,Sweden,Sweden,,no_current_country,8.0,4,13,12,29,False,1924,29,False
+1924,Netherlands,Netherlands,,no_current_country,9.0,4,1,5,10,False,1924,10,False
+1924,Belgium,Belgium,,no_current_country,10.0,3,7,3,13,False,1924,13,False
+1924,Australia,Australia,,no_current_country,11.0,3,1,2,6,False,1924,6,False
+1924,Denmark,Denmark,,no_current_country,12.0,2,5,2,9,False,1924,9,False
+1924,Hungary,Hungary,,no_current_country,13.0,2,3,4,9,False,1924,9,False
+1924,Yugoslavia,Yugoslavia,,no_current_country,14.0,2,0,0,2,False,1924,2,False
+1924,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,1,4,5,10,False,1924,10,False
+1924,Argentina,Argentina,,no_current_country,16.0,1,3,2,6,False,1924,6,False
+1924,Estonia,Estonia,,no_current_country,17.0,1,1,4,6,False,1924,6,False
+1924,South Africa,South Africa,,no_current_country,18.0,1,1,1,3,False,1924,3,False
+1924,Uruguay,Uruguay,,no_current_country,19.0,1,0,0,1,False,1924,1,False
+1924,Austria,Austria,,no_current_country,20.0,0,3,1,4,False,1924,4,False
+1924,Canada,Canada,,no_current_country,,0,3,1,4,False,1924,4,False
+1924,Poland,Poland,,no_current_country,22.0,0,1,1,2,False,1924,2,False
+1924,Haiti,Haiti,,no_current_country,23.0,0,0,1,1,False,1924,1,False
+1924,Japan,Japan,,no_current_country,,0,0,1,1,False,1924,1,False
+1924,New Zealand,New Zealand,,no_current_country,,0,0,1,1,False,1924,1,False
+1924,Portugal,Portugal,,no_current_country,,0,0,1,1,False,1924,1,False
+1924,Romania,Romania,,no_current_country,,0,0,1,1,False,1924,1,False
+1928,United States,United States,,no_current_country,1.0,22,18,16,56,False,1928,56,False
+1928,Germany,Germany,,no_current_country,2.0,10,7,14,31,False,1928,31,False
+1928,Finland,Finland,,no_current_country,3.0,8,8,9,25,False,1928,25,False
+1928,Sweden,Sweden,,no_current_country,4.0,7,6,12,25,False,1928,25,False
+1928,Italy,Italy,,no_current_country,5.0,7,5,7,19,False,1928,19,False
+1928,Switzerland,Switzerland,,no_current_country,6.0,7,4,4,15,False,1928,15,False
+1928,France,France,,no_current_country,7.0,6,10,5,21,False,1928,21,False
+1928,Netherlands,Netherlands,,no_current_country,8.0,6,9,4,19,True,1928,19,False
+1928,Hungary,Hungary,,no_current_country,9.0,4,5,0,9,False,1928,9,False
+1928,Canada,Canada,,no_current_country,10.0,4,4,7,15,False,1928,15,False
+1928,Great Britain,Great Britain,,no_current_country,11.0,3,10,7,20,False,1928,20,False
+1928,Argentina,Argentina,,no_current_country,12.0,3,3,1,7,False,1928,7,False
+1928,Denmark,Denmark,,no_current_country,13.0,3,1,2,6,False,1928,6,False
+1928,Czechoslovakia,Czechoslovakia,,no_current_country,14.0,2,5,2,9,False,1928,9,False
+1928,Japan,Japan,,no_current_country,15.0,2,2,1,5,False,1928,5,False
+1928,Estonia,Estonia,,no_current_country,16.0,2,1,2,5,False,1928,5,False
+1928,Egypt,Egypt,,no_current_country,17.0,2,1,1,4,False,1928,4,False
+1928,Austria,Austria,,no_current_country,18.0,2,0,1,3,False,1928,3,False
+1928,Australia,Australia,,no_current_country,19.0,1,2,1,4,False,1928,4,False
+1928,Norway,Norway,,no_current_country,,1,2,1,4,False,1928,4,False
+1928,Poland,Poland,,no_current_country,21.0,1,1,3,5,False,1928,5,False
+1928,Yugoslavia,Yugoslavia,,no_current_country,,1,1,3,5,False,1928,5,False
+1928,South Africa,South Africa,,no_current_country,23.0,1,0,2,3,False,1928,3,False
+1928,India,India,,no_current_country,24.0,1,0,0,1,False,1928,1,False
+1928,Ireland,Ireland,,no_current_country,,1,0,0,1,False,1928,1,False
+1928,New Zealand,New Zealand,,no_current_country,,1,0,0,1,False,1928,1,False
+1928,Spain,Spain,,no_current_country,,1,0,0,1,False,1928,1,False
+1928,Uruguay,Uruguay,,no_current_country,,1,0,0,1,False,1928,1,False
+1928,Belgium,Belgium,,no_current_country,29.0,0,1,2,3,False,1928,3,False
+1928,Chile,Chile,,no_current_country,30.0,0,1,0,1,False,1928,1,False
+1928,Haiti,Haiti,,no_current_country,,0,1,0,1,False,1928,1,False
+1928,Philippines,Philippines,,no_current_country,32.0,0,0,1,1,False,1928,1,False
+1928,Portugal,Portugal,,no_current_country,,0,0,1,1,False,1928,1,False
+1932,United States,United States,,no_current_country,1.0,44,36,30,110,True,1932,110,False
+1932,Italy,Italy,,no_current_country,2.0,12,12,12,36,False,1932,36,False
+1932,France,France,,no_current_country,3.0,11,5,4,20,False,1932,20,False
+1932,Sweden,Sweden,,no_current_country,4.0,10,5,9,24,False,1932,24,False
+1932,Japan,Japan,,no_current_country,5.0,7,7,4,18,False,1932,18,False
+1932,Hungary,Hungary,,no_current_country,6.0,6,5,5,16,False,1932,16,False
+1932,Germany,Germany,,no_current_country,7.0,5,12,7,24,False,1932,24,False
+1932,Finland,Finland,,no_current_country,8.0,5,8,12,25,False,1932,25,False
+1932,Great Britain,Great Britain,,no_current_country,9.0,5,7,5,17,False,1932,17,False
+1932,Poland,Poland,,no_current_country,10.0,3,2,4,9,False,1932,9,False
+1932,Australia,Australia,,no_current_country,11.0,3,1,1,5,False,1932,5,False
+1932,Argentina,Argentina,,no_current_country,12.0,3,1,0,4,False,1932,4,False
+1932,Canada,Canada,,no_current_country,13.0,2,5,9,16,False,1932,16,False
+1932,Netherlands,Netherlands,,no_current_country,14.0,2,5,1,8,False,1932,8,False
+1932,South Africa,South Africa,,no_current_country,15.0,2,0,3,5,False,1932,5,False
+1932,Ireland,Ireland,,no_current_country,16.0,2,0,0,2,False,1932,2,False
+1932,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,1,3,2,6,False,1932,6,False
+1932,Austria,Austria,,no_current_country,18.0,1,1,3,5,False,1932,5,False
+1932,India,India,,no_current_country,19.0,1,0,0,1,False,1932,1,False
+1932,Denmark,Denmark,,no_current_country,20.0,0,5,3,8,False,1932,8,False
+1932,Mexico,Mexico,,no_current_country,21.0,0,2,0,2,False,1932,2,False
+1932,Latvia,Latvia,,no_current_country,22.0,0,1,0,1,False,1932,1,False
+1932,New Zealand,New Zealand,,no_current_country,,0,1,0,1,False,1932,1,False
+1932,Switzerland,Switzerland,,no_current_country,,0,1,0,1,False,1932,1,False
+1932,Philippines,Philippines,,no_current_country,25.0,0,0,3,3,False,1932,3,False
+1932,Belgium,Belgium,,no_current_country,26.0,0,0,1,1,False,1932,1,False
+1932,Spain,Spain,,no_current_country,,0,0,1,1,False,1932,1,False
+1932,Uruguay,Uruguay,,no_current_country,,0,0,1,1,False,1932,1,False
+1936,Germany,Germany,,no_current_country,1.0,38,31,32,101,True,1936,101,False
+1936,United States,United States,,no_current_country,2.0,24,21,12,57,False,1936,57,False
+1936,Hungary,Hungary,,no_current_country,3.0,10,1,5,16,False,1936,16,False
+1936,Italy,Italy,,no_current_country,4.0,9,13,5,27,False,1936,27,False
+1936,Finland,Finland,,no_current_country,5.0,8,6,6,20,False,1936,20,False
+1936,France,France,,no_current_country,6.0,7,6,6,19,False,1936,19,False
+1936,Sweden,Sweden,,no_current_country,7.0,6,5,10,21,False,1936,21,False
+1936,Japan,Japan,,no_current_country,8.0,6,4,10,20,False,1936,20,False
+1936,Netherlands,Netherlands,,no_current_country,9.0,6,4,7,17,False,1936,17,False
+1936,Austria,Austria,,no_current_country,10.0,5,7,5,17,False,1936,17,False
+1936,Switzerland,Switzerland,,no_current_country,11.0,4,9,5,18,False,1936,18,False
+1936,Great Britain,Great Britain,,no_current_country,12.0,4,7,3,14,False,1936,14,False
+1936,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,3,5,1,9,False,1936,9,False
+1936,Argentina,Argentina,,no_current_country,14.0,2,2,3,7,False,1936,7,False
+1936,Estonia,Estonia,,no_current_country,,2,2,3,7,False,1936,7,False
+1936,Egypt,Egypt,,no_current_country,16.0,2,1,2,5,False,1936,5,False
+1936,Canada,Canada,,no_current_country,17.0,1,3,5,9,False,1936,9,False
+1936,Norway,Norway,,no_current_country,18.0,1,3,2,6,False,1936,6,False
+1936,Turkey,Turkey,,no_current_country,19.0,1,0,1,2,False,1936,2,False
+1936,India,India,,no_current_country,20.0,1,0,0,1,False,1936,1,False
+1936,New Zealand,New Zealand,,no_current_country,,1,0,0,1,False,1936,1,False
+1936,Poland,Poland,,no_current_country,22.0,0,4,5,9,False,1936,9,False
+1936,Denmark,Denmark,,no_current_country,23.0,0,2,3,5,False,1936,5,False
+1936,Latvia,Latvia,,no_current_country,24.0,0,1,1,2,False,1936,2,False
+1936,Romania,Romania,,no_current_country,25.0,0,1,0,1,False,1936,1,False
+1936,South Africa,South Africa,,no_current_country,,0,1,0,1,False,1936,1,False
+1936,Yugoslavia,Yugoslavia,,no_current_country,,0,1,0,1,False,1936,1,False
+1936,Belgium,Belgium,,no_current_country,28.0,0,0,3,3,False,1936,3,False
+1936,Mexico,Mexico,,no_current_country,,0,0,3,3,False,1936,3,False
+1936,Australia,Australia,,no_current_country,30.0,0,0,1,1,False,1936,1,False
+1936,Philippines,Philippines,,no_current_country,,0,0,1,1,False,1936,1,False
+1936,Portugal,Portugal,,no_current_country,,0,0,1,1,False,1936,1,False
+1948,United States,United States,,no_current_country,1.0,38,27,19,84,False,1948,84,False
+1948,Sweden,Sweden,,no_current_country,2.0,17,11,18,46,False,1948,46,False
+1948,France,France,,no_current_country,3.0,11,6,15,32,False,1948,32,False
+1948,Finland,Finland,,no_current_country,4.0,10,8,6,24,False,1948,24,False
+1948,Hungary,Hungary,,no_current_country,5.0,10,5,13,28,False,1948,28,False
+1948,Italy,Italy,,no_current_country,6.0,9,12,10,31,False,1948,31,False
+1948,Turkey,Turkey,,no_current_country,7.0,6,4,2,12,False,1948,12,False
+1948,Czechoslovakia,Czechoslovakia,,no_current_country,8.0,6,2,3,11,False,1948,11,False
+1948,Switzerland,Switzerland,,no_current_country,9.0,5,12,6,23,False,1948,23,False
+1948,Denmark,Denmark,,no_current_country,10.0,5,8,9,22,False,1948,22,False
+1948,Netherlands,Netherlands,,no_current_country,11.0,5,2,9,16,False,1948,16,False
+1948,Great Britain,Great Britain,,no_current_country,12.0,4,16,7,27,True,1948,27,False
+1948,Argentina,Argentina,,no_current_country,13.0,3,3,1,7,False,1948,7,False
+1948,Australia,Australia,,no_current_country,14.0,2,6,5,13,False,1948,13,False
+1948,Belgium,Belgium,,no_current_country,15.0,2,2,3,7,False,1948,7,False
+1948,South Africa,South Africa,,no_current_country,16.0,2,2,2,6,False,1948,6,False
+1948,Egypt,Egypt,,no_current_country,17.0,2,2,1,5,False,1948,5,False
+1948,Mexico,Mexico,,no_current_country,18.0,2,1,2,5,False,1948,5,False
+1948,Norway,Norway,,no_current_country,19.0,1,3,3,7,False,1948,7,False
+1948,Jamaica,Jamaica,,no_current_country,20.0,1,2,0,3,False,1948,3,False
+1948,Austria,Austria,,no_current_country,21.0,1,0,3,4,False,1948,4,False
+1948,Poland,Poland,,no_current_country,22.0,1,0,1,2,False,1948,2,False
+1948,India,India,,no_current_country,23.0,1,0,0,1,False,1948,1,False
+1948,Peru,Peru,,no_current_country,,1,0,0,1,False,1948,1,False
+1948,Canada,Canada,,no_current_country,25.0,0,2,2,4,False,1948,4,False
+1948,Yugoslavia,Yugoslavia,,no_current_country,26.0,0,2,0,2,False,1948,2,False
+1948,Portugal,Portugal,,no_current_country,27.0,0,1,1,2,False,1948,2,False
+1948,Uruguay,Uruguay,,no_current_country,,0,1,1,2,False,1948,2,False
+1948,Ceylon,Ceylon,,no_current_country,29.0,0,1,0,1,False,1948,1,False
+1948,Cuba,Cuba,,no_current_country,,0,1,0,1,False,1948,1,False
+1948,Spain,Spain,,no_current_country,,0,1,0,1,False,1948,1,False
+1948,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,1,0,1,False,1948,1,False
+1948,Panama,Panama,,no_current_country,33.0,0,0,2,2,False,1948,2,False
+1948,South Korea,South Korea,,no_current_country,,0,0,2,2,False,1948,2,False
+1948,Brazil,Brazil,,no_current_country,35.0,0,0,1,1,False,1948,1,False
+1948,Iran,Iran,,no_current_country,,0,0,1,1,False,1948,1,False
+1948,Ireland,Ireland,,no_current_country,,0,0,1,1,False,1948,1,False
+1948,Puerto Rico,Puerto Rico,,no_current_country,,0,0,1,1,False,1948,1,False
+1952,United States,United States,,no_current_country,1.0,40,19,17,76,False,1952,76,False
+1952,Soviet Union,Soviet Union,,no_current_country,2.0,22,30,19,71,False,1952,71,False
+1952,Hungary,Hungary,,no_current_country,3.0,16,10,16,42,False,1952,42,False
+1952,Sweden,Sweden,,no_current_country,4.0,12,13,10,35,False,1952,35,False
+1952,Italy,Italy,,no_current_country,5.0,8,9,4,21,False,1952,21,False
+1952,Czechoslovakia,Czechoslovakia,,no_current_country,6.0,7,3,3,13,False,1952,13,False
+1952,France,France,,no_current_country,7.0,6,6,6,18,False,1952,18,False
+1952,Finland,Finland,,no_current_country,8.0,6,3,13,22,True,1952,22,False
+1952,Australia,Australia,,no_current_country,9.0,6,2,3,11,False,1952,11,False
+1952,Norway,Norway,,no_current_country,10.0,3,2,0,5,False,1952,5,False
+1952,Switzerland,Switzerland,,no_current_country,11.0,2,6,6,14,False,1952,14,False
+1952,South Africa,South Africa,,no_current_country,12.0,2,4,4,10,False,1952,10,False
+1952,Jamaica,Jamaica,,no_current_country,13.0,2,3,0,5,False,1952,5,False
+1952,Belgium,Belgium,,no_current_country,14.0,2,2,0,4,False,1952,4,False
+1952,Denmark,Denmark,,no_current_country,15.0,2,1,3,6,False,1952,6,False
+1952,Turkey,Turkey,,no_current_country,16.0,2,0,1,3,False,1952,3,False
+1952,Japan,Japan,,no_current_country,17.0,1,6,2,9,False,1952,9,False
+1952,Great Britain,Great Britain,,no_current_country,18.0,1,2,8,11,False,1952,11,False
+1952,Argentina,Argentina,,no_current_country,19.0,1,2,2,5,False,1952,5,False
+1952,Poland,Poland,,no_current_country,20.0,1,2,1,4,False,1952,4,False
+1952,Canada,Canada,,no_current_country,21.0,1,2,0,3,False,1952,3,False
+1952,Yugoslavia,Yugoslavia,,no_current_country,,1,2,0,3,False,1952,3,False
+1952,Romania,Romania,,no_current_country,23.0,1,1,2,4,False,1952,4,False
+1952,Brazil,Brazil,,no_current_country,24.0,1,0,2,3,False,1952,3,False
+1952,New Zealand,New Zealand,,no_current_country,,1,0,2,3,False,1952,3,False
+1952,India,India,,no_current_country,26.0,1,0,1,2,False,1952,2,False
+1952,Luxembourg,Luxembourg,,no_current_country,27.0,1,0,0,1,False,1952,1,False
+1952,Germany,Germany,,no_current_country,28.0,0,7,17,24,False,1952,24,False
+1952,Netherlands,Netherlands,,no_current_country,29.0,0,5,0,5,False,1952,5,False
+1952,Iran,Iran,,no_current_country,30.0,0,3,4,7,False,1952,7,False
+1952,Chile,Chile,,no_current_country,31.0,0,2,0,2,False,1952,2,False
+1952,Austria,Austria,,no_current_country,32.0,0,1,1,2,False,1952,2,False
+1952,Lebanon,Lebanon,,no_current_country,,0,1,1,2,False,1952,2,False
+1952,Ireland,Ireland,,no_current_country,34.0,0,1,0,1,False,1952,1,False
+1952,Mexico,Mexico,,no_current_country,,0,1,0,1,False,1952,1,False
+1952,Spain,Spain,,no_current_country,,0,1,0,1,False,1952,1,False
+1952,South Korea,South Korea,,no_current_country,37.0,0,0,2,2,False,1952,2,False
+1952,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,0,2,2,False,1952,2,False
+1952,Uruguay,Uruguay,,no_current_country,,0,0,2,2,False,1952,2,False
+1952,Bulgaria,Bulgaria,,no_current_country,40.0,0,0,1,1,False,1952,1,False
+1952,Egypt,Egypt,,no_current_country,,0,0,1,1,False,1952,1,False
+1952,Portugal,Portugal,,no_current_country,,0,0,1,1,False,1952,1,False
+1952,Venezuela,Venezuela,,no_current_country,,0,0,1,1,False,1952,1,False
+1956,Soviet Union,Soviet Union,,no_current_country,1.0,37,29,32,98,False,1956,98,False
+1956,United States,United States,,no_current_country,2.0,32,25,17,74,False,1956,74,False
+1956,Australia,Australia,,no_current_country,3.0,13,8,14,35,True,1956,35,False
+1956,Hungary,Hungary,,no_current_country,4.0,9,10,7,26,False,1956,26,False
+1956,Italy,Italy,,no_current_country,5.0,8,8,9,25,False,1956,25,False
+1956,Sweden,Sweden,,no_current_country,6.0,8,5,6,19,False,1956,19,False
+1956,United Team of Germany,United Team of Germany,DEU,successor,7.0,6,13,7,26,False,1956,26,False
+1956,Great Britain,Great Britain,,no_current_country,8.0,6,7,11,24,False,1956,24,False
+1956,Romania,Romania,,no_current_country,9.0,5,3,5,13,False,1956,13,False
+1956,Japan,Japan,,no_current_country,10.0,4,10,5,19,False,1956,19,False
+1956,France,France,,no_current_country,11.0,4,4,6,14,False,1956,14,False
+1956,Turkey,Turkey,,no_current_country,12.0,3,2,2,7,False,1956,7,False
+1956,Finland,Finland,,no_current_country,13.0,3,1,11,15,False,1956,15,False
+1956,Iran,Iran,,no_current_country,14.0,2,2,1,5,False,1956,5,False
+1956,Canada,Canada,,no_current_country,15.0,2,1,3,6,False,1956,6,False
+1956,New Zealand,New Zealand,,no_current_country,16.0,2,0,0,2,False,1956,2,False
+1956,Poland,Poland,,no_current_country,17.0,1,4,4,9,False,1956,9,False
+1956,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,1,4,1,6,False,1956,6,False
+1956,Bulgaria,Bulgaria,,no_current_country,19.0,1,3,1,5,False,1956,5,False
+1956,Denmark,Denmark,,no_current_country,20.0,1,2,1,4,False,1956,4,False
+1956,Ireland,Ireland,,no_current_country,21.0,1,1,3,5,False,1956,5,False
+1956,Norway,Norway,,no_current_country,22.0,1,0,2,3,False,1956,3,False
+1956,Mexico,Mexico,,no_current_country,23.0,1,0,1,2,False,1956,2,False
+1956,Brazil,Brazil,,no_current_country,24.0,1,0,0,1,False,1956,1,False
+1956,India,India,,no_current_country,,1,0,0,1,False,1956,1,False
+1956,Yugoslavia,Yugoslavia,,no_current_country,26.0,0,3,0,3,False,1956,3,False
+1956,Chile,Chile,,no_current_country,27.0,0,2,2,4,False,1956,4,False
+1956,Belgium,Belgium,,no_current_country,28.0,0,2,0,2,False,1956,2,False
+1956,Argentina,Argentina,,no_current_country,29.0,0,1,1,2,False,1956,2,False
+1956,South Korea,South Korea,,no_current_country,,0,1,1,2,False,1956,2,False
+1956,Iceland,Iceland,,no_current_country,31.0,0,1,0,1,False,1956,1,False
+1956,Pakistan,Pakistan,,no_current_country,,0,1,0,1,False,1956,1,False
+1956,South Africa,South Africa,,no_current_country,33.0,0,0,4,4,False,1956,4,False
+1956,Austria,Austria,,no_current_country,34.0,0,0,2,2,False,1956,2,False
+1956,Bahamas,Bahamas,,no_current_country,35.0,0,0,1,1,False,1956,1,False
+1956,Greece,Greece,,no_current_country,,0,0,1,1,False,1956,1,False
+1956,Switzerland,Switzerland,,no_current_country,,0,0,1,1,False,1956,1,False
+1956,Uruguay,Uruguay,,no_current_country,,0,0,1,1,False,1956,1,False
+1960,Soviet Union,Soviet Union,,no_current_country,1.0,43,29,31,103,False,1960,103,False
+1960,United States,United States,,no_current_country,2.0,34,21,16,71,False,1960,71,False
+1960,Italy,Italy,,no_current_country,3.0,13,10,13,36,True,1960,36,False
+1960,United Team of Germany,United Team of Germany,DEU,successor,4.0,12,19,11,42,False,1960,42,True
+1960,Australia,Australia,,no_current_country,5.0,8,8,6,22,False,1960,22,False
+1960,Turkey,Turkey,,no_current_country,6.0,7,2,0,9,False,1960,9,False
+1960,Hungary,Hungary,,no_current_country,7.0,6,8,7,21,False,1960,21,False
+1960,Japan,Japan,,no_current_country,8.0,4,7,7,18,False,1960,18,False
+1960,Poland,Poland,,no_current_country,9.0,4,6,11,21,False,1960,21,False
+1960,Czechoslovakia,Czechoslovakia,,no_current_country,10.0,3,2,3,8,False,1960,8,False
+1960,Romania,Romania,,no_current_country,11.0,3,1,6,10,False,1960,10,False
+1960,Great Britain,Great Britain,,no_current_country,12.0,2,6,12,20,False,1960,20,False
+1960,Denmark,Denmark,,no_current_country,13.0,2,3,1,6,False,1960,6,False
+1960,New Zealand,New Zealand,,no_current_country,14.0,2,0,1,3,False,1960,3,False
+1960,Bulgaria,Bulgaria,,no_current_country,15.0,1,3,3,7,False,1960,7,False
+1960,Sweden,Sweden,,no_current_country,16.0,1,2,3,6,False,1960,6,False
+1960,Finland,Finland,,no_current_country,17.0,1,1,3,5,False,1960,5,False
+1960,Austria,Austria,,no_current_country,18.0,1,1,0,2,False,1960,2,False
+1960,Yugoslavia,Yugoslavia,,no_current_country,,1,1,0,2,False,1960,2,False
+1960,Pakistan,Pakistan,,no_current_country,20.0,1,0,1,2,False,1960,2,False
+1960,Ethiopia,Ethiopia,,no_current_country,21.0,1,0,0,1,False,1960,1,False
+1960,Greece,Greece,,no_current_country,,1,0,0,1,False,1960,1,False
+1960,Norway,Norway,,no_current_country,,1,0,0,1,False,1960,1,False
+1960,Switzerland,Switzerland,,no_current_country,24.0,0,3,3,6,False,1960,6,False
+1960,France,France,,no_current_country,25.0,0,2,3,5,False,1960,5,False
+1960,Belgium,Belgium,,no_current_country,26.0,0,2,2,4,False,1960,4,False
+1960,Iran,Iran,,no_current_country,27.0,0,1,3,4,False,1960,4,False
+1960,Netherlands,Netherlands,,no_current_country,28.0,0,1,2,3,False,1960,3,False
+1960,South Africa,South Africa,,no_current_country,,0,1,2,3,False,1960,3,False
+1960,Argentina,Argentina,,no_current_country,30.0,0,1,1,2,False,1960,2,False
+1960,United Arab Republic,United Arab Republic,,no_current_country,,0,1,1,2,False,1960,2,False
+1960,Canada,Canada,,no_current_country,32.0,0,1,0,1,False,1960,1,False
+1960,Formosa,Formosa,,no_current_country,,0,1,0,1,False,1960,1,False
+1960,Ghana,Ghana,,no_current_country,,0,1,0,1,False,1960,1,False
+1960,India,India,,no_current_country,,0,1,0,1,False,1960,1,False
+1960,Morocco,Morocco,,no_current_country,,0,1,0,1,False,1960,1,False
+1960,Portugal,Portugal,,no_current_country,,0,1,0,1,False,1960,1,False
+1960,Singapore,Singapore,,no_current_country,,0,1,0,1,False,1960,1,False
+1960,Brazil,Brazil,,no_current_country,39.0,0,0,2,2,False,1960,2,False
+1960,British West Indies,British West Indies,,no_current_country,,0,0,2,2,False,1960,2,False
+1960,Iraq,Iraq,,no_current_country,41.0,0,0,1,1,False,1960,1,False
+1960,Mexico,Mexico,,no_current_country,,0,0,1,1,False,1960,1,False
+1960,Spain,Spain,,no_current_country,,0,0,1,1,False,1960,1,False
+1960,Venezuela,Venezuela,,no_current_country,,0,0,1,1,False,1960,1,False
+1964,United States,United States,,no_current_country,1.0,36,26,28,90,False,1964,90,False
+1964,Soviet Union,Soviet Union,,no_current_country,2.0,30,31,35,96,False,1964,96,False
+1964,Japan,Japan,,no_current_country,3.0,16,5,8,29,True,1964,29,False
+1964,United Team of Germany,United Team of Germany,DEU,successor,4.0,10,22,18,50,False,1964,50,True
+1964,Italy,Italy,,no_current_country,5.0,10,10,7,27,False,1964,27,False
+1964,Hungary,Hungary,,no_current_country,6.0,10,7,5,22,False,1964,22,False
+1964,Poland,Poland,,no_current_country,7.0,7,6,10,23,False,1964,23,False
+1964,Australia,Australia,,no_current_country,8.0,6,2,10,18,False,1964,18,False
+1964,Czechoslovakia,Czechoslovakia,,no_current_country,9.0,5,6,3,14,False,1964,14,False
+1964,Great Britain,Great Britain,,no_current_country,10.0,4,12,2,18,False,1964,18,False
+1964,Bulgaria,Bulgaria,,no_current_country,11.0,3,5,2,10,False,1964,10,False
+1964,Finland,Finland,,no_current_country,12.0,3,0,2,5,False,1964,5,False
+1964,New Zealand,New Zealand,,no_current_country,,3,0,2,5,False,1964,5,False
+1964,Romania,Romania,,no_current_country,14.0,2,4,6,12,False,1964,12,False
+1964,Netherlands,Netherlands,,no_current_country,15.0,2,4,4,10,False,1964,10,False
+1964,Turkey,Turkey,,no_current_country,16.0,2,3,1,6,False,1964,6,False
+1964,Sweden,Sweden,,no_current_country,17.0,2,2,4,8,False,1964,8,False
+1964,Denmark,Denmark,,no_current_country,18.0,2,1,3,6,False,1964,6,False
+1964,Yugoslavia,Yugoslavia,,no_current_country,19.0,2,1,2,5,False,1964,5,False
+1964,Belgium,Belgium,,no_current_country,20.0,2,0,1,3,False,1964,3,False
+1964,France,France,,no_current_country,21.0,1,8,6,15,False,1964,15,False
+1964,Canada,Canada,,no_current_country,22.0,1,2,1,4,False,1964,4,False
+1964,Switzerland,Switzerland,,no_current_country,,1,2,1,4,False,1964,4,False
+1964,Bahamas,Bahamas,,no_current_country,24.0,1,0,0,1,False,1964,1,False
+1964,Ethiopia,Ethiopia,,no_current_country,,1,0,0,1,False,1964,1,False
+1964,India,India,,no_current_country,,1,0,0,1,False,1964,1,False
+1964,South Korea,South Korea,,no_current_country,27.0,0,2,1,3,False,1964,3,False
+1964,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,28.0,0,1,2,3,False,1964,3,False
+1964,Tunisia,Tunisia,,no_current_country,29.0,0,1,1,2,False,1964,2,False
+1964,Argentina,Argentina,,no_current_country,30.0,0,1,0,1,False,1964,1,False
+1964,Cuba,Cuba,,no_current_country,,0,1,0,1,False,1964,1,False
+1964,Pakistan,Pakistan,,no_current_country,,0,1,0,1,False,1964,1,False
+1964,Philippines,Philippines,,no_current_country,,0,1,0,1,False,1964,1,False
+1964,Iran,Iran,,no_current_country,34.0,0,0,2,2,False,1964,2,False
+1964,Brazil,Brazil,,no_current_country,35.0,0,0,1,1,False,1964,1,False
+1964,Ghana,Ghana,,no_current_country,,0,0,1,1,False,1964,1,False
+1964,Ireland,Ireland,,no_current_country,,0,0,1,1,False,1964,1,False
+1964,Kenya,Kenya,,no_current_country,,0,0,1,1,False,1964,1,False
+1964,Mexico,Mexico,,no_current_country,,0,0,1,1,False,1964,1,False
+1964,Nigeria,Nigeria,,no_current_country,,0,0,1,1,False,1964,1,False
+1964,Uruguay,Uruguay,,no_current_country,,0,0,1,1,False,1964,1,False
+1968,United States,United States,,no_current_country,1.0,45,28,34,107,False,1968,107,False
+1968,Soviet Union,Soviet Union,,no_current_country,2.0,29,32,30,91,False,1968,91,False
+1968,Japan,Japan,,no_current_country,3.0,11,7,7,25,False,1968,25,False
+1968,Hungary,Hungary,,no_current_country,4.0,10,10,12,32,False,1968,32,False
+1968,East Germany,East Germany,DEU,successor,5.0,9,9,7,25,False,1968,25,True
+1968,France,France,,no_current_country,6.0,7,3,5,15,False,1968,15,False
+1968,Czechoslovakia,Czechoslovakia,,no_current_country,7.0,7,2,4,13,False,1968,13,False
+1968,West Germany,West Germany,DEU,successor,8.0,5,11,10,26,False,1968,26,True
+1968,Australia,Australia,,no_current_country,9.0,5,7,5,17,False,1968,17,False
+1968,Great Britain,Great Britain,,no_current_country,10.0,5,5,3,13,False,1968,13,False
+1968,Poland,Poland,,no_current_country,11.0,5,2,11,18,False,1968,18,False
+1968,Romania,Romania,,no_current_country,12.0,4,6,5,15,False,1968,15,False
+1968,Italy,Italy,,no_current_country,13.0,3,4,9,16,False,1968,16,False
+1968,Kenya,Kenya,,no_current_country,14.0,3,4,2,9,False,1968,9,False
+1968,Mexico,Mexico,,no_current_country,15.0,3,3,3,9,True,1968,9,False
+1968,Yugoslavia,Yugoslavia,,no_current_country,16.0,3,3,2,8,False,1968,8,False
+1968,Netherlands,Netherlands,,no_current_country,17.0,3,3,1,7,False,1968,7,False
+1968,Bulgaria,Bulgaria,,no_current_country,18.0,2,4,3,9,False,1968,9,False
+1968,Iran,Iran,,no_current_country,19.0,2,1,2,5,False,1968,5,False
+1968,Sweden,Sweden,,no_current_country,20.0,2,1,1,4,False,1968,4,False
+1968,Turkey,Turkey,,no_current_country,21.0,2,0,0,2,False,1968,2,False
+1968,Denmark,Denmark,,no_current_country,22.0,1,4,3,8,False,1968,8,False
+1968,Canada,Canada,,no_current_country,23.0,1,3,1,5,False,1968,5,False
+1968,Finland,Finland,,no_current_country,24.0,1,2,1,4,False,1968,4,False
+1968,Ethiopia,Ethiopia,,no_current_country,25.0,1,1,0,2,False,1968,2,False
+1968,Norway,Norway,,no_current_country,,1,1,0,2,False,1968,2,False
+1968,New Zealand,New Zealand,,no_current_country,27.0,1,0,2,3,False,1968,3,False
+1968,Tunisia,Tunisia,,no_current_country,28.0,1,0,1,2,False,1968,2,False
+1968,Pakistan,Pakistan,,no_current_country,29.0,1,0,0,1,False,1968,1,False
+1968,Venezuela,Venezuela,,no_current_country,,1,0,0,1,False,1968,1,False
+1968,Cuba,Cuba,,no_current_country,31.0,0,4,0,4,False,1968,4,False
+1968,Austria,Austria,,no_current_country,32.0,0,2,2,4,False,1968,4,False
+1968,Switzerland,Switzerland,,no_current_country,33.0,0,1,4,5,False,1968,5,False
+1968,Mongolia,Mongolia,,no_current_country,34.0,0,1,3,4,False,1968,4,False
+1968,Brazil,Brazil,,no_current_country,35.0,0,1,2,3,False,1968,3,False
+1968,Belgium,Belgium,,no_current_country,36.0,0,1,1,2,False,1968,2,False
+1968,South Korea,South Korea,,no_current_country,,0,1,1,2,False,1968,2,False
+1968,Uganda,Uganda,,no_current_country,,0,1,1,2,False,1968,2,False
+1968,Cameroon,Cameroon,,no_current_country,39.0,0,1,0,1,False,1968,1,False
+1968,Jamaica,Jamaica,,no_current_country,,0,1,0,1,False,1968,1,False
+1968,Argentina,Argentina,,no_current_country,41.0,0,0,2,2,False,1968,2,False
+1968,Greece,Greece,,no_current_country,42.0,0,0,1,1,False,1968,1,False
+1968,India,India,,no_current_country,,0,0,1,1,False,1968,1,False
+1968,Taiwan,Taiwan,,no_current_country,,0,0,1,1,False,1968,1,False
+1972,Soviet Union,Soviet Union,,no_current_country,1.0,50,27,22,99,False,1972,99,False
+1972,United States,United States,,no_current_country,2.0,33,31,30,94,True,1972,94,False
+1972,East Germany,East Germany,DEU,successor,3.0,20,23,23,66,False,1972,66,True
+1972,West Germany,West Germany,DEU,successor,4.0,13,11,16,40,True,1972,40,True
+1972,Japan,Japan,,no_current_country,5.0,13,8,8,29,False,1972,29,False
+1972,Australia,Australia,,no_current_country,6.0,8,7,2,17,True,1972,17,False
+1972,Poland,Poland,,no_current_country,7.0,7,5,9,21,False,1972,21,False
+1972,Hungary,Hungary,,no_current_country,8.0,6,13,16,35,False,1972,35,False
+1972,Bulgaria,Bulgaria,,no_current_country,9.0,6,10,5,21,False,1972,21,False
+1972,Italy,Italy,,no_current_country,10.0,5,3,10,18,False,1972,18,False
+1972,Sweden,Sweden,,no_current_country,11.0,4,6,6,16,False,1972,16,False
+1972,Great Britain,Great Britain,,no_current_country,12.0,4,5,9,18,False,1972,18,False
+1972,Romania,Romania,,no_current_country,13.0,3,6,7,16,False,1972,16,False
+1972,Cuba,Cuba,,no_current_country,14.0,3,1,4,8,False,1972,8,False
+1972,Finland,Finland,,no_current_country,,3,1,4,8,False,1972,8,False
+1972,Netherlands,Netherlands,,no_current_country,16.0,3,1,1,5,True,1972,5,False
+1972,France,France,,no_current_country,17.0,2,4,7,13,False,1972,13,False
+1972,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,2,4,2,8,False,1972,8,False
+1972,Kenya,Kenya,,no_current_country,19.0,2,3,4,9,False,1972,9,False
+1972,Yugoslavia,Yugoslavia,,no_current_country,20.0,2,1,2,5,False,1972,5,False
+1972,Norway,Norway,,no_current_country,21.0,2,1,1,4,False,1972,4,False
+1972,North Korea,North Korea,,no_current_country,22.0,1,1,3,5,False,1972,5,False
+1972,New Zealand,New Zealand,,no_current_country,23.0,1,1,1,3,False,1972,3,False
+1972,Uganda,Uganda,,no_current_country,24.0,1,1,0,2,False,1972,2,False
+1972,Denmark,Denmark,,no_current_country,25.0,1,0,0,1,False,1972,1,False
+1972,Switzerland,Switzerland,,no_current_country,26.0,0,3,0,3,False,1972,3,False
+1972,Canada,Canada,,no_current_country,27.0,0,2,3,5,False,1972,5,False
+1972,Iran,Iran,,no_current_country,28.0,0,2,1,3,False,1972,3,False
+1972,Belgium,Belgium,,no_current_country,29.0,0,2,0,2,False,1972,2,False
+1972,Greece,Greece,,no_current_country,,0,2,0,2,False,1972,2,False
+1972,Austria,Austria,,no_current_country,31.0,0,1,2,3,False,1972,3,False
+1972,Colombia,Colombia,,no_current_country,,0,1,2,3,False,1972,3,False
+1972,Argentina,Argentina,,no_current_country,33.0,0,1,0,1,False,1972,1,False
+1972,Lebanon,Lebanon,,no_current_country,,0,1,0,1,False,1972,1,False
+1972,Mexico,Mexico,,no_current_country,,0,1,0,1,False,1972,1,False
+1972,Mongolia,Mongolia,,no_current_country,,0,1,0,1,True,1972,1,False
+1972,Pakistan,Pakistan,,no_current_country,,0,1,0,1,False,1972,1,False
+1972,South Korea,South Korea,,no_current_country,,0,1,0,1,False,1972,1,False
+1972,Tunisia,Tunisia,,no_current_country,,0,1,0,1,False,1972,1,False
+1972,Turkey,Turkey,,no_current_country,,0,1,0,1,False,1972,1,False
+1972,Brazil,Brazil,,no_current_country,41.0,0,0,2,2,False,1972,2,False
+1972,Ethiopia,Ethiopia,,no_current_country,,0,0,2,2,False,1972,2,False
+1972,Ghana,Ghana,,no_current_country,43.0,0,0,1,1,False,1972,1,False
+1972,India,India,,no_current_country,,0,0,1,1,False,1972,1,False
+1972,Jamaica,Jamaica,,no_current_country,,0,0,1,1,False,1972,1,False
+1972,Niger,Niger,,no_current_country,,0,0,1,1,False,1972,1,False
+1972,Nigeria,Nigeria,,no_current_country,,0,0,1,1,False,1972,1,False
+1972,Spain,Spain,,no_current_country,,0,0,1,1,True,1972,1,False
+1976,Soviet Union,Soviet Union,,no_current_country,1.0,49,41,35,125,False,1976,125,False
+1976,East Germany,East Germany,DEU,successor,2.0,40,25,25,90,False,1976,90,True
+1976,United States,United States,,no_current_country,3.0,34,35,25,94,False,1976,94,False
+1976,West Germany,West Germany,DEU,successor,4.0,10,12,17,39,False,1976,39,True
+1976,Japan,Japan,,no_current_country,5.0,9,6,10,25,False,1976,25,False
+1976,Poland,Poland,,no_current_country,6.0,7,6,13,26,False,1976,26,False
+1976,Bulgaria,Bulgaria,,no_current_country,7.0,6,9,7,22,False,1976,22,False
+1976,Cuba,Cuba,,no_current_country,8.0,6,4,3,13,False,1976,13,False
+1976,Romania,Romania,,no_current_country,9.0,4,9,14,27,False,1976,27,False
+1976,Hungary,Hungary,,no_current_country,10.0,4,5,13,22,False,1976,22,False
+1976,Finland,Finland,,no_current_country,11.0,4,2,0,6,False,1976,6,False
+1976,Sweden,Sweden,,no_current_country,12.0,4,1,0,5,False,1976,5,False
+1976,Great Britain,Great Britain,,no_current_country,13.0,3,5,5,13,False,1976,13,False
+1976,Italy,Italy,,no_current_country,14.0,2,7,4,13,False,1976,13,False
+1976,France,France,,no_current_country,15.0,2,3,4,9,False,1976,9,False
+1976,Yugoslavia,Yugoslavia,,no_current_country,16.0,2,3,3,8,False,1976,8,False
+1976,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,2,2,4,8,False,1976,8,False
+1976,New Zealand,New Zealand,,no_current_country,18.0,2,1,1,4,False,1976,4,False
+1976,South Korea,South Korea,,no_current_country,19.0,1,1,4,6,False,1976,6,False
+1976,Switzerland,Switzerland,,no_current_country,20.0,1,1,2,4,False,1976,4,False
+1976,Jamaica,Jamaica,,no_current_country,21.0,1,1,0,2,False,1976,2,False
+1976,North Korea,North Korea,,no_current_country,,1,1,0,2,False,1976,2,False
+1976,Norway,Norway,,no_current_country,,1,1,0,2,False,1976,2,False
+1976,Denmark,Denmark,,no_current_country,24.0,1,0,2,3,False,1976,3,False
+1976,Mexico,Mexico,,no_current_country,25.0,1,0,1,2,False,1976,2,False
+1976,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,26.0,1,0,0,1,False,1976,1,False
+1976,Canada,Canada,,no_current_country,27.0,0,5,6,11,True,1976,11,False
+1976,Belgium,Belgium,,no_current_country,28.0,0,3,3,6,False,1976,6,False
+1976,Netherlands,Netherlands,,no_current_country,29.0,0,2,3,5,False,1976,5,False
+1976,Portugal,Portugal,,no_current_country,30.0,0,2,0,2,False,1976,2,False
+1976,Spain,Spain,,no_current_country,,0,2,0,2,False,1976,2,False
+1976,Australia,Australia,,no_current_country,32.0,0,1,4,5,False,1976,5,False
+1976,Iran,Iran,,no_current_country,33.0,0,1,1,2,False,1976,2,False
+1976,Mongolia,Mongolia,,no_current_country,34.0,0,1,0,1,False,1976,1,False
+1976,Venezuela,Venezuela,,no_current_country,,0,1,0,1,False,1976,1,False
+1976,Brazil,Brazil,,no_current_country,36.0,0,0,2,2,False,1976,2,False
+1976,Austria,Austria,,no_current_country,37.0,0,0,1,1,False,1976,1,False
+1976,Bermuda,Bermuda,,no_current_country,,0,0,1,1,False,1976,1,False
+1976,Pakistan,Pakistan,,no_current_country,,0,0,1,1,False,1976,1,False
+1976,Puerto Rico,Puerto Rico,,no_current_country,,0,0,1,1,False,1976,1,False
+1976,Thailand,Thailand,,no_current_country,,0,0,1,1,False,1976,1,False
+1980,Soviet Union,Soviet Union,,no_current_country,1.0,80,69,46,195,True,1980,195,False
+1980,East Germany,East Germany,DEU,successor,2.0,47,37,42,126,False,1980,126,True
+1980,Bulgaria,Bulgaria,,no_current_country,3.0,8,16,17,41,False,1980,41,False
+1980,Cuba,Cuba,,no_current_country,4.0,8,7,5,20,False,1980,20,False
+1980,Italy,Italy,,no_current_country,5.0,8,3,4,15,False,1980,15,False
+1980,Hungary,Hungary,,no_current_country,6.0,7,10,15,32,False,1980,32,False
+1980,Romania,Romania,,no_current_country,7.0,6,6,13,25,False,1980,25,False
+1980,France,France,,no_current_country,8.0,6,5,3,14,False,1980,14,False
+1980,Great Britain,Great Britain,,no_current_country,9.0,5,7,9,21,False,1980,21,False
+1980,Poland,Poland,,no_current_country,10.0,3,14,15,32,False,1980,32,False
+1980,Sweden,Sweden,,no_current_country,11.0,3,3,6,12,False,1980,12,False
+1980,Finland,Finland,,no_current_country,12.0,3,1,4,8,False,1980,8,False
+1980,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,2,3,9,14,False,1980,14,False
+1980,Yugoslavia,Yugoslavia,,no_current_country,14.0,2,3,4,9,False,1980,9,False
+1980,Australia,Australia,,no_current_country,15.0,2,2,5,9,False,1980,9,False
+1980,Denmark,Denmark,,no_current_country,16.0,2,1,2,5,False,1980,5,False
+1980,Brazil,Brazil,,no_current_country,17.0,2,0,2,4,False,1980,4,False
+1980,Ethiopia,Ethiopia,,no_current_country,,2,0,2,4,False,1980,4,False
+1980,Switzerland,Switzerland,,no_current_country,19.0,2,0,0,2,False,1980,2,False
+1980,Spain,Spain,,no_current_country,20.0,1,3,2,6,False,1980,6,False
+1980,Austria,Austria,,no_current_country,21.0,1,2,1,4,False,1980,4,False
+1980,Greece,Greece,,no_current_country,22.0,1,0,2,3,False,1980,3,False
+1980,Belgium,Belgium,,no_current_country,23.0,1,0,0,1,False,1980,1,False
+1980,India,India,,no_current_country,,1,0,0,1,False,1980,1,False
+1980,Zimbabwe,Zimbabwe,,no_current_country,,1,0,0,1,False,1980,1,False
+1980,North Korea,North Korea,,no_current_country,26.0,0,3,2,5,False,1980,5,False
+1980,Mongolia,Mongolia,,no_current_country,27.0,0,2,2,4,False,1980,4,False
+1980,Tanzania,Tanzania,,no_current_country,28.0,0,2,0,2,False,1980,2,False
+1980,Mexico,Mexico,,no_current_country,29.0,0,1,3,4,False,1980,4,False
+1980,Netherlands,Netherlands,,no_current_country,30.0,0,1,2,3,False,1980,3,False
+1980,Ireland,Ireland,,no_current_country,31.0,0,1,1,2,False,1980,2,False
+1980,Uganda,Uganda,,no_current_country,32.0,0,1,0,1,False,1980,1,False
+1980,Venezuela,Venezuela,,no_current_country,,0,1,0,1,False,1980,1,False
+1980,Jamaica,Jamaica,,no_current_country,34.0,0,0,3,3,False,1980,3,False
+1980,Guyana,Guyana,,no_current_country,35.0,0,0,1,1,False,1980,1,False
+1980,Lebanon,Lebanon,,no_current_country,,0,0,1,1,False,1980,1,False
+1984,United States,United States,,no_current_country,1.0,83,61,30,174,True,1984,174,False
+1984,Romania,Romania,,no_current_country,2.0,20,16,17,53,True,1984,53,False
+1984,West Germany,West Germany,DEU,successor,3.0,17,19,23,59,False,1984,59,True
+1984,China,China,,no_current_country,4.0,15,8,9,32,False,1984,32,False
+1984,Italy,Italy,,no_current_country,5.0,14,6,12,32,False,1984,32,False
+1984,Canada,Canada,,no_current_country,6.0,10,18,16,44,False,1984,44,False
+1984,Japan,Japan,,no_current_country,7.0,10,8,14,32,False,1984,32,False
+1984,New Zealand,New Zealand,,no_current_country,8.0,8,1,2,11,False,1984,11,False
+1984,Yugoslavia,Yugoslavia,,no_current_country,9.0,7,4,7,18,True,1984,18,False
+1984,South Korea,South Korea,,no_current_country,10.0,6,6,7,19,False,1984,19,False
+1984,Great Britain,Great Britain,,no_current_country,11.0,5,11,21,37,True,1984,37,False
+1984,France,France,,no_current_country,12.0,5,7,16,28,False,1984,28,False
+1984,Netherlands,Netherlands,,no_current_country,13.0,5,2,6,13,False,1984,13,False
+1984,Australia,Australia,,no_current_country,14.0,4,8,12,24,False,1984,24,False
+1984,Finland,Finland,,no_current_country,15.0,4,2,6,12,True,1984,12,False
+1984,Sweden,Sweden,,no_current_country,16.0,2,11,6,19,True,1984,19,False
+1984,Mexico,Mexico,,no_current_country,17.0,2,3,1,6,False,1984,6,False
+1984,Morocco,Morocco,,no_current_country,18.0,2,0,0,2,False,1984,2,False
+1984,Brazil,Brazil,,no_current_country,19.0,1,5,2,8,False,1984,8,False
+1984,Spain,Spain,,no_current_country,20.0,1,2,2,5,False,1984,5,False
+1984,Belgium,Belgium,,no_current_country,21.0,1,1,2,4,False,1984,4,False
+1984,Austria,Austria,,no_current_country,22.0,1,1,1,3,False,1984,3,False
+1984,Kenya,Kenya,,no_current_country,23.0,1,0,2,3,True,1984,3,False
+1984,Portugal,Portugal,,no_current_country,,1,0,2,3,False,1984,3,False
+1984,Pakistan,Pakistan,,no_current_country,25.0,1,0,0,1,False,1984,1,False
+1984,Switzerland,Switzerland,,no_current_country,26.0,0,4,4,8,False,1984,8,False
+1984,Denmark,Denmark,,no_current_country,27.0,0,3,3,6,False,1984,6,False
+1984,Jamaica,Jamaica,,no_current_country,28.0,0,1,2,3,False,1984,3,False
+1984,Norway,Norway,,no_current_country,,0,1,2,3,False,1984,3,False
+1984,Greece,Greece,,no_current_country,30.0,0,1,1,2,False,1984,2,False
+1984,Nigeria,Nigeria,,no_current_country,,0,1,1,2,False,1984,2,False
+1984,Puerto Rico,Puerto Rico,,no_current_country,,0,1,1,2,False,1984,2,False
+1984,Colombia,Colombia,,no_current_country,33.0,0,1,0,1,False,1984,1,False
+1984,Egypt,Egypt,,no_current_country,,0,1,0,1,False,1984,1,False
+1984,Ireland,Ireland,,no_current_country,,0,1,0,1,False,1984,1,False
+1984,Ivory Coast,Ivory Coast,,no_current_country,,0,1,0,1,False,1984,1,False
+1984,Peru,Peru,,no_current_country,,0,1,0,1,False,1984,1,False
+1984,Syria,Syria,,no_current_country,,0,1,0,1,False,1984,1,False
+1984,Thailand,Thailand,,no_current_country,,0,1,0,1,False,1984,1,False
+1984,Turkey,Turkey,,no_current_country,40.0,0,0,3,3,False,1984,3,False
+1984,Venezuela,Venezuela,,no_current_country,,0,0,3,3,False,1984,3,False
+1984,Algeria,Algeria,,no_current_country,42.0,0,0,2,2,False,1984,2,False
+1984,Cameroon,Cameroon,,no_current_country,43.0,0,0,1,1,False,1984,1,False
+1984,Chinese Taipei,Chinese Taipei,,no_current_country,,0,0,1,1,False,1984,1,False
+1984,Dominican Republic,Dominican Republic,,no_current_country,,0,0,1,1,False,1984,1,False
+1984,Iceland,Iceland,,no_current_country,,0,0,1,1,False,1984,1,False
+1984,Zambia,Zambia,,no_current_country,,0,0,1,1,False,1984,1,False
+1988,Soviet Union,Soviet Union,,no_current_country,1.0,55,31,46,132,False,1988,132,False
+1988,East Germany,East Germany,DEU,successor,2.0,37,35,30,102,False,1988,102,True
+1988,United States,United States,,no_current_country,3.0,36,31,27,94,False,1988,94,False
+1988,South Korea,South Korea,,no_current_country,4.0,12,10,11,33,True,1988,33,False
+1988,West Germany,West Germany,DEU,successor,5.0,11,14,15,40,False,1988,40,True
+1988,Hungary,Hungary,,no_current_country,6.0,11,6,6,23,False,1988,23,False
+1988,Bulgaria,Bulgaria,,no_current_country,7.0,10,12,13,35,False,1988,35,False
+1988,Romania,Romania,,no_current_country,8.0,7,11,6,24,False,1988,24,False
+1988,France,France,,no_current_country,9.0,6,4,6,16,False,1988,16,False
+1988,Italy,Italy,,no_current_country,10.0,6,4,4,14,False,1988,14,False
+1988,China,China,,no_current_country,11.0,5,11,12,28,False,1988,28,False
+1988,Great Britain,Great Britain,,no_current_country,12.0,5,10,9,24,False,1988,24,False
+1988,Kenya,Kenya,,no_current_country,13.0,5,2,2,9,False,1988,9,False
+1988,Japan,Japan,,no_current_country,14.0,4,3,7,14,False,1988,14,False
+1988,Australia,Australia,,no_current_country,15.0,3,6,5,14,False,1988,14,False
+1988,Yugoslavia,Yugoslavia,,no_current_country,16.0,3,4,5,12,False,1988,12,False
+1988,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,3,3,2,8,False,1988,8,False
+1988,New Zealand,New Zealand,,no_current_country,18.0,3,2,8,13,False,1988,13,False
+1988,Canada,Canada,,no_current_country,19.0,3,2,5,10,False,1988,10,False
+1988,Poland,Poland,,no_current_country,20.0,2,5,9,16,False,1988,16,False
+1988,Norway,Norway,,no_current_country,21.0,2,3,0,5,False,1988,5,False
+1988,Netherlands,Netherlands,,no_current_country,22.0,2,2,5,9,False,1988,9,False
+1988,Denmark,Denmark,,no_current_country,23.0,2,1,1,4,False,1988,4,False
+1988,Brazil,Brazil,,no_current_country,24.0,1,2,3,6,False,1988,6,False
+1988,Finland,Finland,,no_current_country,25.0,1,1,2,4,False,1988,4,False
+1988,Spain,Spain,,no_current_country,,1,1,2,4,False,1988,4,False
+1988,Turkey,Turkey,,no_current_country,27.0,1,1,0,2,False,1988,2,False
+1988,Morocco,Morocco,,no_current_country,28.0,1,0,2,3,False,1988,3,False
+1988,Austria,Austria,,no_current_country,29.0,1,0,0,1,False,1988,1,False
+1988,Portugal,Portugal,,no_current_country,,1,0,0,1,False,1988,1,False
+1988,Suriname,Suriname,,no_current_country,,1,0,0,1,False,1988,1,False
+1988,Sweden,Sweden,,no_current_country,32.0,0,4,7,11,False,1988,11,False
+1988,Switzerland,Switzerland,,no_current_country,33.0,0,2,2,4,False,1988,4,False
+1988,Jamaica,Jamaica,,no_current_country,34.0,0,2,0,2,False,1988,2,False
+1988,Argentina,Argentina,,no_current_country,35.0,0,1,1,2,False,1988,2,False
+1988,Chile,Chile,,no_current_country,36.0,0,1,0,1,False,1988,1,False
+1988,Costa Rica,Costa Rica,,no_current_country,,0,1,0,1,False,1988,1,False
+1988,Indonesia,Indonesia,,no_current_country,,0,1,0,1,False,1988,1,False
+1988,Iran,Iran,,no_current_country,,0,1,0,1,False,1988,1,False
+1988,Netherlands Antilles,Netherlands Antilles,,no_current_country,,0,1,0,1,False,1988,1,False
+1988,Peru,Peru,,no_current_country,,0,1,0,1,False,1988,1,False
+1988,Senegal,Senegal,,no_current_country,,0,1,0,1,False,1988,1,False
+1988,Virgin Islands,Virgin Islands,,no_current_country,,0,1,0,1,False,1988,1,False
+1988,Belgium,Belgium,,no_current_country,44.0,0,0,2,2,False,1988,2,False
+1988,Mexico,Mexico,,no_current_country,,0,0,2,2,False,1988,2,False
+1988,Colombia,Colombia,,no_current_country,46.0,0,0,1,1,False,1988,1,False
+1988,Djibouti,Djibouti,,no_current_country,,0,0,1,1,False,1988,1,False
+1988,Greece,Greece,,no_current_country,,0,0,1,1,False,1988,1,False
+1988,Mongolia,Mongolia,,no_current_country,,0,0,1,1,False,1988,1,False
+1988,Pakistan,Pakistan,,no_current_country,,0,0,1,1,False,1988,1,False
+1988,Philippines,Philippines,,no_current_country,,0,0,1,1,False,1988,1,False
+1988,Thailand,Thailand,,no_current_country,,0,0,1,1,False,1988,1,False
+1992,Unified Team,Unified Team,,no_current_country,1.0,45,38,29,112,True,1992,112,False
+1992,United States,United States,,no_current_country,2.0,37,34,37,108,False,1992,108,False
+1992,Germany,Germany,,no_current_country,3.0,33,21,28,82,False,1992,82,False
+1992,China,China,,no_current_country,4.0,16,22,16,54,False,1992,54,False
+1992,Cuba,Cuba,,no_current_country,5.0,14,6,11,31,False,1992,31,False
+1992,Spain,Spain,,no_current_country,6.0,13,7,2,22,True,1992,22,False
+1992,South Korea,South Korea,,no_current_country,7.0,12,5,12,29,False,1992,29,False
+1992,Hungary,Hungary,,no_current_country,8.0,11,12,7,30,False,1992,30,False
+1992,France,France,,no_current_country,9.0,8,5,16,29,False,1992,29,False
+1992,Australia,Australia,,no_current_country,10.0,7,9,11,27,False,1992,27,False
+1992,Canada,Canada,,no_current_country,11.0,7,4,7,18,False,1992,18,False
+1992,Italy,Italy,,no_current_country,12.0,6,5,8,19,False,1992,19,False
+1992,Great Britain,Great Britain,,no_current_country,13.0,5,3,12,20,False,1992,20,False
+1992,Romania,Romania,,no_current_country,14.0,4,6,8,18,False,1992,18,False
+1992,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,4,2,1,7,False,1992,7,False
+1992,North Korea,North Korea,,no_current_country,16.0,4,0,5,9,False,1992,9,False
+1992,Japan,Japan,,no_current_country,17.0,3,8,11,22,False,1992,22,False
+1992,Bulgaria,Bulgaria,,no_current_country,18.0,3,7,6,16,False,1992,16,False
+1992,Poland,Poland,,no_current_country,19.0,3,6,10,19,False,1992,19,False
+1992,Netherlands,Netherlands,,no_current_country,20.0,2,6,7,15,False,1992,15,False
+1992,Kenya,Kenya,,no_current_country,21.0,2,4,2,8,False,1992,8,False
+1992,Norway,Norway,,no_current_country,22.0,2,4,1,7,False,1992,7,False
+1992,Turkey,Turkey,,no_current_country,23.0,2,2,2,6,False,1992,6,False
+1992,Indonesia,Indonesia,,no_current_country,24.0,2,2,1,5,False,1992,5,False
+1992,Brazil,Brazil,,no_current_country,25.0,2,1,0,3,False,1992,3,False
+1992,Greece,Greece,,no_current_country,26.0,2,0,0,2,False,1992,2,False
+1992,Sweden,Sweden,,no_current_country,27.0,1,7,4,12,False,1992,12,False
+1992,New Zealand,New Zealand,,no_current_country,28.0,1,4,5,10,False,1992,10,False
+1992,Finland,Finland,,no_current_country,29.0,1,2,2,5,False,1992,5,False
+1992,Denmark,Denmark,,no_current_country,30.0,1,1,4,6,False,1992,6,False
+1992,Morocco,Morocco,,no_current_country,31.0,1,1,1,3,False,1992,3,False
+1992,Ireland,Ireland,,no_current_country,32.0,1,1,0,2,False,1992,2,False
+1992,Ethiopia,Ethiopia,,no_current_country,33.0,1,0,2,3,False,1992,3,False
+1992,Algeria,Algeria,,no_current_country,34.0,1,0,1,2,False,1992,2,False
+1992,Estonia,Estonia,,no_current_country,,1,0,1,2,False,1992,2,False
+1992,Lithuania,Lithuania,,no_current_country,,1,0,1,2,False,1992,2,False
+1992,Switzerland,Switzerland,,no_current_country,37.0,1,0,0,1,False,1992,1,False
+1992,Jamaica,Jamaica,,no_current_country,38.0,0,3,1,4,False,1992,4,False
+1992,Nigeria,Nigeria,,no_current_country,,0,3,1,4,False,1992,4,False
+1992,Latvia,Latvia,,no_current_country,40.0,0,2,1,3,False,1992,3,False
+1992,Austria,Austria,,no_current_country,41.0,0,2,0,2,False,1992,2,False
+1992,Namibia,Namibia,,no_current_country,,0,2,0,2,False,1992,2,False
+1992,South Africa,South Africa,,no_current_country,,0,2,0,2,False,1992,2,False
+1992,Belgium,Belgium,,no_current_country,44.0,0,1,2,3,False,1992,3,False
+1992,Croatia,Croatia,,no_current_country,,0,1,2,3,False,1992,3,False
+1992,Independent Olympic Participants,Independent Olympic Participants,,no_current_country,,0,1,2,3,False,1992,3,False
+1992,Iran,Iran,,no_current_country,,0,1,2,3,False,1992,3,False
+1992,Israel,Israel,,no_current_country,48.0,0,1,1,2,False,1992,2,False
+1992,Chinese Taipei,Chinese Taipei,,no_current_country,49.0,0,1,0,1,False,1992,1,False
+1992,Mexico,Mexico,,no_current_country,,0,1,0,1,False,1992,1,False
+1992,Peru,Peru,,no_current_country,,0,1,0,1,False,1992,1,False
+1992,Mongolia,Mongolia,,no_current_country,52.0,0,0,2,2,False,1992,2,False
+1992,Slovenia,Slovenia,,no_current_country,,0,0,2,2,False,1992,2,False
+1992,Argentina,Argentina,,no_current_country,54.0,0,0,1,1,False,1992,1,False
+1992,Bahamas,Bahamas,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Colombia,Colombia,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Ghana,Ghana,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Malaysia,Malaysia,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Pakistan,Pakistan,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Philippines,Philippines,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Puerto Rico,Puerto Rico,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Qatar,Qatar,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Suriname,Suriname,,no_current_country,,0,0,1,1,False,1992,1,False
+1992,Thailand,Thailand,,no_current_country,,0,0,1,1,False,1992,1,False
+1996,United States,United States,,no_current_country,1.0,44,32,25,101,True,1996,101,False
+1996,Russia,Russia,,no_current_country,2.0,26,21,16,63,False,1996,63,False
+1996,Germany,Germany,,no_current_country,3.0,20,18,27,65,False,1996,65,False
+1996,China,China,,no_current_country,4.0,16,22,12,50,False,1996,50,False
+1996,France,France,,no_current_country,5.0,15,7,15,37,False,1996,37,False
+1996,Italy,Italy,,no_current_country,6.0,13,10,12,35,False,1996,35,False
+1996,Australia,Australia,,no_current_country,7.0,9,9,23,41,False,1996,41,False
+1996,Cuba,Cuba,,no_current_country,8.0,9,8,8,25,False,1996,25,False
+1996,Ukraine,Ukraine,,no_current_country,9.0,9,2,12,23,False,1996,23,False
+1996,South Korea,South Korea,,no_current_country,10.0,7,15,5,27,False,1996,27,False
+1996,Poland,Poland,,no_current_country,11.0,7,5,5,17,False,1996,17,False
+1996,Hungary,Hungary,,no_current_country,12.0,7,4,10,21,False,1996,21,False
+1996,Spain,Spain,,no_current_country,13.0,5,6,6,17,False,1996,17,False
+1996,Romania,Romania,,no_current_country,14.0,4,7,9,20,False,1996,20,False
+1996,Netherlands,Netherlands,,no_current_country,15.0,4,5,10,19,False,1996,19,False
+1996,Greece,Greece,,no_current_country,16.0,4,4,0,8,False,1996,8,False
+1996,Czech Republic,Czech Republic,,no_current_country,17.0,4,3,4,11,False,1996,11,False
+1996,Switzerland,Switzerland,,no_current_country,18.0,4,3,0,7,False,1996,7,False
+1996,Denmark,Denmark,,no_current_country,19.0,4,1,1,6,False,1996,6,False
+1996,Turkey,Turkey,,no_current_country,,4,1,1,6,False,1996,6,False
+1996,Canada,Canada,,no_current_country,21.0,3,11,8,22,False,1996,22,False
+1996,Bulgaria,Bulgaria,,no_current_country,22.0,3,7,5,15,False,1996,15,False
+1996,Japan,Japan,,no_current_country,23.0,3,6,5,14,False,1996,14,False
+1996,Kazakhstan,Kazakhstan,,no_current_country,24.0,3,4,4,11,False,1996,11,False
+1996,Brazil,Brazil,,no_current_country,25.0,3,3,9,15,False,1996,15,False
+1996,New Zealand,New Zealand,,no_current_country,26.0,3,2,1,6,False,1996,6,False
+1996,South Africa,South Africa,,no_current_country,27.0,3,1,1,5,False,1996,5,False
+1996,Ireland,Ireland,,no_current_country,28.0,3,0,1,4,False,1996,4,False
+1996,Sweden,Sweden,,no_current_country,29.0,2,4,2,8,False,1996,8,False
+1996,Norway,Norway,,no_current_country,30.0,2,2,3,7,False,1996,7,False
+1996,Belgium,Belgium,,no_current_country,31.0,2,2,2,6,False,1996,6,False
+1996,Nigeria,Nigeria,,no_current_country,32.0,2,1,3,6,False,1996,6,False
+1996,North Korea,North Korea,,no_current_country,33.0,2,1,2,5,False,1996,5,False
+1996,Algeria,Algeria,,no_current_country,34.0,2,0,1,3,False,1996,3,False
+1996,Ethiopia,Ethiopia,,no_current_country,,2,0,1,3,False,1996,3,False
+1996,Great Britain,Great Britain,,no_current_country,36.0,1,8,6,15,False,1996,15,False
+1996,Belarus,Belarus,,no_current_country,37.0,1,6,8,15,False,1996,15,False
+1996,Kenya,Kenya,,no_current_country,38.0,1,4,3,8,False,1996,8,False
+1996,Jamaica,Jamaica,,no_current_country,39.0,1,3,2,6,False,1996,6,False
+1996,Finland,Finland,,no_current_country,40.0,1,2,1,4,False,1996,4,False
+1996,FR Yugoslavia,FR Yugoslavia,,no_current_country,41.0,1,1,2,4,False,1996,4,False
+1996,Indonesia,Indonesia,,no_current_country,,1,1,2,4,False,1996,4,False
+1996,Iran,Iran,,no_current_country,43.0,1,1,1,3,False,1996,3,False
+1996,Slovakia,Slovakia,,no_current_country,,1,1,1,3,False,1996,3,False
+1996,Armenia,Armenia,,no_current_country,45.0,1,1,0,2,False,1996,2,False
+1996,Croatia,Croatia,,no_current_country,,1,1,0,2,False,1996,2,False
+1996,Portugal,Portugal,,no_current_country,47.0,1,0,1,2,False,1996,2,False
+1996,Thailand,Thailand,,no_current_country,,1,0,1,2,False,1996,2,False
+1996,Burundi,Burundi,,no_current_country,49.0,1,0,0,1,False,1996,1,False
+1996,Costa Rica,Costa Rica,,no_current_country,,1,0,0,1,False,1996,1,False
+1996,Ecuador,Ecuador,,no_current_country,,1,0,0,1,False,1996,1,False
+1996,Hong Kong,Hong Kong,,no_current_country,,1,0,0,1,False,1996,1,False
+1996,Syria,Syria,,no_current_country,,1,0,0,1,False,1996,1,False
+1996,Argentina,Argentina,,no_current_country,54.0,0,2,1,3,False,1996,3,False
+1996,Namibia,Namibia,,no_current_country,55.0,0,2,0,2,False,1996,2,False
+1996,Slovenia,Slovenia,,no_current_country,,0,2,0,2,False,1996,2,False
+1996,Austria,Austria,,no_current_country,57.0,0,1,2,3,False,1996,3,False
+1996,Malaysia,Malaysia,,no_current_country,58.0,0,1,1,2,False,1996,2,False
+1996,Moldova,Moldova,,no_current_country,,0,1,1,2,False,1996,2,False
+1996,Uzbekistan,Uzbekistan,,no_current_country,,0,1,1,2,False,1996,2,False
+1996,Azerbaijan,Azerbaijan,,no_current_country,61.0,0,1,0,1,False,1996,1,False
+1996,Bahamas,Bahamas,,no_current_country,,0,1,0,1,False,1996,1,False
+1996,Chinese Taipei,Chinese Taipei,,no_current_country,,0,1,0,1,False,1996,1,False
+1996,Latvia,Latvia,,no_current_country,,0,1,0,1,False,1996,1,False
+1996,Philippines,Philippines,,no_current_country,,0,1,0,1,False,1996,1,False
+1996,Tonga,Tonga,,no_current_country,,0,1,0,1,False,1996,1,False
+1996,Zambia,Zambia,,no_current_country,,0,1,0,1,False,1996,1,False
+1996,Georgia,Georgia,,no_current_country,68.0,0,0,2,2,False,1996,2,False
+1996,Morocco,Morocco,,no_current_country,,0,0,2,2,False,1996,2,False
+1996,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,0,2,2,False,1996,2,False
+1996,India,India,,no_current_country,71.0,0,0,1,1,False,1996,1,False
+1996,Israel,Israel,,no_current_country,,0,0,1,1,False,1996,1,False
+1996,Lithuania,Lithuania,,no_current_country,,0,0,1,1,False,1996,1,False
+1996,Mexico,Mexico,,no_current_country,,0,0,1,1,False,1996,1,False
+1996,Mongolia,Mongolia,,no_current_country,,0,0,1,1,False,1996,1,False
+1996,Mozambique,Mozambique,,no_current_country,,0,0,1,1,False,1996,1,False
+1996,Puerto Rico,Puerto Rico,,no_current_country,,0,0,1,1,False,1996,1,False
+1996,Tunisia,Tunisia,,no_current_country,,0,0,1,1,False,1996,1,False
+1996,Uganda,Uganda,,no_current_country,,0,0,1,1,False,1996,1,False
+2000,United States,United States,,no_current_country,1.0,37,24,32,93,True,2000,93,False
+2000,Russia,Russia,,no_current_country,2.0,32,28,29,89,True,2000,89,False
+2000,China,China,,no_current_country,3.0,28,16,14,58,False,2000,58,False
+2000,Australia,Australia,,no_current_country,4.0,16,25,17,58,True,2000,58,False
+2000,Germany,Germany,,no_current_country,5.0,13,17,26,56,True,2000,56,False
+2000,France,France,,no_current_country,6.0,13,14,11,38,False,2000,38,False
+2000,Italy,Italy,,no_current_country,7.0,13,8,13,34,False,2000,34,False
+2000,Netherlands,Netherlands,,no_current_country,8.0,12,9,4,25,False,2000,25,False
+2000,Cuba,Cuba,,no_current_country,9.0,11,11,7,29,False,2000,29,False
+2000,Great Britain,Great Britain,,no_current_country,10.0,11,10,7,28,False,2000,28,False
+2000,Romania,Romania,,no_current_country,11.0,11,6,9,26,True,2000,26,False
+2000,South Korea,South Korea,,no_current_country,12.0,8,10,10,28,True,2000,28,False
+2000,Hungary,Hungary,,no_current_country,13.0,8,6,3,17,False,2000,17,False
+2000,Poland,Poland,,no_current_country,14.0,6,5,3,14,False,2000,14,False
+2000,Japan,Japan,,no_current_country,15.0,5,8,5,18,False,2000,18,False
+2000,Bulgaria,Bulgaria,,no_current_country,16.0,5,6,2,13,False,2000,13,False
+2000,Greece,Greece,,no_current_country,17.0,4,6,3,13,False,2000,13,False
+2000,Sweden,Sweden,,no_current_country,18.0,4,5,3,12,False,2000,12,False
+2000,Norway,Norway,,no_current_country,19.0,4,3,3,10,False,2000,10,False
+2000,Ethiopia,Ethiopia,,no_current_country,20.0,4,1,3,8,False,2000,8,False
+2000,Ukraine,Ukraine,,no_current_country,21.0,3,10,10,23,False,2000,23,False
+2000,Kazakhstan,Kazakhstan,,no_current_country,22.0,3,4,0,7,False,2000,7,False
+2000,Belarus,Belarus,,no_current_country,23.0,3,3,11,17,False,2000,17,False
+2000,Canada,Canada,,no_current_country,24.0,3,3,8,14,False,2000,14,False
+2000,Spain,Spain,,no_current_country,25.0,3,3,5,11,False,2000,11,False
+2000,Turkey,Turkey,,no_current_country,26.0,3,0,2,5,True,2000,5,False
+2000,Iran,Iran,,no_current_country,27.0,3,0,1,4,False,2000,4,False
+2000,Czech Republic,Czech Republic,,no_current_country,28.0,2,3,3,8,False,2000,8,False
+2000,Kenya,Kenya,,no_current_country,29.0,2,3,2,7,False,2000,7,False
+2000,Denmark,Denmark,,no_current_country,30.0,2,3,1,6,False,2000,6,False
+2000,Finland,Finland,,no_current_country,31.0,2,1,1,4,False,2000,4,False
+2000,Austria,Austria,,no_current_country,32.0,2,1,0,3,False,2000,3,False
+2000,Lithuania,Lithuania,,no_current_country,33.0,2,0,3,5,False,2000,5,False
+2000,Azerbaijan,Azerbaijan,,no_current_country,34.0,2,0,1,3,False,2000,3,False
+2000,Bahamas,Bahamas,,no_current_country,,2,0,1,3,True,2000,3,False
+2000,Slovenia,Slovenia,,no_current_country,36.0,2,0,0,2,False,2000,2,False
+2000,Switzerland,Switzerland,,no_current_country,37.0,1,6,2,9,False,2000,9,False
+2000,Indonesia,Indonesia,,no_current_country,38.0,1,3,2,6,False,2000,6,False
+2000,Slovakia,Slovakia,,no_current_country,39.0,1,3,1,5,False,2000,5,False
+2000,Mexico,Mexico,,no_current_country,40.0,1,2,3,6,False,2000,6,False
+2000,Nigeria,Nigeria,,no_current_country,41.0,1,2,0,3,True,2000,3,False
+2000,Algeria,Algeria,,no_current_country,42.0,1,1,3,5,False,2000,5,False
+2000,Uzbekistan,Uzbekistan,,no_current_country,43.0,1,1,2,4,False,2000,4,False
+2000,FR Yugoslavia,FR Yugoslavia,,no_current_country,44.0,1,1,1,3,False,2000,3,False
+2000,Latvia,Latvia,,no_current_country,,1,1,1,3,False,2000,3,False
+2000,New Zealand,New Zealand,,no_current_country,46.0,1,0,3,4,False,2000,4,False
+2000,Estonia,Estonia,,no_current_country,47.0,1,0,2,3,False,2000,3,False
+2000,Thailand,Thailand,,no_current_country,,1,0,2,3,False,2000,3,False
+2000,Croatia,Croatia,,no_current_country,49.0,1,0,1,2,False,2000,2,False
+2000,Cameroon,Cameroon,,no_current_country,50.0,1,0,0,1,False,2000,1,False
+2000,Colombia,Colombia,,no_current_country,,1,0,0,1,False,2000,1,False
+2000,Mozambique,Mozambique,,no_current_country,,1,0,0,1,False,2000,1,False
+2000,Brazil,Brazil,,no_current_country,53.0,0,6,6,12,False,2000,12,False
+2000,Jamaica,Jamaica,,no_current_country,54.0,0,6,3,9,True,2000,9,False
+2000,Belgium,Belgium,,no_current_country,55.0,0,2,3,5,False,2000,5,False
+2000,South Africa,South Africa,,no_current_country,,0,2,3,5,False,2000,5,False
+2000,Argentina,Argentina,,no_current_country,57.0,0,2,2,4,False,2000,4,False
+2000,Chinese Taipei,Chinese Taipei,,no_current_country,58.0,0,1,4,5,False,2000,5,False
+2000,Morocco,Morocco,,no_current_country,,0,1,4,5,False,2000,5,False
+2000,North Korea,North Korea,,no_current_country,60.0,0,1,3,4,False,2000,4,False
+2000,Moldova,Moldova,,no_current_country,61.0,0,1,1,2,False,2000,2,False
+2000,Saudi Arabia,Saudi Arabia,,no_current_country,,0,1,1,2,False,2000,2,False
+2000,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,1,1,2,False,2000,2,False
+2000,Ireland,Ireland,,no_current_country,64.0,0,1,0,1,False,2000,1,False
+2000,Sri Lanka,Sri Lanka,,no_current_country,,0,1,0,1,True,2000,1,False
+2000,Uruguay,Uruguay,,no_current_country,,0,1,0,1,False,2000,1,False
+2000,Vietnam,Vietnam,,no_current_country,,0,1,0,1,False,2000,1,False
+2000,Georgia,Georgia,,no_current_country,68.0,0,0,6,6,False,2000,6,False
+2000,Costa Rica,Costa Rica,,no_current_country,69.0,0,0,2,2,False,2000,2,False
+2000,Portugal,Portugal,,no_current_country,,0,0,2,2,False,2000,2,False
+2000,Armenia,Armenia,,no_current_country,71.0,0,0,1,1,False,2000,1,False
+2000,Barbados,Barbados,,no_current_country,,0,0,1,1,False,2000,1,False
+2000,Chile,Chile,,no_current_country,,0,0,1,1,False,2000,1,False
+2000,Iceland,Iceland,,no_current_country,,0,0,1,1,False,2000,1,False
+2000,India,India,,no_current_country,,0,0,1,1,False,2000,1,False
+2000,Israel,Israel,,no_current_country,,0,0,1,1,False,2000,1,False
+2000,Kuwait,Kuwait,,no_current_country,,0,0,1,1,False,2000,1,False
+2000,Kyrgyzstan,Kyrgyzstan,,no_current_country,,0,0,1,1,False,2000,1,False
+2000,Macedonia,Macedonia,,no_current_country,,0,0,1,1,False,2000,1,False
+2000,Qatar,Qatar,,no_current_country,,0,0,1,1,False,2000,1,False
+2004,United States,United States,,no_current_country,1.0,36,39,26,101,True,2004,101,False
+2004,China,China,,no_current_country,2.0,32,17,14,63,False,2004,63,False
+2004,Russia,Russia,,no_current_country,3.0,28,26,36,90,True,2004,90,False
+2004,Australia,Australia,,no_current_country,4.0,17,16,17,50,True,2004,50,False
+2004,Japan,Japan,,no_current_country,5.0,16,9,12,37,True,2004,37,False
+2004,Germany,Germany,,no_current_country,6.0,13,16,20,49,True,2004,49,False
+2004,France,France,,no_current_country,7.0,11,9,13,33,False,2004,33,False
+2004,Italy,Italy,,no_current_country,8.0,10,11,11,32,False,2004,32,False
+2004,South Korea,South Korea,,no_current_country,9.0,9,12,9,30,False,2004,30,False
+2004,Great Britain,Great Britain,,no_current_country,10.0,9,9,12,30,False,2004,30,False
+2004,Cuba,Cuba,,no_current_country,11.0,9,7,11,27,True,2004,27,False
+2004,Hungary,Hungary,,no_current_country,12.0,8,6,3,17,True,2004,17,False
+2004,Ukraine,Ukraine,,no_current_country,13.0,8,5,9,22,True,2004,22,False
+2004,Romania,Romania,,no_current_country,14.0,8,5,6,19,False,2004,19,False
+2004,Greece,Greece,,no_current_country,15.0,6,6,4,16,True,2004,16,False
+2004,Brazil,Brazil,,no_current_country,16.0,5,2,3,10,True,2004,10,False
+2004,Norway,Norway,,no_current_country,17.0,5,0,1,6,False,2004,6,False
+2004,Netherlands,Netherlands,,no_current_country,18.0,4,9,9,22,False,2004,22,False
+2004,Sweden,Sweden,,no_current_country,19.0,4,2,1,7,False,2004,7,False
+2004,Spain,Spain,,no_current_country,20.0,3,11,6,20,True,2004,20,False
+2004,Canada,Canada,,no_current_country,21.0,3,6,3,12,False,2004,12,False
+2004,Turkey,Turkey,,no_current_country,22.0,3,3,4,10,True,2004,10,False
+2004,Poland,Poland,,no_current_country,23.0,3,2,5,10,False,2004,10,False
+2004,New Zealand,New Zealand,,no_current_country,24.0,3,2,0,5,False,2004,5,False
+2004,Thailand,Thailand,,no_current_country,25.0,3,1,4,8,False,2004,8,False
+2004,Belarus,Belarus,,no_current_country,26.0,2,5,6,13,True,2004,13,False
+2004,Austria,Austria,,no_current_country,27.0,2,4,1,7,False,2004,7,False
+2004,Ethiopia,Ethiopia,,no_current_country,28.0,2,3,2,7,False,2004,7,False
+2004,Iran,Iran,,no_current_country,29.0,2,2,2,6,False,2004,6,False
+2004,Slovakia,Slovakia,,no_current_country,,2,2,2,6,False,2004,6,False
+2004,Chinese Taipei,Chinese Taipei,,no_current_country,31.0,2,2,1,5,False,2004,5,False
+2004,Georgia,Georgia,,no_current_country,32.0,2,2,0,4,False,2004,4,False
+2004,Bulgaria,Bulgaria,,no_current_country,33.0,2,1,9,12,False,2004,12,False
+2004,Denmark,Denmark,,no_current_country,34.0,2,1,5,8,True,2004,8,False
+2004,Jamaica,Jamaica,,no_current_country,35.0,2,1,2,5,False,2004,5,False
+2004,Uzbekistan,Uzbekistan,,no_current_country,,2,1,2,5,False,2004,5,False
+2004,Morocco,Morocco,,no_current_country,37.0,2,1,0,3,False,2004,3,False
+2004,Argentina,Argentina,,no_current_country,38.0,2,0,4,6,False,2004,6,False
+2004,Chile,Chile,,no_current_country,39.0,2,0,1,3,False,2004,3,False
+2004,Kazakhstan,Kazakhstan,,no_current_country,40.0,1,4,3,8,False,2004,8,False
+2004,Kenya,Kenya,,no_current_country,41.0,1,4,2,7,False,2004,7,False
+2004,Czech Republic,Czech Republic,,no_current_country,42.0,1,3,5,9,True,2004,9,False
+2004,South Africa,South Africa,,no_current_country,43.0,1,3,2,6,False,2004,6,False
+2004,Croatia,Croatia,,no_current_country,44.0,1,2,2,5,False,2004,5,False
+2004,Lithuania,Lithuania,,no_current_country,45.0,1,2,0,3,True,2004,3,False
+2004,Egypt,Egypt,,no_current_country,46.0,1,1,3,5,False,2004,5,False
+2004,Switzerland,Switzerland,,no_current_country,,1,1,3,5,False,2004,5,False
+2004,Indonesia,Indonesia,,no_current_country,48.0,1,1,2,4,False,2004,4,False
+2004,Zimbabwe,Zimbabwe,,no_current_country,49.0,1,1,1,3,False,2004,3,False
+2004,Azerbaijan,Azerbaijan,,no_current_country,50.0,1,0,4,5,False,2004,5,False
+2004,Belgium,Belgium,,no_current_country,51.0,1,0,2,3,False,2004,3,False
+2004,Bahamas,Bahamas,,no_current_country,52.0,1,0,1,2,False,2004,2,False
+2004,Israel,Israel,,no_current_country,,1,0,1,2,False,2004,2,False
+2004,Cameroon,Cameroon,,no_current_country,54.0,1,0,0,1,False,2004,1,False
+2004,Dominican Republic,Dominican Republic,,no_current_country,,1,0,0,1,False,2004,1,False
+2004,United Arab Emirates,United Arab Emirates,,no_current_country,,1,0,0,1,False,2004,1,False
+2004,North Korea,North Korea,,no_current_country,57.0,0,4,1,5,False,2004,5,False
+2004,Latvia,Latvia,,no_current_country,58.0,0,4,0,4,False,2004,4,False
+2004,Mexico,Mexico,,no_current_country,59.0,0,3,1,4,False,2004,4,False
+2004,Portugal,Portugal,,no_current_country,60.0,0,2,1,3,False,2004,3,False
+2004,Finland,Finland,,no_current_country,61.0,0,2,0,2,False,2004,2,False
+2004,Serbia and Montenegro,Serbia and Montenegro,,no_current_country,,0,2,0,2,False,2004,2,False
+2004,Slovenia,Slovenia,,no_current_country,63.0,0,1,3,4,False,2004,4,False
+2004,Estonia,Estonia,,no_current_country,64.0,0,1,2,3,True,2004,3,False
+2004,Hong Kong,Hong Kong,,no_current_country,65.0,0,1,0,1,False,2004,1,False
+2004,India,India,,no_current_country,,0,1,0,1,False,2004,1,False
+2004,Paraguay,Paraguay,,no_current_country,,0,1,0,1,False,2004,1,False
+2004,Colombia,Colombia,,no_current_country,68.0,0,0,2,2,False,2004,2,False
+2004,Nigeria,Nigeria,,no_current_country,,0,0,2,2,False,2004,2,False
+2004,Venezuela,Venezuela,,no_current_country,,0,0,2,2,True,2004,2,False
+2004,Eritrea,Eritrea,,no_current_country,71.0,0,0,1,1,False,2004,1,False
+2004,Mongolia,Mongolia,,no_current_country,,0,0,1,1,False,2004,1,False
+2004,Syria,Syria,,no_current_country,,0,0,1,1,False,2004,1,False
+2004,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,0,1,1,False,2004,1,False
+2008,China,China,,no_current_country,1.0,48,22,30,100,True,2008,100,False
+2008,United States,United States,,no_current_country,2.0,36,39,37,112,True,2008,112,False
+2008,Russia,Russia,,no_current_country,3.0,24,13,23,60,True,2008,60,False
+2008,Great Britain,Great Britain,,no_current_country,4.0,19,13,19,51,True,2008,51,False
+2008,Germany,Germany,,no_current_country,5.0,16,11,14,41,True,2008,41,False
+2008,Australia,Australia,,no_current_country,6.0,14,15,17,46,False,2008,46,False
+2008,South Korea,South Korea,,no_current_country,7.0,13,11,8,32,True,2008,32,False
+2008,Japan,Japan,,no_current_country,8.0,9,8,8,25,True,2008,25,False
+2008,Italy,Italy,,no_current_country,9.0,8,9,10,27,True,2008,27,False
+2008,France,France,,no_current_country,10.0,7,16,20,43,True,2008,43,False
+2008,Netherlands,Netherlands,,no_current_country,11.0,7,5,4,16,False,2008,16,False
+2008,Ukraine,Ukraine,,no_current_country,12.0,7,4,11,22,True,2008,22,False
+2008,Kenya,Kenya,,no_current_country,13.0,6,4,6,16,True,2008,16,False
+2008,Spain,Spain,,no_current_country,14.0,5,11,3,19,True,2008,19,False
+2008,Jamaica,Jamaica,,no_current_country,15.0,5,4,2,11,True,2008,11,False
+2008,Poland,Poland,,no_current_country,16.0,4,5,2,11,True,2008,11,False
+2008,Ethiopia,Ethiopia,,no_current_country,17.0,4,2,1,7,True,2008,7,False
+2008,Romania,Romania,,no_current_country,18.0,4,1,4,9,True,2008,9,False
+2008,Cuba,Cuba,,no_current_country,19.0,3,10,17,30,True,2008,30,False
+2008,Canada,Canada,,no_current_country,20.0,3,9,8,20,True,2008,20,False
+2008,Hungary,Hungary,,no_current_country,21.0,3,5,2,10,False,2008,10,False
+2008,Norway,Norway,,no_current_country,22.0,3,5,1,9,True,2008,9,False
+2008,Brazil,Brazil,,no_current_country,23.0,3,4,10,17,True,2008,17,False
+2008,Belarus,Belarus,,no_current_country,24.0,3,4,7,14,True,2008,14,False
+2008,Czech Republic,Czech Republic,,no_current_country,25.0,3,3,1,7,True,2008,7,False
+2008,Slovakia,Slovakia,,no_current_country,26.0,3,3,0,6,True,2008,6,False
+2008,New Zealand,New Zealand,,no_current_country,27.0,3,2,4,9,True,2008,9,False
+2008,Georgia,Georgia,,no_current_country,28.0,3,2,2,7,True,2008,7,False
+2008,Kazakhstan,Kazakhstan,,no_current_country,29.0,2,3,4,9,True,2008,9,False
+2008,Denmark,Denmark,,no_current_country,30.0,2,2,3,7,False,2008,7,False
+2008,North Korea,North Korea,,no_current_country,31.0,2,2,2,6,True,2008,6,False
+2008,Thailand,Thailand,,no_current_country,,2,2,2,6,True,2008,6,False
+2008,Mongolia,Mongolia,,no_current_country,33.0,2,2,0,4,False,2008,4,False
+2008,Switzerland,Switzerland,,no_current_country,34.0,2,1,4,7,True,2008,7,False
+2008,Argentina,Argentina,,no_current_country,35.0,2,0,4,6,False,2008,6,False
+2008,Mexico,Mexico,,no_current_country,36.0,2,0,2,4,False,2008,4,False
+2008,Belgium,Belgium,,no_current_country,37.0,2,0,0,2,True,2008,2,False
+2008,Zimbabwe,Zimbabwe,,no_current_country,38.0,1,3,0,4,False,2008,4,False
+2008,Slovenia,Slovenia,,no_current_country,39.0,1,2,2,5,False,2008,5,False
+2008,Azerbaijan,Azerbaijan,,no_current_country,40.0,1,1,4,6,True,2008,6,False
+2008,Indonesia,Indonesia,,no_current_country,,1,1,4,6,True,2008,6,False
+2008,Bulgaria,Bulgaria,,no_current_country,42.0,1,1,3,5,False,2008,5,False
+2008,Turkey,Turkey,,no_current_country,,1,1,3,5,True,2008,5,False
+2008,Chinese Taipei,Chinese Taipei,,no_current_country,44.0,1,1,2,4,True,2008,4,False
+2008,Finland,Finland,,no_current_country,,1,1,2,4,False,2008,4,False
+2008,Latvia,Latvia,,no_current_country,46.0,1,1,1,3,False,2008,3,False
+2008,Dominican Republic,Dominican Republic,,no_current_country,47.0,1,1,0,2,False,2008,2,False
+2008,Estonia,Estonia,,no_current_country,,1,1,0,2,False,2008,2,False
+2008,Portugal,Portugal,,no_current_country,,1,1,0,2,False,2008,2,False
+2008,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,1,1,0,2,True,2008,2,False
+2008,India,India,,no_current_country,51.0,1,0,2,3,False,2008,3,False
+2008,Iran,Iran,,no_current_country,52.0,1,0,1,2,False,2008,2,False
+2008,Cameroon,Cameroon,,no_current_country,53.0,1,0,0,1,False,2008,1,False
+2008,Panama,Panama,,no_current_country,,1,0,0,1,False,2008,1,False
+2008,Tunisia,Tunisia,,no_current_country,,1,0,0,1,False,2008,1,False
+2008,Sweden,Sweden,,no_current_country,56.0,0,4,1,5,True,2008,5,False
+2008,Lithuania,Lithuania,,no_current_country,57.0,0,3,2,5,True,2008,5,False
+2008,Nigeria,Nigeria,,no_current_country,,0,3,2,5,True,2008,5,False
+2008,Croatia,Croatia,,no_current_country,59.0,0,2,3,5,False,2008,5,False
+2008,Colombia,Colombia,,no_current_country,60.0,0,2,1,3,True,2008,3,False
+2008,Greece,Greece,,no_current_country,,0,2,1,3,True,2008,3,False
+2008,Armenia,Armenia,,no_current_country,62.0,0,1,4,5,True,2008,5,False
+2008,Uzbekistan,Uzbekistan,,no_current_country,63.0,0,1,3,4,True,2008,4,False
+2008,Austria,Austria,,no_current_country,64.0,0,1,2,3,False,2008,3,False
+2008,Ireland,Ireland,,no_current_country,,0,1,2,3,False,2008,3,False
+2008,Kyrgyzstan,Kyrgyzstan,,no_current_country,,0,1,2,3,True,2008,3,False
+2008,Serbia,Serbia,,no_current_country,,0,1,2,3,False,2008,3,False
+2008,Algeria,Algeria,,no_current_country,68.0,0,1,1,2,False,2008,2,False
+2008,Bahamas,Bahamas,,no_current_country,,0,1,1,2,False,2008,2,False
+2008,Morocco,Morocco,,no_current_country,,0,1,1,2,False,2008,2,False
+2008,Tajikistan,Tajikistan,,no_current_country,,0,1,1,2,False,2008,2,False
+2008,Chile,Chile,,no_current_country,72.0,0,1,0,1,False,2008,1,False
+2008,Ecuador,Ecuador,,no_current_country,,0,1,0,1,False,2008,1,False
+2008,Iceland,Iceland,,no_current_country,,0,1,0,1,False,2008,1,False
+2008,Malaysia,Malaysia,,no_current_country,,0,1,0,1,False,2008,1,False
+2008,Samoa,Samoa,,no_current_country,,0,1,0,1,True,2008,1,False
+2008,Singapore,Singapore,,no_current_country,,0,1,0,1,False,2008,1,False
+2008,South Africa,South Africa,,no_current_country,,0,1,0,1,False,2008,1,False
+2008,Sudan,Sudan,,no_current_country,,0,1,0,1,False,2008,1,False
+2008,Vietnam,Vietnam,,no_current_country,,0,1,0,1,False,2008,1,False
+2008,Egypt,Egypt,,no_current_country,81.0,0,0,2,2,False,2008,2,False
+2008,Afghanistan,Afghanistan,,no_current_country,82.0,0,0,1,1,False,2008,1,False
+2008,Israel,Israel,,no_current_country,,0,0,1,1,False,2008,1,False
+2008,Mauritius,Mauritius,,no_current_country,,0,0,1,1,False,2008,1,False
+2008,Moldova,Moldova,,no_current_country,,0,0,1,1,False,2008,1,False
+2008,Togo,Togo,,no_current_country,,0,0,1,1,False,2008,1,False
+2008,Venezuela,Venezuela,,no_current_country,,0,0,1,1,False,2008,1,False
+2012,United States,United States,,no_current_country,1.0,48,26,32,106,True,2012,106,False
+2012,China,China,,no_current_country,2.0,39,31,22,92,True,2012,92,False
+2012,Great Britain,Great Britain,,no_current_country,3.0,29,18,18,65,True,2012,65,False
+2012,Russia,Russia,,no_current_country,4.0,18,19,26,63,True,2012,63,False
+2012,South Korea,South Korea,,no_current_country,5.0,13,9,9,31,True,2012,31,False
+2012,Germany,Germany,,no_current_country,6.0,11,20,13,44,True,2012,44,False
+2012,France,France,,no_current_country,7.0,11,11,13,35,True,2012,35,False
+2012,Australia,Australia,,no_current_country,8.0,8,15,12,35,True,2012,35,False
+2012,Italy,Italy,,no_current_country,9.0,8,9,11,28,False,2012,28,False
+2012,Hungary,Hungary,,no_current_country,10.0,8,4,6,18,True,2012,18,False
+2012,Japan,Japan,,no_current_country,11.0,7,14,17,38,False,2012,38,False
+2012,Iran,Iran,,no_current_country,12.0,7,5,1,13,True,2012,13,False
+2012,Netherlands,Netherlands,,no_current_country,13.0,6,6,8,20,False,2012,20,False
+2012,New Zealand,New Zealand,,no_current_country,14.0,6,2,5,13,True,2012,13,False
+2012,Ukraine,Ukraine,,no_current_country,15.0,5,4,10,19,True,2012,19,False
+2012,Cuba,Cuba,,no_current_country,16.0,5,3,7,15,True,2012,15,False
+2012,Spain,Spain,,no_current_country,17.0,4,10,6,20,True,2012,20,False
+2012,Jamaica,Jamaica,,no_current_country,18.0,4,5,4,13,True,2012,13,False
+2012,Czech Republic,Czech Republic,,no_current_country,19.0,4,4,3,11,True,2012,11,False
+2012,South Africa,South Africa,,no_current_country,20.0,4,1,1,6,True,2012,6,False
+2012,North Korea,North Korea,,no_current_country,21.0,4,0,3,7,True,2012,7,False
+2012,Brazil,Brazil,,no_current_country,22.0,3,5,9,17,False,2012,17,False
+2012,Ethiopia,Ethiopia,,no_current_country,23.0,3,3,2,8,True,2012,8,False
+2012,Kazakhstan,Kazakhstan,,no_current_country,24.0,3,2,6,11,True,2012,11,False
+2012,Poland,Poland,,no_current_country,,3,2,6,11,True,2012,11,False
+2012,Croatia,Croatia,,no_current_country,26.0,3,1,2,6,False,2012,6,False
+2012,Canada,Canada,,no_current_country,27.0,2,6,10,18,True,2012,18,False
+2012,Kenya,Kenya,,no_current_country,28.0,2,5,6,13,True,2012,13,False
+2012,Belarus,Belarus,,no_current_country,29.0,2,5,3,10,True,2012,10,False
+2012,Denmark,Denmark,,no_current_country,30.0,2,4,3,9,False,2012,9,False
+2012,Romania,Romania,,no_current_country,31.0,2,4,1,7,True,2012,7,False
+2012,Azerbaijan,Azerbaijan,,no_current_country,32.0,2,2,5,9,True,2012,9,False
+2012,Switzerland,Switzerland,,no_current_country,33.0,2,2,0,4,False,2012,4,False
+2012,Norway,Norway,,no_current_country,34.0,2,1,1,4,False,2012,4,False
+2012,Lithuania,Lithuania,,no_current_country,35.0,2,0,3,5,True,2012,5,False
+2012,Tunisia,Tunisia,,no_current_country,36.0,2,0,1,3,True,2012,3,False
+2012,Sweden,Sweden,,no_current_country,37.0,1,4,3,8,False,2012,8,False
+2012,Colombia,Colombia,,no_current_country,38.0,1,3,5,9,True,2012,9,False
+2012,Mexico,Mexico,,no_current_country,39.0,1,3,4,8,True,2012,8,False
+2012,Georgia,Georgia,,no_current_country,40.0,1,2,3,6,True,2012,6,False
+2012,Ireland,Ireland,,no_current_country,41.0,1,1,4,6,True,2012,6,False
+2012,Argentina,Argentina,,no_current_country,42.0,1,1,2,4,False,2012,4,False
+2012,Serbia,Serbia,,no_current_country,,1,1,2,4,False,2012,4,False
+2012,Slovenia,Slovenia,,no_current_country,,1,1,2,4,False,2012,4,False
+2012,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,1,1,2,4,True,2012,4,False
+2012,Turkey,Turkey,,no_current_country,46.0,1,1,1,3,True,2012,3,False
+2012,Dominican Republic,Dominican Republic,,no_current_country,47.0,1,1,0,2,False,2012,2,False
+2012,Chinese Taipei,Chinese Taipei,,no_current_country,48.0,1,0,1,2,True,2012,2,False
+2012,Latvia,Latvia,,no_current_country,,1,0,1,2,False,2012,2,False
+2012,Algeria,Algeria,,no_current_country,50.0,1,0,0,1,False,2012,1,False
+2012,Bahamas,Bahamas,,no_current_country,,1,0,0,1,False,2012,1,False
+2012,Bahrain,Bahrain,,no_current_country,,1,0,0,1,True,2012,1,False
+2012,Grenada,Grenada,,no_current_country,,1,0,0,1,False,2012,1,False
+2012,Uganda,Uganda,,no_current_country,,1,0,0,1,False,2012,1,False
+2012,Venezuela,Venezuela,,no_current_country,,1,0,0,1,False,2012,1,False
+2012,Egypt,Egypt,,no_current_country,56.0,0,3,1,4,True,2012,4,False
+2012,India,India,,no_current_country,57.0,0,2,4,6,False,2012,6,False
+2012,Mongolia,Mongolia,,no_current_country,58.0,0,2,3,5,False,2012,5,False
+2012,Thailand,Thailand,,no_current_country,59.0,0,2,2,4,True,2012,4,False
+2012,Bulgaria,Bulgaria,,no_current_country,60.0,0,2,1,3,True,2012,3,False
+2012,Finland,Finland,,no_current_country,,0,2,1,3,True,2012,3,False
+2012,Indonesia,Indonesia,,no_current_country,,0,2,1,3,True,2012,3,False
+2012,Slovakia,Slovakia,,no_current_country,63.0,0,1,3,4,False,2012,4,False
+2012,Belgium,Belgium,,no_current_country,64.0,0,1,2,3,False,2012,3,False
+2012,Armenia,Armenia,,no_current_country,65.0,0,1,1,2,True,2012,2,False
+2012,Estonia,Estonia,,no_current_country,,0,1,1,2,False,2012,2,False
+2012,Malaysia,Malaysia,,no_current_country,,0,1,1,2,False,2012,2,False
+2012,Puerto Rico,Puerto Rico,,no_current_country,,0,1,1,2,False,2012,2,False
+2012,Qatar,Qatar,,no_current_country,,0,1,1,2,True,2012,2,False
+2012,Botswana,Botswana,,no_current_country,70.0,0,1,0,1,False,2012,1,False
+2012,Cyprus,Cyprus,,no_current_country,,0,1,0,1,False,2012,1,False
+2012,Gabon,Gabon,,no_current_country,,0,1,0,1,False,2012,1,False
+2012,Guatemala,Guatemala,,no_current_country,,0,1,0,1,False,2012,1,False
+2012,Montenegro,Montenegro,,no_current_country,,0,1,0,1,False,2012,1,False
+2012,Portugal,Portugal,,no_current_country,,0,1,0,1,False,2012,1,False
+2012,Uzbekistan,Uzbekistan,,no_current_country,76.0,0,0,3,3,True,2012,3,False
+2012,Greece,Greece,,no_current_country,77.0,0,0,2,2,False,2012,2,False
+2012,Singapore,Singapore,,no_current_country,,0,0,2,2,False,2012,2,False
+2012,Afghanistan,Afghanistan,,no_current_country,79.0,0,0,1,1,False,2012,1,False
+2012,Cameroon,Cameroon,,no_current_country,,0,0,1,1,True,2012,1,False
+2012,Hong Kong,Hong Kong,,no_current_country,,0,0,1,1,False,2012,1,False
+2012,Kuwait,Kuwait,,no_current_country,,0,0,1,1,False,2012,1,False
+2012,Morocco,Morocco,,no_current_country,,0,0,1,1,False,2012,1,False
+2012,Saudi Arabia,Saudi Arabia,,no_current_country,,0,0,1,1,False,2012,1,False
+2012,Tajikistan,Tajikistan,,no_current_country,,0,0,1,1,False,2012,1,False
+2012,Vietnam,Vietnam,,no_current_country,,0,0,1,1,True,2012,1,False
+2016,United States,United States,,no_current_country,1.0,46,37,38,121,False,2016,121,False
+2016,Great Britain,Great Britain,,no_current_country,2.0,27,23,17,67,False,2016,67,False
+2016,China,China,,no_current_country,3.0,26,18,26,70,False,2016,70,False
+2016,Russia,Russia,,no_current_country,4.0,19,17,20,56,True,2016,56,False
+2016,Germany,Germany,,no_current_country,5.0,17,10,15,42,False,2016,42,False
+2016,Japan,Japan,,no_current_country,6.0,12,8,21,41,False,2016,41,False
+2016,France,France,,no_current_country,7.0,10,18,14,42,False,2016,42,False
+2016,South Korea,South Korea,,no_current_country,8.0,9,3,9,21,False,2016,21,False
+2016,Italy,Italy,,no_current_country,9.0,8,12,8,28,False,2016,28,False
+2016,Australia,Australia,,no_current_country,10.0,8,11,10,29,False,2016,29,False
+2016,Netherlands,Netherlands,,no_current_country,11.0,8,7,4,19,False,2016,19,False
+2016,Hungary,Hungary,,no_current_country,12.0,8,3,4,15,False,2016,15,False
+2016,Brazil,Brazil,,no_current_country,13.0,7,6,6,19,True,2016,19,False
+2016,Spain,Spain,,no_current_country,14.0,7,4,6,17,False,2016,17,False
+2016,Kenya,Kenya,,no_current_country,15.0,6,6,1,13,False,2016,13,False
+2016,Jamaica,Jamaica,,no_current_country,16.0,6,3,2,11,False,2016,11,False
+2016,Croatia,Croatia,,no_current_country,17.0,5,3,2,10,False,2016,10,False
+2016,Cuba,Cuba,,no_current_country,18.0,5,2,4,11,False,2016,11,False
+2016,New Zealand,New Zealand,,no_current_country,19.0,4,9,5,18,False,2016,18,False
+2016,Canada,Canada,,no_current_country,20.0,4,3,15,22,False,2016,22,False
+2016,Uzbekistan,Uzbekistan,,no_current_country,21.0,4,2,7,13,False,2016,13,False
+2016,Colombia,Colombia,,no_current_country,22.0,3,2,3,8,True,2016,8,False
+2016,Switzerland,Switzerland,,no_current_country,23.0,3,2,2,7,False,2016,7,False
+2016,Iran,Iran,,no_current_country,24.0,3,1,4,8,False,2016,8,False
+2016,Greece,Greece,,no_current_country,25.0,3,1,2,6,False,2016,6,False
+2016,Argentina,Argentina,,no_current_country,26.0,3,1,0,4,False,2016,4,False
+2016,Denmark,Denmark,,no_current_country,27.0,2,6,7,15,False,2016,15,False
+2016,Sweden,Sweden,,no_current_country,28.0,2,6,3,11,False,2016,11,False
+2016,South Africa,South Africa,,no_current_country,29.0,2,6,2,10,False,2016,10,False
+2016,Kazakhstan,Kazakhstan,,no_current_country,30.0,2,5,10,17,True,2016,17,False
+2016,Ukraine,Ukraine,,no_current_country,31.0,2,5,4,11,False,2016,11,False
+2016,Serbia,Serbia,,no_current_country,32.0,2,4,2,8,False,2016,8,False
+2016,Poland,Poland,,no_current_country,33.0,2,3,6,11,False,2016,11,False
+2016,North Korea,North Korea,,no_current_country,34.0,2,3,2,7,False,2016,7,False
+2016,Belgium,Belgium,,no_current_country,35.0,2,2,2,6,False,2016,6,False
+2016,Thailand,Thailand,,no_current_country,,2,2,2,6,False,2016,6,False
+2016,Slovakia,Slovakia,,no_current_country,37.0,2,2,0,4,False,2016,4,False
+2016,Georgia,Georgia,,no_current_country,38.0,2,1,4,7,False,2016,7,False
+2016,Azerbaijan,Azerbaijan,,no_current_country,39.0,1,7,10,18,False,2016,18,False
+2016,Belarus,Belarus,,no_current_country,40.0,1,4,4,9,False,2016,9,False
+2016,Turkey,Turkey,,no_current_country,41.0,1,3,4,8,False,2016,8,False
+2016,Armenia,Armenia,,no_current_country,42.0,1,3,0,4,False,2016,4,False
+2016,Czech Republic,Czech Republic,,no_current_country,43.0,1,2,7,10,False,2016,10,False
+2016,Ethiopia,Ethiopia,,no_current_country,44.0,1,2,5,8,False,2016,8,False
+2016,Slovenia,Slovenia,,no_current_country,45.0,1,2,1,4,False,2016,4,False
+2016,Indonesia,Indonesia,,no_current_country,46.0,1,2,0,3,False,2016,3,False
+2016,Romania,Romania,,no_current_country,47.0,1,1,2,4,True,2016,4,False
+2016,Bahrain,Bahrain,,no_current_country,48.0,1,1,0,2,False,2016,2,False
+2016,Vietnam,Vietnam,,no_current_country,,1,1,0,2,False,2016,2,False
+2016,Chinese Taipei,Chinese Taipei,,no_current_country,50.0,1,0,2,3,False,2016,3,False
+2016,Bahamas,Bahamas,,no_current_country,51.0,1,0,1,2,False,2016,2,False
+2016,Independent Olympic Athletes,Independent Olympic Athletes,,no_current_country,,1,0,1,2,False,2016,2,False
+2016,Ivory Coast,Ivory Coast,,no_current_country,,1,0,1,2,False,2016,2,False
+2016,Fiji,Fiji,,no_current_country,54.0,1,0,0,1,False,2016,1,False
+2016,Jordan,Jordan,,no_current_country,,1,0,0,1,False,2016,1,False
+2016,Kosovo,Kosovo,,no_current_country,,1,0,0,1,False,2016,1,False
+2016,Puerto Rico,Puerto Rico,,no_current_country,,1,0,0,1,False,2016,1,False
+2016,Singapore,Singapore,,no_current_country,,1,0,0,1,False,2016,1,False
+2016,Tajikistan,Tajikistan,,no_current_country,,1,0,0,1,False,2016,1,False
+2016,Malaysia,Malaysia,,no_current_country,60.0,0,4,1,5,False,2016,5,False
+2016,Mexico,Mexico,,no_current_country,61.0,0,3,2,5,False,2016,5,False
+2016,Venezuela,Venezuela,,no_current_country,62.0,0,2,1,3,True,2016,3,False
+2016,Algeria,Algeria,,no_current_country,63.0,0,2,0,2,False,2016,2,False
+2016,Ireland,Ireland,,no_current_country,,0,2,0,2,False,2016,2,False
+2016,Lithuania,Lithuania,,no_current_country,65.0,0,1,3,4,False,2016,4,False
+2016,Bulgaria,Bulgaria,,no_current_country,66.0,0,1,2,3,False,2016,3,False
+2016,India,India,,no_current_country,67.0,0,1,1,2,False,2016,2,False
+2016,Mongolia,Mongolia,,no_current_country,,0,1,1,2,False,2016,2,False
+2016,Burundi,Burundi,,no_current_country,69.0,0,1,0,1,False,2016,1,False
+2016,Grenada,Grenada,,no_current_country,,0,1,0,1,False,2016,1,False
+2016,Niger,Niger,,no_current_country,,0,1,0,1,False,2016,1,False
+2016,Philippines,Philippines,,no_current_country,,0,1,0,1,False,2016,1,False
+2016,Qatar,Qatar,,no_current_country,,0,1,0,1,False,2016,1,False
+2016,Norway,Norway,,no_current_country,74.0,0,0,4,4,False,2016,4,False
+2016,Egypt,Egypt,,no_current_country,75.0,0,0,3,3,False,2016,3,False
+2016,Tunisia,Tunisia,,no_current_country,,0,0,3,3,False,2016,3,False
+2016,Israel,Israel,,no_current_country,77.0,0,0,2,2,False,2016,2,False
+2016,Austria,Austria,,no_current_country,78.0,0,0,1,1,False,2016,1,False
+2016,Dominican Republic,Dominican Republic,,no_current_country,,0,0,1,1,False,2016,1,False
+2016,Estonia,Estonia,,no_current_country,,0,0,1,1,False,2016,1,False
+2016,Finland,Finland,,no_current_country,,0,0,1,1,False,2016,1,False
+2016,Morocco,Morocco,,no_current_country,,0,0,1,1,False,2016,1,False
+2016,Nigeria,Nigeria,,no_current_country,,0,0,1,1,False,2016,1,False
+2016,Portugal,Portugal,,no_current_country,,0,0,1,1,False,2016,1,False
+2016,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,0,1,1,False,2016,1,False
+2016,United Arab Emirates,United Arab Emirates,,no_current_country,,0,0,1,1,False,2016,1,False
+2020,United States,United States,,no_current_country,1.0,39,41,33,113,False,2021,113,False
+2020,China,China,,no_current_country,2.0,38,32,19,89,False,2021,89,False
+2020,Japan,Japan,,no_current_country,3.0,27,14,17,58,True,2021,58,False
+2020,Great Britain,Great Britain,,no_current_country,4.0,22,20,22,64,False,2021,64,False
+2020,ROC,ROC,,no_current_country,5.0,20,28,23,71,False,2021,71,False
+2020,Australia,Australia,,no_current_country,6.0,17,7,22,46,False,2021,46,False
+2020,Netherlands,Netherlands,,no_current_country,7.0,10,12,14,36,False,2021,36,False
+2020,France,France,,no_current_country,8.0,10,12,11,33,False,2021,33,False
+2020,Germany,Germany,,no_current_country,9.0,10,11,16,37,False,2021,37,False
+2020,Italy,Italy,,no_current_country,10.0,10,10,20,40,False,2021,40,False
+2020,Canada,Canada,,no_current_country,11.0,7,7,10,24,False,2021,24,False
+2020,Brazil,Brazil,,no_current_country,12.0,7,6,8,21,False,2021,21,False
+2020,New Zealand,New Zealand,,no_current_country,13.0,7,6,7,20,False,2021,20,False
+2020,Cuba,Cuba,,no_current_country,14.0,7,3,5,15,False,2021,15,False
+2020,Hungary,Hungary,,no_current_country,15.0,6,7,7,20,False,2021,20,False
+2020,South Korea,South Korea,,no_current_country,16.0,6,4,10,20,False,2021,20,False
+2020,Poland,Poland,,no_current_country,17.0,4,5,5,14,False,2021,14,False
+2020,Czech Republic,Czech Republic,,no_current_country,18.0,4,4,3,11,False,2021,11,False
+2020,Kenya,Kenya,,no_current_country,19.0,4,4,2,10,False,2021,10,False
+2020,Norway,Norway,,no_current_country,20.0,4,2,2,8,False,2021,8,False
+2020,Jamaica,Jamaica,,no_current_country,21.0,4,1,4,9,False,2021,9,False
+2020,Spain,Spain,,no_current_country,22.0,3,8,6,17,False,2021,17,False
+2020,Sweden,Sweden,,no_current_country,23.0,3,6,0,9,False,2021,9,False
+2020,Switzerland,Switzerland,,no_current_country,24.0,3,4,6,13,False,2021,13,False
+2020,Denmark,Denmark,,no_current_country,25.0,3,4,4,11,False,2021,11,False
+2020,Croatia,Croatia,,no_current_country,26.0,3,3,3,9,False,2021,9,False
+2020,Iran,Iran,,no_current_country,27.0,3,2,2,7,False,2021,7,False
+2020,Serbia,Serbia,,no_current_country,28.0,3,1,4,8,False,2021,8,False
+2020,Belgium,Belgium,,no_current_country,29.0,3,1,3,7,False,2021,7,False
+2020,Bulgaria,Bulgaria,,no_current_country,30.0,3,1,2,6,False,2021,6,False
+2020,Slovenia,Slovenia,,no_current_country,31.0,3,1,1,5,False,2021,5,False
+2020,Uzbekistan,Uzbekistan,,no_current_country,32.0,3,0,2,5,False,2021,5,False
+2020,Georgia,Georgia,,no_current_country,33.0,2,5,1,8,False,2021,8,False
+2020,Chinese Taipei,Chinese Taipei,,no_current_country,34.0,2,4,6,12,False,2021,12,False
+2020,Turkey,Turkey,,no_current_country,35.0,2,2,9,13,False,2021,13,False
+2020,Greece,Greece,,no_current_country,36.0,2,1,1,4,False,2021,4,False
+2020,Uganda,Uganda,,no_current_country,,2,1,1,4,False,2021,4,False
+2020,Ecuador,Ecuador,,no_current_country,38.0,2,1,0,3,False,2021,3,False
+2020,Ireland,Ireland,,no_current_country,39.0,2,0,2,4,False,2021,4,False
+2020,Israel,Israel,,no_current_country,,2,0,2,4,False,2021,4,False
+2020,Qatar,Qatar,,no_current_country,41.0,2,0,1,3,False,2021,3,False
+2020,Bahamas,Bahamas,,no_current_country,42.0,2,0,0,2,False,2021,2,False
+2020,Kosovo,Kosovo,,no_current_country,,2,0,0,2,False,2021,2,False
+2020,Ukraine,Ukraine,,no_current_country,44.0,1,6,12,19,False,2021,19,False
+2020,Belarus,Belarus,,no_current_country,45.0,1,3,3,7,False,2021,7,False
+2020,Romania,Romania,,no_current_country,46.0,1,3,0,4,False,2021,4,False
+2020,Venezuela,Venezuela,,no_current_country,,1,3,0,4,False,2021,4,False
+2020,India,India,,no_current_country,48.0,1,2,4,7,False,2021,7,False
+2020,Hong Kong,Hong Kong,,no_current_country,49.0,1,2,3,6,False,2021,6,False
+2020,Philippines,Philippines,,no_current_country,50.0,1,2,1,4,False,2021,4,False
+2020,Slovakia,Slovakia,,no_current_country,,1,2,1,4,False,2021,4,False
+2020,South Africa,South Africa,,no_current_country,52.0,1,2,0,3,False,2021,3,False
+2020,Austria,Austria,,no_current_country,53.0,1,1,5,7,False,2021,7,False
+2020,Egypt,Egypt,,no_current_country,54.0,1,1,4,6,False,2021,6,False
+2020,Indonesia,Indonesia,,no_current_country,55.0,1,1,3,5,False,2021,5,False
+2020,Ethiopia,Ethiopia,,no_current_country,56.0,1,1,2,4,False,2021,4,False
+2020,Portugal,Portugal,,no_current_country,,1,1,2,4,False,2021,4,False
+2020,Tunisia,Tunisia,,no_current_country,58.0,1,1,0,2,False,2021,2,False
+2020,Estonia,Estonia,,no_current_country,59.0,1,0,1,2,False,2021,2,False
+2020,Fiji,Fiji,,no_current_country,,1,0,1,2,False,2021,2,False
+2020,Latvia,Latvia,,no_current_country,,1,0,1,2,False,2021,2,False
+2020,Thailand,Thailand,,no_current_country,,1,0,1,2,False,2021,2,False
+2020,Bermuda,Bermuda,,no_current_country,63.0,1,0,0,1,False,2021,1,False
+2020,Morocco,Morocco,,no_current_country,,1,0,0,1,False,2021,1,False
+2020,Puerto Rico,Puerto Rico,,no_current_country,,1,0,0,1,False,2021,1,False
+2020,Colombia,Colombia,,no_current_country,66.0,0,4,1,5,False,2021,5,False
+2020,Azerbaijan,Azerbaijan,,no_current_country,67.0,0,3,4,7,False,2021,7,False
+2020,Dominican Republic,Dominican Republic,,no_current_country,68.0,0,3,2,5,False,2021,5,False
+2020,Armenia,Armenia,,no_current_country,69.0,0,2,2,4,False,2021,4,False
+2020,Kyrgyzstan,Kyrgyzstan,,no_current_country,70.0,0,2,1,3,False,2021,3,False
+2020,Mongolia,Mongolia,,no_current_country,71.0,0,1,3,4,False,2021,4,False
+2020,Argentina,Argentina,,no_current_country,72.0,0,1,2,3,False,2021,3,False
+2020,San Marino,San Marino,,no_current_country,,0,1,2,3,False,2021,3,False
+2020,Jordan,Jordan,,no_current_country,74.0,0,1,1,2,False,2021,2,False
+2020,Malaysia,Malaysia,,no_current_country,,0,1,1,2,False,2021,2,False
+2020,Nigeria,Nigeria,,no_current_country,,0,1,1,2,False,2021,2,False
+2020,Bahrain,Bahrain,,no_current_country,77.0,0,1,0,1,False,2021,1,False
+2020,Lithuania,Lithuania,,no_current_country,,0,1,0,1,False,2021,1,False
+2020,Namibia,Namibia,,no_current_country,,0,1,0,1,False,2021,1,False
+2020,North Macedonia,North Macedonia,,no_current_country,,0,1,0,1,False,2021,1,False
+2020,Saudi Arabia,Saudi Arabia,,no_current_country,,0,1,0,1,False,2021,1,False
+2020,Turkmenistan,Turkmenistan,,no_current_country,,0,1,0,1,False,2021,1,False
+2020,Kazakhstan,Kazakhstan,,no_current_country,83.0,0,0,8,8,False,2021,8,False
+2020,Mexico,Mexico,,no_current_country,84.0,0,0,4,4,False,2021,4,False
+2020,Finland,Finland,,no_current_country,85.0,0,0,2,2,False,2021,2,False
+2020,Botswana,Botswana,,no_current_country,86.0,0,0,1,1,False,2021,1,False
+2020,Burkina Faso,Burkina Faso,,no_current_country,,0,0,1,1,False,2021,1,False
+2020,Ghana,Ghana,,no_current_country,,0,0,1,1,False,2021,1,False
+2020,Grenada,Grenada,,no_current_country,,0,0,1,1,False,2021,1,False
+2020,Ivory Coast,Ivory Coast,,no_current_country,,0,0,1,1,False,2021,1,False
+2020,Kuwait,Kuwait,,no_current_country,,0,0,1,1,False,2021,1,False
+2020,Moldova,Moldova,,no_current_country,,0,0,1,1,False,2021,1,False
+2020,Syria,Syria,,no_current_country,,0,0,1,1,False,2021,1,False
+2024,United States,United States,,no_current_country,1,40,44,42,126,True,2024,126,False
+2024,China,China,,no_current_country,2,40,27,24,91,False,2024,91,False
+2024,Japan,Japan,,no_current_country,3,20,12,13,45,False,2024,45,False
+2024,Australia,Australia,,no_current_country,4,18,19,16,53,False,2024,53,False
+2024,France,France,,no_current_country,5,16,26,22,64,True,2024,64,False
+2024,Netherlands,Netherlands,,no_current_country,6,15,7,12,34,False,2024,34,False
+2024,Great Britain,Great Britain,,no_current_country,7,14,22,29,65,False,2024,65,False
+2024,South Korea,South Korea,,no_current_country,8,13,9,10,32,False,2024,32,False
+2024,Italy,Italy,,no_current_country,9,12,13,15,40,False,2024,40,False
+2024,Germany,Germany,,no_current_country,10,12,13,8,33,False,2024,33,False
+2024,New Zealand,New Zealand,,no_current_country,11,10,7,3,20,False,2024,20,False
+2024,Canada,Canada,,no_current_country,12,9,7,11,27,False,2024,27,False
+2024,Uzbekistan,Uzbekistan,,no_current_country,13,8,2,3,13,False,2024,13,False
+2024,Hungary,Hungary,,no_current_country,14,6,7,6,19,False,2024,19,False
+2024,Spain,Spain,,no_current_country,15,5,4,9,18,False,2024,18,False
+2024,Sweden,Sweden,,no_current_country,16,4,4,3,11,False,2024,11,False
+2024,Kenya,Kenya,,no_current_country,17,4,2,5,11,False,2024,11,False
+2024,Norway,Norway,,no_current_country,18,4,1,3,8,False,2024,8,False
+2024,Ireland,Ireland,,no_current_country,19,4,0,3,7,False,2024,7,False
+2024,Brazil,Brazil,,no_current_country,20,3,7,10,20,False,2024,20,False
+2024,Iran,Iran,,no_current_country,21,3,6,3,12,False,2024,12,False
+2024,Ukraine,Ukraine,,no_current_country,22,3,5,4,12,False,2024,12,False
+2024,Romania,Romania,,no_current_country,23,3,4,2,9,True,2024,9,False
+2024,Georgia,Georgia,,no_current_country,24,3,3,1,7,False,2024,7,False
+2024,Belgium,Belgium,,no_current_country,25,3,1,6,10,False,2024,10,False
+2024,Bulgaria,Bulgaria,,no_current_country,26,3,1,3,7,False,2024,7,False
+2024,Serbia,Serbia,,no_current_country,27,3,1,1,5,False,2024,5,False
+2024,Czech Republic,Czech Republic,,no_current_country,28,3,0,2,5,False,2024,5,False
+2024,Denmark,Denmark,,no_current_country,29,2,2,5,9,False,2024,9,False
+2024,Azerbaijan,Azerbaijan,,no_current_country,30,2,2,3,7,False,2024,7,False
+2024,Croatia,Croatia,,no_current_country,,2,2,3,7,False,2024,7,False
+2024,Cuba,Cuba,,no_current_country,32,2,1,6,9,False,2024,9,False
+2024,Bahrain,Bahrain,,no_current_country,33,2,1,1,4,False,2024,4,False
+2024,Slovenia,Slovenia,,no_current_country,34,2,1,0,3,False,2024,3,False
+2024,Chinese Taipei,Chinese Taipei,,no_current_country,35,2,0,5,7,False,2024,7,False
+2024,Austria,Austria,,no_current_country,36,2,0,3,5,False,2024,5,False
+2024,Hong Kong,Hong Kong,,no_current_country,37,2,0,2,4,False,2024,4,False
+2024,Philippines,Philippines,,no_current_country,,2,0,2,4,False,2024,4,False
+2024,Algeria,Algeria,,no_current_country,39,2,0,1,3,False,2024,3,False
+2024,Indonesia,Indonesia,,no_current_country,,2,0,1,3,False,2024,3,False
+2024,Israel,Israel,,no_current_country,41,1,5,1,7,False,2024,7,False
+2024,Poland,Poland,,no_current_country,42,1,4,5,10,False,2024,10,False
+2024,Kazakhstan,Kazakhstan,,no_current_country,43,1,3,3,7,False,2024,7,False
+2024,Jamaica,Jamaica,,no_current_country,44,1,3,2,6,False,2024,6,False
+2024,South Africa,South Africa,,no_current_country,,1,3,2,6,False,2024,6,False
+2024,Thailand,Thailand,,no_current_country,,1,3,2,6,False,2024,6,False
+2024,Individual Neutral Athletes,Individual Neutral Athletes,,no_current_country,–,1,3,1,5,False,2024,5,False
+2024,Ethiopia,Ethiopia,,no_current_country,47,1,3,0,4,False,2024,4,False
+2024,Switzerland,Switzerland,,no_current_country,48,1,2,5,8,False,2024,8,False
+2024,Ecuador,Ecuador,,no_current_country,49,1,2,2,5,False,2024,5,False
+2024,Portugal,Portugal,,no_current_country,50,1,2,1,4,False,2024,4,False
+2024,Greece,Greece,,no_current_country,51,1,1,6,8,False,2024,8,False
+2024,Argentina,Argentina,,no_current_country,52,1,1,1,3,False,2024,3,False
+2024,Egypt,Egypt,,no_current_country,,1,1,1,3,False,2024,3,False
+2024,Tunisia,Tunisia,,no_current_country,,1,1,1,3,False,2024,3,False
+2024,Botswana,Botswana,,no_current_country,55,1,1,0,2,False,2024,2,False
+2024,Chile,Chile,,no_current_country,,1,1,0,2,False,2024,2,False
+2024,Saint Lucia,Saint Lucia,,no_current_country,,1,1,0,2,False,2024,2,False
+2024,Uganda,Uganda,,no_current_country,,1,1,0,2,False,2024,2,False
+2024,Dominican Republic,Dominican Republic,,no_current_country,59,1,0,2,3,False,2024,3,False
+2024,Guatemala,Guatemala,,no_current_country,60,1,0,1,2,False,2024,2,False
+2024,Morocco,Morocco,,no_current_country,,1,0,1,2,False,2024,2,False
+2024,Dominica,Dominica,,no_current_country,62,1,0,0,1,False,2024,1,False
+2024,Pakistan,Pakistan,,no_current_country,,1,0,0,1,False,2024,1,False
+2024,Turkey,Turkey,,no_current_country,64,0,3,5,8,False,2024,8,False
+2024,Mexico,Mexico,,no_current_country,65,0,3,2,5,False,2024,5,False
+2024,Armenia,Armenia,,no_current_country,66,0,3,1,4,False,2024,4,False
+2024,Colombia,Colombia,,no_current_country,,0,3,1,4,False,2024,4,False
+2024,Kyrgyzstan,Kyrgyzstan,,no_current_country,68,0,2,4,6,False,2024,6,False
+2024,North Korea,North Korea,,no_current_country,,0,2,4,6,False,2024,6,False
+2024,Lithuania,Lithuania,,no_current_country,70,0,2,2,4,False,2024,4,False
+2024,India,India,,no_current_country,71,0,1,5,6,False,2024,6,False
+2024,Moldova,Moldova,,no_current_country,72,0,1,3,4,False,2024,4,False
+2024,Kosovo,Kosovo,,no_current_country,73,0,1,1,2,False,2024,2,False
+2024,Cyprus,Cyprus,,no_current_country,74,0,1,0,1,False,2024,1,False
+2024,Fiji,Fiji,,no_current_country,,0,1,0,1,False,2024,1,False
+2024,Jordan,Jordan,,no_current_country,,0,1,0,1,False,2024,1,False
+2024,Mongolia,Mongolia,,no_current_country,,0,1,0,1,False,2024,1,False
+2024,Panama,Panama,,no_current_country,,0,1,0,1,False,2024,1,False
+2024,Tajikistan,Tajikistan,,no_current_country,79,0,0,3,3,False,2024,3,False
+2024,Albania,Albania,,no_current_country,80,0,0,2,2,False,2024,2,False
+2024,Grenada,Grenada,,no_current_country,,0,0,2,2,False,2024,2,False
+2024,Malaysia,Malaysia,,no_current_country,,0,0,2,2,False,2024,2,False
+2024,Puerto Rico,Puerto Rico,,no_current_country,,0,0,2,2,False,2024,2,False
+2024,Cape Verde,Cape Verde,,no_current_country,84,0,0,1,1,False,2024,1,False
+2024,Ivory Coast,Ivory Coast,,no_current_country,,0,0,1,1,False,2024,1,False
+2024,Peru,Peru,,no_current_country,,0,0,1,1,False,2024,1,False
+2024,Qatar,Qatar,,no_current_country,,0,0,1,1,False,2024,1,False
+2024,Refugee Olympic Team,Refugee Olympic Team,,no_current_country,,0,0,1,1,False,2024,1,False
+2024,Singapore,Singapore,,no_current_country,,0,0,1,1,False,2024,1,False
+2024,Slovakia,Slovakia,,no_current_country,,0,0,1,1,False,2024,1,False
+2024,Zambia,Zambia,,no_current_country,,0,0,1,1,False,2024,1,False

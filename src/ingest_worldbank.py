@@ -112,7 +112,7 @@ def ingest_worldbank(offline: bool = False, download: bool = False,
     for indicator, output_name, zip_name in indicators:
         zip_path = raw_dir / zip_name
         extracted_dir = raw_dir / zip_name.replace(".zip", "")
-        if download or not offline and not zip_path.exists():
+        if not zip_path.exists() and (download or not offline):
             url = template.format(indicator=indicator)
             content = _download(url)
             zip_path.write_bytes(content)
@@ -150,4 +150,4 @@ def ingest_worldbank(offline: bool = False, download: bool = False,
         _process_csv(data_csv, output_name, skiprows, sample_n)
     from .profiling import run_profiling
 
-    run_profiling(sample_n=sample_n)
+    run_profiling(sample_n=sample_n, project_root=PROJECT_ROOT)

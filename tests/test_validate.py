@@ -19,14 +19,14 @@ from src.validate import (
      {"medals": pd.DataFrame([{"gold": 1, "silver": 0, "bronze": 0}])},
      {"medals": pd.DataFrame([{"gold": -1, "silver": 0, "bronze": 0}])}),
     (check_team_unique,
-     {"medals": pd.DataFrame([{"games_year": 2024, "team": "Egypt"}])},
-     {"medals": pd.DataFrame([{"games_year": 2024, "team": "Egypt"}, {"games_year": 2024, "team": "Egypt"}])}),
+     {"medals": pd.DataFrame([{"games_year": 2024, "team_original": "Egypt"}])},
+     {"medals": pd.DataFrame([{"games_year": 2024, "team_original": "Egypt"}, {"games_year": 2024, "team_original": "Egypt"}])}),
     (check_games_index,
      {"medals": pd.DataFrame([{"games_year": 2024}]), "games_index": pd.DataFrame([{"games_year": 2024, "status": "held"}])},
      {"medals": pd.DataFrame([{"games_year": 2030}]), "games_index": pd.DataFrame([{"games_year": 2024, "status": "held"}])}),
     (check_team_mapping,
-     {"medals": pd.DataFrame([{"team": "A", "country_code": "EGY"}])},
-     {"medals": pd.DataFrame([{"team": "A", "country_code": None}])}),
+     {"medals_clean": pd.DataFrame([{"team_original": "A", "country_code": "EGY"}])},
+     {"medals_clean": pd.DataFrame([{"team_original": "A", "country_code": None}])}),
     (check_population,
      {"indicators_long": pd.DataFrame([{"population": 100}])},
      {"indicators_long": pd.DataFrame([{"population": -1}])}),
@@ -37,8 +37,14 @@ from src.validate import (
      {"indicators_long": pd.DataFrame([{"country_code": "EGY", "year": 2024}])},
      {"indicators_long": pd.DataFrame([{"country_code": "EGY", "year": 2024}, {"country_code": "EGY", "year": 2024}])}),
     (check_no_aggregates,
-     {"final": pd.DataFrame([{"country_code": "EGY"}])},
-     {"final": pd.DataFrame([{"country_code": "WLD"}])}),
+     {
+         "final": pd.DataFrame([{"country_code": "EGY"}]),
+         "wb_country_metadata": pd.DataFrame([{"Country Code": "WLD", "Region": ""}]),
+     },
+     {
+         "final": pd.DataFrame([{"country_code": "WLD"}]),
+         "wb_country_metadata": pd.DataFrame([{"Country Code": "WLD", "Region": ""}]),
+     }),
 ])
 def test_validation_pass_and_fail(check, passing, failing) -> None:
     assert len(check(passing)) == 0

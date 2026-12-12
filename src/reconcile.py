@@ -56,7 +56,7 @@ def _checked_row(source: str, raw: int, final: int, rejected: int) -> dict[str, 
 
 
 def build_row_counts() -> pd.DataFrame:
-    """Write per-source counts, explicitly marking unavailable downstream outputs pending."""
+    """Reconcile saved inputs against their contract outputs without counting scrape failures as medals."""
     raw_dir = PROJECT_ROOT / str(get("paths", "raw"))
     interim_dir = PROJECT_ROOT / str(get("paths", "interim"))
     rejected_dir = PROJECT_ROOT / str(get("paths", "rejected"))
@@ -70,7 +70,9 @@ def build_row_counts() -> pd.DataFrame:
     ]
     for source, archive_name, output_name, indicator in worldbank_sources:
         raw_path = raw_dir / archive_name
-        final_path = interim_dir / output_name
+        clean_name = output_name.replace("_raw.csv", "_clean_wide.csv")
+        clean_path = interim_dir / clean_name
+        final_path = clean_path if clean_path.exists() else interim_dir / output_name
         rejected_path = rejected_dir / f"{source}_rejected.csv"
         if not raw_path.exists():
             LOGGER.warning("Row-count reconciliation pending and skipped for %s: raw archive is missing", source)
@@ -99,18 +101,35 @@ def build_row_counts() -> pd.DataFrame:
 
     parsed_dir = interim_dir / "medals_parsed"
     parsed_files = sorted(parsed_dir.glob("games_*.csv")) if parsed_dir.exists() else []
-    medals_rejected = _rejected_count(rejected_dir / "scrape_failures.csv")
-    medals_final = interim_dir / "medals_clean.csv"
+    clean_dir = interim_dir / "medals_clean"
+    clean_files = sorted(clean_dir.glob("games_*.csv")) if clean_dir.exists() else []
+    medals_rejected_path = rejected_dir / "medals_clean_rejected.csv"
     if parsed_files:
         raw = sum(_csv_count(path) for path in parsed_files)
-        if medals_final.exists():
+        if clean_files:
+            final = sum(_csv_count(path) for path in clean_files)
+            rejected = _rejected_count(medals_rejected_path)
             rows.append(_checked_row(
-                "medals_parsed", raw, _csv_count(medals_final), medals_rejected
+                "medals_parsed", raw, final, rejected
             ))
         else:
             LOGGER.warning("Row-count reconciliation pending and skipped for medals_parsed: cleaned output is missing")
     else:
         LOGGER.warning("Row-count reconciliation pending and skipped for medals_parsed: parsed input is missing")
+
+    stacked_path = interim_dir / "medals_stacked.csv"
+    invalid_path = rejected_dir / "invalid_dates.csv"
+    if clean_files and stacked_path.exists():
+        clean_rows = sum(_csv_count(path) for path in clean_files)
+        stacked_rows = _csv_count(stacked_path)
+        invalid_rows = 0
+        if invalid_path.exists():
+            invalid = pd.read_csv(invalid_path)
+            if "source" in invalid.columns:
+                invalid_rows = int(invalid["source"].eq("medals_clean").sum())
+        rows.append(_checked_row("medals_stacked", clean_rows, stacked_rows, invalid_rows))
+    else:
+        LOGGER.warning("Row-count reconciliation pending and skipped for medals_stacked: input or output is missing")
 
     result = pd.DataFrame(rows, columns=ROW_COUNT_COLUMNS)
     report_path = PROJECT_ROOT / str(get("paths", "reports")) / "row_counts.csv"

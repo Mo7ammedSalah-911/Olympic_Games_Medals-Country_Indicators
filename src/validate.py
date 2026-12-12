@@ -1,12 +1,11 @@
-"""Validation registry and report generation."""
+"""Registry-driven checks for the exact table contracts in the project plan."""
 
 from dataclasses import dataclass
-from pathlib import Path
 from typing import Callable
 
 import pandas as pd
 
-from .config import PROJECT_ROOT
+from .config import PROJECT_ROOT, get
 from .logging_setup import get_logger
 
 
@@ -16,6 +15,8 @@ CHECKS: list[tuple[str, Callable[[dict[str, pd.DataFrame]], pd.DataFrame]]] = []
 
 @dataclass
 class CheckResult:
+    """Keep the per-check status and failing-row count together for reports and callers."""
+
     name: str
     passed: bool
     failing_rows: int
@@ -23,7 +24,7 @@ class CheckResult:
 
 
 def register_check(name: str) -> Callable:
-    """Register a named validation check."""
+    """Register checks once so the report and tests exercise the same validation rules."""
     def decorator(function: Callable) -> Callable:
         CHECKS.append((name, function))
         return function
@@ -31,11 +32,13 @@ def register_check(name: str) -> Callable:
 
 
 def _missing(data: dict[str, pd.DataFrame], key: str) -> bool:
+    """Make absent stage outputs explicit instead of validating a different file by accident."""
     return key not in data
 
 
 def _write_failures(name: str, failures: pd.DataFrame) -> None:
-    rejected = PROJECT_ROOT / "data" / "rejected"
+    """Persist every check's rejected rows, including empty tables for passing checks."""
+    rejected = PROJECT_ROOT / str(get("paths", "rejected"))
     rejected.mkdir(parents=True, exist_ok=True)
     safe_name = name.replace(" ", "_")
     failures.to_csv(rejected / f"validation_{safe_name}.csv", index=False, encoding="utf-8")
@@ -43,93 +46,111 @@ def _write_failures(name: str, failures: pd.DataFrame) -> None:
 
 @register_check("total_raw")
 def check_total_raw(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Compare scraped totals against computed medal sums on the stacked contract table."""
     if _missing(data, "medals"):
-        raise KeyError("medals")
+        raise KeyError("medals_stacked")
     frame = data["medals"]
     required = {"gold", "silver", "bronze", "total_raw"}
     if not required.issubset(frame.columns):
-        raise KeyError("medals missing medal count columns")
-    return frame.loc[
-        pd.to_numeric(frame["total_raw"], errors="coerce")
-        != pd.to_numeric(frame["gold"], errors="coerce")
-        + pd.to_numeric(frame["silver"], errors="coerce")
-        + pd.to_numeric(frame["bronze"], errors="coerce")
-    ]
+        raise KeyError("medals_stacked missing medal count columns")
+    raw = pd.to_numeric(frame["total_raw"], errors="coerce")
+    calculated = sum(pd.to_numeric(frame[column], errors="coerce") for column in ["gold", "silver", "bronze"])
+    return frame.loc[raw.isna() | calculated.isna() | raw.ne(calculated)]
 
 
 @register_check("no_negative_medals")
 def check_no_negative(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Reject any stacked medal record containing a negative medal count."""
     if _missing(data, "medals"):
-        raise KeyError("medals")
+        raise KeyError("medals_stacked")
     frame = data["medals"]
     columns = [column for column in ("gold", "silver", "bronze", "total_raw") if column in frame.columns]
     if not columns:
-        raise KeyError("medals missing medal count columns")
-    mask = (frame[columns] < 0).any(axis=1)
-    return frame.loc[mask]
+        raise KeyError("medals_stacked missing medal count columns")
+    numeric = frame[columns].apply(pd.to_numeric, errors="coerce")
+    return frame.loc[numeric.lt(0).any(axis=1)]
 
 
 @register_check("medal_team_unique")
 def check_team_unique(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Require one cleaned team row per Games so stacked totals are not duplicated."""
     if _missing(data, "medals"):
-        raise KeyError("medals")
+        raise KeyError("medals_stacked")
     frame = data["medals"]
-    required = {"games_year", "team"}
-    if not required.issubset(frame.columns):
-        raise KeyError("medals missing games_year/team")
-    return frame.loc[frame.duplicated(["games_year", "team"], keep=False)]
+    team_column = next(
+        (column for column in ["team_original", "team_clean"] if column in frame.columns),
+        None,
+    )
+    if "games_year" not in frame or team_column is None:
+        raise KeyError("medals_stacked missing games_year/team_original or team_clean")
+    return frame.loc[frame.duplicated(["games_year", team_column], keep=False)]
 
 
 @register_check("games_year_status")
 def check_games_index(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Require each stacked medal year to match an event marked held in games_index."""
     if _missing(data, "medals") or _missing(data, "games_index"):
-        raise KeyError("medals or games_index")
+        raise KeyError("medals_stacked or games_index")
     medals = data["medals"]
     index = data["games_index"]
-    if "games_year" not in medals or "games_year" not in index or "status" not in index:
+    if "games_year" not in medals or not {"games_year", "status"}.issubset(index.columns):
         raise KeyError("required games_year/status columns missing")
-    known = set(index["games_year"].astype(int).tolist())
-    return medals.loc[~medals["games_year"].astype(int).isin(known)]
+    held_years = pd.to_numeric(
+        index.loc[index["status"].eq("held"), "games_year"], errors="coerce"
+    ).dropna()
+    medal_years = pd.to_numeric(medals["games_year"], errors="coerce")
+    return medals.loc[medal_years.isna() | ~medal_years.isin(set(held_years))]
 
 
 @register_check("team_country_mapping")
 def check_team_mapping(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
-    if _missing(data, "medals"):
-        raise KeyError("medals")
-    frame = data["medals"]
-    if "team" not in frame:
-        raise KeyError("medals missing team")
+    """Require a country code or an explicit no-current-country mapping for each cleaned team."""
+    if _missing(data, "medals_clean"):
+        raise KeyError("medals_clean")
+    frame = data["medals_clean"]
+    if "team_original" not in frame and "team_clean" not in frame:
+        raise KeyError("medals_clean missing team_original/team_clean")
     if "country_code" not in frame and "mapping_type" not in frame:
-        raise KeyError("medals missing country_code/mapping_type")
-    country_ok = frame["country_code"].notna() if "country_code" in frame else pd.Series(False, index=frame.index)
-    no_country = frame["mapping_type"].eq("no_current_country") if "mapping_type" in frame else pd.Series(False, index=frame.index)
+        raise KeyError("medals_clean missing country_code/mapping_type")
+    country_ok = pd.Series(False, index=frame.index)
+    if "country_code" in frame:
+        country_ok = frame["country_code"].notna() & frame["country_code"].astype(str).str.strip().ne("")
+    no_country = (
+        frame["mapping_type"].eq("no_current_country")
+        if "mapping_type" in frame else pd.Series(False, index=frame.index)
+    )
     return frame.loc[~(country_ok | no_country)]
 
 
 @register_check("population_positive")
 def check_population(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Require every present population value to be numeric and greater than zero."""
     if _missing(data, "indicators_long"):
         raise KeyError("indicators_long")
     frame = data["indicators_long"]
     if "population" not in frame:
         raise KeyError("population")
     present = frame["population"].notna()
-    return frame.loc[present & (pd.to_numeric(frame["population"], errors="coerce") <= 0)]
+    numeric = pd.to_numeric(frame["population"], errors="coerce")
+    return frame.loc[present & (numeric.isna() | numeric.le(0))]
 
 
 @register_check("gdp_positive")
 def check_gdp(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Require every present GDP value to be numeric and greater than zero."""
     if _missing(data, "indicators_long"):
         raise KeyError("indicators_long")
     frame = data["indicators_long"]
     if "gdp_usd" not in frame:
         raise KeyError("gdp_usd")
     present = frame["gdp_usd"].notna()
-    return frame.loc[present & (pd.to_numeric(frame["gdp_usd"], errors="coerce") <= 0)]
+    numeric = pd.to_numeric(frame["gdp_usd"], errors="coerce")
+    return frame.loc[present & (numeric.isna() | numeric.le(0))]
 
 
 @register_check("indicator_country_year_unique")
 def check_indicator_unique(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Ensure every country/year pair is unique before integration uses a many-to-one merge."""
     if _missing(data, "indicators_long"):
         raise KeyError("indicators_long")
     frame = data["indicators_long"]
@@ -140,69 +161,120 @@ def check_indicator_unique(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
 
 @register_check("no_regional_aggregates")
 def check_no_aggregates(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Derive aggregate codes from World Bank metadata instead of maintaining a stale list."""
     if _missing(data, "final"):
-        raise KeyError("final")
-    frame = data["final"]
-    aggregate_codes = {"ARB", "CSS", "CEB", "EAR", "EAS", "ECS", "EMU", "EUU", "FCS", "HIC", "HPC", "IBD", "IBT", "IDA", "LTE", "LCN", "LIC", "LMC", "LMY", "MEA", "MIC", "NAC", "OED", "OSS", "PRE", "PSS", "PST", "SAS", "SSA", "SSF", "SST", "TEA", "TEC", "TLA", "TMN", "TSA", "TSS", "UMC", "WLD"}
-    if "country_code" not in frame:
+        raise KeyError("medals_by_games_team")
+    if "country_code" not in data["final"]:
         raise KeyError("final missing country_code")
-    return frame.loc[frame["country_code"].isin(aggregate_codes)]
+    if _missing(data, "wb_country_metadata"):
+        raise KeyError("wb_country_metadata")
+    metadata = data["wb_country_metadata"]
+    if not {"Country Code", "Region"}.issubset(metadata.columns):
+        raise KeyError("wb_country_metadata missing Country Code/Region")
+    empty_region = metadata["Region"].fillna("").astype(str).str.strip().eq("")
+    aggregate_codes = set(metadata.loc[empty_region, "Country Code"].dropna().astype(str))
+    rejected_path = PROJECT_ROOT / str(get("paths", "rejected")) / "wb_population_rejected.csv"
+    if rejected_path.exists():
+        rejected = pd.read_csv(rejected_path)
+        if "Country Code" in rejected:
+            aggregate_codes.update(rejected["Country Code"].dropna().astype(str))
+    return data["final"].loc[data["final"]["country_code"].astype(str).isin(aggregate_codes)]
 
 
 @register_check("raw_final_rejected_balance")
 def check_row_balance(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
-    row_counts_path = PROJECT_ROOT / "reports" / "row_counts.csv"
+    """Use the reconciler's explicit difference column to locate source balance failures."""
+    row_counts_path = PROJECT_ROOT / str(get("paths", "reports")) / "row_counts.csv"
     if not row_counts_path.exists():
         raise KeyError("row_counts.csv")
     counts = pd.read_csv(row_counts_path)
     if not {"source", "raw", "final", "rejected"}.issubset(counts.columns):
         raise KeyError("row_counts.csv contract")
-    return counts.loc[counts["raw"].fillna(0) != counts["final"].fillna(0) + counts["rejected"].fillna(0)]
+    difference = pd.to_numeric(counts["raw"], errors="coerce").fillna(0) - (
+        pd.to_numeric(counts["final"], errors="coerce").fillna(0)
+        + pd.to_numeric(counts["rejected"], errors="coerce").fillna(0)
+    )
+    return counts.loc[difference.ne(0)]
 
 
 def run_all(data_dict: dict[str, pd.DataFrame]) -> list[CheckResult]:
-    """Run every registered check and write validation report."""
+    """Run the registry, write every failure table and publish the resulting status report."""
     results: list[CheckResult] = []
     for name, function in CHECKS:
         try:
             failures = function(data_dict)
+            _write_failures(name, failures)
             if len(failures):
-                _write_failures(name, failures)
                 results.append(CheckResult(name, False, len(failures), "FAILED"))
             else:
                 results.append(CheckResult(name, True, 0, "PASSED"))
         except (KeyError, FileNotFoundError) as error:
-            detail = f"SKIPPED (input missing: {error.args[0]})"
-            results.append(CheckResult(name, True, 0, detail))
-    report = ["# Validation Report", "", "| Name | Passed | Failing rows | Detail |", "|---|---:|---:|---|"]
+            _write_failures(name, pd.DataFrame())
+            results.append(CheckResult(name, False, 0, f"SKIPPED (input missing: {error.args[0]})"))
+    report = [
+        "# Validation Report", "",
+        "| Name | Passed | Failing rows | Detail |", "|---|---:|---:|---|",
+    ]
     for result in results:
-        status = "PASSED" if result.passed and not result.detail.startswith("SKIPPED") else (
+        status = "PASSED" if result.passed else (
             "SKIPPED" if result.detail.startswith("SKIPPED") else "FAILED"
         )
         report.append(f"| {result.name} | {status} | {result.failing_rows} | {result.detail} |")
-    report_path = PROJECT_ROOT / "reports"
+    report_path = PROJECT_ROOT / str(get("paths", "reports"))
     report_path.mkdir(parents=True, exist_ok=True)
-    (report_path / "validation_report.md").write_text("\n".join(report), encoding="utf-8")
+    (report_path / "validation_report.md").write_text("\n".join(report) + "\n", encoding="utf-8")
+    LOGGER.info(
+        "Validation finished: passed=%d failed=%d skipped=%d",
+        sum(result.passed for result in results),
+        sum(result.detail == "FAILED" for result in results),
+        sum(result.detail.startswith("SKIPPED") for result in results),
+    )
     return results
 
 
+def _load_medals_clean() -> pd.DataFrame | None:
+    """Combine the per-Games files because check 5 belongs to the R4 cleaning contract."""
+    clean_dir = PROJECT_ROOT / str(get("paths", "interim")) / "medals_clean"
+    files = sorted(clean_dir.glob("games_*.csv")) if clean_dir.exists() else []
+    if not files:
+        return None
+    return pd.concat([pd.read_csv(path) for path in files], ignore_index=True)
+
+
 def validate_stage(**_: object) -> None:
-    """Load available inputs and run validation; fail if real checks fail."""
+    """Load contract paths, run every check, and raise only for real failed rows."""
     data: dict[str, pd.DataFrame] = {}
+    interim = PROJECT_ROOT / str(get("paths", "interim"))
+    final = PROJECT_ROOT / str(get("paths", "final"))
     candidates = {
-        "medals": "medals_clean.csv",
-        "games_index": "games_index.csv",
-        "indicators_long": "indicators_long.csv",
-        "final": "final.csv",
+        "medals": interim / "medals_stacked.csv",
+        "games_index": interim / "games_index.csv",
+        "indicators_long": interim / "indicators_long.csv",
+        "final": final / "medals_by_games_team.csv",
+        "wb_country_metadata": interim / "wb_country_metadata.csv",
     }
-    for key, filename in candidates.items():
-        path = PROJECT_ROOT / "data" / "interim" / filename
-        if key == "final":
-            path = PROJECT_ROOT / "data" / "final" / filename
+    for key, path in candidates.items():
         if path.exists():
             data[key] = pd.read_csv(path)
+    clean = _load_medals_clean()
+    if clean is not None:
+        data["medals_clean"] = clean
     results = run_all(data)
     failures = [result for result in results if result.detail == "FAILED"]
     if failures:
-        names = ", ".join(result.name for result in failures)
+        names = ", ".join(f"{result.name} ({result.failing_rows})" for result in failures)
         raise RuntimeError(f"Validation failed: {names}")
+    final_path = final / "medals_by_games_team.csv"
+    if final_path.exists():
+        from scripts.fill_readme import update_readme
+
+        update_readme()
+
+
+def main() -> None:
+    """Run validation directly when invoked as a module."""
+    validate_stage()
+
+
+if __name__ == "__main__":
+    main()

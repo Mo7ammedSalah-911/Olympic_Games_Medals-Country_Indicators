@@ -8,7 +8,7 @@ import yaml
 
 
 def load_config(config_path="config.yaml"):
-   
+    """Load project settings so cleaning rules stay reviewable outside the source code."""
     config_path = Path(config_path)
 
     if not config_path.exists():
@@ -23,7 +23,7 @@ def load_config(config_path="config.yaml"):
 
 
 def get_project_path(path_key, config_path="config.yaml"):
-
+    """Resolve a configured project directory so cleaning outputs stay portable."""
     config_path = Path(config_path).resolve()
     project_root = config_path.parent
 
@@ -42,8 +42,7 @@ def log_step(
     before,
     after
 ):
-   
-
+    """Append each cleaning change so dropped or modified records can be explained later."""
     reports_dir = get_project_path("reports")
     reports_dir.mkdir(parents=True, exist_ok=True)
 
@@ -71,8 +70,7 @@ def log_step(
 
 
 def reject_rows(df, reason, source):
-   
-
+    """Save rejected records with a reason so reconciliation never silently loses source rows."""
     if not isinstance(df, pd.DataFrame):
         raise TypeError("df must be a pandas DataFrame")
 

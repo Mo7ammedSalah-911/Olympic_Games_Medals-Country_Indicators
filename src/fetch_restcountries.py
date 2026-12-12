@@ -177,6 +177,16 @@ def fetch_restcountries(offline: bool = False, download: bool = False,
         raise MissingRawDataError(
             f"Offline mode has no saved REST Countries response: {RAW_PATH}. Run with --download first."
         )
+    if isinstance(payload, dict):
+        message = payload.get("errors")
+        if message:
+            raise MissingRawDataError(
+                f"Saved REST Countries response is an API error, not a country list: "
+                f"{message}. Run `python -m src.pipeline --download --stage ingest` on a machine with network access."
+            )
+        raise MissingRawDataError(
+            f"Saved REST Countries response is not a country list: {RAW_PATH}"
+        )
     countries = flatten_countries(payload)
     LOGGER.info("Flattened %d countries; %d without cioc", len(countries), int(countries["cioc"].isna().sum()))
     crosswalk = build_crosswalk(countries)

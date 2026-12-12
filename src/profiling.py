@@ -177,10 +177,11 @@ def _write_medals_section(
     lines.append("")
 
 
-def run_profiling(sample_n: int | None = None) -> Path:
+def run_profiling(sample_n: int | None = None, project_root: Path | None = None) -> Path:
     """Profile available datasets and write a compact data-quality report."""
-    interim = PROJECT_ROOT / str(get("paths", "interim"))
-    reports_dir = PROJECT_ROOT / str(get("paths", "reports"))
+    root = project_root or PROJECT_ROOT
+    interim = root / str(get("paths", "interim"))
+    reports_dir = root / str(get("paths", "reports"))
     if sample_n is not None:
         reports_dir = reports_dir / "sample"
         population_path = interim / f"wb_population_raw_sample.csv"

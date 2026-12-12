@@ -1,0 +1,29 @@
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
+1932,United States,United States,,no_current_country,1.0,44,36,30,110,True
+1932,Italy,Italy,,no_current_country,2.0,12,12,12,36,False
+1932,France,France,,no_current_country,3.0,11,5,4,20,False
+1932,Sweden,Sweden,,no_current_country,4.0,10,5,9,24,False
+1932,Japan,Japan,,no_current_country,5.0,7,7,4,18,False
+1932,Hungary,Hungary,,no_current_country,6.0,6,5,5,16,False
+1932,Germany,Germany,,no_current_country,7.0,5,12,7,24,False
+1932,Finland,Finland,,no_current_country,8.0,5,8,12,25,False
+1932,Great Britain,Great Britain,,no_current_country,9.0,5,7,5,17,False
+1932,Poland,Poland,,no_current_country,10.0,3,2,4,9,False
+1932,Australia,Australia,,no_current_country,11.0,3,1,1,5,False
+1932,Argentina,Argentina,,no_current_country,12.0,3,1,0,4,False
+1932,Canada,Canada,,no_current_country,13.0,2,5,9,16,False
+1932,Netherlands,Netherlands,,no_current_country,14.0,2,5,1,8,False
+1932,South Africa,South Africa,,no_current_country,15.0,2,0,3,5,False
+1932,Ireland,Ireland,,no_current_country,16.0,2,0,0,2,False
+1932,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,1,3,2,6,False
+1932,Austria,Austria,,no_current_country,18.0,1,1,3,5,False
+1932,India,India,,no_current_country,19.0,1,0,0,1,False
+1932,Denmark,Denmark,,no_current_country,20.0,0,5,3,8,False
+1932,Mexico,Mexico,,no_current_country,21.0,0,2,0,2,False
+1932,Latvia,Latvia,,no_current_country,22.0,0,1,0,1,False
+1932,New Zealand,New Zealand,,no_current_country,,0,1,0,1,False
+1932,Switzerland,Switzerland,,no_current_country,,0,1,0,1,False
+1932,Philippines,Philippines,,no_current_country,25.0,0,0,3,3,False
+1932,Belgium,Belgium,,no_current_country,26.0,0,0,1,1,False
+1932,Spain,Spain,,no_current_country,,0,0,1,1,False
+1932,Uruguay,Uruguay,,no_current_country,,0,0,1,1,False

@@ -790,5 +790,5 @@ def scrape_stage(
     write_scraping_report(combined, games, stats, failures, report_path)
     from .profiling import run_profiling
 
-    run_profiling(sample_n=sample_n)
+    run_profiling(sample_n=sample_n, project_root=PROJECT_ROOT)
     LOGGER.info("scrape_stage complete: %d medal rows parsed.", len(combined))

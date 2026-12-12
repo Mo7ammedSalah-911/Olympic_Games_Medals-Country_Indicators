@@ -39,6 +39,44 @@ worldbank:
 thresholds:
   fuzzy_threshold: 90
   min_medals: 1
+  min_population_for_ranking: 1000000
+
+cleaning:
+  medal_columns: [gold, silver, bronze, total_raw]
+  reviewed_aggregate_codes: []
+  wb_code_overrides:
+    XKX: UNK
+  manual_team_mappings:
+    GDR: {country_code: DEU, mapping_type: successor, note: "East Germany mapped to the current German successor"}
+    FRG: {country_code: DEU, mapping_type: successor, note: "West Germany mapped to the current German successor"}
+    EUA: {country_code: DEU, mapping_type: successor, note: "United Team of Germany mapped to the German successor"}
+  no_current_country_nocs:
+    - URS
+    - EUN
+    - ROC
+    - RU1
+    - TCH
+    - YUG
+    - SCG
+    - RAU
+    - ZZX
+    - AIN
+    - EOR
+    - IOA
+    - IOP
+    - BOH
+    - ANZ
+    - AHO
+    - BWI
+
+indicators:
+  first_year: 1960
+
+analysis:
+  population_per_million: 1000000
+  gdp_per_billion: 1000000000
+  ranking_top_n: 15
+  egypt_country_code: EGY
 
 figure_games_year: 2024
 sample:
