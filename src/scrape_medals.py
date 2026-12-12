@@ -38,7 +38,7 @@ from .logging_setup import get_logger
 from .noc_crosswalk import lookup_noc_code
 from .text_features import (
     extract_noc_code,
-    has_special_marker,
+    has_host_marker,
     normalize_team_name,
     strip_footnotes,
     strip_host_marker,
@@ -551,7 +551,7 @@ def _extract_rows_generic(
             "silver": medal_text["silver"],
             "bronze": medal_text["bronze"],
             "total_raw": _count_text(_text_at(row_cells, columns.get("total_raw"))),
-            "host_flag": has_special_marker(team_raw),
+            "host_flag": has_host_marker(team_raw),
             "source_layout": source_layout,
         })
 

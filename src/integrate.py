@@ -98,8 +98,16 @@ def save_merge_log(path: Path) -> None:
 COUNTRY_COLUMNS = ["cca2", "cioc", "name_common", "name_official", "region", "subregion"]
 
 
-def input_paths() -> dict[str, Path]:
+def input_paths(sample_n: int | None = None) -> dict[str, Path]:
     interim = PROJECT_ROOT / str(get("paths", "interim"))
+    sample_interim = interim / "sample"
+    if sample_n is not None:
+        return {
+            "medals_stacked": sample_interim / "medals_stacked.csv",
+            "countries_api": interim / "countries_api_sample.csv",
+            "indicators_long": sample_interim / "indicators_long.csv",
+            "games_index": interim / "games_index.csv",
+        }
     return {
         "medals_stacked": interim / "medals_stacked.csv",
         "countries_api": interim / "countries_api.csv",
@@ -242,7 +250,7 @@ def integrate_stage(offline: bool = False, download: bool = False,
     """Pipeline entry: read upstream files, integrate, write outputs, report and Figure 3."""
     from .integration_report import write_figure_3, write_integration_report
 
-    paths = input_paths()
+    paths = input_paths(sample_n)
     check_inputs(paths)
     out = output_dirs(sample_n)
     medals = pd.read_csv(paths["medals_stacked"])

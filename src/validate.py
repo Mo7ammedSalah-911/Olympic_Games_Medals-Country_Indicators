@@ -11,6 +11,7 @@ from .logging_setup import get_logger
 
 LOGGER = get_logger("validate")
 CHECKS: list[tuple[str, Callable[[dict[str, pd.DataFrame]], pd.DataFrame]]] = []
+VALIDATION_SAMPLE_N: int | None = None
 
 
 @dataclass
@@ -39,6 +40,8 @@ def _missing(data: dict[str, pd.DataFrame], key: str) -> bool:
 def _write_failures(name: str, failures: pd.DataFrame) -> None:
     """Persist every check's rejected rows, including empty tables for passing checks."""
     rejected = PROJECT_ROOT / str(get("paths", "rejected"))
+    if VALIDATION_SAMPLE_N is not None:
+        rejected = rejected / "sample"
     rejected.mkdir(parents=True, exist_ok=True)
     safe_name = name.replace(" ", "_")
     failures.to_csv(rejected / f"validation_{safe_name}.csv", index=False, encoding="utf-8")
@@ -173,18 +176,19 @@ def check_no_aggregates(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
         raise KeyError("wb_country_metadata missing Country Code/Region")
     empty_region = metadata["Region"].fillna("").astype(str).str.strip().eq("")
     aggregate_codes = set(metadata.loc[empty_region, "Country Code"].dropna().astype(str))
-    rejected_path = PROJECT_ROOT / str(get("paths", "rejected")) / "wb_population_rejected.csv"
-    if rejected_path.exists():
-        rejected = pd.read_csv(rejected_path)
-        if "Country Code" in rejected:
-            aggregate_codes.update(rejected["Country Code"].dropna().astype(str))
+    aggregate_codes.update(
+        str(code) for code in get("cleaning", "reviewed_aggregate_codes")
+    )
     return data["final"].loc[data["final"]["country_code"].astype(str).isin(aggregate_codes)]
 
 
 @register_check("raw_final_rejected_balance")
 def check_row_balance(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
     """Use the reconciler's explicit difference column to locate source balance failures."""
-    row_counts_path = PROJECT_ROOT / str(get("paths", "reports")) / "row_counts.csv"
+    reports = PROJECT_ROOT / str(get("paths", "reports"))
+    if VALIDATION_SAMPLE_N is not None:
+        reports = reports / "sample"
+    row_counts_path = reports / "row_counts.csv"
     if not row_counts_path.exists():
         raise KeyError("row_counts.csv")
     counts = pd.read_csv(row_counts_path)
@@ -197,8 +201,13 @@ def check_row_balance(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
     return counts.loc[difference.ne(0)]
 
 
-def run_all(data_dict: dict[str, pd.DataFrame]) -> list[CheckResult]:
+def run_all(
+    data_dict: dict[str, pd.DataFrame],
+    sample_n: int | None = None,
+) -> list[CheckResult]:
     """Run the registry, write every failure table and publish the resulting status report."""
+    global VALIDATION_SAMPLE_N
+    VALIDATION_SAMPLE_N = sample_n
     results: list[CheckResult] = []
     for name, function in CHECKS:
         try:
@@ -221,6 +230,8 @@ def run_all(data_dict: dict[str, pd.DataFrame]) -> list[CheckResult]:
         )
         report.append(f"| {result.name} | {status} | {result.failing_rows} | {result.detail} |")
     report_path = PROJECT_ROOT / str(get("paths", "reports"))
+    if sample_n is not None:
+        report_path = report_path / "sample"
     report_path.mkdir(parents=True, exist_ok=True)
     (report_path / "validation_report.md").write_text("\n".join(report) + "\n", encoding="utf-8")
     LOGGER.info(
@@ -232,40 +243,48 @@ def run_all(data_dict: dict[str, pd.DataFrame]) -> list[CheckResult]:
     return results
 
 
-def _load_medals_clean() -> pd.DataFrame | None:
-    """Combine the per-Games files because check 5 belongs to the R4 cleaning contract."""
-    clean_dir = PROJECT_ROOT / str(get("paths", "interim")) / "medals_clean"
-    files = sorted(clean_dir.glob("games_*.csv")) if clean_dir.exists() else []
-    if not files:
-        return None
-    return pd.concat([pd.read_csv(path) for path in files], ignore_index=True)
+def _load_medals_clean(sample_n: int | None = None) -> pd.DataFrame | None:
+    """Read the single R4 all-Games cleaned medal table."""
+    clean_dir = PROJECT_ROOT / str(get("paths", "interim"))
+    if sample_n is not None:
+        clean_dir = clean_dir / "sample"
+    clean_path = clean_dir / "medals_clean.csv"
+    return pd.read_csv(clean_path) if clean_path.exists() else None
 
 
-def validate_stage(**_: object) -> None:
+def validate_stage(sample_n: int | None = None, **_: object) -> None:
     """Load contract paths, run every check, and raise only for real failed rows."""
     data: dict[str, pd.DataFrame] = {}
-    interim = PROJECT_ROOT / str(get("paths", "interim"))
+    interim_root = PROJECT_ROOT / str(get("paths", "interim"))
+    interim = interim_root
     final = PROJECT_ROOT / str(get("paths", "final"))
+    if sample_n is not None:
+        interim = interim / "sample"
+        final = final / "sample"
     candidates = {
         "medals": interim / "medals_stacked.csv",
-        "games_index": interim / "games_index.csv",
+        "games_index": interim_root / "games_index.csv",
         "indicators_long": interim / "indicators_long.csv",
         "final": final / "medals_by_games_team.csv",
-        "wb_country_metadata": interim / "wb_country_metadata.csv",
+        "wb_country_metadata": interim_root / "wb_country_metadata.csv",
     }
     for key, path in candidates.items():
         if path.exists():
             data[key] = pd.read_csv(path)
-    clean = _load_medals_clean()
+    clean = _load_medals_clean(sample_n)
     if clean is not None:
         data["medals_clean"] = clean
-    results = run_all(data)
+    results = run_all(data, sample_n)
+    skipped = [result for result in results if result.detail.startswith("SKIPPED")]
     failures = [result for result in results if result.detail == "FAILED"]
+    if skipped:
+        names = ", ".join(result.name for result in skipped)
+        raise RuntimeError(f"Validation inputs are missing; checks cannot be skipped: {names}")
     if failures:
         names = ", ".join(f"{result.name} ({result.failing_rows})" for result in failures)
         raise RuntimeError(f"Validation failed: {names}")
     final_path = final / "medals_by_games_team.csv"
-    if final_path.exists():
+    if final_path.exists() and sample_n is None:
         from scripts.fill_readme import update_readme
 
         update_readme()

@@ -63,3 +63,13 @@ def test_raw_final_rejected_balance_pass_and_fail(tmp_path, monkeypatch) -> None
         {"source": "population", "raw": 10, "final": 7, "rejected": 2}
     ]).to_csv(reports / "row_counts.csv", index=False)
     assert len(check_row_balance({})) == 1
+
+
+def test_full_validation_fails_when_required_inputs_are_missing(tmp_path, monkeypatch) -> None:
+    monkeypatch.setattr(validate_module, "PROJECT_ROOT", tmp_path)
+
+    with pytest.raises(RuntimeError, match="checks cannot be skipped"):
+        validate_module.validate_stage()
+
+    report = (tmp_path / "reports" / "validation_report.md").read_text(encoding="utf-8")
+    assert "SKIPPED" in report

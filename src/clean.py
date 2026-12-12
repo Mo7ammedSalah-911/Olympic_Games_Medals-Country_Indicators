@@ -12,9 +12,9 @@ from .team_mapping import apply_team_mapping, team_mapping_stage
 
 
 LOGGER = get_logger("clean")
-MEDALS_CLEAN_COLUMNS = [
+CLEAN_COLUMNS = [
     "games_year", "team_original", "team_clean", "country_code", "mapping_type",
-    "rank_raw", "gold", "silver", "bronze", "total_raw", "host_flag",
+    "rank_raw", "rank_clean", "gold", "silver", "bronze", "total_raw", "host_flag",
 ]
 
 
@@ -41,10 +41,12 @@ def _clean_worldbank(
     output_name: str,
     rejected_name: str,
     metadata: pd.DataFrame,
+    source_dir: Path,
+    output_dir: Path,
+    rejected_dir: Path,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Remove only metadata-identified aggregates and retain all other source rows."""
-    interim = _configured_path("interim")
-    source_path = interim / source_name
+    source_path = source_dir / source_name
     if not source_path.exists():
         raise MissingDependencyError(f"World Bank input is missing: {source_path}")
     frame = pd.read_csv(source_path)
@@ -69,8 +71,9 @@ def _clean_worldbank(
     if overrides:
         cleaned["Country Code"] = cleaned["Country Code"].replace(overrides)
 
-    cleaned.to_csv(interim / output_name, index=False, encoding="utf-8")
-    _write_rejections(rejected, _configured_path("rejected") / rejected_name)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    cleaned.to_csv(output_dir / output_name, index=False, encoding="utf-8")
+    _write_rejections(rejected, rejected_dir / rejected_name)
     LOGGER.info(
         "%s shape before=%s after aggregate removal=%s rejected=%d",
         source_name, frame.shape, cleaned.shape, len(rejected),
@@ -78,7 +81,24 @@ def _clean_worldbank(
     return frame, cleaned
 
 
-def _clean_medal_file(path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
+def clean_rank_values(values: pd.Series) -> pd.Series:
+    """Keep numeric ranks, map blank tie rows to the previous rank, and ignore other text."""
+    result: list[object] = []
+    previous_rank: int | None = None
+    for value in values:
+        text = "" if pd.isna(value) else str(value).strip()
+        numeric = pd.to_numeric(text, errors="coerce")
+        if pd.notna(numeric) and float(numeric).is_integer():
+            previous_rank = int(numeric)
+            result.append(previous_rank)
+        elif not text:
+            result.append(previous_rank if previous_rank is not None else pd.NA)
+        else:
+            result.append(pd.NA)
+    return pd.Series(result, index=values.index, dtype="Int64")
+
+
+def _clean_medal_file(path: Path, mapping: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Coerce medal counts and reject invalid rows so downstream totals use real integers."""
     source = pd.read_csv(path, dtype={"noc_code": "string"})
     required = {
@@ -107,7 +127,8 @@ def _clean_medal_file(path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     accepted["games_year"] = accepted["games_year"].astype("int64")
     accepted["team_original"] = accepted["team_text_clean"].fillna("").astype(str).str.strip()
     accepted["team_clean"] = accepted["team_original"]
-    accepted = apply_team_mapping(accepted)
+    accepted["rank_clean"] = clean_rank_values(accepted["rank_raw"])
+    accepted = apply_team_mapping(accepted, mapping)
     if accepted["mapping_type"].isna().any():
         raise CleaningError(f"team_mapping.csv does not cover every team in {path.name}")
 
@@ -117,17 +138,30 @@ def _clean_medal_file(path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
         duplicate_rows["reject_reason"] = "duplicate Games/team; first source row retained"
         rejected = pd.concat([rejected, duplicate_rows], ignore_index=True, sort=False)
         accepted = accepted.loc[~duplicate].copy()
-    return accepted[MEDALS_CLEAN_COLUMNS], rejected
+    return accepted[CLEAN_COLUMNS], rejected
 
 
-def clean_stage(**_: Any) -> None:
-    """Create cleaned wide tables and per-Games medals before later stages reshape or rank them."""
-    interim = _configured_path("interim")
-    parsed_dir = interim / "medals_parsed"
+def clean_stage(sample_n: int | None = None, **_: Any) -> None:
+    """Create cleaned wide tables and one all-Games medal table for downstream stages."""
+    source_interim = _configured_path("interim")
+    interim = source_interim / "sample" if sample_n is not None else source_interim
+    reports = _configured_path("reports") / "sample" if sample_n is not None else _configured_path("reports")
+    rejected_dir = _configured_path("rejected") / "sample" if sample_n is not None else _configured_path("rejected")
+    parsed_dir = source_interim / "medals_parsed"
+    if sample_n is not None:
+        parsed_dir = parsed_dir / "sample"
+    crosswalk_path = source_interim / "country_crosswalk.csv"
+    if sample_n is not None:
+        crosswalk_path = source_interim / "country_crosswalk_sample.csv"
+    if not crosswalk_path.exists():
+        raise MissingDependencyError(
+            f"Country crosswalk is missing: {crosswalk_path}. "
+            "Run `python -m src.pipeline --download --stage ingest` with network access."
+        )
     parsed_files = sorted(parsed_dir.glob("games_*.csv")) if parsed_dir.exists() else []
     if not parsed_files:
         raise MissingDependencyError(f"No parsed Games inputs found in {parsed_dir}")
-    metadata_path = interim / "wb_country_metadata.csv"
+    metadata_path = source_interim / "wb_country_metadata.csv"
     if not metadata_path.exists():
         raise MissingDependencyError(f"World Bank country metadata is missing: {metadata_path}")
     metadata = pd.read_csv(metadata_path)
@@ -136,43 +170,52 @@ def clean_stage(**_: Any) -> None:
         ("wb_population_raw.csv", "wb_population_clean_wide.csv", "wb_population_rejected.csv"),
         ("wb_gdp_raw.csv", "wb_gdp_clean_wide.csv", "wb_gdp_rejected.csv"),
     ]:
-        before, after = _clean_worldbank(source_name, output_name, rejected_name, metadata)
+        input_name = source_name
+        if sample_n is not None:
+            input_name = source_name.replace("_raw.csv", "_raw_sample.csv")
+        before, after = _clean_worldbank(
+            input_name, output_name, rejected_name, metadata,
+            source_interim, interim, rejected_dir,
+        )
         from .cleaning_utils import log_step
-
         log_step(
-            "remove_aggregates", "Country Code", "empty World Bank Region or reviewed aggregate code",
-            len(before) - len(after), len(before), len(after),
+            "remove_aggregates", "Country Code",
+            f"{source_name}: empty World Bank Region or reviewed aggregate code",
+            len(before) - len(after), len(before), len(after), reports_dir=reports,
         )
 
-    team_mapping_stage()
-    review_path = interim / "fuzzy_review.csv"
-    if not review_path.exists():
-        pd.DataFrame(columns=["team", "candidate", "score", "decision", "reviewer"]).to_csv(
-            review_path, index=False, encoding="utf-8"
-        )
-    clean_dir = interim / "medals_clean"
-    clean_dir.mkdir(parents=True, exist_ok=True)
-    rejected_frames = []
-    raw_rows = 0
-    clean_rows = 0
+    parsed = pd.concat(
+        [pd.read_csv(path, dtype={"noc_code": "string"}) for path in parsed_files],
+        ignore_index=True,
+    )
+    mapping = team_mapping_stage(parsed, interim, crosswalk_path)
+    rejected_frames: list[pd.DataFrame] = []
+    clean_frames: list[pd.DataFrame] = []
+    raw_rows = len(parsed)
     for parsed_path in parsed_files:
-        raw_rows += len(pd.read_csv(parsed_path))
-        cleaned, rejected = _clean_medal_file(parsed_path)
-        cleaned.to_csv(clean_dir / parsed_path.name, index=False, encoding="utf-8")
-        clean_rows += len(cleaned)
+        cleaned, rejected = _clean_medal_file(parsed_path, mapping)
+        clean_frames.append(cleaned)
         rejected_frames.append(rejected)
+    cleaned_all = pd.concat(clean_frames, ignore_index=True)
     rejected_all = pd.concat(rejected_frames, ignore_index=True, sort=False)
+    clean_path = interim / "medals_clean.csv"
+    cleaned_all.to_csv(clean_path, index=False, encoding="utf-8")
     _write_rejections(
         rejected_all,
-        _configured_path("rejected") / "medals_clean_rejected.csv",
+        rejected_dir / "medals_clean_rejected.csv",
     )
+    if len(cleaned_all) + len(rejected_all) != raw_rows:
+        raise CleaningError(
+            f"Medal cleaning does not reconcile: raw={raw_rows}, "
+            f"clean={len(cleaned_all)}, rejected={len(rejected_all)}"
+        )
     LOGGER.info(
-        "Cleaned medals raw=%d final=%d rejected=%d",
-        raw_rows, clean_rows, len(rejected_all),
+        "Cleaned medals raw=%d final=%d rejected=%d output=%s",
+        raw_rows, len(cleaned_all), len(rejected_all), clean_path,
     )
     from .cleaning_figures import make_cleaning_figures
 
-    make_cleaning_figures()
+    make_cleaning_figures(sample_n)
 
 
 def main() -> None:

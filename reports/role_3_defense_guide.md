@@ -23,10 +23,10 @@ Every per-Games CSV has exactly these columns, in this order:
 | `noc_code` | Explicit code in parentheses, else an exact team-name and Games-year crosswalk match; empty if unresolved |
 | `gold`, `silver`, `bronze` | Medal values as text after presentational marker removal |
 | `total_raw` | Source total as text; empty if the table has no total column |
-| `host_flag` | Whether the original team cell contains a special marker |
+| `host_flag` | True only when the original team cell contains the `*` host marker |
 | `source_layout` | `type1`, `type2`, or `type3` based on header names |
 
-No rank ties are recalculated, counts are not converted to integers, and totals are not synthesized. Header names select columns; the parser logs any positional fallback when a heading is missing.
+The source rank remains untouched in `rank_raw`; the cleaning stage creates `rank_clean`, preserving numeric ranks and treating empty rank cells as ties. Counts are not converted to integers by the scraper, and totals are not synthesized. Header names select columns; the parser logs any positional fallback when a heading is missing.
 
 ## How parsing works
 
@@ -51,6 +51,7 @@ The cached pages contained no explicit parenthetical NOC codes. The scraper now 
 
 - `strip_footnotes("Individual Neutral Athletes [ A ] [ B ]")` returns `"Individual Neutral Athletes"`.
 - `strip_host_marker("United States ‡")` returns `"United States"`.
+- `has_host_marker("United States ‡")` returns `False`, while `has_host_marker("France*")` returns `True`.
 - `extract_noc_code("United States (USA)")` returns `"USA"`.
 - `extract_noc_code("ROC (ROC)[a]")` returns `"ROC"`.
 - `extract_noc_code("Japan *")` and `extract_noc_code("Soviet Union")` return `None`; names are never used to guess a code.
@@ -58,7 +59,7 @@ The cached pages contained no explicit parenthetical NOC codes. The scraper now 
 - `lookup_noc_code("Russian Empire", 1908)` returns `"RU1"`; the published historical code is three characters and includes a digit.
 - `normalize_team_name("France (FRA)*")` returns `"France"`.
 
-The same footnote and host-marker helpers remove only presentational marks from count strings. Historical-team detection remains a flag; the NOC lookup adds a code but does not rename the team or map it to a modern country.
+The same footnote and presentational-marker helpers remove only display marks from count strings. Only `*` means host; daggers and other markers do not. Historical-team detection remains a flag; the NOC lookup adds a code but does not rename the team or map it to a modern country.
 
 ## Ethical fetching and cache behavior
 
@@ -93,7 +94,7 @@ The raw field preserves the source label for audit and later mapping. Cleaning c
 The scraper is an extraction stage. It strips presentational footnotes but leaves numeric conversion and validation to the downstream cleaning role.
 
 **Why does `host_flag` not remove the marker from `team_raw`?**  
-The flag records evidence from the original cell; the marker is removed only from `team_text_clean`.
+The flag records whether the original cell contains `*`; the raw text is preserved, and all presentational markers are removed only from `team_text_clean`.
 
 **What does `noc_code` mean?**  
 It preserves a code explicitly present in the cell; otherwise it uses an exact, year-valid match in the published IOC-code crosswalk. An unmatched or ambiguous name remains empty. This is a NOC-code lookup, not a mapping from a historical team to a modern country; that country mapping remains Role 4's responsibility.

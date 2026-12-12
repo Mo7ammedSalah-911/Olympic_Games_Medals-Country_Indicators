@@ -63,5 +63,5 @@ def test_offline_stage_makes_zero_network_calls(monkeypatch) -> None:
     network_request = Mock()
     monkeypatch.setattr(ingest.requests, "get", network_request)
     monkeypatch.setattr("sys.argv", ["src.pipeline", "--offline", "--stage", "ingest"])
-    assert pipeline.main() == 0
+    assert pipeline.main() == 2
     network_request.assert_not_called()

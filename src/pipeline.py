@@ -37,16 +37,7 @@ def ingest_all(offline: bool = False, download: bool = False,
         sample_n=sample_n,
         **kwargs,
     )
-    restcountries_raw = raw_dir / "restcountries_all.json"
-    reuse_restcountries = restcountries_raw.exists()
-    try:
-        fetch_restcountries(
-            offline=offline or (download and reuse_restcountries),
-            download=download and not reuse_restcountries,
-            sample_n=sample_n,
-        )
-    except MissingRawDataError as error:
-        LOGGER.error("REST Countries input is unavailable: %s", error)
+    fetch_restcountries(offline=offline, download=download, sample_n=sample_n)
 
 
 def integrate_and_dictionary(offline: bool = False, download: bool = False,
@@ -87,6 +78,9 @@ def main() -> int:
     if args.stage:
         try:
             STAGES[args.stage](offline=offline, download=args.download, sample_n=args.sample)
+        except MissingRawDataError as error:
+            LOGGER.error("stage %s cannot run: %s", args.stage, error)
+            return 2
         except MissingDependencyError as error:
             LOGGER.error("stage %s cannot run:\n%s", args.stage, error)
             return 2
@@ -99,8 +93,12 @@ def main() -> int:
         for name, stage in STAGES.items():
             try:
                 stage(offline=offline, download=args.download, sample_n=args.sample)
+            except MissingRawDataError as error:
+                LOGGER.error("stage %s cannot run: %s", name, error)
+                return 2
             except MissingDependencyError as error:
-                LOGGER.error("stage %s skipped, missing upstream inputs:\n%s", name, error)
+                LOGGER.error("stage %s cannot run; missing upstream inputs:\n%s", name, error)
+                return 2
             except RuntimeError as error:
                 if name != "validate":
                     raise

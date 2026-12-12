@@ -141,26 +141,47 @@ def _merge_saved_decisions(
                     if column in keys:
                         continue
                     saved.at[index, column] = replacement[column]
-    result = pd.concat([saved, additions], ignore_index=True)
+    manual_codes = set(get("cleaning", "manual_team_mappings", default={}))
+    saved_lookup = {key: index for index, key in saved_keys.items()}
+    for row in generated.loc[generated["noc_code"].isin(manual_codes)].itertuples(index=False):
+        key = (row.team_original, row.noc_code)
+        if key in saved_lookup:
+            index = saved_lookup[key]
+            saved.loc[index, ["country_code", "mapping_type", "note"]] = [
+                row.country_code, row.mapping_type, row.note
+            ]
+    result = pd.concat([saved, additions], ignore_index=True) if not additions.empty else saved
     return result[MAPPING_COLUMNS]
 
 
-def team_mapping_stage() -> pd.DataFrame:
+def team_mapping_stage(
+    parsed: pd.DataFrame | None = None,
+    output_dir: Path | None = None,
+    crosswalk_path: Path | None = None,
+) -> pd.DataFrame:
     """Persist the mapping table once so downstream cleaning and integration share decisions."""
-    inventory = build_team_inventory()
-    mapping_path = _interim_path("team_mapping.csv")
-    mapping = build_team_mapping(inventory)
+    crosswalk_path = crosswalk_path or _interim_path("country_crosswalk.csv")
+    if not crosswalk_path.exists():
+        raise MissingDependencyError(
+            f"Country crosswalk is missing: {crosswalk_path}. "
+            "Run `python -m src.pipeline --download --stage ingest` with network access."
+        )
+    inventory = build_team_inventory(parsed)
+    output_dir = output_dir or _interim_path("")
+    mapping_path = output_dir / "team_mapping.csv"
+    crosswalk = pd.read_csv(crosswalk_path, dtype="string")
+    mapping = build_team_mapping(inventory, crosswalk)
     mapping = _merge_saved_decisions(mapping, mapping_path)
     mapping_path.parent.mkdir(parents=True, exist_ok=True)
     mapping.to_csv(mapping_path, index=False, encoding="utf-8")
     LOGGER.info("Wrote %d team mapping rows to %s", len(mapping), mapping_path)
-    write_fuzzy_review(inventory)
+    write_fuzzy_review(inventory, output_dir / "fuzzy_review.csv")
     return mapping
 
 
-def write_fuzzy_review(inventory: pd.DataFrame) -> pd.DataFrame:
+def write_fuzzy_review(inventory: pd.DataFrame, output: Path | None = None) -> pd.DataFrame:
     """Write thresholded name candidates for human review instead of accepting fuzzy guesses."""
-    output = _interim_path("fuzzy_review.csv")
+    output = output or _interim_path("fuzzy_review.csv")
     threshold = int(get("thresholds", "fuzzy_threshold"))
     candidates = []
     reference_path = PROJECT_ROOT / str(get("paths", "reference")) / "noc_code_crosswalk.csv"
@@ -190,24 +211,33 @@ def write_fuzzy_review(inventory: pd.DataFrame) -> pd.DataFrame:
     return review
 
 
-def apply_team_mapping(medals: pd.DataFrame) -> pd.DataFrame:
-    """Attach the saved mapping by exact original-team and NOC keys without fuzzy guesses."""
-    mapping_path = _interim_path("team_mapping.csv")
-    if not mapping_path.exists():
-        raise MissingDependencyError(f"Team mapping is missing: {mapping_path}")
-    mapping = pd.read_csv(mapping_path, dtype="string")
+def apply_team_mapping(
+    medals: pd.DataFrame,
+    mapping: pd.DataFrame | None = None,
+    noc_col: str = "noc_code",
+    team_col: str = "team_clean",
+) -> pd.DataFrame:
+    """Left-join exact team/NOC decisions while retaining every medal row."""
+    if mapping is None:
+        mapping_path = _interim_path("team_mapping.csv")
+        if not mapping_path.exists():
+            raise MissingDependencyError(f"Team mapping is missing: {mapping_path}")
+        mapping = pd.read_csv(mapping_path, dtype="string")
+    if noc_col not in medals or team_col not in medals:
+        raise KeyError(f"Medals must contain mapping keys {noc_col!r} and {team_col!r}")
     result = medals.copy()
-    if "team_original" not in result and "team_text_clean" in result:
-        result["team_original"] = result["team_text_clean"]
-    if "noc_code" not in result:
-        result["noc_code"] = pd.NA
-    keys = ["team_original", "noc_code"]
+    keys = [noc_col, team_col]
+    lookup = mapping[["noc_code", "team_original", "country_code", "mapping_type"]].rename(
+        columns={"noc_code": noc_col, "team_original": team_col}
+    )
     mapped = result.merge(
-        mapping[keys + ["country_code", "mapping_type", "note"]],
+        lookup[keys + ["country_code", "mapping_type"]],
         how="left",
         on=keys,
         validate="many_to_one",
     )
+    if len(mapped) != len(result):
+        raise ValueError(f"Team mapping changed medal row count from {len(result)} to {len(mapped)}")
     if mapped["mapping_type"].isna().any():
         examples = mapped.loc[mapped["mapping_type"].isna(), keys].drop_duplicates().head(5)
         raise ValueError(f"Some medal teams have no mapping row: {examples.to_dict('records')}")

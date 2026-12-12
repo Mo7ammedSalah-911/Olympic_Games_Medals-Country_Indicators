@@ -14,7 +14,7 @@ All held Summer Games from 1896 through 2024 are currently in scope because the 
 |---|---|---|
 | Wikipedia Summer Olympics medal tables | Per-Games medal tables, parsed from cached HTML | Historical table layouts vary; one page's declared NOC total does not agree with the parsed row count. |
 | World Bank population and GDP bulk CSVs | Country indicators aligned to each Games' held year | Historical indicator coverage is limited; missing values are retained. |
-| REST Countries v3.1 | Current country names, regions and exact country-code crosswalk | Missing or duplicated IOC codes are never guessed. |
+| REST Countries v5 | Current country names, regions and exact country-code crosswalk | A complete paginated dataset requires a bearer API key; missing or duplicated IOC codes are never guessed. |
 
 Raw downloads are retained in `data/raw/` and verified against `data/raw/MANIFEST.csv`. The pipeline does not edit existing raw source files.
 
@@ -29,7 +29,7 @@ python -m src.pipeline --stage validate
 python -m pytest
 ```
 
-No mode flag means offline; saved source files are used and unavailable inputs are reported. To fetch missing inputs, run `python -m src.pipeline --download --stage ingest` on a machine with network access. Re-run any saved-data step with `--stage <name>`.
+No mode flag means offline; all required saved source files must be valid. To download REST Countries v5, set `RESTCOUNTRIES_API_KEY` in the environment and run `python -m src.pipeline --download --stage ingest` on a machine with network access. The deprecated v3 JSON is kept untouched; the v5 snapshot is stored separately and registered in the manifest.
 
 ## Row counts
 
@@ -56,6 +56,9 @@ columns=pending
 - Team-to-country mappings use exact crosswalk matches; ambiguous historical teams remain unmapped.
 - Fuzzy matching is not applied automatically; the configured threshold is a candidate-review cutoff, not an automatic acceptance rule, because weak text matches can assign the wrong country.
 - Ranking uses computed medal totals and a configurable minimum population so very small populations do not dominate.
+- Only the source `*` marker sets `host_flag`; dagger-style markers remain presentational and do not indicate a host.
+- `rank_clean` retains numeric ranks, treats an empty rank as a tie with the previous numeric rank, and leaves non-numeric ranks such as `–` missing without shifting later values.
+- United Arab Republic (`RAU`, 1960) maps to Egypt (`EGY`) as `historical_to_current` for the Egypt case study.
 
 ## Figures
 
@@ -67,7 +70,7 @@ The pipeline generates the cleaning missingness comparison, population-before/af
 - World Bank population and GDP coverage starts in 1960; Games before 1960 retain unavailable indicators.
 - Tokyo is labeled as the 2020 Games but was held in 2021, so indicator alignment uses held year 2021.
 - Historical teams without a current country are excluded from country-level rankings.
-- United Arab Republic (RAU) remains unmapped to Egypt because the R4 team decision is not changed automatically; 1960 UAR is not included in the Egypt case study.
+- United Arab Republic (RAU, 1960) is configured as a historical-to-current mapping to Egypt; the Egypt case study includes it after successful country integration.
 - The 2024 Wikipedia parsed table contains 92 team rows while the totals row says 91 NOCs; the parsed source rows are retained.
 - REST Countries data was unavailable when this copy was verified, so the R2 integration and final publication are not complete.
 <!-- /generated-limitations -->

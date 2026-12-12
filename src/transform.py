@@ -205,9 +205,66 @@ def _write_invalid_dates(rows: list[dict[str, Any]]) -> Path:
     return path
 
 
-def _write_stacked_count(raw: int, final: int, invalid_rows: list[dict[str, Any]]) -> None:
+def build_indicators_long(
+    invalid_rows: list[dict[str, Any]] | None = None,
+    sample_n: int | None = None,
+) -> pd.DataFrame:
+    """Melt, join and persist the population/GDP country-year table without imputing values."""
+    invalid_rows = invalid_rows if invalid_rows is not None else []
+    interim = _data_path("interim", "")
+    if sample_n is not None:
+        interim = interim / "sample"
+    population_path = interim / "wb_population_clean_wide.csv"
+    gdp_path = interim / "wb_gdp_clean_wide.csv"
+    missing = [path for path in [population_path, gdp_path] if not path.exists()]
+    if missing:
+        raise MissingDependencyError("Indicator inputs are missing: " + ", ".join(map(str, missing)))
+    population = wide_to_long(
+        pd.read_csv(population_path), "population", "wb_population", invalid_rows
+    )
+    gdp = wide_to_long(pd.read_csv(gdp_path), "gdp_usd", "wb_gdp", invalid_rows)
+    indicators = combine_indicators(population, gdp)
+    output = interim / "indicators_long.csv"
+    output.parent.mkdir(parents=True, exist_ok=True)
+    indicators.to_csv(output, index=False, encoding="utf-8")
+    return indicators
+
+
+def build_medals_stacked(
+    indicators: pd.DataFrame,
+    invalid_rows: list[dict[str, Any]] | None = None,
+    sample_n: int | None = None,
+) -> tuple[pd.DataFrame, int]:
+    """Align the single cleaned medal CSV to held years and persist the stacked table."""
+    invalid_rows = invalid_rows if invalid_rows is not None else []
+    interim = _data_path("interim", "")
+    if sample_n is not None:
+        interim = interim / "sample"
+    clean_path = interim / "medals_clean.csv"
+    games_path = _data_path("interim", "games_index.csv")
+    if not clean_path.exists() or not games_path.exists():
+        raise MissingDependencyError(
+            f"Medal stacking requires {clean_path} and {games_path}"
+        )
+    games_index = pd.read_csv(games_path)
+    stacked, raw_rows = stack_medals(
+        [clean_path], games_index, indicators, invalid_rows
+    )
+    stacked.to_csv(interim / "medals_stacked.csv", index=False, encoding="utf-8")
+    return stacked, raw_rows
+
+
+def _write_stacked_count(
+    raw: int,
+    final: int,
+    invalid_rows: list[dict[str, Any]],
+    sample_n: int | None = None,
+) -> None:
     """Persist the stacking balance so validation sees the same rejected-date count."""
     path = _data_path("reports", "row_counts.csv")
+    if sample_n is not None:
+        path = _data_path("reports", "sample") / "row_counts.csv"
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists():
         counts = pd.read_csv(path)
@@ -230,39 +287,26 @@ def _write_stacked_count(raw: int, final: int, invalid_rows: list[dict[str, Any]
 
 def transform_stage(sample_n: int | None = None, **_: Any) -> None:
     """Generate long indicators and the single stacked medal table from saved cleaned inputs."""
-    population_path = _data_path("interim", "wb_population_clean_wide.csv")
-    gdp_path = _data_path("interim", "wb_gdp_clean_wide.csv")
     games_path = _data_path("interim", "games_index.csv")
-    clean_dir = _data_path("interim", "medals_clean")
-    required = [population_path, gdp_path, games_path]
-    missing = [path for path in required if not path.exists()]
-    if missing:
-        raise MissingDependencyError("Transformation inputs are missing: " + ", ".join(map(str, missing)))
-    clean_files = sorted(clean_dir.glob("games_*.csv")) if clean_dir.exists() else []
-    if not clean_files:
-        raise MissingDependencyError(f"No per-Games cleaned medals found in {clean_dir}")
+    if not games_path.exists():
+        raise MissingDependencyError(f"Games index is missing: {games_path}")
 
     invalid_rows: list[dict[str, Any]] = []
-    population = wide_to_long(
-        pd.read_csv(population_path), "population", "wb_population", invalid_rows
+    indicators = build_indicators_long(invalid_rows, sample_n)
+    stacked, raw_rows = build_medals_stacked(indicators, invalid_rows, sample_n)
+    rejected_path = _data_path("rejected", "invalid_dates.csv")
+    if sample_n is not None:
+        rejected_path = _data_path("rejected", "sample") / "invalid_dates.csv"
+    rejected_path.parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(invalid_rows, columns=INVALID_DATE_COLUMNS).to_csv(
+        rejected_path, index=False, encoding="utf-8"
     )
-    gdp = wide_to_long(pd.read_csv(gdp_path), "gdp_usd", "wb_gdp", invalid_rows)
-    indicators = combine_indicators(population, gdp)
-    indicators_path = _data_path("interim", "indicators_long.csv")
-    indicators_path.parent.mkdir(parents=True, exist_ok=True)
-    indicators.to_csv(indicators_path, index=False, encoding="utf-8")
-
-    games_index = pd.read_csv(games_path)
-    stacked, raw_rows = stack_medals(clean_files, games_index, indicators, invalid_rows)
-    stacked_path = _data_path("interim", "medals_stacked.csv")
-    stacked.to_csv(stacked_path, index=False, encoding="utf-8")
-    _write_invalid_dates(invalid_rows)
-    _write_stacked_count(raw_rows, len(stacked), invalid_rows)
+    _write_stacked_count(raw_rows, len(stacked), invalid_rows, sample_n)
     if len(stacked) + sum(row["source"] == "medals_clean" for row in invalid_rows) != raw_rows:
-        raise ValueError("Stacked medals do not reconcile with cleaned per-Games inputs")
+        raise ValueError("Stacked medals do not reconcile with the cleaned medal table")
     LOGGER.info(
-        "Wrote indicators=%s and stacked medals=%s raw=%d final=%d",
-        indicators_path, stacked_path, raw_rows, len(stacked),
+        "Wrote indicators and stacked medals raw=%d final=%d",
+        raw_rows, len(stacked),
     )
 
 

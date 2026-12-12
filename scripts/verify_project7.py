@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import pandas as pd
 
 from src.config import PROJECT_ROOT, get
+from src.manifest import verify_manifest
 
 
 def exists(name: str, nonempty: bool = True) -> bool:
@@ -37,9 +38,11 @@ def run() -> int:
         "data/interim/wb_population_raw.csv", "data/interim/wb_gdp_raw.csv",
         "data/interim/wb_population_clean_wide.csv",
         "data/interim/wb_gdp_clean_wide.csv",
+        "data/interim/medals_clean.csv",
         "data/interim/team_mapping.csv", "data/interim/fuzzy_review.csv",
         "data/interim/indicators_long.csv", "data/interim/medals_stacked.csv",
-        "reports/row_counts.csv", "reports/validation_report.md",
+        "reports/row_counts.csv", "reports/cleaning_reconciliation.csv",
+        "reports/validation_report.md",
         "reports/cleaning_changelog.csv", "reports/decisions.md",
         "reports/scraping_report.md", "reports/text_processing_report.md",
         "reports/visualization_notes.md",
@@ -52,16 +55,30 @@ def run() -> int:
     checks.append(check("Wikipedia cached HTML count", len(html) > 0,
                         f"{len(html)} cached HTML pages"))
 
-    raw_api = PROJECT_ROOT / "data/raw/restcountries_all.json"
+    raw_api = PROJECT_ROOT / "data/raw/restcountries_v5_all.json"
+    if not raw_api.exists():
+        raw_api = PROJECT_ROOT / "data/raw/restcountries_all.json"
     api_usable = False
     api_records = 0
     if raw_api.exists():
         payload = json.loads(raw_api.read_text(encoding="utf-8"))
-        api_usable = isinstance(payload, list)
-        api_records = len(payload) if api_usable else 0
+        if isinstance(payload, list):
+            records = payload
+        elif isinstance(payload, dict) and isinstance(payload.get("data"), dict):
+            records = payload["data"].get("objects")
+            api_usable = not bool(payload["data"].get("_demo"))
+        else:
+            records = None
+        api_usable = api_usable or isinstance(payload, list)
+        api_records = len(records) if isinstance(records, list) and api_usable else 0
     checks.append(check("REST Countries real API response",
                         api_usable,
                         f"saved raw response contains {api_records} country records"))
+    try:
+        verify_manifest()
+        checks.append(check("raw manifest verification", True, "all latest registered hashes match"))
+    except (OSError, ValueError) as error:
+        checks.append(check("raw manifest verification", False, str(error)))
 
     countries_api = PROJECT_ROOT / "data/interim/countries_api.csv"
     crosswalk = PROJECT_ROOT / "data/interim/country_crosswalk.csv"
@@ -111,6 +128,22 @@ def run() -> int:
         checks.append(check(f"PNG: {name}",
                             exists(f"reports/figures/{name}"),
                             "PNG exists and is non-empty"))
+    actual_pngs = {
+        path.name for path in (PROJECT_ROOT / "reports" / "figures").glob("*.png")
+    }
+    checks.append(check(
+        "exactly six required figure PNGs",
+        actual_pngs == set(figure_names),
+        f"found {len(actual_pngs)} PNG files",
+    ))
+
+    validation_report = PROJECT_ROOT / "reports" / "validation_report.md"
+    if validation_report.exists():
+        validation_text = validation_report.read_text(encoding="utf-8")
+        validation_ok = "SKIPPED" not in validation_text and "FAILED" not in validation_text
+        checks.append(check("validation has no skips or failures", validation_ok, "validation report inspected"))
+    else:
+        checks.append(check("validation has no skips or failures", False, "validation report missing"))
 
     mapping = PROJECT_ROOT / "data/interim/team_mapping.csv"
     if mapping.exists():

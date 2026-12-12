@@ -7,6 +7,9 @@ import pandas as pd
 import yaml
 
 
+CHANGELOG_COLUMNS = ["step", "column", "rule", "rows_affected", "before", "after"]
+
+
 def load_config(config_path="config.yaml"):
     """Load project settings so cleaning rules stay reviewable outside the source code."""
     config_path = Path(config_path)
@@ -40,10 +43,11 @@ def log_step(
     rule,
     rows_affected,
     before,
-    after
+    after,
+    reports_dir: Path | None = None,
 ):
     """Append each cleaning change so dropped or modified records can be explained later."""
-    reports_dir = get_project_path("reports")
+    reports_dir = reports_dir or get_project_path("reports")
     reports_dir.mkdir(parents=True, exist_ok=True)
 
     changelog_path = reports_dir / "cleaning_changelog.csv"
@@ -55,16 +59,20 @@ def log_step(
         "rows_affected": rows_affected,
         "before": before,
         "after": after
-    }])
-
-    
-    log_entry.to_csv(
-        changelog_path,
-        mode="a",
-        header=not changelog_path.exists(),
-        index=False,
-        encoding="utf-8-sig"
-    )
+    }], columns=CHANGELOG_COLUMNS)
+    if changelog_path.exists():
+        existing = pd.read_csv(changelog_path)
+        if set(CHANGELOG_COLUMNS).issubset(existing.columns):
+            existing = existing[CHANGELOG_COLUMNS].drop_duplicates(keep="last")
+            existing = existing.loc[
+                ~(
+                    existing["step"].eq(step)
+                    & existing["column"].eq(column)
+                    & existing["rule"].eq(rule)
+                )
+            ]
+            log_entry = pd.concat([existing, log_entry], ignore_index=True)
+    log_entry.to_csv(changelog_path, index=False, encoding="utf-8")
 
     return changelog_path
 

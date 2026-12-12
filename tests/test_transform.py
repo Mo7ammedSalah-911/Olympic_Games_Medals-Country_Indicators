@@ -2,7 +2,13 @@
 
 import pandas as pd
 
-from src.transform import assign_years, stack_medals, wide_to_long
+from src.transform import (
+    assign_years,
+    build_indicators_long,
+    build_medals_stacked,
+    stack_medals,
+    wide_to_long,
+)
 
 
 def test_wide_to_long_keeps_missing_values_and_integer_years() -> None:
@@ -81,3 +87,51 @@ def test_stack_preserves_rows_and_calculates_total(tmp_path) -> None:
     assert stacked["total_calc"].tolist() == [12, 4]
     assert stacked["held_year"].tolist() == [2021, 2021]
     assert stacked["indicator_available"].tolist() == [True, False]
+
+
+def test_builders_write_sample_outputs_without_replacing_production(tmp_path, monkeypatch) -> None:
+    """The sample transform uses sample inputs and keeps production outputs intact."""
+    import src.transform as transform
+
+    monkeypatch.setattr(transform, "PROJECT_ROOT", tmp_path)
+    interim = tmp_path / "data" / "interim"
+    sample = interim / "sample"
+    sample.mkdir(parents=True)
+    wide_population = pd.DataFrame({
+        "Country Name": ["Japan"],
+        "Country Code": ["JPN"],
+        "Indicator Name": ["Population"],
+        "Indicator Code": ["SP.POP.TOTL"],
+        "2021": [100],
+    })
+    wide_gdp = wide_population.copy()
+    wide_gdp["Indicator Name"] = "GDP"
+    wide_gdp["Indicator Code"] = "NY.GDP.MKTP.CD"
+    wide_gdp["2021"] = 200
+    wide_population.to_csv(sample / "wb_population_clean_wide.csv", index=False)
+    wide_gdp.to_csv(sample / "wb_gdp_clean_wide.csv", index=False)
+    (interim / "games_index.csv").parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame([{"games_year": 2020, "held_year": 2021, "status": "held"}]).to_csv(
+        interim / "games_index.csv", index=False
+    )
+    pd.DataFrame([{
+        "games_year": 2020, "team_original": "Japan", "team_clean": "Japan",
+        "country_code": "JPN", "mapping_type": "same", "rank_raw": "1",
+        "rank_clean": 1, "gold": 1, "silver": 0, "bronze": 0,
+        "total_raw": 1, "host_flag": False,
+    }]).to_csv(sample / "medals_clean.csv", index=False)
+    production = interim / "indicators_long.csv"
+    production.write_text("production sentinel", encoding="utf-8")
+
+    indicators = build_indicators_long(sample_n=1)
+    stacked, raw_rows = build_medals_stacked(indicators, sample_n=1)
+
+    assert indicators.columns.tolist() == ["country_code", "year", "population", "gdp_usd"]
+    assert indicators.to_dict("records") == [
+        {"country_code": "JPN", "year": 2021, "population": 100, "gdp_usd": 200}
+    ]
+    assert len(stacked) == raw_rows == 1
+    assert stacked.loc[0, "held_year"] == 2021
+    assert production.read_text(encoding="utf-8") == "production sentinel"
+    assert (sample / "indicators_long.csv").exists()
+    assert (sample / "medals_stacked.csv").exists()

@@ -10,6 +10,7 @@ from src.text_features import (
     add_text_features,
     extract_noc_code,
     has_footnote_marker,
+    has_host_marker,
     has_parenthetical_note,
     has_special_marker,
     is_historical_candidate,
@@ -99,6 +100,11 @@ class TestDetectionHelpers:
 
     def test_has_special_marker_dagger(self):
         assert has_special_marker("Japan†")
+
+    def test_only_asterisk_is_a_host_marker(self):
+        assert has_host_marker("Japan*")
+        assert not has_host_marker("United States‡")
+        assert not has_host_marker("France†")
 
     def test_no_special_marker_clean(self):
         assert not has_special_marker("Kenya")

@@ -56,7 +56,7 @@ _FOOTNOTE_BRACKET_RE = re.compile(r"\[\s*[a-z0-9][a-z0-9\s]*\s*\]", re.IGNORECAS
 _SUPERSCRIPT_REF_RE = re.compile(r"\[\d+\]")                                         # [12]
 _UNICODE_SUPERSCRIPT_RE = re.compile(r"[\u00aa\u00b2\u00b3\u00b9\u02b0-\u02ff\u2070-\u209f]+")
 _PARENTHETICAL_RE = re.compile(r"\([^)]*\)")                                         # (USA) (host)
-_HOST_STAR_RE = re.compile(r"[*✱†‡§¶]")                                              # host markers
+_HOST_STAR_RE = re.compile(r"[*✱†‡§¶]")                                              # presentational markers
 _NBSP_RE = re.compile(r"[\u00a0\u200b\u200c\u200d\ufeff]+")
 _WHITESPACE_RE = re.compile(r"\s{2,}")
 # Exactly three UPPERCASE letters inside parentheses: (USA) (URS) (EUN) (ROC); not (host) or (AUS 1)
@@ -82,11 +82,13 @@ def has_parenthetical_note(text: str) -> bool:
 
 
 def has_special_marker(text: str) -> bool:
-    """Return True if *text* contains a host-nation star or similar marker (*, †, ‡ ...).
-
-    This is what the parsed files store in ``host_flag``.
-    """
+    """Return True when any presentational marker is present; this does not imply host status."""
     return bool(_HOST_STAR_RE.search(text))
+
+
+def has_host_marker(text: str) -> bool:
+    """Return True only for the asterisk convention used to mark Olympic hosts."""
+    return isinstance(text, str) and "*" in text
 
 
 def is_historical_candidate(text: str) -> bool:
@@ -166,7 +168,7 @@ def strip_footnotes(text: str) -> str:
 
 
 def strip_host_marker(text: str) -> str:
-    """Remove host-nation markers (*, †, ‡ ...) and return the stripped text.
+    """Remove presentational star/dagger markers and return the stripped text.
 
         "France*" -> "France"
         "Japan †" -> "Japan"

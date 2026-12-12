@@ -28,7 +28,7 @@ def main() -> Path:
     final_path = PROJECT_ROOT / "data/final/medals_by_games_team.csv"
     stacked_path = PROJECT_ROOT / "data/interim/medals_stacked.csv"
     parsed_dir = PROJECT_ROOT / "data/interim/medals_parsed"
-    clean_dir = PROJECT_ROOT / "data/interim/medals_clean"
+    clean_path = PROJECT_ROOT / "data/interim/medals_clean.csv"
     lines = ["# Final Data Check", ""]
 
     if not final_path.exists():
@@ -61,14 +61,24 @@ def main() -> Path:
             count = int(final[column].isna().sum())
             percent = count / len(final) * 100 if len(final) else 0.0
             lines.append(f"- `{column}`: {count} ({percent:.2f}%)")
+        lines += [
+            "",
+            "Missing population/GDP values are expected before 1960 because World Bank coverage "
+            "starts later; missing country details occur on rows without a mapped current country.",
+        ]
         if "country_code" in final:
             has_code = int(final["country_code"].notna().sum())
             no_code = int(final["country_code"].isna().sum())
+            no_current = (
+                int(final["mapping_type"].eq("no_current_country").sum())
+                if "mapping_type" in final else 0
+            )
             lines += [
                 "",
                 "## Country mapping",
                 f"- Rows with country_code: {has_code}",
                 f"- Rows without country_code: {no_code}",
+                f"- Rows mapped as no_current_country: {no_current}",
             ]
         if "egypt_case_study.csv".endswith(".csv"):
             egypt_path = PROJECT_ROOT / "data/final/egypt_case_study.csv"
@@ -84,11 +94,22 @@ def main() -> Path:
     if stacked_path.exists():
         stacked = pd.read_csv(stacked_path)
         failures, failed_rows = count_rejected_total_raw(stacked)
+        total_calc_failures = 0
+        if {"total_calc", "gold", "silver", "bronze"}.issubset(stacked.columns):
+            calculated = (
+                pd.to_numeric(stacked["gold"], errors="coerce")
+                + pd.to_numeric(stacked["silver"], errors="coerce")
+                + pd.to_numeric(stacked["bronze"], errors="coerce")
+            )
+            total_calc_failures = int(
+                pd.to_numeric(stacked["total_calc"], errors="coerce").ne(calculated).sum()
+            )
         lines += [
             "",
             "## Stacked medal checks",
             f"- Stacked rows: {len(stacked)}",
-            f"- `total_calc` = gold+silver+bronze mismatches: {failures}",
+            f"- `total_calc` = gold+silver+bronze mismatches: {total_calc_failures}",
+            f"- `total_raw` vs calculated medal sum mismatches: {failures}",
             f"- Duplicate (games_year, team_original): "
             f"{int(stacked.duplicated(['games_year', 'team_original']).sum()) if {'games_year','team_original'} <= set(stacked) else 'not checkable'}",
             "",
@@ -97,7 +118,7 @@ def main() -> Path:
         lines += ["", "## Stacked medal checks", "- FAIL: stacked table is missing.", ""]
 
     parsed_count = sum(len(pd.read_csv(path)) for path in sorted(parsed_dir.glob("games_*.csv")))
-    clean_count = sum(len(pd.read_csv(path)) for path in sorted(clean_dir.glob("games_*.csv")))
+    clean_count = len(pd.read_csv(clean_path)) if clean_path.exists() else "missing"
     rejected_count = 0
     rejected_path = PROJECT_ROOT / "data/rejected/medals_clean_rejected.csv"
     if rejected_path.exists():

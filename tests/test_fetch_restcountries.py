@@ -25,6 +25,27 @@ def test_flatten_contract_columns_and_missing_cioc() -> None:
     assert frame.loc[frame["cca3"] == "EGY", "name_official"].iloc[0] == "Arab Republic of Egypt"
 
 
+def test_flatten_v5_country_objects() -> None:
+    payload = {
+        "data": {
+            "objects": [
+                {
+                    "names": {"common": "Egypt", "official": "Arab Republic of Egypt"},
+                    "codes": {"alpha_2": "EG", "alpha_3": "EGY", "cioc": "EGY"},
+                    "region": "Africa",
+                    "subregion": "Northern Africa",
+                }
+            ],
+            "meta": {"total": 1, "count": 1, "limit": 100, "offset": 0, "more": False},
+        }
+    }
+
+    frame = frc.flatten_countries(payload)
+
+    assert frame.loc[0, "cca3"] == "EGY"
+    assert frame.loc[0, "name_common"] == "Egypt"
+
+
 def test_duplicate_cca3_rejected() -> None:
     with pytest.raises(ValueError, match="not unique"):
         frc.flatten_countries(PAYLOAD + [PAYLOAD[0]])
@@ -83,11 +104,67 @@ def test_sample_mode_does_not_touch_production_file(monkeypatch, tmp_path) -> No
 
 def test_offline_without_raw_fails_clearly(monkeypatch, tmp_path) -> None:
     monkeypatch.setattr(frc, "RAW_PATH", tmp_path / "missing.json")
+    monkeypatch.setattr(frc, "RAW_V5_PATH", tmp_path / "missing_v5.json")
     with pytest.raises(frc.MissingRawDataError):
         frc.fetch_restcountries(offline=True)
 
 
 def test_url_uses_config_fields() -> None:
     url, params = frc.countries_url()
-    assert url == "https://restcountries.com/v3.1/all"
-    assert params["fields"] == "name,cca2,cca3,cioc,region,subregion"
+    assert url == "https://api.restcountries.com/countries/v5"
+    assert params["response_fields"] == (
+        "names.common,names.official,codes.alpha_2,codes.alpha_3,"
+        "codes.cioc,region,subregion"
+    )
+    assert params["limit"] == 100
+
+
+def test_v5_download_paginates_and_registers_only_new_raw_file(
+    monkeypatch, tmp_path
+) -> None:
+    raw_path = tmp_path / "raw" / "restcountries_v5_all.json"
+    monkeypatch.setattr(frc, "RAW_V5_PATH", raw_path)
+    monkeypatch.setattr(frc, "RAW_PATH", tmp_path / "raw" / "restcountries_all.json")
+    monkeypatch.setattr(frc, "INTERIM", tmp_path / "interim")
+    monkeypatch.setenv("RESTCOUNTRIES_API_KEY", "unit-test-key")
+    pages = [
+        {
+            "data": {
+                "objects": [
+                    {"names": {"common": "Egypt", "official": "Egypt"},
+                     "codes": {"alpha_2": "EG", "alpha_3": "EGY", "cioc": "EGY"},
+                     "region": "Africa", "subregion": "North Africa"}
+                ],
+                "meta": {"total": 2, "count": 1, "limit": 100, "offset": 0, "more": True},
+            }
+        },
+        {
+            "data": {
+                "objects": [
+                    {"names": {"common": "France", "official": "France"},
+                     "codes": {"alpha_2": "FR", "alpha_3": "FRA", "cioc": "FRA"},
+                     "region": "Europe", "subregion": "Western Europe"}
+                ],
+                "meta": {"total": 2, "count": 1, "limit": 100, "offset": 1, "more": False},
+            }
+        },
+    ]
+    requests = []
+
+    def fake_get_json(url, params, headers):
+        requests.append((url, params, headers))
+        return pages[len(requests) - 1]
+
+    registrations = []
+    import src.manifest as manifest
+
+    monkeypatch.setattr(frc, "get_json", fake_get_json)
+    monkeypatch.setattr(manifest, "register_file", lambda *args: registrations.append(args))
+
+    result = frc.fetch_restcountries(download=True)
+
+    assert result["cca3"].tolist() == ["EGY", "FRA"]
+    assert requests[0][2] == {"Authorization": "Bearer unit-test-key"}
+    assert requests[1][1]["offset"] == 1
+    assert raw_path.exists()
+    assert registrations and registrations[0][0] == raw_path

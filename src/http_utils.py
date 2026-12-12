@@ -34,7 +34,8 @@ def _is_retryable_status(status: int) -> bool:
 
 def get_json(url: str, params: dict[str, Any] | None = None, raw_path: str | Path | None = None,
              notes: str = "Raw API response", timeout: float | None = None,
-             max_attempts: int | None = None, backoff_factor: float | None = None) -> Any:
+             max_attempts: int | None = None, backoff_factor: float | None = None,
+             headers: dict[str, str] | None = None) -> Any:
     """GET ``url`` and return parsed JSON.
 
     Defaults come from ``config.yaml`` (``api.timeout``, ``api.retries`` = maximum number of
@@ -59,7 +60,10 @@ def get_json(url: str, params: dict[str, Any] | None = None, raw_path: str | Pat
             time.sleep(delay)
         LOGGER.info("GET %s params=%s attempt %d/%d (timeout=%ss)", url, params, attempt, attempts, timeout)
         try:
-            response = requests.get(url, params=params, timeout=timeout)
+            request_options: dict[str, Any] = {"params": params, "timeout": timeout}
+            if headers is not None:
+                request_options["headers"] = headers
+            response = requests.get(url, **request_options)
         except requests.Timeout as error:
             last_error = f"timeout after {timeout}s: {error}"
             LOGGER.warning("Attempt %d/%d failed for %s: %s", attempt, attempts, url, last_error)

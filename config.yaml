@@ -24,8 +24,10 @@ scraper:
   games_page_template: "https://en.wikipedia.org/wiki/{year}_Summer_Olympics"
 
 api:
-  base_url: "https://restcountries.com/v3.1"
-  fields: [name, cca2, cca3, cioc, region, subregion]
+  base_url: "https://api.restcountries.com/countries/v5"
+  response_fields: [names.common, names.official, codes.alpha_2, codes.alpha_3, codes.cioc, region, subregion]
+  api_key_env: RESTCOUNTRIES_API_KEY
+  page_size: 100
   timeout: 30
   retries: 5
   backoff_factor: 1
@@ -50,6 +52,7 @@ cleaning:
     GDR: {country_code: DEU, mapping_type: successor, note: "East Germany mapped to the current German successor"}
     FRG: {country_code: DEU, mapping_type: successor, note: "West Germany mapped to the current German successor"}
     EUA: {country_code: DEU, mapping_type: successor, note: "United Team of Germany mapped to the German successor"}
+    RAU: {country_code: EGY, mapping_type: historical_to_current, note: "United Arab Republic mapped to Egypt for the project case study"}
   no_current_country_nocs:
     - URS
     - EUN
@@ -58,7 +61,6 @@ cleaning:
     - TCH
     - YUG
     - SCG
-    - RAU
     - ZZX
     - AIN
     - EOR

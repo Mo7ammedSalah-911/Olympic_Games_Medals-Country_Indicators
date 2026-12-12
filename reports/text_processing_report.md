@@ -11,7 +11,8 @@ This report documents the text-processing rules in `src/text_features.py`, the e
 | Function | Behavior | Example |
 |---|---|---|
 | `strip_footnotes(text)` | Removes bracket references and Unicode superscripts | `"Greece [a]"` → `"Greece"` |
-| `strip_host_marker(text)` | Removes a host/special marker | `"United States ‡"` → `"United States"` |
+| `strip_host_marker(text)` | Removes a presentational star/dagger marker from the clean copy | `"United States ‡"` → `"United States"` |
+| `has_host_marker(text)` | Returns true only for the `*` host marker | `"France*"` → `True`; `"United States ‡"` → `False` |
 | `extract_noc_code(text)` | Returns a three-uppercase-letter code in parentheses, otherwise `None` | `"United States (USA)"` → `"USA"` |
 | `lookup_noc_code(team_name, games_year)` | Exact, year-aware lookup in the published NOC reference; `None` if unmatched or ambiguous | `("Soviet Union", 1964)` → `"URS"` |
 | `normalize_team_name(raw)` | NFC-normalizes, strips footnotes, parentheticals and special markers, then collapses whitespace | `"France (FRA)*"` → `"France"` |
@@ -28,7 +29,7 @@ No parenthetical NOC code appeared in the cached pages. The new crosswalk resolv
 | 2 | Replace non-breaking and invisible spaces | Remove invisible separators |
 | 3 | Strip bracket footnotes and Unicode superscripts | Remove citation references |
 | 4 | Strip parenthetical groups | Remove NOC codes or notes from the clean copy |
-| 5 | Strip host/special markers | Remove stars and dagger-style marks from the clean copy |
+| 5 | Strip presentational markers | Remove stars and dagger-style marks from the clean copy; only `*` sets `host_flag` |
 | 6 | Collapse and trim whitespace | Produce consistent spacing |
 
 The raw team text and raw medal-count strings are not modified in place.
@@ -42,13 +43,13 @@ The following values were recomputed by applying `add_text_features` to the 30 p
 | Parsed team rows | 1,431 |
 | Footnote marker present | 5 |
 | Parenthetical group present | 0 |
-| Special marker present (`host_flag` source) | 165 |
+| Special marker present | 165 |
 | Historical-team candidate | 72 |
 | Explicit NOC code extracted | 0 |
 | NOC code resolved from exact crosswalk | 1,431 |
 | Parsed rows with a NOC code | 1,431 |
 
-Examples observed in the cached pages include `United States ‡` (special marker), `France *` (host marker), and `Individual Neutral Athletes [ A ] [ B ]` (footnotes). The clean-copy functions remove these markers without replacing historical team identities.
+Examples observed in the cached pages include `United States ‡` (special marker), `France *` (host marker), and `Individual Neutral Athletes [ A ] [ B ]` (footnotes). Only an asterisk sets `host_flag`; the original raw text is retained and other markers are removed only from cleaned copies.
 
 ## Parsed and feature columns
 
@@ -68,5 +69,5 @@ The scraper's parsed schema includes `games_year`, `rank_raw`, `team_raw`, `team
 - Historical-team detection is a flag only; Role 4 owns authoritative country mapping.
 - `extract_noc_code` returns `None` when a source label lacks an explicit parenthetical code; the scraper then performs a separate exact crosswalk lookup.
 - The reference includes the historical `RU1` code, which is three alphanumeric characters; the text extractor's regex remains limited to three uppercase letters.
-- The marker detector also flags special symbols; it does not independently establish host status.
+- The generic marker detector flags special symbols, but host status is set only by `*`.
 - Current offline team labels contained no parenthetical group or NOC code.

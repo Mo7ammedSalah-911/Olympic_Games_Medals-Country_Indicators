@@ -64,7 +64,7 @@ def profile_dataframe(
         "numeric_ranges": ranges,
     }
     output_dir = reports_dir or (PROJECT_ROOT / str(get("paths", "reports")))
-    plot_dir = output_dir / "figures"
+    plot_dir = output_dir / "profiling_figures"
     plot_dir.mkdir(parents=True, exist_ok=True)
     for column in numeric.columns[:6]:
         series = numeric[column].dropna()

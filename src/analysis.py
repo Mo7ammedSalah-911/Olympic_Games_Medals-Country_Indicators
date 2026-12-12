@@ -74,7 +74,7 @@ def build_efficiency_ranking(
         int(get("thresholds", "min_population_for_ranking"))
         if min_population is None else int(min_population)
     )
-    eligible = metrics["population"].isna() | (metrics["population"] >= threshold)
+    eligible = metrics["population"].notna() & (metrics["population"] >= threshold)
     metrics = metrics.loc[eligible].copy()
     metrics["rank"] = metrics.groupby("games_year")["medals_per_million"].rank(
         method="min", ascending=False
@@ -86,9 +86,11 @@ def build_efficiency_ranking(
     return metrics, excluded_rows
 
 
-def _update_decisions(min_population: int, excluded_rows: int) -> None:
+def _update_decisions(min_population: int, excluded_rows: int, sample_n: int | None = None) -> None:
     """Record the chosen ranking scope with values taken from config and the input table."""
     path = PROJECT_ROOT / str(get("paths", "reports")) / "decisions.md"
+    if sample_n is not None:
+        path = path.parent / "sample" / "decisions.md"
     path.parent.mkdir(parents=True, exist_ok=True)
     existing = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
     section = [
@@ -125,7 +127,7 @@ def analysis_stage(sample_n: int | None = None, **_: object) -> None:
     output = final_dir / "efficiency_ranking.csv"
     output.parent.mkdir(parents=True, exist_ok=True)
     ranking.to_csv(output, index=False, encoding="utf-8")
-    _update_decisions(int(get("thresholds", "min_population_for_ranking")), excluded_rows)
+    _update_decisions(int(get("thresholds", "min_population_for_ranking")), excluded_rows, sample_n)
     LOGGER.info("Wrote efficiency ranking: %d rows to %s", len(ranking), output)
 
 
