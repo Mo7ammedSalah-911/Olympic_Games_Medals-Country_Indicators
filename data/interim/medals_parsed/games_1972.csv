@@ -1,10 +1,10 @@
 games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_raw,host_flag,source_layout
 1972,1,Soviet Union,Soviet Union,URS,50,27,22,99,False,type1
-1972,2,United States ‡,United States,USA,33,31,30,94,True,type1
+1972,2,United States ‡,United States,USA,33,31,30,94,False,type1
 1972,3,East Germany,East Germany,GDR,20,23,23,66,False,type1
 1972,4,West Germany *,West Germany,FRG,13,11,16,40,True,type1
 1972,5,Japan,Japan,JPN,13,8,8,29,False,type1
-1972,6,Australia ‡,Australia,AUS,8,7,2,17,True,type1
+1972,6,Australia ‡,Australia,AUS,8,7,2,17,False,type1
 1972,7,Poland,Poland,POL,7,5,9,21,False,type1
 1972,8,Hungary,Hungary,HUN,6,13,16,35,False,type1
 1972,9,Bulgaria,Bulgaria,BUL,6,10,5,21,False,type1
@@ -14,7 +14,7 @@ games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_r
 1972,13,Romania,Romania,ROU,3,6,7,16,False,type1
 1972,14,Cuba,Cuba,CUB,3,1,4,8,False,type1
 1972,,Finland,Finland,FIN,3,1,4,8,False,type1
-1972,16,Netherlands ‡,Netherlands,NED,3,1,1,5,True,type1
+1972,16,Netherlands ‡,Netherlands,NED,3,1,1,5,False,type1
 1972,17,France,France,FRA,2,4,7,13,False,type1
 1972,18,Czechoslovakia,Czechoslovakia,TCH,2,4,2,8,False,type1
 1972,19,Kenya,Kenya,KEN,2,3,4,9,False,type1
@@ -34,7 +34,7 @@ games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_r
 1972,33,Argentina,Argentina,ARG,0,1,0,1,False,type1
 1972,,Lebanon,Lebanon,LBN,0,1,0,1,False,type1
 1972,,Mexico,Mexico,MEX,0,1,0,1,False,type1
-1972,,Mongolia ‡,Mongolia,MGL,0,1,0,1,True,type1
+1972,,Mongolia ‡,Mongolia,MGL,0,1,0,1,False,type1
 1972,,Pakistan,Pakistan,PAK,0,1,0,1,False,type1
 1972,,South Korea,South Korea,KOR,0,1,0,1,False,type1
 1972,,Tunisia,Tunisia,TUN,0,1,0,1,False,type1
@@ -46,4 +46,4 @@ games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_r
 1972,,Jamaica,Jamaica,JAM,0,0,1,1,False,type1
 1972,,Niger,Niger,NIG,0,0,1,1,False,type1
 1972,,Nigeria,Nigeria,NGR,0,0,1,1,False,type1
-1972,,Spain ‡,Spain,ESP,0,0,1,1,True,type1
+1972,,Spain ‡,Spain,ESP,0,0,1,1,False,type1

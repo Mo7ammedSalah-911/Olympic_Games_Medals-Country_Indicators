@@ -1,2 +1,4 @@
 step,column,rule,rows_affected,before,after
 remove_aggregates,Country Code,empty World Bank Region or reviewed aggregate code,48,266,218
+remove_aggregates,Country Code,wb_population_raw.csv: empty World Bank Region or reviewed aggregate code,48,266,218
+remove_aggregates,Country Code,wb_gdp_raw.csv: empty World Bank Region or reviewed aggregate code,48,266,218

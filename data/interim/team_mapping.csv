@@ -1,167 +1,167 @@
 team_original,noc_code,games_years,country_code,mapping_type,note
-Afghanistan,AFG,"2008, 2012",,no_current_country,No country crosswalk available; mapping not inferred
-Albania,ALB,2024,,no_current_country,No country crosswalk available; mapping not inferred
-Algeria,ALG,"1984, 1992, 1996, 2000, 2008, 2012, 2016, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Argentina,ARG,"1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Armenia,ARM,"1996, 2000, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Afghanistan,AFG,"2008, 2012",AFG,same,Exact unique cioc-to-cca3 crosswalk match
+Albania,ALB,2024,ALB,same,Exact unique cioc-to-cca3 crosswalk match
+Algeria,ALG,"1984, 1992, 1996, 2000, 2008, 2012, 2016, 2024",DZA,same,Exact unique cioc-to-cca3 crosswalk match
+Argentina,ARG,"1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ARG,same,Exact unique cioc-to-cca3 crosswalk match
+Armenia,ARM,"1996, 2000, 2008, 2012, 2016, 2020, 2024",ARM,same,Exact unique cioc-to-cca3 crosswalk match
 Australasia,ANZ,"1908, 1912",,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Australia,AUS,"1896, 1900, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Austria,AUT,"1896, 1900, 1908, 1912, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Azerbaijan,AZE,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Bahamas,BAH,"1956, 1964, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Bahrain,BRN,"2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Barbados,BAR,2000,,no_current_country,No country crosswalk available; mapping not inferred
-Belarus,BLR,"1996, 2000, 2004, 2008, 2012, 2016, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Belgium,BEL,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Bermuda,BER,"1976, 2020",,no_current_country,No country crosswalk available; mapping not inferred
+Australia,AUS,"1896, 1900, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",AUS,same,Exact unique cioc-to-cca3 crosswalk match
+Austria,AUT,"1896, 1900, 1908, 1912, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2016, 2020, 2024",AUT,same,Exact unique cioc-to-cca3 crosswalk match
+Azerbaijan,AZE,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",AZE,same,Exact unique cioc-to-cca3 crosswalk match
+Bahamas,BAH,"1956, 1964, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020",BHS,same,Exact unique cioc-to-cca3 crosswalk match
+Bahrain,BRN,"2012, 2016, 2020, 2024",,no_current_country,No exact unique REST Countries cioc match; successor not inferred
+Barbados,BAR,2000,BRB,same,Exact unique cioc-to-cca3 crosswalk match
+Belarus,BLR,"1996, 2000, 2004, 2008, 2012, 2016, 2020",BLR,same,Exact unique cioc-to-cca3 crosswalk match
+Belgium,BEL,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",BEL,same,Exact unique cioc-to-cca3 crosswalk match
+Bermuda,BER,"1976, 2020",BMU,same,Exact unique cioc-to-cca3 crosswalk match
 Bohemia,BOH,"1900, 1908",,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Botswana,BOT,"2012, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Brazil,BRA,"1920, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Botswana,BOT,"2012, 2020, 2024",BWA,same,Exact unique cioc-to-cca3 crosswalk match
+Brazil,BRA,"1920, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",BRA,same,Exact unique cioc-to-cca3 crosswalk match
 British West Indies,BWI,1960,,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Bulgaria,BUL,"1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Burkina Faso,BUR,2020,,no_current_country,No country crosswalk available; mapping not inferred
-Burundi,BDI,"1996, 2016",,no_current_country,No country crosswalk available; mapping not inferred
-Cameroon,CMR,"1968, 1984, 2000, 2004, 2008, 2012",,no_current_country,No country crosswalk available; mapping not inferred
-Canada,CAN,"1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Cape Verde,CPV,2024,,no_current_country,No country crosswalk available; mapping not inferred
-Ceylon,CEY,1948,,no_current_country,No country crosswalk available; mapping not inferred
-Chile,CHI,"1928, 1952, 1956, 1988, 2000, 2004, 2008, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-China,CHN,"1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Chinese Taipei,TPE,"1984, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Colombia,COL,"1972, 1984, 1988, 1992, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Costa Rica,CRC,"1988, 1996, 2000",,no_current_country,No country crosswalk available; mapping not inferred
-Croatia,CRO,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Cuba,CUB,"1900, 1904, 1948, 1964, 1968, 1972, 1976, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Cyprus,CYP,"2012, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Czech Republic,CZE,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Bulgaria,BUL,"1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",BGR,same,Exact unique cioc-to-cca3 crosswalk match
+Burkina Faso,BUR,2020,BFA,same,Exact unique cioc-to-cca3 crosswalk match
+Burundi,BDI,"1996, 2016",BDI,same,Exact unique cioc-to-cca3 crosswalk match
+Cameroon,CMR,"1968, 1984, 2000, 2004, 2008, 2012",CMR,same,Exact unique cioc-to-cca3 crosswalk match
+Canada,CAN,"1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CAN,same,Exact unique cioc-to-cca3 crosswalk match
+Cape Verde,CPV,2024,CPV,same,Exact unique cioc-to-cca3 crosswalk match
+Ceylon,CEY,1948,,no_current_country,No exact unique REST Countries cioc match; successor not inferred
+Chile,CHI,"1928, 1952, 1956, 1988, 2000, 2004, 2008, 2024",CHL,same,Exact unique cioc-to-cca3 crosswalk match
+China,CHN,"1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CHN,same,Exact unique cioc-to-cca3 crosswalk match
+Chinese Taipei,TPE,"1984, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",TWN,same,Exact unique cioc-to-cca3 crosswalk match
+Colombia,COL,"1972, 1984, 1988, 1992, 2000, 2004, 2008, 2012, 2016, 2020, 2024",COL,same,Exact unique cioc-to-cca3 crosswalk match
+Costa Rica,CRC,"1988, 1996, 2000",CRI,same,Exact unique cioc-to-cca3 crosswalk match
+Croatia,CRO,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",HRV,same,Exact unique cioc-to-cca3 crosswalk match
+Cuba,CUB,"1900, 1904, 1948, 1964, 1968, 1972, 1976, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CUB,same,Exact unique cioc-to-cca3 crosswalk match
+Cyprus,CYP,"2012, 2024",CYP,same,Exact unique cioc-to-cca3 crosswalk match
+Czech Republic,CZE,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CZE,same,Exact unique cioc-to-cca3 crosswalk match
 Czechoslovakia,TCH,"1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992",,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Denmark,DEN,"1896, 1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Djibouti,DJI,1988,,no_current_country,No country crosswalk available; mapping not inferred
-Dominica,DMA,2024,,no_current_country,No country crosswalk available; mapping not inferred
-Dominican Republic,DOM,"1984, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Denmark,DEN,"1896, 1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",DNK,same,Exact unique cioc-to-cca3 crosswalk match
+Djibouti,DJI,1988,DJI,same,Exact unique cioc-to-cca3 crosswalk match
+Dominica,DMA,2024,DMA,same,Exact unique cioc-to-cca3 crosswalk match
+Dominican Republic,DOM,"1984, 2004, 2008, 2012, 2016, 2020, 2024",DOM,same,Exact unique cioc-to-cca3 crosswalk match
 East Germany,GDR,"1968, 1972, 1976, 1980, 1988",DEU,successor,East Germany mapped to the current German successor
-Ecuador,ECU,"1996, 2008, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Egypt,EGY,"1928, 1936, 1948, 1952, 1984, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Eritrea,ERI,2004,,no_current_country,No country crosswalk available; mapping not inferred
-Estonia,EST,"1920, 1924, 1928, 1936, 1992, 2000, 2004, 2008, 2012, 2016, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Ethiopia,ETH,"1960, 1964, 1968, 1972, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Ecuador,ECU,"1996, 2008, 2020, 2024",ECU,same,Exact unique cioc-to-cca3 crosswalk match
+Egypt,EGY,"1928, 1936, 1948, 1952, 1984, 2004, 2008, 2012, 2016, 2020, 2024",EGY,same,Exact unique cioc-to-cca3 crosswalk match
+Eritrea,ERI,2004,ERI,same,Exact unique cioc-to-cca3 crosswalk match
+Estonia,EST,"1920, 1924, 1928, 1936, 1992, 2000, 2004, 2008, 2012, 2016, 2020",EST,same,Exact unique cioc-to-cca3 crosswalk match
+Ethiopia,ETH,"1960, 1964, 1968, 1972, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ETH,same,Exact unique cioc-to-cca3 crosswalk match
 FR Yugoslavia,YUG,"1996, 2000",,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Fiji,FIJ,"2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Finland,FIN,"1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Formosa,RCF,1960,,no_current_country,No country crosswalk available; mapping not inferred
-France,FRA,"1896, 1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Gabon,GAB,2012,,no_current_country,No country crosswalk available; mapping not inferred
-Georgia,GEO,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Germany,GER,"1896, 1900, 1904, 1908, 1912, 1928, 1932, 1936, 1952, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Ghana,GHA,"1960, 1964, 1972, 1992, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Great Britain,GBR,"1896, 1900, 1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Greece,GRE,"1896, 1904, 1908, 1912, 1920, 1956, 1960, 1968, 1972, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Grenada,GRN,"2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Guatemala,GUA,"2012, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Guyana,GUY,1980,,no_current_country,No country crosswalk available; mapping not inferred
-Haiti,HAI,"1924, 1928",,no_current_country,No country crosswalk available; mapping not inferred
-Hong Kong,HKG,"1996, 2004, 2012, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Hungary,HUN,"1896, 1900, 1904, 1908, 1912, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Iceland,ISL,"1956, 1984, 2000, 2008",,no_current_country,No country crosswalk available; mapping not inferred
+Fiji,FIJ,"2016, 2020, 2024",FJI,same,Exact unique cioc-to-cca3 crosswalk match
+Finland,FIN,"1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020",FIN,same,Exact unique cioc-to-cca3 crosswalk match
+Formosa,RCF,1960,,no_current_country,No exact unique REST Countries cioc match; successor not inferred
+France,FRA,"1896, 1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",FRA,same,Exact unique cioc-to-cca3 crosswalk match
+Gabon,GAB,2012,GAB,same,Exact unique cioc-to-cca3 crosswalk match
+Georgia,GEO,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",GEO,same,Exact unique cioc-to-cca3 crosswalk match
+Germany,GER,"1896, 1900, 1904, 1908, 1912, 1928, 1932, 1936, 1952, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",DEU,same,Exact unique cioc-to-cca3 crosswalk match
+Ghana,GHA,"1960, 1964, 1972, 1992, 2020",GHA,same,Exact unique cioc-to-cca3 crosswalk match
+Great Britain,GBR,"1896, 1900, 1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",GBR,same,Exact unique cioc-to-cca3 crosswalk match
+Greece,GRE,"1896, 1904, 1908, 1912, 1920, 1956, 1960, 1968, 1972, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",GRC,same,Exact unique cioc-to-cca3 crosswalk match
+Grenada,GRN,"2012, 2016, 2020, 2024",GRD,same,Exact unique cioc-to-cca3 crosswalk match
+Guatemala,GUA,"2012, 2024",GTM,same,Exact unique cioc-to-cca3 crosswalk match
+Guyana,GUY,1980,GUY,same,Exact unique cioc-to-cca3 crosswalk match
+Haiti,HAI,"1924, 1928",HTI,same,Exact unique cioc-to-cca3 crosswalk match
+Hong Kong,HKG,"1996, 2004, 2012, 2020, 2024",HKG,same,Exact unique cioc-to-cca3 crosswalk match
+Hungary,HUN,"1896, 1900, 1904, 1908, 1912, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",HUN,same,Exact unique cioc-to-cca3 crosswalk match
+Iceland,ISL,"1956, 1984, 2000, 2008",ISL,same,Exact unique cioc-to-cca3 crosswalk match
 Independent Olympic Athletes,IOA,2016,,no_current_country,Ambiguous historical team; no single current successor country is assigned
 Independent Olympic Participants,IOP,1992,,no_current_country,Ambiguous historical team; no single current successor country is assigned
-India,IND,"1900, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1980, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+India,IND,"1900, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1980, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",IND,same,Exact unique cioc-to-cca3 crosswalk match
 Individual Neutral Athletes,AIN,2024,,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Indonesia,INA,"1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Iran,IRI,"1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Iraq,IRQ,1960,,no_current_country,No country crosswalk available; mapping not inferred
-Ireland,IRL,"1928, 1932, 1948, 1952, 1956, 1964, 1980, 1984, 1992, 1996, 2000, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Israel,ISR,"1992, 1996, 2000, 2004, 2008, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Italy,ITA,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Ivory Coast,CIV,"1984, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Jamaica,JAM,"1948, 1952, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Japan,JPN,"1920, 1924, 1928, 1932, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Jordan,JOR,"2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Kazakhstan,KAZ,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Kenya,KEN,"1964, 1968, 1972, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Kosovo,KOS,"2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Kuwait,KUW,"2000, 2012, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Kyrgyzstan,KGZ,"2000, 2008, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Latvia,LAT,"1932, 1936, 1992, 1996, 2000, 2004, 2008, 2012, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Lebanon,LBN,"1952, 1972, 1980",,no_current_country,No country crosswalk available; mapping not inferred
-Lithuania,LTU,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Luxembourg,LUX,"1920, 1952",,no_current_country,No country crosswalk available; mapping not inferred
-Macedonia,MKD,2000,,no_current_country,No country crosswalk available; mapping not inferred
-Malaysia,MAS,"1992, 1996, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Mauritius,MRI,2008,,no_current_country,No country crosswalk available; mapping not inferred
-Mexico,MEX,"1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Indonesia,INA,"1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",IDN,same,Exact unique cioc-to-cca3 crosswalk match
+Iran,IRI,"1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",IRN,same,Exact unique cioc-to-cca3 crosswalk match
+Iraq,IRQ,1960,IRQ,same,Exact unique cioc-to-cca3 crosswalk match
+Ireland,IRL,"1928, 1932, 1948, 1952, 1956, 1964, 1980, 1984, 1992, 1996, 2000, 2008, 2012, 2016, 2020, 2024",IRL,same,Exact unique cioc-to-cca3 crosswalk match
+Israel,ISR,"1992, 1996, 2000, 2004, 2008, 2016, 2020, 2024",ISR,same,Exact unique cioc-to-cca3 crosswalk match
+Italy,ITA,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ITA,same,Exact unique cioc-to-cca3 crosswalk match
+Ivory Coast,CIV,"1984, 2016, 2020, 2024",CIV,same,Exact unique cioc-to-cca3 crosswalk match
+Jamaica,JAM,"1948, 1952, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",JAM,same,Exact unique cioc-to-cca3 crosswalk match
+Japan,JPN,"1920, 1924, 1928, 1932, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",JPN,same,Exact unique cioc-to-cca3 crosswalk match
+Jordan,JOR,"2016, 2020, 2024",JOR,same,Exact unique cioc-to-cca3 crosswalk match
+Kazakhstan,KAZ,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",KAZ,same,Exact unique cioc-to-cca3 crosswalk match
+Kenya,KEN,"1964, 1968, 1972, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",KEN,same,Exact unique cioc-to-cca3 crosswalk match
+Kosovo,KOS,"2016, 2020, 2024",UNK,same,Exact unique cioc-to-cca3 crosswalk match
+Kuwait,KUW,"2000, 2012, 2020",KWT,same,Exact unique cioc-to-cca3 crosswalk match
+Kyrgyzstan,KGZ,"2000, 2008, 2020, 2024",KGZ,same,Exact unique cioc-to-cca3 crosswalk match
+Latvia,LAT,"1932, 1936, 1992, 1996, 2000, 2004, 2008, 2012, 2020",LVA,same,Exact unique cioc-to-cca3 crosswalk match
+Lebanon,LBN,"1952, 1972, 1980",LBN,same,Exact unique cioc-to-cca3 crosswalk match
+Lithuania,LTU,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",LTU,same,Exact unique cioc-to-cca3 crosswalk match
+Luxembourg,LUX,"1920, 1952",LUX,same,Exact unique cioc-to-cca3 crosswalk match
+Macedonia,MKD,2000,MKD,same,Exact unique cioc-to-cca3 crosswalk match
+Malaysia,MAS,"1992, 1996, 2008, 2012, 2016, 2020, 2024",MYS,same,Exact unique cioc-to-cca3 crosswalk match
+Mauritius,MRI,2008,MUS,same,Exact unique cioc-to-cca3 crosswalk match
+Mexico,MEX,"1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",MEX,same,Exact unique cioc-to-cca3 crosswalk match
 Mixed team,ZZX,"1896, 1900, 1904",,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Moldova,MDA,"1996, 2000, 2008, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Mongolia,MGL,"1968, 1972, 1976, 1980, 1988, 1992, 1996, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Montenegro,MNE,2012,,no_current_country,No country crosswalk available; mapping not inferred
-Morocco,MAR,"1960, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Mozambique,MOZ,"1996, 2000",,no_current_country,No country crosswalk available; mapping not inferred
-Namibia,NAM,"1992, 1996, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Netherlands,NED,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Moldova,MDA,"1996, 2000, 2008, 2020, 2024",MDA,same,Exact unique cioc-to-cca3 crosswalk match
+Mongolia,MGL,"1968, 1972, 1976, 1980, 1988, 1992, 1996, 2004, 2008, 2012, 2016, 2020, 2024",MNG,same,Exact unique cioc-to-cca3 crosswalk match
+Montenegro,MNE,2012,MNE,same,Exact unique cioc-to-cca3 crosswalk match
+Morocco,MAR,"1960, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",MAR,same,Exact unique cioc-to-cca3 crosswalk match
+Mozambique,MOZ,"1996, 2000",MOZ,same,Exact unique cioc-to-cca3 crosswalk match
+Namibia,NAM,"1992, 1996, 2020",NAM,same,Exact unique cioc-to-cca3 crosswalk match
+Netherlands,NED,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",NLD,same,Exact unique cioc-to-cca3 crosswalk match
 Netherlands Antilles,AHO,1988,,no_current_country,Ambiguous historical team; no single current successor country is assigned
-New Zealand,NZL,"1920, 1924, 1928, 1932, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Niger,NIG,"1972, 2016",,no_current_country,No country crosswalk available; mapping not inferred
-Nigeria,NGR,"1964, 1972, 1984, 1992, 1996, 2000, 2004, 2008, 2016, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-North Korea,PRK,"1972, 1976, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-North Macedonia,MKD,2020,,no_current_country,No country crosswalk available; mapping not inferred
-Norway,NOR,"1900, 1908, 1912, 1920, 1924, 1928, 1936, 1948, 1952, 1956, 1960, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Pakistan,PAK,"1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Panama,PAN,"1948, 2008, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Paraguay,PAR,2004,,no_current_country,No country crosswalk available; mapping not inferred
-Peru,PER,"1948, 1984, 1988, 1992, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Philippines,PHI,"1928, 1932, 1936, 1964, 1988, 1992, 1996, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Poland,POL,"1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Portugal,POR,"1924, 1928, 1936, 1948, 1952, 1960, 1976, 1984, 1988, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Puerto Rico,PUR,"1948, 1976, 1984, 1992, 1996, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Qatar,QAT,"1992, 2000, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+New Zealand,NZL,"1920, 1924, 1928, 1932, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",NZL,same,Exact unique cioc-to-cca3 crosswalk match
+Niger,NIG,"1972, 2016",NER,same,Exact unique cioc-to-cca3 crosswalk match
+Nigeria,NGR,"1964, 1972, 1984, 1992, 1996, 2000, 2004, 2008, 2016, 2020",NGA,same,Exact unique cioc-to-cca3 crosswalk match
+North Korea,PRK,"1972, 1976, 1980, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2024",PRK,same,Exact unique cioc-to-cca3 crosswalk match
+North Macedonia,MKD,2020,MKD,same,Exact unique cioc-to-cca3 crosswalk match
+Norway,NOR,"1900, 1908, 1912, 1920, 1924, 1928, 1936, 1948, 1952, 1956, 1960, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",NOR,same,Exact unique cioc-to-cca3 crosswalk match
+Pakistan,PAK,"1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 2024",PAK,same,Exact unique cioc-to-cca3 crosswalk match
+Panama,PAN,"1948, 2008, 2024",PAN,same,Exact unique cioc-to-cca3 crosswalk match
+Paraguay,PAR,2004,PRY,same,Exact unique cioc-to-cca3 crosswalk match
+Peru,PER,"1948, 1984, 1988, 1992, 2024",PER,same,Exact unique cioc-to-cca3 crosswalk match
+Philippines,PHI,"1928, 1932, 1936, 1964, 1988, 1992, 1996, 2016, 2020, 2024",PHL,same,Exact unique cioc-to-cca3 crosswalk match
+Poland,POL,"1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",POL,same,Exact unique cioc-to-cca3 crosswalk match
+Portugal,POR,"1924, 1928, 1936, 1948, 1952, 1960, 1976, 1984, 1988, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",PRT,same,Exact unique cioc-to-cca3 crosswalk match
+Puerto Rico,PUR,"1948, 1976, 1984, 1992, 1996, 2012, 2016, 2020, 2024",PRI,same,Exact unique cioc-to-cca3 crosswalk match
+Qatar,QAT,"1992, 2000, 2012, 2016, 2020, 2024",QAT,same,Exact unique cioc-to-cca3 crosswalk match
 ROC,ROC,2020,,no_current_country,Ambiguous historical team; no single current successor country is assigned
 Refugee Olympic Team,EOR,2024,,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Romania,ROU,"1924, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Russia,RUS,"1996, 2000, 2004, 2008, 2012, 2016",,no_current_country,No country crosswalk available; mapping not inferred
+Romania,ROU,"1924, 1936, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ROU,same,Exact unique cioc-to-cca3 crosswalk match
+Russia,RUS,"1996, 2000, 2004, 2008, 2012, 2016",RUS,same,Exact unique cioc-to-cca3 crosswalk match
 Russian Empire,RU1,"1908, 1912",,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Saint Lucia,LCA,2024,,no_current_country,No country crosswalk available; mapping not inferred
-Samoa,SAM,2008,,no_current_country,No country crosswalk available; mapping not inferred
-San Marino,SMR,2020,,no_current_country,No country crosswalk available; mapping not inferred
-Saudi Arabia,KSA,"2000, 2012, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Senegal,SEN,1988,,no_current_country,No country crosswalk available; mapping not inferred
-Serbia,SRB,"2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Saint Lucia,LCA,2024,LCA,same,Exact unique cioc-to-cca3 crosswalk match
+Samoa,SAM,2008,WSM,same,Exact unique cioc-to-cca3 crosswalk match
+San Marino,SMR,2020,SMR,same,Exact unique cioc-to-cca3 crosswalk match
+Saudi Arabia,KSA,"2000, 2012, 2020",SAU,same,Exact unique cioc-to-cca3 crosswalk match
+Senegal,SEN,1988,SEN,same,Exact unique cioc-to-cca3 crosswalk match
+Serbia,SRB,"2008, 2012, 2016, 2020, 2024",SRB,same,Exact unique cioc-to-cca3 crosswalk match
 Serbia and Montenegro,SCG,2004,,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Singapore,SGP,"1960, 2008, 2012, 2016, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Slovakia,SVK,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Slovenia,SLO,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-South Africa,RSA,"1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-South Korea,KOR,"1948, 1952, 1956, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Singapore,SGP,"1960, 2008, 2012, 2016, 2024",SGP,same,Exact unique cioc-to-cca3 crosswalk match
+Slovakia,SVK,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",SVK,same,Exact unique cioc-to-cca3 crosswalk match
+Slovenia,SLO,"1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",SVN,same,Exact unique cioc-to-cca3 crosswalk match
+South Africa,RSA,"1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ZAF,same,Exact unique cioc-to-cca3 crosswalk match
+South Korea,KOR,"1948, 1952, 1956, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",KOR,same,Exact unique cioc-to-cca3 crosswalk match
 Soviet Union,URS,"1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1988",,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Spain,ESP,"1900, 1920, 1928, 1932, 1948, 1952, 1960, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Sri Lanka,SRI,2000,,no_current_country,No country crosswalk available; mapping not inferred
-Sudan,SUD,2008,,no_current_country,No country crosswalk available; mapping not inferred
-Suriname,SUR,"1988, 1992",,no_current_country,No country crosswalk available; mapping not inferred
-Sweden,SWE,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Switzerland,SUI,"1896, 1900, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Syria,SYR,"1984, 1996, 2004, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Taiwan,TWN,1968,,no_current_country,No country crosswalk available; mapping not inferred
-Tajikistan,TJK,"2008, 2012, 2016, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Tanzania,TAN,1980,,no_current_country,No country crosswalk available; mapping not inferred
-Thailand,THA,"1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Togo,TOG,2008,,no_current_country,No country crosswalk available; mapping not inferred
-Tonga,TGA,1996,,no_current_country,No country crosswalk available; mapping not inferred
-Trinidad and Tobago,TTO,"1948, 1952, 1964, 1976, 1996, 2000, 2004, 2008, 2012, 2016",,no_current_country,No country crosswalk available; mapping not inferred
-Tunisia,TUN,"1964, 1968, 1972, 1996, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Turkey,TUR,"1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Turkmenistan,TKM,2020,,no_current_country,No country crosswalk available; mapping not inferred
-Uganda,UGA,"1968, 1972, 1980, 1996, 2012, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Ukraine,UKR,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+Spain,ESP,"1900, 1920, 1928, 1932, 1948, 1952, 1960, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",ESP,same,Exact unique cioc-to-cca3 crosswalk match
+Sri Lanka,SRI,2000,LKA,same,Exact unique cioc-to-cca3 crosswalk match
+Sudan,SUD,2008,SDN,same,Exact unique cioc-to-cca3 crosswalk match
+Suriname,SUR,"1988, 1992",SUR,same,Exact unique cioc-to-cca3 crosswalk match
+Sweden,SWE,"1900, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",SWE,same,Exact unique cioc-to-cca3 crosswalk match
+Switzerland,SUI,"1896, 1900, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",CHE,same,Exact unique cioc-to-cca3 crosswalk match
+Syria,SYR,"1984, 1996, 2004, 2020",SYR,same,Exact unique cioc-to-cca3 crosswalk match
+Taiwan,TWN,1968,,no_current_country,No exact unique REST Countries cioc match; successor not inferred
+Tajikistan,TJK,"2008, 2012, 2016, 2024",TJK,same,Exact unique cioc-to-cca3 crosswalk match
+Tanzania,TAN,1980,TZA,same,Exact unique cioc-to-cca3 crosswalk match
+Thailand,THA,"1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",THA,same,Exact unique cioc-to-cca3 crosswalk match
+Togo,TOG,2008,TGO,same,Exact unique cioc-to-cca3 crosswalk match
+Tonga,TGA,1996,TON,same,Exact unique cioc-to-cca3 crosswalk match
+Trinidad and Tobago,TTO,"1948, 1952, 1964, 1976, 1996, 2000, 2004, 2008, 2012, 2016",TTO,same,Exact unique cioc-to-cca3 crosswalk match
+Tunisia,TUN,"1964, 1968, 1972, 1996, 2008, 2012, 2016, 2020, 2024",TUN,same,Exact unique cioc-to-cca3 crosswalk match
+Turkey,TUR,"1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",TUR,same,Exact unique cioc-to-cca3 crosswalk match
+Turkmenistan,TKM,2020,TKM,same,Exact unique cioc-to-cca3 crosswalk match
+Uganda,UGA,"1968, 1972, 1980, 1996, 2012, 2020, 2024",UGA,same,Exact unique cioc-to-cca3 crosswalk match
+Ukraine,UKR,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",UKR,same,Exact unique cioc-to-cca3 crosswalk match
 Unified Team,EUN,1992,,no_current_country,Ambiguous historical team; no single current successor country is assigned
-United Arab Emirates,UAE,"2004, 2016",,no_current_country,No country crosswalk available; mapping not inferred
-United Arab Republic,RAU,1960,,no_current_country,Ambiguous historical team; no single current successor country is assigned
-United States,USA,"1896, 1900, 1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
+United Arab Emirates,UAE,"2004, 2016",ARE,same,Exact unique cioc-to-cca3 crosswalk match
+United Arab Republic,RAU,1960,EGY,historical_to_current,United Arab Republic mapped to Egypt for the project case study
+United States,USA,"1896, 1900, 1904, 1908, 1912, 1920, 1924, 1928, 1932, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1984, 1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",USA,same,Exact unique cioc-to-cca3 crosswalk match
 United Team of Germany,EUA,"1956, 1960, 1964",DEU,successor,United Team of Germany mapped to the German successor
-Uruguay,URU,"1924, 1928, 1932, 1948, 1952, 1956, 1964, 2000",,no_current_country,No country crosswalk available; mapping not inferred
-Uzbekistan,UZB,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Venezuela,VEN,"1952, 1960, 1968, 1976, 1980, 1984, 2004, 2008, 2012, 2016, 2020",,no_current_country,No country crosswalk available; mapping not inferred
-Vietnam,VIE,"2000, 2008, 2012, 2016",,no_current_country,No country crosswalk available; mapping not inferred
-Virgin Islands,ISV,1988,,no_current_country,No country crosswalk available; mapping not inferred
+Uruguay,URU,"1924, 1928, 1932, 1948, 1952, 1956, 1964, 2000",URY,same,Exact unique cioc-to-cca3 crosswalk match
+Uzbekistan,UZB,"1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024",UZB,same,Exact unique cioc-to-cca3 crosswalk match
+Venezuela,VEN,"1952, 1960, 1968, 1976, 1980, 1984, 2004, 2008, 2012, 2016, 2020",VEN,same,Exact unique cioc-to-cca3 crosswalk match
+Vietnam,VIE,"2000, 2008, 2012, 2016",VNM,same,Exact unique cioc-to-cca3 crosswalk match
+Virgin Islands,ISV,1988,VIR,same,Exact unique cioc-to-cca3 crosswalk match
 West Germany,FRG,"1968, 1972, 1976, 1984, 1988",DEU,successor,West Germany mapped to the current German successor
 Yugoslavia,YUG,"1924, 1928, 1936, 1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984, 1988",,no_current_country,Ambiguous historical team; no single current successor country is assigned
-Zambia,ZAM,"1984, 1996, 2024",,no_current_country,No country crosswalk available; mapping not inferred
-Zimbabwe,ZIM,"1980, 2004, 2008",,no_current_country,No country crosswalk available; mapping not inferred
+Zambia,ZAM,"1984, 1996, 2024",ZMB,same,Exact unique cioc-to-cca3 crosswalk match
+Zimbabwe,ZIM,"1980, 2004, 2008",ZWE,same,Exact unique cioc-to-cca3 crosswalk match

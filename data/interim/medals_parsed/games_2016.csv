@@ -2,7 +2,7 @@ games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_r
 2016,1,United States,United States,USA,46,37,38,121,False,type1
 2016,2,Great Britain,Great Britain,GBR,27,23,17,67,False,type1
 2016,3,China,China,CHN,26,18,26,70,False,type1
-2016,4,Russia ‡,Russia,RUS,19,17,20,56,True,type1
+2016,4,Russia ‡,Russia,RUS,19,17,20,56,False,type1
 2016,5,Germany,Germany,GER,17,10,15,42,False,type1
 2016,6,Japan,Japan,JPN,12,8,21,41,False,type1
 2016,7,France,France,FRA,10,18,14,42,False,type1
@@ -20,7 +20,7 @@ games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_r
 2016,19,New Zealand,New Zealand,NZL,4,9,5,18,False,type1
 2016,20,Canada,Canada,CAN,4,3,15,22,False,type1
 2016,21,Uzbekistan,Uzbekistan,UZB,4,2,7,13,False,type1
-2016,22,Colombia ‡,Colombia,COL,3,2,3,8,True,type1
+2016,22,Colombia ‡,Colombia,COL,3,2,3,8,False,type1
 2016,23,Switzerland,Switzerland,SUI,3,2,2,7,False,type1
 2016,24,Iran,Iran,IRI,3,1,4,8,False,type1
 2016,25,Greece,Greece,GRE,3,1,2,6,False,type1
@@ -28,7 +28,7 @@ games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_r
 2016,27,Denmark,Denmark,DEN,2,6,7,15,False,type1
 2016,28,Sweden,Sweden,SWE,2,6,3,11,False,type1
 2016,29,South Africa,South Africa,RSA,2,6,2,10,False,type1
-2016,30,Kazakhstan ‡,Kazakhstan,KAZ,2,5,10,17,True,type1
+2016,30,Kazakhstan ‡,Kazakhstan,KAZ,2,5,10,17,False,type1
 2016,31,Ukraine,Ukraine,UKR,2,5,4,11,False,type1
 2016,32,Serbia,Serbia,SRB,2,4,2,8,False,type1
 2016,33,Poland,Poland,POL,2,3,6,11,False,type1
@@ -45,7 +45,7 @@ games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_r
 2016,44,Ethiopia,Ethiopia,ETH,1,2,5,8,False,type1
 2016,45,Slovenia,Slovenia,SLO,1,2,1,4,False,type1
 2016,46,Indonesia,Indonesia,INA,1,2,0,3,False,type1
-2016,47,Romania ‡,Romania,ROU,1,1,2,4,True,type1
+2016,47,Romania ‡,Romania,ROU,1,1,2,4,False,type1
 2016,48,Bahrain,Bahrain,BRN,1,1,0,2,False,type1
 2016,,Vietnam,Vietnam,VIE,1,1,0,2,False,type1
 2016,50,Chinese Taipei,Chinese Taipei,TPE,1,0,2,3,False,type1
@@ -60,7 +60,7 @@ games_year,rank_raw,team_raw,team_text_clean,noc_code,gold,silver,bronze,total_r
 2016,,Tajikistan,Tajikistan,TJK,1,0,0,1,False,type1
 2016,60,Malaysia,Malaysia,MAS,0,4,1,5,False,type1
 2016,61,Mexico,Mexico,MEX,0,3,2,5,False,type1
-2016,62,Venezuela ‡,Venezuela,VEN,0,2,1,3,True,type1
+2016,62,Venezuela ‡,Venezuela,VEN,0,2,1,3,False,type1
 2016,63,Algeria,Algeria,ALG,0,2,0,2,False,type1
 2016,,Ireland,Ireland,IRL,0,2,0,2,False,type1
 2016,65,Lithuania,Lithuania,LTU,0,1,3,4,False,type1
