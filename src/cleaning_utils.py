@@ -1,108 +1,125 @@
 """Cleaning utilities placeholder for R4."""
-
-from pathlib import Path
-from datetime import datetime
+from __future__ import annotations
 import re
+import unicodedata
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
 import pandas as pd
-import yaml
+from .config import PROJECT_ROOT, get
+from .logging_setup import get_logger
+
+LOGGER = get_logger("cleaning")
+
+CHANGELOG_COLUMNS = [
+    "step", "column", "rule", "rows_affected", "before", "after", "timestamp_utc",
+]
+REJECT_REASON = "reject_reason"
 
 
-CHANGELOG_COLUMNS = ["step", "column", "rule", "rows_affected", "before", "after"]
+def changelog_path() -> Path:
+    
+    return PROJECT_ROOT / str(get("paths", "reports")) / "cleaning_changelog.csv"
 
 
-def load_config(config_path="config.yaml"):
-    """Load project settings so cleaning rules stay reviewable outside the source code."""
-    config_path = Path(config_path)
-
-    if not config_path.exists():
-        raise FileNotFoundError(
-            f"Configuration file not found: {config_path}"
-        )
-
-    with open(config_path, "r", encoding="utf-8") as file:
-        config = yaml.safe_load(file)
-
-    return config
+def rejected_path(source: str, rejected_dir: Path | None = None) -> Path:
+   
+    folder = rejected_dir or PROJECT_ROOT / str(get("paths", "rejected"))
+    return Path(folder) / f"{source}_rejected.csv"
 
 
-def get_project_path(path_key, config_path="config.yaml"):
-    """Resolve a configured project directory so cleaning outputs stay portable."""
-    config_path = Path(config_path).resolve()
-    project_root = config_path.parent
-
-    config = load_config(config_path)
-
-    relative_path = config["paths"][path_key]
-
-    return project_root / relative_path
+def reset_changelog(path: Path | None = None) -> Path:
+    
+    target = Path(path) if path else changelog_path()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(columns=CHANGELOG_COLUMNS).to_csv(target, index=False, encoding="utf-8")
+    return target
 
 
-def log_step(
-    step,
-    column,
-    rule,
-    rows_affected,
-    before,
-    after,
-    reports_dir: Path | None = None,
-):
-    """Append each cleaning change so dropped or modified records can be explained later."""
-    reports_dir = reports_dir or get_project_path("reports")
-    reports_dir.mkdir(parents=True, exist_ok=True)
+def reset_rejected(source: str, rejected_dir: Path | None = None) -> None:
+    
+    target = rejected_path(source, rejected_dir)
+    if target.exists():
+        target.unlink()
 
-    changelog_path = reports_dir / "cleaning_changelog.csv"
 
-    log_entry = pd.DataFrame([{
+def log_step(step: str, column: str, rule: str, rows_affected: int,
+             before: Any, after: Any, path: Path | None = None) -> None:
+    
+    target = Path(path) if path else changelog_path()
+    if not target.exists():
+        reset_changelog(target)
+    row = pd.DataFrame([{
         "step": step,
         "column": column,
         "rule": rule,
-        "rows_affected": rows_affected,
+        "rows_affected": int(rows_affected),
         "before": before,
-        "after": after
+        "after": after,
+        "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }], columns=CHANGELOG_COLUMNS)
-    if changelog_path.exists():
-        existing = pd.read_csv(changelog_path)
-        if set(CHANGELOG_COLUMNS).issubset(existing.columns):
-            existing = existing[CHANGELOG_COLUMNS].drop_duplicates(keep="last")
-            existing = existing.loc[
-                ~(
-                    existing["step"].eq(step)
-                    & existing["column"].eq(column)
-                    & existing["rule"].eq(rule)
-                )
-            ]
-            log_entry = pd.concat([existing, log_entry], ignore_index=True)
-    log_entry.to_csv(changelog_path, index=False, encoding="utf-8")
-
-    return changelog_path
+    row.to_csv(target, mode="a", header=False, index=False, encoding="utf-8")
+    LOGGER.info("changelog step=%s column=%s rule=%s rows=%d before=%s after=%s",
+                step, column, rule, rows_affected, before, after)
 
 
-def reject_rows(df, reason, source):
-    """Save rejected records with a reason so reconciliation never silently loses source rows."""
-    if not isinstance(df, pd.DataFrame):
-        raise TypeError("df must be a pandas DataFrame")
-
-    rejected_dir = get_project_path("rejected")
-    rejected_dir.mkdir(parents=True, exist_ok=True)
-
-    source_name = Path(str(source)).stem
-    source_name = re.sub(r"[^A-Za-z0-9_-]", "_", source_name)
-
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
-
-    output_path = rejected_dir / (
-        f"{source_name}_rejected_{timestamp}.csv"
-    )
-
-    rejected_df = df.copy()
-
+def reject_rows(df: pd.DataFrame, reason: str, source: str,
+                rejected_dir: Path | None = None) -> int:
     
-    rejected_df["reject_reason"] = reason
+    if not reason or not str(reason).strip():
+        raise ValueError("reject_rows needs a non-empty reason")
+    if df.empty:
+        return 0
+    target = rejected_path(source, rejected_dir)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    out = df.copy()
+    out[REJECT_REASON] = reason
+    if target.exists():
+        existing = pd.read_csv(target, nrows=0)
+        out = out.reindex(columns=list(existing.columns))
+    out.to_csv(target, mode="a", header=not target.exists(), index=False, encoding="utf-8")
+    LOGGER.info("rejected %d rows from %s: %s", len(out), source, reason)
+    return len(out)
 
-    rejected_df.to_csv(
-        output_path,
-        index=False,
-        encoding="utf-8-sig"
-    )
 
-    return output_path
+def normalize_text(value: Any) -> Any:
+
+    if value is None or (not isinstance(value, str) and pd.isna(value)):
+        return pd.NA
+    text = unicodedata.normalize("NFC", str(value)).replace("\u00a0", " ")
+    text = re.sub(r"\s+", " ", text).strip()
+    return pd.NA if text == "" else text
+
+
+def normalize_text_columns(df: pd.DataFrame, columns: list[str]) -> pd.DataFrame:
+    out = df.copy()
+    for column in columns:
+        if column in out.columns:
+            out[column] = out[column].map(normalize_text).astype("object")
+    return out
+
+
+def validate_required_columns(df: pd.DataFrame, required_columns: list[str]) -> None:
+    missing = [column for column in required_columns if column not in df.columns]
+    if missing:
+        raise ValueError(f"Missing required columns: {missing}")
+
+
+def missing_share(df: pd.DataFrame, columns: list[str] | None = None) -> pd.Series:
+    cols = columns if columns is not None else list(df.columns)
+    return (df[cols].isna().mean() * 100).round(2)
+
+
+def quality_report(df: pd.DataFrame) -> pd.DataFrame:
+    return pd.DataFrame({
+        "column": df.columns,
+        "missing_values": [int(df[c].isna().sum()) for c in df.columns],
+        "missing_percent": [round(float(df[c].isna().mean() * 100), 2) for c in df.columns],
+        "data_type": [str(df[c].dtype) for c in df.columns],
+        "unique_values": [int(df[c].nunique(dropna=True)) for c in df.columns],
+    })
+
+
+
+
+
