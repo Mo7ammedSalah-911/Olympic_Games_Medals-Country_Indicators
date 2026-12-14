@@ -1,37 +1,37 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-1980,Soviet Union,Soviet Union,,no_current_country,1.0,80,69,46,195,True
-1980,East Germany,East Germany,DEU,successor,2.0,47,37,42,126,False
-1980,Bulgaria,Bulgaria,,no_current_country,3.0,8,16,17,41,False
-1980,Cuba,Cuba,,no_current_country,4.0,8,7,5,20,False
-1980,Italy,Italy,,no_current_country,5.0,8,3,4,15,False
-1980,Hungary,Hungary,,no_current_country,6.0,7,10,15,32,False
-1980,Romania,Romania,,no_current_country,7.0,6,6,13,25,False
-1980,France,France,,no_current_country,8.0,6,5,3,14,False
-1980,Great Britain,Great Britain,,no_current_country,9.0,5,7,9,21,False
-1980,Poland,Poland,,no_current_country,10.0,3,14,15,32,False
-1980,Sweden,Sweden,,no_current_country,11.0,3,3,6,12,False
-1980,Finland,Finland,,no_current_country,12.0,3,1,4,8,False
-1980,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,2,3,9,14,False
-1980,Yugoslavia,Yugoslavia,,no_current_country,14.0,2,3,4,9,False
-1980,Australia,Australia,,no_current_country,15.0,2,2,5,9,False
-1980,Denmark,Denmark,,no_current_country,16.0,2,1,2,5,False
-1980,Brazil,Brazil,,no_current_country,17.0,2,0,2,4,False
-1980,Ethiopia,Ethiopia,,no_current_country,,2,0,2,4,False
-1980,Switzerland,Switzerland,,no_current_country,19.0,2,0,0,2,False
-1980,Spain,Spain,,no_current_country,20.0,1,3,2,6,False
-1980,Austria,Austria,,no_current_country,21.0,1,2,1,4,False
-1980,Greece,Greece,,no_current_country,22.0,1,0,2,3,False
-1980,Belgium,Belgium,,no_current_country,23.0,1,0,0,1,False
-1980,India,India,,no_current_country,,1,0,0,1,False
-1980,Zimbabwe,Zimbabwe,,no_current_country,,1,0,0,1,False
-1980,North Korea,North Korea,,no_current_country,26.0,0,3,2,5,False
-1980,Mongolia,Mongolia,,no_current_country,27.0,0,2,2,4,False
-1980,Tanzania,Tanzania,,no_current_country,28.0,0,2,0,2,False
-1980,Mexico,Mexico,,no_current_country,29.0,0,1,3,4,False
-1980,Netherlands,Netherlands,,no_current_country,30.0,0,1,2,3,False
-1980,Ireland,Ireland,,no_current_country,31.0,0,1,1,2,False
-1980,Uganda,Uganda,,no_current_country,32.0,0,1,0,1,False
-1980,Venezuela,Venezuela,,no_current_country,,0,1,0,1,False
-1980,Jamaica,Jamaica,,no_current_country,34.0,0,0,3,3,False
-1980,Guyana,Guyana,,no_current_country,35.0,0,0,1,1,False
-1980,Lebanon,Lebanon,,no_current_country,,0,0,1,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+1980,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,80,69,46,195,True
+1980,East Germany,East Germany,DEU,successor,2.0,2.0,47,37,42,126,False
+1980,Bulgaria,Bulgaria,BGR,same,3.0,3.0,8,16,17,41,False
+1980,Cuba,Cuba,CUB,same,4.0,4.0,8,7,5,20,False
+1980,Italy,Italy,ITA,same,5.0,5.0,8,3,4,15,False
+1980,Hungary,Hungary,HUN,same,6.0,6.0,7,10,15,32,False
+1980,Romania,Romania,ROU,same,7.0,7.0,6,6,13,25,False
+1980,France,France,FRA,same,8.0,8.0,6,5,3,14,False
+1980,Great Britain,Great Britain,GBR,same,9.0,9.0,5,7,9,21,False
+1980,Poland,Poland,POL,same,10.0,10.0,3,14,15,32,False
+1980,Sweden,Sweden,SWE,same,11.0,11.0,3,3,6,12,False
+1980,Finland,Finland,FIN,same,12.0,12.0,3,1,4,8,False
+1980,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,13.0,2,3,9,14,False
+1980,Yugoslavia,Yugoslavia,,no_current_country,14.0,14.0,2,3,4,9,False
+1980,Australia,Australia,AUS,same,15.0,15.0,2,2,5,9,False
+1980,Denmark,Denmark,DNK,same,16.0,16.0,2,1,2,5,False
+1980,Brazil,Brazil,BRA,same,17.0,17.0,2,0,2,4,False
+1980,Ethiopia,Ethiopia,ETH,same,,17.0,2,0,2,4,False
+1980,Switzerland,Switzerland,CHE,same,19.0,19.0,2,0,0,2,False
+1980,Spain,Spain,ESP,same,20.0,20.0,1,3,2,6,False
+1980,Austria,Austria,AUT,same,21.0,21.0,1,2,1,4,False
+1980,Greece,Greece,GRC,same,22.0,22.0,1,0,2,3,False
+1980,Belgium,Belgium,BEL,same,23.0,23.0,1,0,0,1,False
+1980,India,India,IND,same,,23.0,1,0,0,1,False
+1980,Zimbabwe,Zimbabwe,ZWE,same,,23.0,1,0,0,1,False
+1980,North Korea,North Korea,PRK,same,26.0,26.0,0,3,2,5,False
+1980,Mongolia,Mongolia,MNG,same,27.0,27.0,0,2,2,4,False
+1980,Tanzania,Tanzania,TZA,same,28.0,28.0,0,2,0,2,False
+1980,Mexico,Mexico,MEX,same,29.0,29.0,0,1,3,4,False
+1980,Netherlands,Netherlands,NLD,same,30.0,30.0,0,1,2,3,False
+1980,Ireland,Ireland,IRL,same,31.0,31.0,0,1,1,2,False
+1980,Uganda,Uganda,UGA,same,32.0,32.0,0,1,0,1,False
+1980,Venezuela,Venezuela,VEN,same,,32.0,0,1,0,1,False
+1980,Jamaica,Jamaica,JAM,same,34.0,34.0,0,0,3,3,False
+1980,Guyana,Guyana,GUY,same,35.0,35.0,0,0,1,1,False
+1980,Lebanon,Lebanon,LBN,same,,35.0,0,0,1,1,False

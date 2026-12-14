@@ -1,42 +1,42 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-1964,United States,United States,,no_current_country,1.0,36,26,28,90,False
-1964,Soviet Union,Soviet Union,,no_current_country,2.0,30,31,35,96,False
-1964,Japan,Japan,,no_current_country,3.0,16,5,8,29,True
-1964,United Team of Germany,United Team of Germany,DEU,successor,4.0,10,22,18,50,False
-1964,Italy,Italy,,no_current_country,5.0,10,10,7,27,False
-1964,Hungary,Hungary,,no_current_country,6.0,10,7,5,22,False
-1964,Poland,Poland,,no_current_country,7.0,7,6,10,23,False
-1964,Australia,Australia,,no_current_country,8.0,6,2,10,18,False
-1964,Czechoslovakia,Czechoslovakia,,no_current_country,9.0,5,6,3,14,False
-1964,Great Britain,Great Britain,,no_current_country,10.0,4,12,2,18,False
-1964,Bulgaria,Bulgaria,,no_current_country,11.0,3,5,2,10,False
-1964,Finland,Finland,,no_current_country,12.0,3,0,2,5,False
-1964,New Zealand,New Zealand,,no_current_country,,3,0,2,5,False
-1964,Romania,Romania,,no_current_country,14.0,2,4,6,12,False
-1964,Netherlands,Netherlands,,no_current_country,15.0,2,4,4,10,False
-1964,Turkey,Turkey,,no_current_country,16.0,2,3,1,6,False
-1964,Sweden,Sweden,,no_current_country,17.0,2,2,4,8,False
-1964,Denmark,Denmark,,no_current_country,18.0,2,1,3,6,False
-1964,Yugoslavia,Yugoslavia,,no_current_country,19.0,2,1,2,5,False
-1964,Belgium,Belgium,,no_current_country,20.0,2,0,1,3,False
-1964,France,France,,no_current_country,21.0,1,8,6,15,False
-1964,Canada,Canada,,no_current_country,22.0,1,2,1,4,False
-1964,Switzerland,Switzerland,,no_current_country,,1,2,1,4,False
-1964,Bahamas,Bahamas,,no_current_country,24.0,1,0,0,1,False
-1964,Ethiopia,Ethiopia,,no_current_country,,1,0,0,1,False
-1964,India,India,,no_current_country,,1,0,0,1,False
-1964,South Korea,South Korea,,no_current_country,27.0,0,2,1,3,False
-1964,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,28.0,0,1,2,3,False
-1964,Tunisia,Tunisia,,no_current_country,29.0,0,1,1,2,False
-1964,Argentina,Argentina,,no_current_country,30.0,0,1,0,1,False
-1964,Cuba,Cuba,,no_current_country,,0,1,0,1,False
-1964,Pakistan,Pakistan,,no_current_country,,0,1,0,1,False
-1964,Philippines,Philippines,,no_current_country,,0,1,0,1,False
-1964,Iran,Iran,,no_current_country,34.0,0,0,2,2,False
-1964,Brazil,Brazil,,no_current_country,35.0,0,0,1,1,False
-1964,Ghana,Ghana,,no_current_country,,0,0,1,1,False
-1964,Ireland,Ireland,,no_current_country,,0,0,1,1,False
-1964,Kenya,Kenya,,no_current_country,,0,0,1,1,False
-1964,Mexico,Mexico,,no_current_country,,0,0,1,1,False
-1964,Nigeria,Nigeria,,no_current_country,,0,0,1,1,False
-1964,Uruguay,Uruguay,,no_current_country,,0,0,1,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+1964,United States,United States,USA,same,1.0,1.0,36,26,28,90,False
+1964,Soviet Union,Soviet Union,,no_current_country,2.0,2.0,30,31,35,96,False
+1964,Japan,Japan,JPN,same,3.0,3.0,16,5,8,29,True
+1964,United Team of Germany,United Team of Germany,DEU,successor,4.0,4.0,10,22,18,50,False
+1964,Italy,Italy,ITA,same,5.0,5.0,10,10,7,27,False
+1964,Hungary,Hungary,HUN,same,6.0,6.0,10,7,5,22,False
+1964,Poland,Poland,POL,same,7.0,7.0,7,6,10,23,False
+1964,Australia,Australia,AUS,same,8.0,8.0,6,2,10,18,False
+1964,Czechoslovakia,Czechoslovakia,,no_current_country,9.0,9.0,5,6,3,14,False
+1964,Great Britain,Great Britain,GBR,same,10.0,10.0,4,12,2,18,False
+1964,Bulgaria,Bulgaria,BGR,same,11.0,11.0,3,5,2,10,False
+1964,Finland,Finland,FIN,same,12.0,12.0,3,0,2,5,False
+1964,New Zealand,New Zealand,NZL,same,,12.0,3,0,2,5,False
+1964,Romania,Romania,ROU,same,14.0,14.0,2,4,6,12,False
+1964,Netherlands,Netherlands,NLD,same,15.0,15.0,2,4,4,10,False
+1964,Turkey,Turkey,TUR,same,16.0,16.0,2,3,1,6,False
+1964,Sweden,Sweden,SWE,same,17.0,17.0,2,2,4,8,False
+1964,Denmark,Denmark,DNK,same,18.0,18.0,2,1,3,6,False
+1964,Yugoslavia,Yugoslavia,,no_current_country,19.0,19.0,2,1,2,5,False
+1964,Belgium,Belgium,BEL,same,20.0,20.0,2,0,1,3,False
+1964,France,France,FRA,same,21.0,21.0,1,8,6,15,False
+1964,Canada,Canada,CAN,same,22.0,22.0,1,2,1,4,False
+1964,Switzerland,Switzerland,CHE,same,,22.0,1,2,1,4,False
+1964,Bahamas,Bahamas,BHS,same,24.0,24.0,1,0,0,1,False
+1964,Ethiopia,Ethiopia,ETH,same,,24.0,1,0,0,1,False
+1964,India,India,IND,same,,24.0,1,0,0,1,False
+1964,South Korea,South Korea,KOR,same,27.0,27.0,0,2,1,3,False
+1964,Trinidad and Tobago,Trinidad and Tobago,TTO,same,28.0,28.0,0,1,2,3,False
+1964,Tunisia,Tunisia,TUN,same,29.0,29.0,0,1,1,2,False
+1964,Argentina,Argentina,ARG,same,30.0,30.0,0,1,0,1,False
+1964,Cuba,Cuba,CUB,same,,30.0,0,1,0,1,False
+1964,Pakistan,Pakistan,PAK,same,,30.0,0,1,0,1,False
+1964,Philippines,Philippines,PHL,same,,30.0,0,1,0,1,False
+1964,Iran,Iran,IRN,same,34.0,34.0,0,0,2,2,False
+1964,Brazil,Brazil,BRA,same,35.0,35.0,0,0,1,1,False
+1964,Ghana,Ghana,GHA,same,,35.0,0,0,1,1,False
+1964,Ireland,Ireland,IRL,same,,35.0,0,0,1,1,False
+1964,Kenya,Kenya,KEN,same,,35.0,0,0,1,1,False
+1964,Mexico,Mexico,MEX,same,,35.0,0,0,1,1,False
+1964,Nigeria,Nigeria,NGA,same,,35.0,0,0,1,1,False
+1964,Uruguay,Uruguay,URY,same,,35.0,0,0,1,1,False

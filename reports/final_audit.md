@@ -18,4 +18,4 @@
 | `fresh_copy_test.py` | Fails because README final-table-contract is pending; external R2 gate is absent. | R1/R6 | No |
 | `git shortlog -sn` | Not a Git repository in this checkout, so no author counts are available. | R6 | No |
 
-The stale `data/interim/medals_cleaned/` directory was not used or deleted.
+The stale `data/interim/medals_cleaned/` directory was removed after the audit.

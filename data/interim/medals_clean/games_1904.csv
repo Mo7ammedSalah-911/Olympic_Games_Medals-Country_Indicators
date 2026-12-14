@@ -1,9 +1,9 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-1904,United States,United States,,no_current_country,1,80,85,83,248,True
-1904,Germany,Germany,,no_current_country,2,5,4,5,14,False
-1904,Canada,Canada,,no_current_country,3,4,1,1,6,False
-1904,Cuba,Cuba,,no_current_country,4,3,0,0,3,False
-1904,Hungary,Hungary,,no_current_country,5,2,1,1,4,False
-1904,Great Britain,Great Britain,,no_current_country,6,1,1,0,2,False
-1904,Greece,Greece,,no_current_country,7,1,0,1,2,False
-1904,Mixed team,Mixed team,,no_current_country,8,1,0,0,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+1904,United States,United States,USA,same,1,1.0,80,85,83,248,True
+1904,Germany,Germany,DEU,same,2,2.0,5,4,5,14,False
+1904,Canada,Canada,CAN,same,3,3.0,4,1,1,6,False
+1904,Cuba,Cuba,CUB,same,4,4.0,3,0,0,3,False
+1904,Hungary,Hungary,HUN,same,5,5.0,2,1,1,4,False
+1904,Great Britain,Great Britain,GBR,same,6,6.0,1,1,0,2,False
+1904,Greece,Greece,GRC,same,7,7.0,1,0,1,2,False
+1904,Mixed team,Mixed team,,no_current_country,8,8.0,1,0,0,1,False

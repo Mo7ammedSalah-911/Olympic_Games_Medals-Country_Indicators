@@ -1,0 +1,11 @@
+check_name,result,detail,passed
+total = gold + silver + bronze,PASS,1431 of 1431 rows agree,True
+no negative medal counts,PASS,min value 0 across the four medal columns,True
+one row per Games and team,PASS,"0 duplicate (games_year, team_original) rows",True
+every Games present once,PASS,"30 Summer Games, 1896-2024",True
+exactly one host per Games,PASS,30 host rows for 30 Games,True
+population positive where present,PASS,"1044 populated values, all above zero",True
+GDP positive where present,PASS,"999 populated values, all above zero",True
+rank_clean numeric or empty,PASS,"1430 numeric ranks, 1 left empty for ties",True
+indicator flag matches data,PASS,indicator_available is true exactly where population or GDP exists,True
+country codes are three letters,PASS,140 distinct ISO alpha-3 codes,True

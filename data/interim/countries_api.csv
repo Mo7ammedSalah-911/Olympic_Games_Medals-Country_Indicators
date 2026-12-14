@@ -1,251 +1,251 @@
-﻿name.common,name.official,cca2,cca3,cioc,region,subregion,independent,status,unMember
-Aruba,Aruba,AW,ABW,ARU,Americas,Caribbean,False,officially-assigned,False
-Afghanistan,Islamic Republic of Afghanistan,AF,AFG,AFG,Asia,Southern Asia,True,officially-assigned,True
-Angola,Republic of Angola,AO,AGO,ANG,Africa,Middle Africa,True,officially-assigned,True
-Anguilla,Anguilla,AI,AIA,,Americas,Caribbean,False,officially-assigned,False
-Åland Islands,Åland Islands,AX,ALA,,Europe,Northern Europe,False,officially-assigned,False
-Albania,Republic of Albania,AL,ALB,ALB,Europe,Southeast Europe,True,officially-assigned,True
-Andorra,Principality of Andorra,AD,AND,AND,Europe,Southern Europe,True,officially-assigned,True
-United Arab Emirates,United Arab Emirates,AE,ARE,UAE,Asia,Western Asia,True,officially-assigned,True
-Argentina,Argentine Republic,AR,ARG,ARG,Americas,South America,True,officially-assigned,True
-Armenia,Republic of Armenia,AM,ARM,ARM,Asia,Western Asia,True,officially-assigned,True
-American Samoa,American Samoa,AS,ASM,ASA,Oceania,Polynesia,False,officially-assigned,False
-Antarctica,Antarctica,AQ,ATA,,Antarctic,,False,officially-assigned,False
-French Southern and Antarctic Lands,Territory of the French Southern and Antarctic Lands,TF,ATF,,Antarctic,,False,officially-assigned,False
-Antigua and Barbuda,Antigua and Barbuda,AG,ATG,ANT,Americas,Caribbean,True,officially-assigned,True
-Australia,Commonwealth of Australia,AU,AUS,AUS,Oceania,Australia and New Zealand,True,officially-assigned,True
-Austria,Republic of Austria,AT,AUT,AUT,Europe,Central Europe,True,officially-assigned,True
-Azerbaijan,Republic of Azerbaijan,AZ,AZE,AZE,Asia,Western Asia,True,officially-assigned,True
-Burundi,Republic of Burundi,BI,BDI,BDI,Africa,Eastern Africa,True,officially-assigned,True
-Belgium,Kingdom of Belgium,BE,BEL,BEL,Europe,Western Europe,True,officially-assigned,True
-Benin,Republic of Benin,BJ,BEN,BEN,Africa,Western Africa,True,officially-assigned,True
-Burkina Faso,Burkina Faso,BF,BFA,BUR,Africa,Western Africa,True,officially-assigned,True
-Bangladesh,People's Republic of Bangladesh,BD,BGD,BAN,Asia,Southern Asia,True,officially-assigned,True
-Bulgaria,Republic of Bulgaria,BG,BGR,BUL,Europe,Southeast Europe,True,officially-assigned,True
-Bahrain,Kingdom of Bahrain,BH,BHR,BRN,Asia,Western Asia,True,officially-assigned,True
-Bahamas,Commonwealth of the Bahamas,BS,BHS,BAH,Americas,Caribbean,True,officially-assigned,True
-Bosnia and Herzegovina,Bosnia and Herzegovina,BA,BIH,BIH,Europe,Southeast Europe,True,officially-assigned,True
-Saint Barthélemy,Collectivity of Saint Barthélemy,BL,BLM,,Americas,Caribbean,False,officially-assigned,False
-"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",SH,SHN,,Africa,Western Africa,False,officially-assigned,False
-Belarus,Republic of Belarus,BY,BLR,BLR,Europe,Eastern Europe,True,officially-assigned,True
-Belize,Belize,BZ,BLZ,BIZ,Americas,Central America,True,officially-assigned,True
-Bermuda,Bermuda,BM,BMU,BER,Americas,North America,False,officially-assigned,False
-Bolivia,Plurinational State of Bolivia,BO,BOL,BOL,Americas,South America,True,officially-assigned,True
-Caribbean Netherlands,"Bonaire, Sint Eustatius and Saba",BQ,BES,,Americas,Caribbean,False,officially-assigned,False
-Brazil,Federative Republic of Brazil,BR,BRA,BRA,Americas,South America,True,officially-assigned,True
-Barbados,Barbados,BB,BRB,BAR,Americas,Caribbean,True,officially-assigned,True
-Brunei,"Nation of Brunei, Abode of Peace",BN,BRN,BRU,Asia,South-Eastern Asia,True,officially-assigned,True
-Bhutan,Kingdom of Bhutan,BT,BTN,BHU,Asia,Southern Asia,True,officially-assigned,True
-Bouvet Island,Bouvet Island,BV,BVT,,Antarctic,,False,officially-assigned,False
-Botswana,Republic of Botswana,BW,BWA,BOT,Africa,Southern Africa,True,officially-assigned,True
-Central African Republic,Central African Republic,CF,CAF,CAF,Africa,Middle Africa,True,officially-assigned,True
-Canada,Canada,CA,CAN,CAN,Americas,North America,True,officially-assigned,True
-Cocos (Keeling) Islands,Territory of the Cocos (Keeling) Islands,CC,CCK,,Oceania,Australia and New Zealand,False,officially-assigned,False
-Switzerland,Swiss Confederation,CH,CHE,SUI,Europe,Western Europe,True,officially-assigned,True
-Chile,Republic of Chile,CL,CHL,CHI,Americas,South America,True,officially-assigned,True
-China,People's Republic of China,CN,CHN,CHN,Asia,Eastern Asia,True,officially-assigned,True
-Ivory Coast,Republic of Côte d'Ivoire,CI,CIV,CIV,Africa,Western Africa,True,officially-assigned,True
-Cameroon,Republic of Cameroon,CM,CMR,CMR,Africa,Middle Africa,True,officially-assigned,True
-DR Congo,Democratic Republic of the Congo,CD,COD,COD,Africa,Middle Africa,True,officially-assigned,True
-Congo,Republic of the Congo,CG,COG,CGO,Africa,Middle Africa,True,officially-assigned,True
-Cook Islands,Cook Islands,CK,COK,COK,Oceania,Polynesia,False,officially-assigned,False
-Colombia,Republic of Colombia,CO,COL,COL,Americas,South America,True,officially-assigned,True
-Comoros,Union of the Comoros,KM,COM,COM,Africa,Eastern Africa,True,officially-assigned,True
-Cape Verde,Republic of Cabo Verde,CV,CPV,CPV,Africa,Western Africa,True,officially-assigned,True
-Costa Rica,Republic of Costa Rica,CR,CRI,CRC,Americas,Central America,True,officially-assigned,True
-Cuba,Republic of Cuba,CU,CUB,CUB,Americas,Caribbean,True,officially-assigned,True
-Curaçao,Country of Curaçao,CW,CUW,,Americas,Caribbean,False,officially-assigned,False
-Christmas Island,Territory of Christmas Island,CX,CXR,,Oceania,Australia and New Zealand,False,officially-assigned,False
-Cayman Islands,Cayman Islands,KY,CYM,CAY,Americas,Caribbean,False,officially-assigned,False
-Cyprus,Republic of Cyprus,CY,CYP,CYP,Europe,Southern Europe,True,officially-assigned,True
-Czechia,Czech Republic,CZ,CZE,CZE,Europe,Central Europe,True,officially-assigned,True
-Germany,Federal Republic of Germany,DE,DEU,GER,Europe,Western Europe,True,officially-assigned,True
-Djibouti,Republic of Djibouti,DJ,DJI,DJI,Africa,Eastern Africa,True,officially-assigned,True
-Dominica,Commonwealth of Dominica,DM,DMA,DMA,Americas,Caribbean,True,officially-assigned,True
-Denmark,Kingdom of Denmark,DK,DNK,DEN,Europe,Northern Europe,True,officially-assigned,True
-Dominican Republic,Dominican Republic,DO,DOM,DOM,Americas,Caribbean,True,officially-assigned,True
-Algeria,People's Democratic Republic of Algeria,DZ,DZA,ALG,Africa,Northern Africa,True,officially-assigned,True
-Ecuador,Republic of Ecuador,EC,ECU,ECU,Americas,South America,True,officially-assigned,True
-Egypt,Arab Republic of Egypt,EG,EGY,EGY,Africa,Northern Africa,True,officially-assigned,True
-Eritrea,State of Eritrea,ER,ERI,ERI,Africa,Eastern Africa,True,officially-assigned,True
-Western Sahara,Sahrawi Arab Democratic Republic,EH,ESH,,Africa,Northern Africa,False,officially-assigned,False
-Spain,Kingdom of Spain,ES,ESP,ESP,Europe,Southern Europe,True,officially-assigned,True
-Estonia,Republic of Estonia,EE,EST,EST,Europe,Northern Europe,True,officially-assigned,True
-Ethiopia,Federal Democratic Republic of Ethiopia,ET,ETH,ETH,Africa,Eastern Africa,True,officially-assigned,True
-Finland,Republic of Finland,FI,FIN,FIN,Europe,Northern Europe,True,officially-assigned,True
-Fiji,Republic of Fiji,FJ,FJI,FIJ,Oceania,Melanesia,True,officially-assigned,True
-Falkland Islands,Falkland Islands,FK,FLK,,Americas,South America,False,officially-assigned,False
-France,French Republic,FR,FRA,FRA,Europe,Western Europe,True,officially-assigned,True
-Faroe Islands,Faroe Islands,FO,FRO,,Europe,Northern Europe,False,officially-assigned,False
-Micronesia,Federated States of Micronesia,FM,FSM,FSM,Oceania,Micronesia,True,officially-assigned,True
-Gabon,Gabonese Republic,GA,GAB,GAB,Africa,Middle Africa,True,officially-assigned,True
-United Kingdom,United Kingdom of Great Britain and Northern Ireland,GB,GBR,GBR,Europe,Northern Europe,True,officially-assigned,True
-Georgia,Georgia,GE,GEO,GEO,Asia,Western Asia,True,officially-assigned,True
-Guernsey,Bailiwick of Guernsey,GG,GGY,,Europe,Northern Europe,False,officially-assigned,False
-Ghana,Republic of Ghana,GH,GHA,GHA,Africa,Western Africa,True,officially-assigned,True
-Gibraltar,Gibraltar,GI,GIB,,Europe,Southern Europe,False,officially-assigned,False
-Guinea,Republic of Guinea,GN,GIN,GUI,Africa,Western Africa,True,officially-assigned,True
-Guadeloupe,Guadeloupe,GP,GLP,,Americas,Caribbean,False,officially-assigned,False
-Gambia,Republic of the Gambia,GM,GMB,GAM,Africa,Western Africa,True,officially-assigned,True
-Guinea-Bissau,Republic of Guinea-Bissau,GW,GNB,GBS,Africa,Western Africa,True,officially-assigned,True
-Equatorial Guinea,Republic of Equatorial Guinea,GQ,GNQ,GEQ,Africa,Middle Africa,True,officially-assigned,True
-Greece,Hellenic Republic,GR,GRC,GRE,Europe,Southern Europe,True,officially-assigned,True
-Grenada,Grenada,GD,GRD,GRN,Americas,Caribbean,True,officially-assigned,True
-Greenland,Greenland,GL,GRL,,Americas,North America,False,officially-assigned,False
-Guatemala,Republic of Guatemala,GT,GTM,GUA,Americas,Central America,True,officially-assigned,True
-French Guiana,Guiana,GF,GUF,,Americas,South America,False,officially-assigned,False
-Guam,Guam,GU,GUM,GUM,Oceania,Micronesia,False,officially-assigned,False
-Guyana,Co-operative Republic of Guyana,GY,GUY,GUY,Americas,South America,True,officially-assigned,True
-Hong Kong,Hong Kong Special Administrative Region of the People's Republic of China,HK,HKG,HKG,Asia,Eastern Asia,False,officially-assigned,False
-Heard Island and McDonald Islands,Heard Island and McDonald Islands,HM,HMD,,Antarctic,,False,officially-assigned,False
-Honduras,Republic of Honduras,HN,HND,HON,Americas,Central America,True,officially-assigned,True
-Croatia,Republic of Croatia,HR,HRV,CRO,Europe,Southeast Europe,True,officially-assigned,True
-Haiti,Republic of Haiti,HT,HTI,HAI,Americas,Caribbean,True,officially-assigned,True
-Hungary,Hungary,HU,HUN,HUN,Europe,Central Europe,True,officially-assigned,True
-Indonesia,Republic of Indonesia,ID,IDN,INA,Asia,South-Eastern Asia,True,officially-assigned,True
-Isle of Man,Isle of Man,IM,IMN,,Europe,Northern Europe,False,officially-assigned,False
-India,Republic of India,IN,IND,IND,Asia,Southern Asia,True,officially-assigned,True
-British Indian Ocean Territory,British Indian Ocean Territory,IO,IOT,,Africa,Eastern Africa,False,officially-assigned,False
-Ireland,Republic of Ireland,IE,IRL,IRL,Europe,Northern Europe,True,officially-assigned,True
-Iran,Islamic Republic of Iran,IR,IRN,IRI,Asia,Southern Asia,True,officially-assigned,True
-Iraq,Republic of Iraq,IQ,IRQ,IRQ,Asia,Western Asia,True,officially-assigned,True
-Iceland,Iceland,IS,ISL,ISL,Europe,Northern Europe,True,officially-assigned,True
-Israel,State of Israel,IL,ISR,ISR,Asia,Western Asia,True,officially-assigned,True
-Italy,Italian Republic,IT,ITA,ITA,Europe,Southern Europe,True,officially-assigned,True
-Jamaica,Jamaica,JM,JAM,JAM,Americas,Caribbean,True,officially-assigned,True
-Jersey,Bailiwick of Jersey,JE,JEY,,Europe,Northern Europe,False,officially-assigned,False
-Jordan,Hashemite Kingdom of Jordan,JO,JOR,JOR,Asia,Western Asia,True,officially-assigned,True
-Japan,Japan,JP,JPN,JPN,Asia,Eastern Asia,True,officially-assigned,True
-Kazakhstan,Republic of Kazakhstan,KZ,KAZ,KAZ,Asia,Central Asia,True,officially-assigned,True
-Kenya,Republic of Kenya,KE,KEN,KEN,Africa,Eastern Africa,True,officially-assigned,True
-Kyrgyzstan,Kyrgyz Republic,KG,KGZ,KGZ,Asia,Central Asia,True,officially-assigned,True
-Cambodia,Kingdom of Cambodia,KH,KHM,CAM,Asia,South-Eastern Asia,True,officially-assigned,True
-Kiribati,Independent and Sovereign Republic of Kiribati,KI,KIR,KIR,Oceania,Micronesia,True,officially-assigned,True
-Saint Kitts and Nevis,Federation of Saint Christopher and Nevis,KN,KNA,SKN,Americas,Caribbean,True,officially-assigned,True
-South Korea,Republic of Korea,KR,KOR,KOR,Asia,Eastern Asia,True,officially-assigned,True
-Kosovo,Republic of Kosovo,XK,UNK,KOS,Europe,Southeast Europe,,user-assigned,False
-Kuwait,State of Kuwait,KW,KWT,KUW,Asia,Western Asia,True,officially-assigned,True
-Laos,Lao People's Democratic Republic,LA,LAO,LAO,Asia,South-Eastern Asia,True,officially-assigned,True
-Lebanon,Lebanese Republic,LB,LBN,LBN,Asia,Western Asia,True,officially-assigned,True
-Liberia,Republic of Liberia,LR,LBR,LBR,Africa,Western Africa,True,officially-assigned,True
-Libya,State of Libya,LY,LBY,LBA,Africa,Northern Africa,True,officially-assigned,True
-Saint Lucia,Saint Lucia,LC,LCA,LCA,Americas,Caribbean,True,officially-assigned,True
-Liechtenstein,Principality of Liechtenstein,LI,LIE,LIE,Europe,Western Europe,True,officially-assigned,True
-Sri Lanka,Democratic Socialist Republic of Sri Lanka,LK,LKA,SRI,Asia,Southern Asia,True,officially-assigned,True
-Lesotho,Kingdom of Lesotho,LS,LSO,LES,Africa,Southern Africa,True,officially-assigned,True
-Lithuania,Republic of Lithuania,LT,LTU,LTU,Europe,Northern Europe,True,officially-assigned,True
-Luxembourg,Grand Duchy of Luxembourg,LU,LUX,LUX,Europe,Western Europe,True,officially-assigned,True
-Latvia,Republic of Latvia,LV,LVA,LAT,Europe,Northern Europe,True,officially-assigned,True
-Macau,Macao Special Administrative Region of the People's Republic of China,MO,MAC,,Asia,Eastern Asia,False,officially-assigned,False
-Saint Martin,Saint Martin,MF,MAF,,Americas,Caribbean,False,officially-assigned,False
-Morocco,Kingdom of Morocco,MA,MAR,MAR,Africa,Northern Africa,True,officially-assigned,True
-Monaco,Principality of Monaco,MC,MCO,MON,Europe,Western Europe,True,officially-assigned,True
-Moldova,Republic of Moldova,MD,MDA,MDA,Europe,Eastern Europe,True,officially-assigned,True
-Madagascar,Republic of Madagascar,MG,MDG,MAD,Africa,Eastern Africa,True,officially-assigned,True
-Maldives,Republic of the Maldives,MV,MDV,MDV,Asia,Southern Asia,True,officially-assigned,True
-Mexico,United Mexican States,MX,MEX,MEX,Americas,North America,True,officially-assigned,True
-Marshall Islands,Republic of the Marshall Islands,MH,MHL,MHL,Oceania,Micronesia,True,officially-assigned,True
-North Macedonia,Republic of North Macedonia,MK,MKD,MKD,Europe,Southeast Europe,True,officially-assigned,True
-Mali,Republic of Mali,ML,MLI,MLI,Africa,Western Africa,True,officially-assigned,True
-Malta,Republic of Malta,MT,MLT,MLT,Europe,Southern Europe,True,officially-assigned,True
-Myanmar,Republic of the Union of Myanmar,MM,MMR,MYA,Asia,South-Eastern Asia,True,officially-assigned,True
-Montenegro,Montenegro,ME,MNE,MNE,Europe,Southeast Europe,True,officially-assigned,True
-Mongolia,Mongolia,MN,MNG,MGL,Asia,Eastern Asia,True,officially-assigned,True
-Northern Mariana Islands,Commonwealth of the Northern Mariana Islands,MP,MNP,,Oceania,Micronesia,False,officially-assigned,False
-Mozambique,Republic of Mozambique,MZ,MOZ,MOZ,Africa,Eastern Africa,True,officially-assigned,True
-Mauritania,Islamic Republic of Mauritania,MR,MRT,MTN,Africa,Western Africa,True,officially-assigned,True
-Montserrat,Montserrat,MS,MSR,,Americas,Caribbean,False,officially-assigned,False
-Martinique,Martinique,MQ,MTQ,,Americas,Caribbean,False,officially-assigned,False
-Mauritius,Republic of Mauritius,MU,MUS,MRI,Africa,Eastern Africa,True,officially-assigned,True
-Malawi,Republic of Malawi,MW,MWI,MAW,Africa,Eastern Africa,True,officially-assigned,True
-Malaysia,Malaysia,MY,MYS,MAS,Asia,South-Eastern Asia,True,officially-assigned,True
-Mayotte,Department of Mayotte,YT,MYT,,Africa,Eastern Africa,False,officially-assigned,False
-Namibia,Republic of Namibia,NA,NAM,NAM,Africa,Southern Africa,True,officially-assigned,True
-New Caledonia,New Caledonia,NC,NCL,,Oceania,Melanesia,False,officially-assigned,False
-Niger,Republic of Niger,NE,NER,NIG,Africa,Western Africa,True,officially-assigned,True
-Norfolk Island,Territory of Norfolk Island,NF,NFK,,Oceania,Australia and New Zealand,False,officially-assigned,False
-Nigeria,Federal Republic of Nigeria,NG,NGA,NGR,Africa,Western Africa,True,officially-assigned,True
-Nicaragua,Republic of Nicaragua,NI,NIC,NCA,Americas,Central America,True,officially-assigned,True
-Niue,Niue,NU,NIU,,Oceania,Polynesia,False,officially-assigned,False
-Netherlands,Kingdom of the Netherlands,NL,NLD,NED,Europe,Western Europe,True,officially-assigned,True
-Norway,Kingdom of Norway,NO,NOR,NOR,Europe,Northern Europe,True,officially-assigned,True
-Nepal,Federal Democratic Republic of Nepal,NP,NPL,NEP,Asia,Southern Asia,True,officially-assigned,True
-Nauru,Republic of Nauru,NR,NRU,NRU,Oceania,Micronesia,True,officially-assigned,True
-New Zealand,New Zealand,NZ,NZL,NZL,Oceania,Australia and New Zealand,True,officially-assigned,True
-Oman,Sultanate of Oman,OM,OMN,OMA,Asia,Western Asia,True,officially-assigned,True
-Pakistan,Islamic Republic of Pakistan,PK,PAK,PAK,Asia,Southern Asia,True,officially-assigned,True
-Panama,Republic of Panama,PA,PAN,PAN,Americas,Central America,True,officially-assigned,True
-Pitcairn Islands,Pitcairn Group of Islands,PN,PCN,,Oceania,Polynesia,False,officially-assigned,False
-Peru,Republic of Peru,PE,PER,PER,Americas,South America,True,officially-assigned,True
-Philippines,Republic of the Philippines,PH,PHL,PHI,Asia,South-Eastern Asia,True,officially-assigned,True
-Palau,Republic of Palau,PW,PLW,PLW,Oceania,Micronesia,True,officially-assigned,True
-Papua New Guinea,Independent State of Papua New Guinea,PG,PNG,PNG,Oceania,Melanesia,True,officially-assigned,True
-Poland,Republic of Poland,PL,POL,POL,Europe,Central Europe,True,officially-assigned,True
-Puerto Rico,Commonwealth of Puerto Rico,PR,PRI,PUR,Americas,Caribbean,False,officially-assigned,False
-North Korea,Democratic People's Republic of Korea,KP,PRK,PRK,Asia,Eastern Asia,True,officially-assigned,True
-Portugal,Portuguese Republic,PT,PRT,POR,Europe,Southern Europe,True,officially-assigned,True
-Paraguay,Republic of Paraguay,PY,PRY,PAR,Americas,South America,True,officially-assigned,True
-Palestine,State of Palestine,PS,PSE,PLE,Asia,Western Asia,False,officially-assigned,False
-French Polynesia,French Polynesia,PF,PYF,,Oceania,Polynesia,False,officially-assigned,False
-Qatar,State of Qatar,QA,QAT,QAT,Asia,Western Asia,True,officially-assigned,True
-Réunion,Réunion Island,RE,REU,,Africa,Eastern Africa,False,officially-assigned,False
-Romania,Romania,RO,ROU,ROU,Europe,Southeast Europe,True,officially-assigned,True
-Russia,Russian Federation,RU,RUS,RUS,Europe,Eastern Europe,True,officially-assigned,True
-Rwanda,Republic of Rwanda,RW,RWA,RWA,Africa,Eastern Africa,True,officially-assigned,True
-Saudi Arabia,Kingdom of Saudi Arabia,SA,SAU,KSA,Asia,Western Asia,True,officially-assigned,True
-Sudan,Republic of the Sudan,SD,SDN,SUD,Africa,Northern Africa,True,officially-assigned,True
-Senegal,Republic of Senegal,SN,SEN,SEN,Africa,Western Africa,True,officially-assigned,True
-Singapore,Republic of Singapore,SG,SGP,SGP,Asia,South-Eastern Asia,True,officially-assigned,True
-South Georgia,South Georgia and the South Sandwich Islands,GS,SGS,,Antarctic,,False,officially-assigned,False
-Svalbard and Jan Mayen,Svalbard og Jan Mayen,SJ,SJM,,Europe,Northern Europe,False,officially-assigned,False
-Solomon Islands,Solomon Islands,SB,SLB,SOL,Oceania,Melanesia,True,officially-assigned,True
-Sierra Leone,Republic of Sierra Leone,SL,SLE,SLE,Africa,Western Africa,True,officially-assigned,True
-El Salvador,Republic of El Salvador,SV,SLV,ESA,Americas,Central America,True,officially-assigned,True
-San Marino,Most Serene Republic of San Marino,SM,SMR,SMR,Europe,Southern Europe,True,officially-assigned,True
-Somalia,Federal Republic of Somalia,SO,SOM,SOM,Africa,Eastern Africa,True,officially-assigned,True
-Saint Pierre and Miquelon,Saint Pierre and Miquelon,PM,SPM,,Americas,North America,False,officially-assigned,False
-Serbia,Republic of Serbia,RS,SRB,SRB,Europe,Southeast Europe,True,officially-assigned,True
-South Sudan,Republic of South Sudan,SS,SSD,,Africa,Middle Africa,True,officially-assigned,True
-São Tomé and Príncipe,Democratic Republic of São Tomé and Príncipe,ST,STP,STP,Africa,Middle Africa,True,officially-assigned,True
-Suriname,Republic of Suriname,SR,SUR,SUR,Americas,South America,True,officially-assigned,True
-Slovakia,Slovak Republic,SK,SVK,SVK,Europe,Central Europe,True,officially-assigned,True
-Slovenia,Republic of Slovenia,SI,SVN,SLO,Europe,Central Europe,True,officially-assigned,True
-Sweden,Kingdom of Sweden,SE,SWE,SWE,Europe,Northern Europe,True,officially-assigned,True
-Eswatini,Kingdom of Eswatini,SZ,SWZ,SWZ,Africa,Southern Africa,True,officially-assigned,True
-Sint Maarten,Sint Maarten,SX,SXM,,Americas,Caribbean,False,officially-assigned,False
-Seychelles,Republic of Seychelles,SC,SYC,SEY,Africa,Eastern Africa,True,officially-assigned,True
-Syria,Syrian Arab Republic,SY,SYR,SYR,Asia,Western Asia,True,officially-assigned,True
-Turks and Caicos Islands,Turks and Caicos Islands,TC,TCA,,Americas,Caribbean,False,officially-assigned,False
-Chad,Republic of Chad,TD,TCD,CHA,Africa,Middle Africa,True,officially-assigned,True
-Togo,Togolese Republic,TG,TGO,TOG,Africa,Western Africa,True,officially-assigned,True
-Thailand,Kingdom of Thailand,TH,THA,THA,Asia,South-Eastern Asia,True,officially-assigned,True
-Tajikistan,Republic of Tajikistan,TJ,TJK,TJK,Asia,Central Asia,True,officially-assigned,True
-Tokelau,Tokelau,TK,TKL,,Oceania,Polynesia,False,officially-assigned,False
-Turkmenistan,Turkmenistan,TM,TKM,TKM,Asia,Central Asia,True,officially-assigned,True
-Timor-Leste,Democratic Republic of Timor-Leste,TL,TLS,TLS,Asia,South-Eastern Asia,True,officially-assigned,True
-Tonga,Kingdom of Tonga,TO,TON,TGA,Oceania,Polynesia,True,officially-assigned,True
-Trinidad and Tobago,Republic of Trinidad and Tobago,TT,TTO,TTO,Americas,Caribbean,True,officially-assigned,True
-Tunisia,Tunisian Republic,TN,TUN,TUN,Africa,Northern Africa,True,officially-assigned,True
-Türkiye,Republic of Türkiye,TR,TUR,TUR,Asia,Western Asia,True,officially-assigned,True
-Tuvalu,Tuvalu,TV,TUV,TUV,Oceania,Polynesia,True,officially-assigned,True
-Taiwan,Republic of China (Taiwan),TW,TWN,TPE,Asia,Eastern Asia,False,officially-assigned,False
-Tanzania,United Republic of Tanzania,TZ,TZA,TAN,Africa,Eastern Africa,True,officially-assigned,True
-Uganda,Republic of Uganda,UG,UGA,UGA,Africa,Eastern Africa,True,officially-assigned,True
-Ukraine,Ukraine,UA,UKR,UKR,Europe,Eastern Europe,True,officially-assigned,True
-United States Minor Outlying Islands,United States Minor Outlying Islands,UM,UMI,,Americas,North America,False,officially-assigned,False
-Uruguay,Oriental Republic of Uruguay,UY,URY,URU,Americas,South America,True,officially-assigned,True
-United States,United States of America,US,USA,USA,Americas,North America,True,officially-assigned,True
-Uzbekistan,Republic of Uzbekistan,UZ,UZB,UZB,Asia,Central Asia,True,officially-assigned,True
-Vatican City,Vatican City State,VA,VAT,,Europe,Southern Europe,True,officially-assigned,True
-Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,VC,VCT,VIN,Americas,Caribbean,True,officially-assigned,True
-Venezuela,Bolivarian Republic of Venezuela,VE,VEN,VEN,Americas,South America,True,officially-assigned,True
-British Virgin Islands,Virgin Islands,VG,VGB,IVB,Americas,Caribbean,False,officially-assigned,False
-United States Virgin Islands,Virgin Islands of the United States,VI,VIR,ISV,Americas,Caribbean,False,officially-assigned,False
-Vietnam,Socialist Republic of Vietnam,VN,VNM,VIE,Asia,South-Eastern Asia,True,officially-assigned,True
-Vanuatu,Republic of Vanuatu,VU,VUT,VAN,Oceania,Melanesia,True,officially-assigned,True
-Wallis and Futuna,Territory of the Wallis and Futuna Islands,WF,WLF,,Oceania,Polynesia,False,officially-assigned,False
-Samoa,Independent State of Samoa,WS,WSM,SAM,Oceania,Polynesia,True,officially-assigned,True
-Yemen,Republic of Yemen,YE,YEM,YEM,Asia,Western Asia,True,officially-assigned,True
-South Africa,Republic of South Africa,ZA,ZAF,RSA,Africa,Southern Africa,True,officially-assigned,True
-Zambia,Republic of Zambia,ZM,ZMB,ZAM,Africa,Eastern Africa,True,officially-assigned,True
-Zimbabwe,Republic of Zimbabwe,ZW,ZWE,ZIM,Africa,Eastern Africa,True,officially-assigned,True
+cca3,cca2,cioc,name_common,name_official,region,subregion
+ABW,AW,ARU,Aruba,Aruba,Americas,Caribbean
+AFG,AF,AFG,Afghanistan,Islamic Republic of Afghanistan,Asia,Southern Asia
+AGO,AO,ANG,Angola,Republic of Angola,Africa,Middle Africa
+AIA,AI,,Anguilla,Anguilla,Americas,Caribbean
+ALA,AX,,Åland Islands,Åland Islands,Europe,Northern Europe
+ALB,AL,ALB,Albania,Republic of Albania,Europe,Southeast Europe
+AND,AD,AND,Andorra,Principality of Andorra,Europe,Southern Europe
+ARE,AE,UAE,United Arab Emirates,United Arab Emirates,Asia,Western Asia
+ARG,AR,ARG,Argentina,Argentine Republic,Americas,South America
+ARM,AM,ARM,Armenia,Republic of Armenia,Asia,Western Asia
+ASM,AS,ASA,American Samoa,American Samoa,Oceania,Polynesia
+ATA,AQ,,Antarctica,Antarctica,Antarctic,
+ATF,TF,,French Southern and Antarctic Lands,Territory of the French Southern and Antarctic Lands,Antarctic,
+ATG,AG,ANT,Antigua and Barbuda,Antigua and Barbuda,Americas,Caribbean
+AUS,AU,AUS,Australia,Commonwealth of Australia,Oceania,Australia and New Zealand
+AUT,AT,AUT,Austria,Republic of Austria,Europe,Central Europe
+AZE,AZ,AZE,Azerbaijan,Republic of Azerbaijan,Asia,Western Asia
+BDI,BI,BDI,Burundi,Republic of Burundi,Africa,Eastern Africa
+BEL,BE,BEL,Belgium,Kingdom of Belgium,Europe,Western Europe
+BEN,BJ,BEN,Benin,Republic of Benin,Africa,Western Africa
+BES,BQ,,Caribbean Netherlands,"Bonaire, Sint Eustatius and Saba",Americas,Caribbean
+BFA,BF,BUR,Burkina Faso,Burkina Faso,Africa,Western Africa
+BGD,BD,BAN,Bangladesh,People's Republic of Bangladesh,Asia,Southern Asia
+BGR,BG,BUL,Bulgaria,Republic of Bulgaria,Europe,Southeast Europe
+BHR,BH,BHR,Bahrain,Kingdom of Bahrain,Asia,Western Asia
+BHS,BS,BAH,Bahamas,Commonwealth of the Bahamas,Americas,Caribbean
+BIH,BA,BIH,Bosnia and Herzegovina,Bosnia and Herzegovina,Europe,Southeast Europe
+BLM,BL,,Saint Barthélemy,Collectivity of Saint Barthélemy,Americas,Caribbean
+BLR,BY,BLR,Belarus,Republic of Belarus,Europe,Eastern Europe
+BLZ,BZ,BIZ,Belize,Belize,Americas,Central America
+BMU,BM,BER,Bermuda,Bermuda,Americas,North America
+BOL,BO,BOL,Bolivia,Plurinational State of Bolivia,Americas,South America
+BRA,BR,BRA,Brazil,Federative Republic of Brazil,Americas,South America
+BRB,BB,BAR,Barbados,Barbados,Americas,Caribbean
+BRN,BN,BRU,Brunei,"Nation of Brunei, the Abode of Peace",Asia,South-Eastern Asia
+BTN,BT,BHU,Bhutan,Kingdom of Bhutan,Asia,Southern Asia
+BVT,BV,,Bouvet Island,Bouvet Island,Antarctic,
+BWA,BW,BOT,Botswana,Republic of Botswana,Africa,Southern Africa
+CAF,CF,CAF,Central African Republic,Central African Republic,Africa,Middle Africa
+CAN,CA,CAN,Canada,Canada,Americas,North America
+CCK,CC,,Cocos (Keeling) Islands,Territory of the Cocos (Keeling) Islands,Oceania,Australia and New Zealand
+CHE,CH,SUI,Switzerland,Swiss Confederation,Europe,Western Europe
+CHL,CL,CHI,Chile,Republic of Chile,Americas,South America
+CHN,CN,CHN,China,People's Republic of China,Asia,Eastern Asia
+CIV,CI,CIV,Ivory Coast,Republic of Côte d'Ivoire,Africa,Western Africa
+CMR,CM,CMR,Cameroon,Republic of Cameroon,Africa,Middle Africa
+COD,CD,COD,DRC,Democratic Republic of the Congo,Africa,Middle Africa
+COG,CG,CGO,Congo,Republic of the Congo,Africa,Middle Africa
+COK,CK,COK,Cook Islands,Cook Islands,Oceania,Polynesia
+COL,CO,COL,Colombia,Republic of Colombia,Americas,South America
+COM,KM,COM,Comoros,Union of the Comoros,Africa,Eastern Africa
+CPV,CV,CPV,Cabo Verde,Republic of Cabo Verde,Africa,Western Africa
+CRI,CR,CRC,Costa Rica,Republic of Costa Rica,Americas,Central America
+CUB,CU,CUB,Cuba,Republic of Cuba,Americas,Caribbean
+CUW,CW,,Curaçao,Country of Curaçao,Americas,Caribbean
+CXR,CX,,Christmas Island,Territory of Christmas Island,Oceania,Australia and New Zealand
+CYM,KY,CAY,Cayman Islands,Cayman Islands,Americas,Caribbean
+CYP,CY,CYP,Cyprus,Republic of Cyprus,Europe,Southern Europe
+CZE,CZ,CZE,Czechia,Czech Republic,Europe,Central Europe
+DEU,DE,GER,Germany,Federal Republic of Germany,Europe,Western Europe
+DJI,DJ,DJI,Djibouti,Republic of Djibouti,Africa,Eastern Africa
+DMA,DM,DMA,Dominica,Commonwealth of Dominica,Americas,Caribbean
+DNK,DK,DEN,Denmark,Kingdom of Denmark,Europe,Northern Europe
+DOM,DO,DOM,Dominican Republic,Dominican Republic,Americas,Caribbean
+DZA,DZ,ALG,Algeria,People's Democratic Republic of Algeria,Africa,Northern Africa
+ECU,EC,ECU,Ecuador,Republic of Ecuador,Americas,South America
+EGY,EG,EGY,Egypt,Arab Republic of Egypt,Africa,Northern Africa
+ERI,ER,ERI,Eritrea,State of Eritrea,Africa,Eastern Africa
+ESH,EH,,Western Sahara,Sahrawi Arab Democratic Republic,Africa,Northern Africa
+ESP,ES,ESP,Spain,Kingdom of Spain,Europe,Southern Europe
+EST,EE,EST,Estonia,Republic of Estonia,Europe,Northern Europe
+ETH,ET,ETH,Ethiopia,Federal Democratic Republic of Ethiopia,Africa,Eastern Africa
+FIN,FI,FIN,Finland,Republic of Finland,Europe,Northern Europe
+FJI,FJ,FIJ,Fiji,Republic of Fiji,Oceania,Melanesia
+FLK,FK,,Falkland Islands,Falkland Islands,Americas,South America
+FRA,FR,FRA,France,French Republic,Europe,Western Europe
+FRO,FO,,Faroe Islands,Faroe Islands,Europe,Northern Europe
+FSM,FM,FSM,Micronesia,Federated States of Micronesia,Oceania,Micronesia
+GAB,GA,GAB,Gabon,Gabonese Republic,Africa,Middle Africa
+GBR,GB,GBR,United Kingdom,United Kingdom of Great Britain and Northern Ireland,Europe,Northern Europe
+GEO,GE,GEO,Georgia,Georgia,Asia,Western Asia
+GGY,GG,,Guernsey,Bailiwick of Guernsey,Europe,Northern Europe
+GHA,GH,GHA,Ghana,Republic of Ghana,Africa,Western Africa
+GIB,GI,,Gibraltar,Gibraltar,Europe,Southern Europe
+GIN,GN,GUI,Guinea,Republic of Guinea,Africa,Western Africa
+GLP,GP,,Guadeloupe,Guadeloupe,Americas,Caribbean
+GMB,GM,GAM,Gambia,Republic of the Gambia,Africa,Western Africa
+GNB,GW,GBS,Guinea-Bissau,Republic of Guinea-Bissau,Africa,Western Africa
+GNQ,GQ,GEQ,Equatorial Guinea,Republic of Equatorial Guinea,Africa,Middle Africa
+GRC,GR,GRE,Greece,Hellenic Republic,Europe,Southern Europe
+GRD,GD,GRN,Grenada,Grenada,Americas,Caribbean
+GRL,GL,,Greenland,Greenland,Americas,North America
+GTM,GT,GUA,Guatemala,Republic of Guatemala,Americas,Central America
+GUF,GF,,French Guiana,Guiana,Americas,South America
+GUM,GU,GUM,Guam,Guam,Oceania,Micronesia
+GUY,GY,GUY,Guyana,Co-operative Republic of Guyana,Americas,South America
+HKG,HK,HKG,Hong Kong,Hong Kong Special Administrative Region of the People's Republic of China,Asia,Eastern Asia
+HMD,HM,,Heard Island and McDonald Islands,Heard Island and McDonald Islands,Antarctic,
+HND,HN,HON,Honduras,Republic of Honduras,Americas,Central America
+HRV,HR,CRO,Croatia,Republic of Croatia,Europe,Southeast Europe
+HTI,HT,HAI,Haiti,Republic of Haiti,Americas,Caribbean
+HUN,HU,HUN,Hungary,Hungary,Europe,Central Europe
+IDN,ID,INA,Indonesia,Republic of Indonesia,Asia,South-Eastern Asia
+IMN,IM,,Isle of Man,Isle of Man,Europe,Northern Europe
+IND,IN,IND,India,Republic of India,Asia,Southern Asia
+IOT,IO,,British Indian Ocean Territory,British Indian Ocean Territory,Africa,Eastern Africa
+IRL,IE,IRL,Ireland,Republic of Ireland,Europe,Northern Europe
+IRN,IR,IRI,Iran,Islamic Republic of Iran,Asia,Southern Asia
+IRQ,IQ,IRQ,Iraq,Republic of Iraq,Asia,Western Asia
+ISL,IS,ISL,Iceland,Iceland,Europe,Northern Europe
+ISR,IL,ISR,Israel,State of Israel,Asia,Western Asia
+ITA,IT,ITA,Italy,Italian Republic,Europe,Southern Europe
+JAM,JM,JAM,Jamaica,Jamaica,Americas,Caribbean
+JEY,JE,,Jersey,Bailiwick of Jersey,Europe,Northern Europe
+JOR,JO,JOR,Jordan,Hashemite Kingdom of Jordan,Asia,Western Asia
+JPN,JP,JPN,Japan,Japan,Asia,Eastern Asia
+KAZ,KZ,KAZ,Kazakhstan,Republic of Kazakhstan,Asia,Central Asia
+KEN,KE,KEN,Kenya,Republic of Kenya,Africa,Eastern Africa
+KGZ,KG,KGZ,Kyrgyzstan,Kyrgyz Republic,Asia,Central Asia
+KHM,KH,CAM,Cambodia,Kingdom of Cambodia,Asia,South-Eastern Asia
+KIR,KI,KIR,Kiribati,Independent and Sovereign Republic of Kiribati,Oceania,Micronesia
+KNA,KN,SKN,Saint Kitts and Nevis,Federation of Saint Christopher and Nevis,Americas,Caribbean
+KOR,KR,KOR,South Korea,Republic of Korea,Asia,Eastern Asia
+KWT,KW,KUW,Kuwait,State of Kuwait,Asia,Western Asia
+LAO,LA,LAO,Laos,Lao People's Democratic Republic,Asia,South-Eastern Asia
+LBN,LB,LBN,Lebanon,Lebanese Republic,Asia,Western Asia
+LBR,LR,LBR,Liberia,Republic of Liberia,Africa,Western Africa
+LBY,LY,LBA,Libya,State of Libya,Africa,Northern Africa
+LCA,LC,LCA,Saint Lucia,Saint Lucia,Americas,Caribbean
+LIE,LI,LIE,Liechtenstein,Principality of Liechtenstein,Europe,Western Europe
+LKA,LK,SRI,Sri Lanka,Democratic Socialist Republic of Sri Lanka,Asia,Southern Asia
+LSO,LS,LES,Lesotho,Kingdom of Lesotho,Africa,Southern Africa
+LTU,LT,LTU,Lithuania,Republic of Lithuania,Europe,Northern Europe
+LUX,LU,LUX,Luxembourg,Grand Duchy of Luxembourg,Europe,Western Europe
+LVA,LV,LAT,Latvia,Republic of Latvia,Europe,Northern Europe
+MAC,MO,,Macau,Macao Special Administrative Region of the People's Republic of China,Asia,Eastern Asia
+MAF,MF,,Saint Martin,Saint Martin,Americas,Caribbean
+MAR,MA,MAR,Morocco,Kingdom of Morocco,Africa,Northern Africa
+MCO,MC,MON,Monaco,Principality of Monaco,Europe,Western Europe
+MDA,MD,MDA,Moldova,Republic of Moldova,Europe,Eastern Europe
+MDG,MG,MAD,Madagascar,Republic of Madagascar,Africa,Eastern Africa
+MDV,MV,MDV,Maldives,Republic of Maldives,Asia,Southern Asia
+MEX,MX,MEX,Mexico,United Mexican States,Americas,North America
+MHL,MH,MHL,Marshall Islands,Republic of the Marshall Islands,Oceania,Micronesia
+MKD,MK,MKD,North Macedonia,Republic of North Macedonia,Europe,Southeast Europe
+MLI,ML,MLI,Mali,Republic of Mali,Africa,Western Africa
+MLT,MT,MLT,Malta,Republic of Malta,Europe,Southern Europe
+MMR,MM,MYA,Myanmar,Republic of the Union of Myanmar,Asia,South-Eastern Asia
+MNE,ME,MNE,Montenegro,Montenegro,Europe,Southeast Europe
+MNG,MN,MGL,Mongolia,Mongolia,Asia,Eastern Asia
+MNP,MP,,Northern Mariana Islands,Commonwealth of the Northern Mariana Islands,Oceania,Micronesia
+MOZ,MZ,MOZ,Mozambique,Republic of Mozambique,Africa,Eastern Africa
+MRT,MR,MTN,Mauritania,Islamic Republic of Mauritania,Africa,Western Africa
+MSR,MS,,Montserrat,Montserrat,Americas,Caribbean
+MTQ,MQ,,Martinique,Martinique,Americas,Caribbean
+MUS,MU,MRI,Mauritius,Republic of Mauritius,Africa,Eastern Africa
+MWI,MW,MAW,Malawi,Republic of Malawi,Africa,Eastern Africa
+MYS,MY,MAS,Malaysia,Malaysia,Asia,South-Eastern Asia
+MYT,YT,,Mayotte,Department of Mayotte,Africa,Eastern Africa
+NAM,NA,NAM,Namibia,Republic of Namibia,Africa,Southern Africa
+NCL,NC,,New Caledonia,New Caledonia,Oceania,Melanesia
+NER,NE,NIG,Niger,Republic of Niger,Africa,Western Africa
+NFK,NF,,Norfolk Island,Territory of Norfolk Island,Oceania,Australia and New Zealand
+NGA,NG,NGR,Nigeria,Federal Republic of Nigeria,Africa,Western Africa
+NIC,NI,NCA,Nicaragua,Republic of Nicaragua,Americas,Central America
+NIU,NU,,Niue,Niue,Oceania,Polynesia
+NLD,NL,NED,Netherlands,Kingdom of the Netherlands,Europe,Western Europe
+NOR,NO,NOR,Norway,Kingdom of Norway,Europe,Northern Europe
+NPL,NP,NEP,Nepal,Federal Democratic Republic of Nepal,Asia,Southern Asia
+NRU,NR,NRU,Naoero,Republic of Naoero,Oceania,Micronesia
+NZL,NZ,NZL,New Zealand,New Zealand,Oceania,Australia and New Zealand
+OMN,OM,OMA,Oman,Sultanate of Oman,Asia,Western Asia
+PAK,PK,PAK,Pakistan,Islamic Republic of Pakistan,Asia,Southern Asia
+PAN,PA,PAN,Panama,Republic of Panama,Americas,Central America
+PCN,PN,,Pitcairn Islands,Pitcairn Group of Islands,Oceania,Polynesia
+PER,PE,PER,Peru,Republic of Peru,Americas,South America
+PHL,PH,PHI,Philippines,Republic of the Philippines,Asia,South-Eastern Asia
+PLW,PW,PLW,Palau,Republic of Palau,Oceania,Micronesia
+PNG,PG,PNG,Papua New Guinea,Independent State of Papua New Guinea,Oceania,Melanesia
+POL,PL,POL,Poland,Republic of Poland,Europe,Central Europe
+PRI,PR,PUR,Puerto Rico,Commonwealth of Puerto Rico,Americas,Caribbean
+PRK,KP,PRK,North Korea,Democratic People's Republic of Korea,Asia,Eastern Asia
+PRT,PT,POR,Portugal,Portuguese Republic,Europe,Southern Europe
+PRY,PY,PAR,Paraguay,Republic of Paraguay,Americas,South America
+PSE,PS,PLE,Palestine,State of Palestine,Asia,Western Asia
+PYF,PF,,French Polynesia,French Polynesia,Oceania,Polynesia
+QAT,QA,QAT,Qatar,State of Qatar,Asia,Western Asia
+REU,RE,,Réunion,Réunion Island,Africa,Eastern Africa
+ROU,RO,ROU,Romania,Romania,Europe,Southeast Europe
+RUS,RU,RUS,Russia,Russian Federation,Europe,Eastern Europe
+RWA,RW,RWA,Rwanda,Republic of Rwanda,Africa,Eastern Africa
+SAU,SA,KSA,Saudi Arabia,Kingdom of Saudi Arabia,Asia,Western Asia
+SDN,SD,SUD,Sudan,Republic of the Sudan,Africa,Northern Africa
+SEN,SN,SEN,Senegal,Republic of Senegal,Africa,Western Africa
+SGP,SG,SGP,Singapore,Republic of Singapore,Asia,South-Eastern Asia
+SGS,GS,,South Georgia,South Georgia and the South Sandwich Islands,Antarctic,
+SHN,SH,,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",Africa,Western Africa
+SJM,SJ,,Svalbard and Jan Mayen,Svalbard og Jan Mayen,Europe,Northern Europe
+SLB,SB,SOL,Solomon Islands,Solomon Islands,Oceania,Melanesia
+SLE,SL,SLE,Sierra Leone,Republic of Sierra Leone,Africa,Western Africa
+SLV,SV,ESA,El Salvador,Republic of El Salvador,Americas,Central America
+SMR,SM,SMR,San Marino,Republic of San Marino,Europe,Southern Europe
+SOM,SO,SOM,Somalia,Federal Republic of Somalia,Africa,Eastern Africa
+SPM,PM,,Saint Pierre and Miquelon,Saint Pierre and Miquelon,Americas,North America
+SRB,RS,SRB,Serbia,Republic of Serbia,Europe,Southeast Europe
+SSD,SS,SSD,South Sudan,Republic of South Sudan,Africa,Middle Africa
+STP,ST,STP,São Tomé and Príncipe,Democratic Republic of São Tomé and Príncipe,Africa,Middle Africa
+SUR,SR,SUR,Suriname,Republic of Suriname,Americas,South America
+SVK,SK,SVK,Slovakia,Slovak Republic,Europe,Central Europe
+SVN,SI,SLO,Slovenia,Republic of Slovenia,Europe,Central Europe
+SWE,SE,SWE,Sweden,Kingdom of Sweden,Europe,Northern Europe
+SWZ,SZ,SWZ,Eswatini,Kingdom of Eswatini,Africa,Southern Africa
+SXM,SX,,Sint Maarten,Sint Maarten,Americas,Caribbean
+SYC,SC,SEY,Seychelles,Republic of Seychelles,Africa,Eastern Africa
+SYR,SY,SYR,Syria,Syrian Arab Republic,Asia,Western Asia
+TCA,TC,,Turks and Caicos Islands,Turks and Caicos Islands,Americas,Caribbean
+TCD,TD,CHA,Chad,Republic of Chad,Africa,Middle Africa
+TGO,TG,TOG,Togo,Togolese Republic,Africa,Western Africa
+THA,TH,THA,Thailand,Kingdom of Thailand,Asia,South-Eastern Asia
+TJK,TJ,TJK,Tajikistan,Republic of Tajikistan,Asia,Central Asia
+TKL,TK,,Tokelau,Tokelau,Oceania,Polynesia
+TKM,TM,TKM,Turkmenistan,Turkmenistan,Asia,Central Asia
+TLS,TL,TLS,Timor-Leste,Democratic Republic of Timor-Leste,Asia,South-Eastern Asia
+TON,TO,TGA,Tonga,Kingdom of Tonga,Oceania,Polynesia
+TTO,TT,TTO,Trinidad and Tobago,Republic of Trinidad and Tobago,Americas,Caribbean
+TUN,TN,TUN,Tunisia,Republic of Tunisia,Africa,Northern Africa
+TUR,TR,TUR,Turkey,Republic of Türkiye,Asia,Western Asia
+TUV,TV,TUV,Tuvalu,Tuvalu,Oceania,Polynesia
+TWN,TW,TPE,Taiwan,Republic of China (Taiwan),Asia,Eastern Asia
+TZA,TZ,TAN,Tanzania,United Republic of Tanzania,Africa,Eastern Africa
+UGA,UG,UGA,Uganda,Republic of Uganda,Africa,Eastern Africa
+UKR,UA,UKR,Ukraine,Ukraine,Europe,Eastern Europe
+UMI,UM,,United States Minor Outlying Islands,United States Minor Outlying Islands,Americas,North America
+UNK,XK,KOS,Kosovo,Republic of Kosovo,Europe,Southeast Europe
+URY,UY,URU,Uruguay,Oriental Republic of Uruguay,Americas,South America
+USA,US,USA,United States,United States of America,Americas,North America
+UZB,UZ,UZB,Uzbekistan,Republic of Uzbekistan,Asia,Central Asia
+VAT,VA,,Vatican City,Vatican City State,Europe,Southern Europe
+VCT,VC,VIN,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,Americas,Caribbean
+VEN,VE,VEN,Venezuela,Bolivarian Republic of Venezuela,Americas,South America
+VGB,VG,IVB,British Virgin Islands,Virgin Islands,Americas,Caribbean
+VIR,VI,ISV,United States Virgin Islands,Virgin Islands of the United States,Americas,Caribbean
+VNM,VN,VIE,Vietnam,Socialist Republic of Vietnam,Asia,South-Eastern Asia
+VUT,VU,VAN,Vanuatu,Republic of Vanuatu,Oceania,Melanesia
+WLF,WF,,Wallis and Futuna,Territory of the Wallis and Futuna Islands,Oceania,Polynesia
+WSM,WS,SAM,Samoa,Independent State of Samoa,Oceania,Polynesia
+YEM,YE,YEM,Yemen,Republic of Yemen,Asia,Western Asia
+ZAF,ZA,RSA,South Africa,Republic of South Africa,Africa,Southern Africa
+ZMB,ZM,ZAM,Zambia,Republic of Zambia,Africa,Eastern Africa
+ZWE,ZW,ZIM,Zimbabwe,Republic of Zimbabwe,Africa,Southern Africa

@@ -11,9 +11,9 @@ paths:
 
 twist:
   games_range:
-    start: null
-    end: null
-  notes: "Personal twist not yet provided."
+    start: 1896
+    end: 2024
+  notes: "Full span of the data: 1896 (Athens) to 2024 (Paris). Set by the project owner on 2026-12-14 - every Games edition the source tables contain is in scope, so no edition is filtered out."
 
 scraper:
   user_agent: "HNU Olympic Games project/1.0 (course use; contact: karimabdooo20@gmail.com)"

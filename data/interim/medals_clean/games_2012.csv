@@ -1,87 +1,87 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-2012,United States,United States,,no_current_country,1.0,48,26,32,106,True
-2012,China,China,,no_current_country,2.0,39,31,22,92,True
-2012,Great Britain,Great Britain,,no_current_country,3.0,29,18,18,65,True
-2012,Russia,Russia,,no_current_country,4.0,18,19,26,63,True
-2012,South Korea,South Korea,,no_current_country,5.0,13,9,9,31,True
-2012,Germany,Germany,,no_current_country,6.0,11,20,13,44,True
-2012,France,France,,no_current_country,7.0,11,11,13,35,True
-2012,Australia,Australia,,no_current_country,8.0,8,15,12,35,True
-2012,Italy,Italy,,no_current_country,9.0,8,9,11,28,False
-2012,Hungary,Hungary,,no_current_country,10.0,8,4,6,18,True
-2012,Japan,Japan,,no_current_country,11.0,7,14,17,38,False
-2012,Iran,Iran,,no_current_country,12.0,7,5,1,13,True
-2012,Netherlands,Netherlands,,no_current_country,13.0,6,6,8,20,False
-2012,New Zealand,New Zealand,,no_current_country,14.0,6,2,5,13,True
-2012,Ukraine,Ukraine,,no_current_country,15.0,5,4,10,19,True
-2012,Cuba,Cuba,,no_current_country,16.0,5,3,7,15,True
-2012,Spain,Spain,,no_current_country,17.0,4,10,6,20,True
-2012,Jamaica,Jamaica,,no_current_country,18.0,4,5,4,13,True
-2012,Czech Republic,Czech Republic,,no_current_country,19.0,4,4,3,11,True
-2012,South Africa,South Africa,,no_current_country,20.0,4,1,1,6,True
-2012,North Korea,North Korea,,no_current_country,21.0,4,0,3,7,True
-2012,Brazil,Brazil,,no_current_country,22.0,3,5,9,17,False
-2012,Ethiopia,Ethiopia,,no_current_country,23.0,3,3,2,8,True
-2012,Kazakhstan,Kazakhstan,,no_current_country,24.0,3,2,6,11,True
-2012,Poland,Poland,,no_current_country,,3,2,6,11,True
-2012,Croatia,Croatia,,no_current_country,26.0,3,1,2,6,False
-2012,Canada,Canada,,no_current_country,27.0,2,6,10,18,True
-2012,Kenya,Kenya,,no_current_country,28.0,2,5,6,13,True
-2012,Belarus,Belarus,,no_current_country,29.0,2,5,3,10,True
-2012,Denmark,Denmark,,no_current_country,30.0,2,4,3,9,False
-2012,Romania,Romania,,no_current_country,31.0,2,4,1,7,True
-2012,Azerbaijan,Azerbaijan,,no_current_country,32.0,2,2,5,9,True
-2012,Switzerland,Switzerland,,no_current_country,33.0,2,2,0,4,False
-2012,Norway,Norway,,no_current_country,34.0,2,1,1,4,False
-2012,Lithuania,Lithuania,,no_current_country,35.0,2,0,3,5,True
-2012,Tunisia,Tunisia,,no_current_country,36.0,2,0,1,3,True
-2012,Sweden,Sweden,,no_current_country,37.0,1,4,3,8,False
-2012,Colombia,Colombia,,no_current_country,38.0,1,3,5,9,True
-2012,Mexico,Mexico,,no_current_country,39.0,1,3,4,8,True
-2012,Georgia,Georgia,,no_current_country,40.0,1,2,3,6,True
-2012,Ireland,Ireland,,no_current_country,41.0,1,1,4,6,True
-2012,Argentina,Argentina,,no_current_country,42.0,1,1,2,4,False
-2012,Serbia,Serbia,,no_current_country,,1,1,2,4,False
-2012,Slovenia,Slovenia,,no_current_country,,1,1,2,4,False
-2012,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,1,1,2,4,True
-2012,Turkey,Turkey,,no_current_country,46.0,1,1,1,3,True
-2012,Dominican Republic,Dominican Republic,,no_current_country,47.0,1,1,0,2,False
-2012,Chinese Taipei,Chinese Taipei,,no_current_country,48.0,1,0,1,2,True
-2012,Latvia,Latvia,,no_current_country,,1,0,1,2,False
-2012,Algeria,Algeria,,no_current_country,50.0,1,0,0,1,False
-2012,Bahamas,Bahamas,,no_current_country,,1,0,0,1,False
-2012,Bahrain,Bahrain,,no_current_country,,1,0,0,1,True
-2012,Grenada,Grenada,,no_current_country,,1,0,0,1,False
-2012,Uganda,Uganda,,no_current_country,,1,0,0,1,False
-2012,Venezuela,Venezuela,,no_current_country,,1,0,0,1,False
-2012,Egypt,Egypt,,no_current_country,56.0,0,3,1,4,True
-2012,India,India,,no_current_country,57.0,0,2,4,6,False
-2012,Mongolia,Mongolia,,no_current_country,58.0,0,2,3,5,False
-2012,Thailand,Thailand,,no_current_country,59.0,0,2,2,4,True
-2012,Bulgaria,Bulgaria,,no_current_country,60.0,0,2,1,3,True
-2012,Finland,Finland,,no_current_country,,0,2,1,3,True
-2012,Indonesia,Indonesia,,no_current_country,,0,2,1,3,True
-2012,Slovakia,Slovakia,,no_current_country,63.0,0,1,3,4,False
-2012,Belgium,Belgium,,no_current_country,64.0,0,1,2,3,False
-2012,Armenia,Armenia,,no_current_country,65.0,0,1,1,2,True
-2012,Estonia,Estonia,,no_current_country,,0,1,1,2,False
-2012,Malaysia,Malaysia,,no_current_country,,0,1,1,2,False
-2012,Puerto Rico,Puerto Rico,,no_current_country,,0,1,1,2,False
-2012,Qatar,Qatar,,no_current_country,,0,1,1,2,True
-2012,Botswana,Botswana,,no_current_country,70.0,0,1,0,1,False
-2012,Cyprus,Cyprus,,no_current_country,,0,1,0,1,False
-2012,Gabon,Gabon,,no_current_country,,0,1,0,1,False
-2012,Guatemala,Guatemala,,no_current_country,,0,1,0,1,False
-2012,Montenegro,Montenegro,,no_current_country,,0,1,0,1,False
-2012,Portugal,Portugal,,no_current_country,,0,1,0,1,False
-2012,Uzbekistan,Uzbekistan,,no_current_country,76.0,0,0,3,3,True
-2012,Greece,Greece,,no_current_country,77.0,0,0,2,2,False
-2012,Singapore,Singapore,,no_current_country,,0,0,2,2,False
-2012,Afghanistan,Afghanistan,,no_current_country,79.0,0,0,1,1,False
-2012,Cameroon,Cameroon,,no_current_country,,0,0,1,1,True
-2012,Hong Kong,Hong Kong,,no_current_country,,0,0,1,1,False
-2012,Kuwait,Kuwait,,no_current_country,,0,0,1,1,False
-2012,Morocco,Morocco,,no_current_country,,0,0,1,1,False
-2012,Saudi Arabia,Saudi Arabia,,no_current_country,,0,0,1,1,False
-2012,Tajikistan,Tajikistan,,no_current_country,,0,0,1,1,False
-2012,Vietnam,Vietnam,,no_current_country,,0,0,1,1,True
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+2012,United States,United States,USA,same,1.0,1.0,48,26,32,106,False
+2012,China,China,CHN,same,2.0,2.0,39,31,22,92,False
+2012,Great Britain,Great Britain,GBR,same,3.0,3.0,29,18,18,65,True
+2012,Russia,Russia,RUS,same,4.0,4.0,18,19,26,63,False
+2012,South Korea,South Korea,KOR,same,5.0,5.0,13,9,9,31,False
+2012,Germany,Germany,DEU,same,6.0,6.0,11,20,13,44,False
+2012,France,France,FRA,same,7.0,7.0,11,11,13,35,False
+2012,Australia,Australia,AUS,same,8.0,8.0,8,15,12,35,False
+2012,Italy,Italy,ITA,same,9.0,9.0,8,9,11,28,False
+2012,Hungary,Hungary,HUN,same,10.0,10.0,8,4,6,18,False
+2012,Japan,Japan,JPN,same,11.0,11.0,7,14,17,38,False
+2012,Iran,Iran,IRN,same,12.0,12.0,7,5,1,13,False
+2012,Netherlands,Netherlands,NLD,same,13.0,13.0,6,6,8,20,False
+2012,New Zealand,New Zealand,NZL,same,14.0,14.0,6,2,5,13,False
+2012,Ukraine,Ukraine,UKR,same,15.0,15.0,5,4,10,19,False
+2012,Cuba,Cuba,CUB,same,16.0,16.0,5,3,7,15,False
+2012,Spain,Spain,ESP,same,17.0,17.0,4,10,6,20,False
+2012,Jamaica,Jamaica,JAM,same,18.0,18.0,4,5,4,13,False
+2012,Czech Republic,Czech Republic,CZE,same,19.0,19.0,4,4,3,11,False
+2012,South Africa,South Africa,ZAF,same,20.0,20.0,4,1,1,6,False
+2012,North Korea,North Korea,PRK,same,21.0,21.0,4,0,3,7,False
+2012,Brazil,Brazil,BRA,same,22.0,22.0,3,5,9,17,False
+2012,Ethiopia,Ethiopia,ETH,same,23.0,23.0,3,3,2,8,False
+2012,Kazakhstan,Kazakhstan,KAZ,same,24.0,24.0,3,2,6,11,False
+2012,Poland,Poland,POL,same,,24.0,3,2,6,11,False
+2012,Croatia,Croatia,HRV,same,26.0,26.0,3,1,2,6,False
+2012,Canada,Canada,CAN,same,27.0,27.0,2,6,10,18,False
+2012,Kenya,Kenya,KEN,same,28.0,28.0,2,5,6,13,False
+2012,Belarus,Belarus,BLR,same,29.0,29.0,2,5,3,10,False
+2012,Denmark,Denmark,DNK,same,30.0,30.0,2,4,3,9,False
+2012,Romania,Romania,ROU,same,31.0,31.0,2,4,1,7,False
+2012,Azerbaijan,Azerbaijan,AZE,same,32.0,32.0,2,2,5,9,False
+2012,Switzerland,Switzerland,CHE,same,33.0,33.0,2,2,0,4,False
+2012,Norway,Norway,NOR,same,34.0,34.0,2,1,1,4,False
+2012,Lithuania,Lithuania,LTU,same,35.0,35.0,2,0,3,5,False
+2012,Tunisia,Tunisia,TUN,same,36.0,36.0,2,0,1,3,False
+2012,Sweden,Sweden,SWE,same,37.0,37.0,1,4,3,8,False
+2012,Colombia,Colombia,COL,same,38.0,38.0,1,3,5,9,False
+2012,Mexico,Mexico,MEX,same,39.0,39.0,1,3,4,8,False
+2012,Georgia,Georgia,GEO,same,40.0,40.0,1,2,3,6,False
+2012,Ireland,Ireland,IRL,same,41.0,41.0,1,1,4,6,False
+2012,Argentina,Argentina,ARG,same,42.0,42.0,1,1,2,4,False
+2012,Serbia,Serbia,SRB,same,,42.0,1,1,2,4,False
+2012,Slovenia,Slovenia,SVN,same,,42.0,1,1,2,4,False
+2012,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,42.0,1,1,2,4,False
+2012,Turkey,Turkey,TUR,same,46.0,46.0,1,1,1,3,False
+2012,Dominican Republic,Dominican Republic,DOM,same,47.0,47.0,1,1,0,2,False
+2012,Chinese Taipei,Chinese Taipei,TWN,same,48.0,48.0,1,0,1,2,False
+2012,Latvia,Latvia,LVA,same,,48.0,1,0,1,2,False
+2012,Algeria,Algeria,DZA,same,50.0,50.0,1,0,0,1,False
+2012,Bahamas,Bahamas,BHS,same,,50.0,1,0,0,1,False
+2012,Bahrain,Bahrain,,no_current_country,,50.0,1,0,0,1,False
+2012,Grenada,Grenada,GRD,same,,50.0,1,0,0,1,False
+2012,Uganda,Uganda,UGA,same,,50.0,1,0,0,1,False
+2012,Venezuela,Venezuela,VEN,same,,50.0,1,0,0,1,False
+2012,Egypt,Egypt,EGY,same,56.0,56.0,0,3,1,4,False
+2012,India,India,IND,same,57.0,57.0,0,2,4,6,False
+2012,Mongolia,Mongolia,MNG,same,58.0,58.0,0,2,3,5,False
+2012,Thailand,Thailand,THA,same,59.0,59.0,0,2,2,4,False
+2012,Bulgaria,Bulgaria,BGR,same,60.0,60.0,0,2,1,3,False
+2012,Finland,Finland,FIN,same,,60.0,0,2,1,3,False
+2012,Indonesia,Indonesia,IDN,same,,60.0,0,2,1,3,False
+2012,Slovakia,Slovakia,SVK,same,63.0,63.0,0,1,3,4,False
+2012,Belgium,Belgium,BEL,same,64.0,64.0,0,1,2,3,False
+2012,Armenia,Armenia,ARM,same,65.0,65.0,0,1,1,2,False
+2012,Estonia,Estonia,EST,same,,65.0,0,1,1,2,False
+2012,Malaysia,Malaysia,MYS,same,,65.0,0,1,1,2,False
+2012,Puerto Rico,Puerto Rico,PRI,same,,65.0,0,1,1,2,False
+2012,Qatar,Qatar,QAT,same,,65.0,0,1,1,2,False
+2012,Botswana,Botswana,BWA,same,70.0,70.0,0,1,0,1,False
+2012,Cyprus,Cyprus,CYP,same,,70.0,0,1,0,1,False
+2012,Gabon,Gabon,GAB,same,,70.0,0,1,0,1,False
+2012,Guatemala,Guatemala,GTM,same,,70.0,0,1,0,1,False
+2012,Montenegro,Montenegro,MNE,same,,70.0,0,1,0,1,False
+2012,Portugal,Portugal,PRT,same,,70.0,0,1,0,1,False
+2012,Uzbekistan,Uzbekistan,UZB,same,76.0,76.0,0,0,3,3,False
+2012,Greece,Greece,GRC,same,77.0,77.0,0,0,2,2,False
+2012,Singapore,Singapore,SGP,same,,77.0,0,0,2,2,False
+2012,Afghanistan,Afghanistan,AFG,same,79.0,79.0,0,0,1,1,False
+2012,Cameroon,Cameroon,CMR,same,,79.0,0,0,1,1,False
+2012,Hong Kong,Hong Kong,HKG,same,,79.0,0,0,1,1,False
+2012,Kuwait,Kuwait,KWT,same,,79.0,0,0,1,1,False
+2012,Morocco,Morocco,MAR,same,,79.0,0,0,1,1,False
+2012,Saudi Arabia,Saudi Arabia,SAU,same,,79.0,0,0,1,1,False
+2012,Tajikistan,Tajikistan,TJK,same,,79.0,0,0,1,1,False
+2012,Vietnam,Vietnam,VNM,same,,79.0,0,0,1,1,False

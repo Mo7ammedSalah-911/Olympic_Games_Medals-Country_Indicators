@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Olympic Games Medals &amp; Country Indicators — a data story in six pages</title>
+<meta name="description" content="Landing page for the Olympic Games Medals and Country Indicators project: 30 Summer Games, 1,431 team rows, medals against population and GDP, and Egypt's century." />
+<link rel="stylesheet" href="assets/css/landing.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='13' cy='15' r='7' stroke='%23F6C445' stroke-width='2.4' fill='none'/%3E%3Ccircle cx='25' cy='15' r='7' stroke='%2338D9BE' stroke-width='2.4' fill='none'/%3E%3Ccircle cx='19' cy='24' r='7' stroke='%238B7CF6' stroke-width='2.4' fill='none'/%3E%3C/svg%3E" />
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top">
+    <svg viewBox="0 0 40 40" width="30" height="30" fill="none" aria-hidden="true">
+      <circle cx="13" cy="15" r="7.2" stroke="#F6C445" stroke-width="2.2"/>
+      <circle cx="25" cy="15" r="7.2" stroke="#38D9BE" stroke-width="2.2"/>
+      <circle cx="19" cy="24" r="7.2" stroke="#8B7CF6" stroke-width="2.2"/>
+      <circle cx="7.6" cy="24" r="7.2" stroke="#CF8A57" stroke-width="1.3" opacity=".65"/>
+      <circle cx="30.4" cy="24" r="7.2" stroke="#C6D2E4" stroke-width="1.3" opacity=".65"/>
+    </svg>
+    <span>Olympic Games <b>·</b> Country Indicators</span>
+  </a>
+  <nav class="nav__links">
+    <a href="#question">The question</a>
+    <a href="#pipeline">Pipeline</a>
+    <a href="#pages">Six pages</a>
+    <a href="#sources">Sources</a>
+  </nav>
+  <a class="btn btn--sm" href="../dashboard/index.html">Open the dashboard</a>
+</header>
+
+<main id="top">
+  <!-- ---------------- hero ---------------- -->
+  <section class="hero">
+    <div class="hero__glow"></div>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <div class="eyebrow reveal"><s></s>Data Wrangling · Project 7</div>
+        <h1 class="reveal" style="--d:60ms">Thirty Games.<br><span class="grad">One question.</span></h1>
+        <p class="lede reveal" style="--d:140ms">
+          Which countries win more Olympic medals than their population and wealth would suggest,
+          and what does a century of Egyptian sport look like when you put the numbers side by side?
+        </p>
+        <div class="cta reveal" style="--d:220ms">
+          <a class="btn" href="../dashboard/index.html">Open the dashboard
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h11M11 6l4 4-4 4"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#pages">See the six pages</a>
+        </div>
+        <div class="hero__stats reveal" style="--d:300ms" id="heroStats"></div>
+      </div>
+
+      <div class="hero__art" aria-hidden="true">
+        <svg class="rings" viewBox="0 0 420 300" fill="none">
+          <circle class="ring r4" cx="112" cy="196" r="62" stroke="#CF8A57" stroke-width="6"/>
+          <circle class="ring r5" cx="308" cy="196" r="62" stroke="#C6D2E4" stroke-width="6"/>
+          <circle class="ring r1" cx="126" cy="122" r="62" stroke="#F6C445" stroke-width="6"/>
+          <circle class="ring r2" cx="210" cy="122" r="62" stroke="#38D9BE" stroke-width="6"/>
+          <circle class="ring r3" cx="294" cy="122" r="62" stroke="#8B7CF6" stroke-width="6"/>
+        </svg>
+        <div class="floatcard f1">
+          <div class="floatcard__k">Medals per million</div>
+          <div class="floatcard__v">3.78 <span>New Zealand, 2024</span></div>
+          <div class="floatcard__bar"><i style="width:86%"></i></div>
+        </div>
+        <div class="floatcard f2">
+          <div class="floatcard__k">Egypt, best Games</div>
+          <div class="floatcard__v">6 <span>Tokyo 2020</span></div>
+          <div class="floatcard__dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="floatcard f3">
+          <div class="floatcard__k">Hosts vs the field</div>
+          <div class="floatcard__v">67.9 <span>vs 11.3 medals</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="scrollhint"><span></span>scroll</div>
+  </section>
+
+  <!-- ---------------- question ---------------- -->
+  <section class="sec" id="question">
+    <div class="sec__head">
+      <div class="eyebrow reveal"><s></s>The question</div>
+      <h2 class="reveal">A medals table is easy. <em>Explaining it</em> is the work.</h2>
+    </div>
+    <div class="cols">
+      <article class="card reveal" style="--d:0ms">
+        <div class="card__num">01</div>
+        <h3>What the data answers</h3>
+        <p>Who wins, how long their run lasted, how the medal mix differs, and which countries beat their own size: medals per million people and per billion dollars of GDP, for the year each Games was actually held.</p>
+      </article>
+      <article class="card reveal" style="--d:90ms">
+        <div class="card__num">02</div>
+        <h3>How it is measured</h3>
+        <p>Three raw sources: scraped Wikipedia medal tables for all 30 Summer Games, the REST Countries API for codes and regions, and World Bank population and GDP. Cleaned, mapped, stacked into one table of <b id="rowsWord">1,431</b> rows.</p>
+      </article>
+      <article class="card reveal" style="--d:180ms">
+        <div class="card__num">03</div>
+        <h3>What it cannot say</h3>
+        <p>Nothing before 1960 has a population or GDP figure, so per-capita views start there. Teams that no longer exist, like the Soviet Union, are never guessed into a modern country: they stay in the table, flagged, and the dashboard says so.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ---------------- pipeline ---------------- -->
+  <section class="sec sec--tint" id="pipeline">
+    <div class="sec__head">
+      <div class="eyebrow reveal"><s></s>From raw pages to one table</div>
+      <h2 class="reveal">Seven stages, every one of them checkable</h2>
+      <p class="sec__sub reveal">The dashboard does not read the internet. It reads the published table, and every number on screen can be traced back to a row in it.</p>
+    </div>
+    <ol class="pipe">
+      <li class="reveal" style="--d:0ms"><b>Scrape</b><span>One parser per Wikipedia table layout, every page cached</span></li>
+      <li class="reveal" style="--d:60ms"><b>Clean</b><span>Host markers, footnotes and ties handled, rejections kept with a reason</span></li>
+      <li class="reveal" style="--d:120ms"><b>Map</b><span>Historical team names to ISO codes, reviewed by hand, original name kept</span></li>
+      <li class="reveal" style="--d:180ms"><b>Reshape</b><span>World Bank wide files to country-year rows</span></li>
+      <li class="reveal" style="--d:240ms"><b>Join</b><span>Indicators by country and the year the Games were held</span></li>
+      <li class="reveal" style="--d:300ms"><b>Analyse</b><span>Medals per million and per billion dollars, ranked</span></li>
+      <li class="reveal" style="--d:360ms"><b>Validate</b><span>Ten checks, all re-run on the final table inside the dashboard</span></li>
+    </ol>
+  </section>
+
+  <!-- ---------------- pages ---------------- -->
+  <section class="sec" id="pages">
+    <div class="sec__head">
+      <div class="eyebrow reveal"><s></s>The dashboard</div>
+      <h2 class="reveal">Six pages, six different jobs</h2>
+      <p class="sec__sub reveal">Each page answers one question and shows its own numbers. Click any card to open that page.</p>
+    </div>
+    <div class="pgrid" id="pageCards"></div>
+  </section>
+
+  <!-- ---------------- numbers ---------------- -->
+  <section class="band">
+    <div class="band__inner" id="bandStats"></div>
+  </section>
+
+  <!-- ---------------- sources ---------------- -->
+  <section class="sec" id="sources">
+    <div class="sec__head">
+      <div class="eyebrow reveal"><s></s>Sources</div>
+      <h2 class="reveal">Three public sources, three sets of defects</h2>
+      <p class="sec__sub reveal">The course pack asks for at least one API and one scraped page. This project uses two files plus an API, and documents what is wrong with each.</p>
+    </div>
+    <div class="cols">
+      <a class="card card--link reveal" style="--d:0ms" href="https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table" target="_blank" rel="noopener">
+        <div class="card__tag">Scraped</div>
+        <h3>Wikipedia medal tables</h3>
+        <p>One page per Summer Games. Layouts differ between eras, ties share a rank, host nations carry a marker, and team names change with history.</p>
+        <span class="card__go">en.wikipedia.org →</span>
+      </a>
+      <a class="card card--link reveal" style="--d:90ms" href="https://restcountries.com/" target="_blank" rel="noopener">
+        <div class="card__tag">API</div>
+        <h3>REST Countries</h3>
+        <p>Country codes, regions and subregions, with nested name fields and a requirement to ask only for the fields you need.</p>
+        <span class="card__go">restcountries.com →</span>
+      </a>
+      <a class="card card--link reveal" style="--d:180ms" href="https://data.worldbank.org/indicator/NY.GDP.MKTP.CD" target="_blank" rel="noopener">
+        <div class="card__tag">Bulk file</div>
+        <h3>World Bank population &amp; GDP</h3>
+        <p>Metadata lines above the data, one column per year, and regional totals mixed in with countries. Coverage starts in 1960.</p>
+        <span class="card__go">data.worldbank.org →</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot__left">
+      <svg viewBox="0 0 40 40" width="26" height="26" fill="none" aria-hidden="true">
+        <circle cx="13" cy="15" r="7" stroke="#F6C445" stroke-width="2.2"/>
+        <circle cx="25" cy="15" r="7" stroke="#38D9BE" stroke-width="2.2"/>
+        <circle cx="19" cy="24" r="7" stroke="#8B7CF6" stroke-width="2.2"/>
+      </svg>
+      <div>
+        <div class="foot__t">Olympic Games Medals &amp; Country Indicators</div>
+        <div class="foot__s">Built from <code>data/final</code> · no imputed values · every figure traced to a row</div>
+      </div>
+    </div>
+    <div class="foot__right">
+      <a href="../README.md">Project README</a>
+      <a href="../dashboard/index.html">Dashboard</a>
+      <a href="https://github.com/MohammedAhmed-01/Olympic_Games_Medals-Country_Indicators" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+</main>
+
+<script src="../dashboard/data/dashboard_data.js"></script>
+<script src="assets/js/landing.js"></script>
+</body>
+</html>

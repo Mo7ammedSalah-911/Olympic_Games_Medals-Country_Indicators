@@ -6,7 +6,7 @@ from typing import Any
 import pandas as pd
 from .cleaning_utils import (
     log_step, missing_share, normalize_text, reject_rows, reset_changelog,
-    reset_rejected, validate_required_columns,
+    reset_rejected, set_changelog_path, validate_required_columns,
 )
 from .config import PROJECT_ROOT, get
 from .logging_setup import get_logger
@@ -19,7 +19,7 @@ PARSED_COLUMNS = [
 ]
 CLEAN_COLUMNS = [
     "games_year", "team_original", "team_clean", "country_code", "mapping_type",
-    "rank_raw", "gold", "silver", "bronze", "total_raw", "host_flag",
+    "rank_raw", "rank_clean", "gold", "silver", "bronze", "total_raw", "host_flag",
 ]
 WB_SOURCES = {
     "wb_population": "wb_population_raw.csv",
@@ -30,7 +30,9 @@ MEDALS_SOURCE = "medals_clean"
 
 
 class CleaningError(RuntimeError):
-   
+    """Raised when the cleaning stage cannot continue safely."""
+
+
 def _p(*parts: str) -> Path:
     return PROJECT_ROOT.joinpath(*parts)
 
@@ -117,7 +119,9 @@ def clean_medals(parsed: pd.DataFrame, mapping: pd.DataFrame, games_label: str =
     medal_cols = list(get("cleaning", "medal_columns"))
 
    
-    df["team_original"] = df["team_raw"]
+    # team_original keeps the scraped label with host markers and footnotes already removed
+    # (the scraper writes them to team_text_clean); team_clean is the normalised match key.
+    df["team_original"] = df["team_text_clean"].astype("string").str.strip()
     df["team_clean"] = df["team_text_clean"].map(normalize_text).astype("object")
     df["noc_code"] = df["noc_code"].map(normalize_text).astype("object").str.upper()
     df["games_year"] = pd.to_numeric(df["games_year"], errors="coerce")
@@ -154,6 +158,7 @@ def clean_medals(parsed: pd.DataFrame, mapping: pd.DataFrame, games_label: str =
     _drop(conflicting, "conflicting_duplicate",
           "reject every row of a (Games, team) with different counts", "games_year+team")
 
+    df = _with_rank_clean(df)
     df = apply_team_mapping(df, mapping, noc_col="noc_code", team_col="team_clean")
     teams_without_country = int((df["mapping_type"] == "no_current_country").sum())
     log_step(step, "country_code", "MV-6 no_current_country rows kept with empty country_code",
@@ -161,11 +166,44 @@ def clean_medals(parsed: pd.DataFrame, mapping: pd.DataFrame, games_label: str =
 
     df["host_flag"] = df["host_flag"].astype(str).str.strip().str.lower().map(
         {"true": True, "false": False}).astype("boolean")
-    out = df[CLEAN_COLUMNS].sort_values(["games_year", "team_clean"], kind="stable").reset_index(drop=True)
+    # Stable sort on the Games only: inside a Games the rows keep the medal table's order,
+    # which is the rank order the source page prints.
+    out = df[CLEAN_COLUMNS].sort_values("games_year", kind="stable").reset_index(drop=True)
     if len(out) + rejected_total != n_raw:
         raise CleaningError(
             f"{step}: raw {n_raw} != final {len(out)} + rejected {rejected_total}")
     return out
+
+
+def clean_rank_values(ranks: pd.Series) -> pd.Series:
+    """Return numeric ranks, a tie for a blank cell, and nothing for a dash.
+
+    A numeric cell keeps its value. A blank cell is a published tie, so it takes the last
+    numeric rank above it. A non-numeric cell such as an en dash stays missing and does not
+    break the chain: the ranks after it are not shifted.
+    """
+    raw = ranks.astype("string").str.strip()
+    numeric = pd.to_numeric(raw, errors="coerce")
+    empty = raw.isna() | raw.eq("")
+    non_numeric = (~empty) & numeric.isna()
+
+    cleaned = numeric.copy()
+    cleaned[non_numeric] = pd.NA
+    cleaned = cleaned.ffill()
+    cleaned[non_numeric] = pd.NA
+    return cleaned.astype("float64")
+
+
+def _with_rank_clean(df: pd.DataFrame) -> pd.DataFrame:
+    """Add rank_clean per Games, in the medal table's own row order."""
+    frame = df.copy()
+    frame["rank_clean"] = (frame.groupby("games_year", group_keys=False)["rank_raw"]
+                           .apply(clean_rank_values))
+    raw = frame["rank_raw"].astype("string").str.strip()
+    blanks = int((raw.isna() | raw.eq("")).sum())
+    LOGGER.info("rank_clean: %d blank ranks tied to the previous rank, %d left missing",
+                max(blanks - int(frame["rank_clean"].isna().sum()), 0), int(frame["rank_clean"].isna().sum()))
+    return frame
 
 
 def check_reconciliation(source: str, raw: int, final: int, rejected: int) -> dict[str, Any]:
@@ -189,6 +227,17 @@ def clean_stage(offline: bool = True, download: bool = False, sample_n: int | No
                 **_: Any) -> dict[str, Any]:
     interim = _p(str(get("paths", "interim")))
     rejected_dir = _p(str(get("paths", "rejected")))
+    # A sample run reads the sampled raw tables and writes every output, reject file and
+    # changelog row below a ``sample/`` subfolder, so it can never overwrite production.
+    sample_mode = sample_n is not None
+    out_interim = interim / "sample" if sample_mode else interim
+    reports_dir = _p(str(get("paths", "reports")))
+    if sample_mode:
+        out_interim.mkdir(parents=True, exist_ok=True)
+        rejected_dir = rejected_dir / "sample"
+        reports_dir = reports_dir / "sample"
+        reports_dir.mkdir(parents=True, exist_ok=True)
+    set_changelog_path(reports_dir / "cleaning_changelog.csv")
     reset_changelog()
     for source in [*WB_SOURCES, MEDALS_SOURCE]:
         reset_rejected(source, rejected_dir)
@@ -201,21 +250,29 @@ def clean_stage(offline: bool = True, download: bool = False, sample_n: int | No
     api_codes = set(pd.read_csv(interim / "country_crosswalk.csv", encoding="utf-8-sig")["cca3"])
     overrides = dict(get("cleaning", "wb_code_overrides"))
     for source, raw_name in WB_SOURCES.items():
-        raw = pd.read_csv(interim / raw_name)
+        raw_path = interim / raw_name
+        if sample_mode:
+            sampled = raw_path.with_name(f"{raw_path.stem}_sample{raw_path.suffix}")
+            if sampled.exists():
+                raw_path = sampled
+        raw = pd.read_csv(raw_path)
         aggregates = aggregate_codes(metadata, raw["Country Code"].tolist(), api_codes)
         clean = clean_worldbank(raw, source, aggregates, overrides, rejected_dir)
-        out_path = interim / raw_name.replace("_raw.csv", "_clean_wide.csv")
+        out_path = out_interim / raw_name.replace("_raw.csv", "_clean_wide.csv")
         clean.to_csv(out_path, index=False, encoding="utf-8")
         summary["reconciliation"].append(check_reconciliation(
             source, len(raw), len(clean), _rejected_count(source, rejected_dir)))
         before_after[source] = (raw, clean)
 
  
-    parsed = load_parsed_medals()
-    if sample_n:
-        parsed = parsed.groupby("games_year", sort=True).head(sample_n).reset_index(drop=True)
+    parsed_dir = interim / "medals_parsed"
+    if sample_mode and (parsed_dir / "sample").exists():
+        parsed_dir = parsed_dir / "sample"
+    # The download stage decides what a sample covers (its first N Games editions), so the
+    # cleaning stage cleans exactly the rows it was handed and reconciles against them.
+    parsed = load_parsed_medals(parsed_dir)
     mapping = team_mapping_stage(parsed)
-    out_dir = interim / "medals_clean"
+    out_dir = out_interim / "medals_clean"
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob("games_*.csv"):
         old.unlink()
@@ -228,11 +285,14 @@ def clean_stage(offline: bool = True, download: bool = False, sample_n: int | No
         MEDALS_SOURCE, len(parsed), final_rows, _rejected_count(MEDALS_SOURCE, rejected_dir)))
 
   
-    from .cleaning_figures import make_figures
-    summary["figures"] = make_figures(before_after)
+    # The stacked cleaned table is what figures.py and cleaning_figures.py both read.
+    cleaned_all.to_csv(out_interim / "medals_clean.csv", index=False, encoding="utf-8")
+
+    from .cleaning_figures import make_cleaning_figures
+    summary["figures"] = make_cleaning_figures(sample_n=sample_n)
 
     pd.DataFrame(summary["reconciliation"]).to_csv(
-        _p(str(get("paths", "reports")), "cleaning_reconciliation.csv"), index=False, encoding="utf-8")
+        reports_dir / "cleaning_reconciliation.csv", index=False, encoding="utf-8")
     LOGGER.info("clean stage finished: %s", summary["reconciliation"])
     return summary
 

@@ -5,7 +5,7 @@
 How do Olympic medal totals relate to participating countries' population and GDP, and what does the historical pattern look like for Egypt?
 
 <!-- configured-games-scope -->
-Until the instructor supplies the personal twist, all 30 held Summer Games from 1896 through 2024 are in scope.
+The configured scope contains 30 held Summer Games from 1896 through 2024.
 <!-- /configured-games-scope -->
 
 ## Sources
@@ -28,6 +28,10 @@ python -m src.pipeline
 python -m src.pipeline --stage validate
 python -m pytest
 ```
+
+**Windows, nothing installed yet:** double-click `run.bat` in the project root. It finds a Python, creates
+`.venv`, installs `requirements.txt`, runs the pipeline, runs the tests and checks `data/final`. Python 3.10
+to 3.13 all work (built and verified on 3.10; `matplotlib 3.10.7` needs 3.10 or newer, so 3.9 will not do).
 
 No mode flag means offline; all required saved source files must be valid. To download REST Countries v5, set `RESTCOUNTRIES_API_KEY` in the environment and run `python -m src.pipeline --download --stage ingest` on a machine with network access. The deprecated v3 JSON is kept untouched; the v5 snapshot is stored separately and registered in the manifest.
 
@@ -80,11 +84,14 @@ The pipeline generates the cleaning missingness comparison, population-before/af
 
 ## Team roles
 
-| Member | Role |
-|---|---|
-| <<FILL name>> | R1 — Files & Profiling Lead |
-| <<FILL name>> | R2 — API & Integration Lead |
-| <<FILL name>> | R3 — Scraping & Text Lead |
-| <<FILL name>> | R4 — Cleaning Lead |
-| <<FILL name>> | R5 — Dates & Transformation Lead |
-| <<FILL name>> | R6 — Validation & Publishing Lead |
+The work is split by pipeline stage, one owner per stage. Every member can explain the whole pipeline and
+is questioned on the stage they own.
+
+| Role | Stage owned | Main files |
+|---|---|---|
+| R1 — Files & Profiling Lead | Source files, profiling, data quality | `data/raw/`, `MANIFEST.csv`, `reports/data_quality_report.md` |
+| R2 — API & Integration Lead | REST Countries API and the merges | `src/fetch_restcountries.py`, `src/integrate.py`, `reports/integration_report.md` |
+| R3 — Scraping & Text Lead | Scraping and text features | `src/scrape_medals.py`, cached pages, `reports/scraping_report.md` |
+| R4 — Cleaning Lead | Cleaning and the team mapping | `src/clean.py`, `src/team_mapping.py`, `data/rejected/`, `reports/cleaning_changelog.csv` |
+| R5 — Dates & Transformation Lead | Reshaping, analysis, figures | `src/transform.py`, `src/analysis.py`, `reports/figures/` |
+| R6 — Validation & Publishing Lead | Validation and publishing | `src/validate.py`, `src/pipeline.py`, `logs/`, `schedule.md`, `README.md` |

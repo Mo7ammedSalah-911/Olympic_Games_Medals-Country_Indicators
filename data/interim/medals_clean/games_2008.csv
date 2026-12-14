@@ -1,88 +1,88 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-2008,China,China,,no_current_country,1.0,48,22,30,100,True
-2008,United States,United States,,no_current_country,2.0,36,39,37,112,True
-2008,Russia,Russia,,no_current_country,3.0,24,13,23,60,True
-2008,Great Britain,Great Britain,,no_current_country,4.0,19,13,19,51,True
-2008,Germany,Germany,,no_current_country,5.0,16,11,14,41,True
-2008,Australia,Australia,,no_current_country,6.0,14,15,17,46,False
-2008,South Korea,South Korea,,no_current_country,7.0,13,11,8,32,True
-2008,Japan,Japan,,no_current_country,8.0,9,8,8,25,True
-2008,Italy,Italy,,no_current_country,9.0,8,9,10,27,True
-2008,France,France,,no_current_country,10.0,7,16,20,43,True
-2008,Netherlands,Netherlands,,no_current_country,11.0,7,5,4,16,False
-2008,Ukraine,Ukraine,,no_current_country,12.0,7,4,11,22,True
-2008,Kenya,Kenya,,no_current_country,13.0,6,4,6,16,True
-2008,Spain,Spain,,no_current_country,14.0,5,11,3,19,True
-2008,Jamaica,Jamaica,,no_current_country,15.0,5,4,2,11,True
-2008,Poland,Poland,,no_current_country,16.0,4,5,2,11,True
-2008,Ethiopia,Ethiopia,,no_current_country,17.0,4,2,1,7,True
-2008,Romania,Romania,,no_current_country,18.0,4,1,4,9,True
-2008,Cuba,Cuba,,no_current_country,19.0,3,10,17,30,True
-2008,Canada,Canada,,no_current_country,20.0,3,9,8,20,True
-2008,Hungary,Hungary,,no_current_country,21.0,3,5,2,10,False
-2008,Norway,Norway,,no_current_country,22.0,3,5,1,9,True
-2008,Brazil,Brazil,,no_current_country,23.0,3,4,10,17,True
-2008,Belarus,Belarus,,no_current_country,24.0,3,4,7,14,True
-2008,Czech Republic,Czech Republic,,no_current_country,25.0,3,3,1,7,True
-2008,Slovakia,Slovakia,,no_current_country,26.0,3,3,0,6,True
-2008,New Zealand,New Zealand,,no_current_country,27.0,3,2,4,9,True
-2008,Georgia,Georgia,,no_current_country,28.0,3,2,2,7,True
-2008,Kazakhstan,Kazakhstan,,no_current_country,29.0,2,3,4,9,True
-2008,Denmark,Denmark,,no_current_country,30.0,2,2,3,7,False
-2008,North Korea,North Korea,,no_current_country,31.0,2,2,2,6,True
-2008,Thailand,Thailand,,no_current_country,,2,2,2,6,True
-2008,Mongolia,Mongolia,,no_current_country,33.0,2,2,0,4,False
-2008,Switzerland,Switzerland,,no_current_country,34.0,2,1,4,7,True
-2008,Argentina,Argentina,,no_current_country,35.0,2,0,4,6,False
-2008,Mexico,Mexico,,no_current_country,36.0,2,0,2,4,False
-2008,Belgium,Belgium,,no_current_country,37.0,2,0,0,2,True
-2008,Zimbabwe,Zimbabwe,,no_current_country,38.0,1,3,0,4,False
-2008,Slovenia,Slovenia,,no_current_country,39.0,1,2,2,5,False
-2008,Azerbaijan,Azerbaijan,,no_current_country,40.0,1,1,4,6,True
-2008,Indonesia,Indonesia,,no_current_country,,1,1,4,6,True
-2008,Bulgaria,Bulgaria,,no_current_country,42.0,1,1,3,5,False
-2008,Turkey,Turkey,,no_current_country,,1,1,3,5,True
-2008,Chinese Taipei,Chinese Taipei,,no_current_country,44.0,1,1,2,4,True
-2008,Finland,Finland,,no_current_country,,1,1,2,4,False
-2008,Latvia,Latvia,,no_current_country,46.0,1,1,1,3,False
-2008,Dominican Republic,Dominican Republic,,no_current_country,47.0,1,1,0,2,False
-2008,Estonia,Estonia,,no_current_country,,1,1,0,2,False
-2008,Portugal,Portugal,,no_current_country,,1,1,0,2,False
-2008,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,1,1,0,2,True
-2008,India,India,,no_current_country,51.0,1,0,2,3,False
-2008,Iran,Iran,,no_current_country,52.0,1,0,1,2,False
-2008,Cameroon,Cameroon,,no_current_country,53.0,1,0,0,1,False
-2008,Panama,Panama,,no_current_country,,1,0,0,1,False
-2008,Tunisia,Tunisia,,no_current_country,,1,0,0,1,False
-2008,Sweden,Sweden,,no_current_country,56.0,0,4,1,5,True
-2008,Lithuania,Lithuania,,no_current_country,57.0,0,3,2,5,True
-2008,Nigeria,Nigeria,,no_current_country,,0,3,2,5,True
-2008,Croatia,Croatia,,no_current_country,59.0,0,2,3,5,False
-2008,Colombia,Colombia,,no_current_country,60.0,0,2,1,3,True
-2008,Greece,Greece,,no_current_country,,0,2,1,3,True
-2008,Armenia,Armenia,,no_current_country,62.0,0,1,4,5,True
-2008,Uzbekistan,Uzbekistan,,no_current_country,63.0,0,1,3,4,True
-2008,Austria,Austria,,no_current_country,64.0,0,1,2,3,False
-2008,Ireland,Ireland,,no_current_country,,0,1,2,3,False
-2008,Kyrgyzstan,Kyrgyzstan,,no_current_country,,0,1,2,3,True
-2008,Serbia,Serbia,,no_current_country,,0,1,2,3,False
-2008,Algeria,Algeria,,no_current_country,68.0,0,1,1,2,False
-2008,Bahamas,Bahamas,,no_current_country,,0,1,1,2,False
-2008,Morocco,Morocco,,no_current_country,,0,1,1,2,False
-2008,Tajikistan,Tajikistan,,no_current_country,,0,1,1,2,False
-2008,Chile,Chile,,no_current_country,72.0,0,1,0,1,False
-2008,Ecuador,Ecuador,,no_current_country,,0,1,0,1,False
-2008,Iceland,Iceland,,no_current_country,,0,1,0,1,False
-2008,Malaysia,Malaysia,,no_current_country,,0,1,0,1,False
-2008,Samoa,Samoa,,no_current_country,,0,1,0,1,True
-2008,Singapore,Singapore,,no_current_country,,0,1,0,1,False
-2008,South Africa,South Africa,,no_current_country,,0,1,0,1,False
-2008,Sudan,Sudan,,no_current_country,,0,1,0,1,False
-2008,Vietnam,Vietnam,,no_current_country,,0,1,0,1,False
-2008,Egypt,Egypt,,no_current_country,81.0,0,0,2,2,False
-2008,Afghanistan,Afghanistan,,no_current_country,82.0,0,0,1,1,False
-2008,Israel,Israel,,no_current_country,,0,0,1,1,False
-2008,Mauritius,Mauritius,,no_current_country,,0,0,1,1,False
-2008,Moldova,Moldova,,no_current_country,,0,0,1,1,False
-2008,Togo,Togo,,no_current_country,,0,0,1,1,False
-2008,Venezuela,Venezuela,,no_current_country,,0,0,1,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+2008,China,China,CHN,same,1.0,1.0,48,22,30,100,True
+2008,United States,United States,USA,same,2.0,2.0,36,39,37,112,False
+2008,Russia,Russia,RUS,same,3.0,3.0,24,13,23,60,False
+2008,Great Britain,Great Britain,GBR,same,4.0,4.0,19,13,19,51,False
+2008,Germany,Germany,DEU,same,5.0,5.0,16,11,14,41,False
+2008,Australia,Australia,AUS,same,6.0,6.0,14,15,17,46,False
+2008,South Korea,South Korea,KOR,same,7.0,7.0,13,11,8,32,False
+2008,Japan,Japan,JPN,same,8.0,8.0,9,8,8,25,False
+2008,Italy,Italy,ITA,same,9.0,9.0,8,9,10,27,False
+2008,France,France,FRA,same,10.0,10.0,7,16,20,43,False
+2008,Netherlands,Netherlands,NLD,same,11.0,11.0,7,5,4,16,False
+2008,Ukraine,Ukraine,UKR,same,12.0,12.0,7,4,11,22,False
+2008,Kenya,Kenya,KEN,same,13.0,13.0,6,4,6,16,False
+2008,Spain,Spain,ESP,same,14.0,14.0,5,11,3,19,False
+2008,Jamaica,Jamaica,JAM,same,15.0,15.0,5,4,2,11,False
+2008,Poland,Poland,POL,same,16.0,16.0,4,5,2,11,False
+2008,Ethiopia,Ethiopia,ETH,same,17.0,17.0,4,2,1,7,False
+2008,Romania,Romania,ROU,same,18.0,18.0,4,1,4,9,False
+2008,Cuba,Cuba,CUB,same,19.0,19.0,3,10,17,30,False
+2008,Canada,Canada,CAN,same,20.0,20.0,3,9,8,20,False
+2008,Hungary,Hungary,HUN,same,21.0,21.0,3,5,2,10,False
+2008,Norway,Norway,NOR,same,22.0,22.0,3,5,1,9,False
+2008,Brazil,Brazil,BRA,same,23.0,23.0,3,4,10,17,False
+2008,Belarus,Belarus,BLR,same,24.0,24.0,3,4,7,14,False
+2008,Czech Republic,Czech Republic,CZE,same,25.0,25.0,3,3,1,7,False
+2008,Slovakia,Slovakia,SVK,same,26.0,26.0,3,3,0,6,False
+2008,New Zealand,New Zealand,NZL,same,27.0,27.0,3,2,4,9,False
+2008,Georgia,Georgia,GEO,same,28.0,28.0,3,2,2,7,False
+2008,Kazakhstan,Kazakhstan,KAZ,same,29.0,29.0,2,3,4,9,False
+2008,Denmark,Denmark,DNK,same,30.0,30.0,2,2,3,7,False
+2008,North Korea,North Korea,PRK,same,31.0,31.0,2,2,2,6,False
+2008,Thailand,Thailand,THA,same,,31.0,2,2,2,6,False
+2008,Mongolia,Mongolia,MNG,same,33.0,33.0,2,2,0,4,False
+2008,Switzerland,Switzerland,CHE,same,34.0,34.0,2,1,4,7,False
+2008,Argentina,Argentina,ARG,same,35.0,35.0,2,0,4,6,False
+2008,Mexico,Mexico,MEX,same,36.0,36.0,2,0,2,4,False
+2008,Belgium,Belgium,BEL,same,37.0,37.0,2,0,0,2,False
+2008,Zimbabwe,Zimbabwe,ZWE,same,38.0,38.0,1,3,0,4,False
+2008,Slovenia,Slovenia,SVN,same,39.0,39.0,1,2,2,5,False
+2008,Azerbaijan,Azerbaijan,AZE,same,40.0,40.0,1,1,4,6,False
+2008,Indonesia,Indonesia,IDN,same,,40.0,1,1,4,6,False
+2008,Bulgaria,Bulgaria,BGR,same,42.0,42.0,1,1,3,5,False
+2008,Turkey,Turkey,TUR,same,,42.0,1,1,3,5,False
+2008,Chinese Taipei,Chinese Taipei,TWN,same,44.0,44.0,1,1,2,4,False
+2008,Finland,Finland,FIN,same,,44.0,1,1,2,4,False
+2008,Latvia,Latvia,LVA,same,46.0,46.0,1,1,1,3,False
+2008,Dominican Republic,Dominican Republic,DOM,same,47.0,47.0,1,1,0,2,False
+2008,Estonia,Estonia,EST,same,,47.0,1,1,0,2,False
+2008,Portugal,Portugal,PRT,same,,47.0,1,1,0,2,False
+2008,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,47.0,1,1,0,2,False
+2008,India,India,IND,same,51.0,51.0,1,0,2,3,False
+2008,Iran,Iran,IRN,same,52.0,52.0,1,0,1,2,False
+2008,Cameroon,Cameroon,CMR,same,53.0,53.0,1,0,0,1,False
+2008,Panama,Panama,PAN,same,,53.0,1,0,0,1,False
+2008,Tunisia,Tunisia,TUN,same,,53.0,1,0,0,1,False
+2008,Sweden,Sweden,SWE,same,56.0,56.0,0,4,1,5,False
+2008,Lithuania,Lithuania,LTU,same,57.0,57.0,0,3,2,5,False
+2008,Nigeria,Nigeria,NGA,same,,57.0,0,3,2,5,False
+2008,Croatia,Croatia,HRV,same,59.0,59.0,0,2,3,5,False
+2008,Colombia,Colombia,COL,same,60.0,60.0,0,2,1,3,False
+2008,Greece,Greece,GRC,same,,60.0,0,2,1,3,False
+2008,Armenia,Armenia,ARM,same,62.0,62.0,0,1,4,5,False
+2008,Uzbekistan,Uzbekistan,UZB,same,63.0,63.0,0,1,3,4,False
+2008,Austria,Austria,AUT,same,64.0,64.0,0,1,2,3,False
+2008,Ireland,Ireland,IRL,same,,64.0,0,1,2,3,False
+2008,Kyrgyzstan,Kyrgyzstan,KGZ,same,,64.0,0,1,2,3,False
+2008,Serbia,Serbia,SRB,same,,64.0,0,1,2,3,False
+2008,Algeria,Algeria,DZA,same,68.0,68.0,0,1,1,2,False
+2008,Bahamas,Bahamas,BHS,same,,68.0,0,1,1,2,False
+2008,Morocco,Morocco,MAR,same,,68.0,0,1,1,2,False
+2008,Tajikistan,Tajikistan,TJK,same,,68.0,0,1,1,2,False
+2008,Chile,Chile,CHL,same,72.0,72.0,0,1,0,1,False
+2008,Ecuador,Ecuador,ECU,same,,72.0,0,1,0,1,False
+2008,Iceland,Iceland,ISL,same,,72.0,0,1,0,1,False
+2008,Malaysia,Malaysia,MYS,same,,72.0,0,1,0,1,False
+2008,Samoa,Samoa,WSM,same,,72.0,0,1,0,1,False
+2008,Singapore,Singapore,SGP,same,,72.0,0,1,0,1,False
+2008,South Africa,South Africa,ZAF,same,,72.0,0,1,0,1,False
+2008,Sudan,Sudan,SDN,same,,72.0,0,1,0,1,False
+2008,Vietnam,Vietnam,VNM,same,,72.0,0,1,0,1,False
+2008,Egypt,Egypt,EGY,same,81.0,81.0,0,0,2,2,False
+2008,Afghanistan,Afghanistan,AFG,same,82.0,82.0,0,0,1,1,False
+2008,Israel,Israel,ISR,same,,82.0,0,0,1,1,False
+2008,Mauritius,Mauritius,MUS,same,,82.0,0,0,1,1,False
+2008,Moldova,Moldova,MDA,same,,82.0,0,0,1,1,False
+2008,Togo,Togo,TGO,same,,82.0,0,0,1,1,False
+2008,Venezuela,Venezuela,VEN,same,,82.0,0,0,1,1,False

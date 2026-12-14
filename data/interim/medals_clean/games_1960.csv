@@ -1,45 +1,45 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-1960,Soviet Union,Soviet Union,,no_current_country,1.0,43,29,31,103,False
-1960,United States,United States,,no_current_country,2.0,34,21,16,71,False
-1960,Italy,Italy,,no_current_country,3.0,13,10,13,36,True
-1960,United Team of Germany,United Team of Germany,DEU,successor,4.0,12,19,11,42,False
-1960,Australia,Australia,,no_current_country,5.0,8,8,6,22,False
-1960,Turkey,Turkey,,no_current_country,6.0,7,2,0,9,False
-1960,Hungary,Hungary,,no_current_country,7.0,6,8,7,21,False
-1960,Japan,Japan,,no_current_country,8.0,4,7,7,18,False
-1960,Poland,Poland,,no_current_country,9.0,4,6,11,21,False
-1960,Czechoslovakia,Czechoslovakia,,no_current_country,10.0,3,2,3,8,False
-1960,Romania,Romania,,no_current_country,11.0,3,1,6,10,False
-1960,Great Britain,Great Britain,,no_current_country,12.0,2,6,12,20,False
-1960,Denmark,Denmark,,no_current_country,13.0,2,3,1,6,False
-1960,New Zealand,New Zealand,,no_current_country,14.0,2,0,1,3,False
-1960,Bulgaria,Bulgaria,,no_current_country,15.0,1,3,3,7,False
-1960,Sweden,Sweden,,no_current_country,16.0,1,2,3,6,False
-1960,Finland,Finland,,no_current_country,17.0,1,1,3,5,False
-1960,Austria,Austria,,no_current_country,18.0,1,1,0,2,False
-1960,Yugoslavia,Yugoslavia,,no_current_country,,1,1,0,2,False
-1960,Pakistan,Pakistan,,no_current_country,20.0,1,0,1,2,False
-1960,Ethiopia,Ethiopia,,no_current_country,21.0,1,0,0,1,False
-1960,Greece,Greece,,no_current_country,,1,0,0,1,False
-1960,Norway,Norway,,no_current_country,,1,0,0,1,False
-1960,Switzerland,Switzerland,,no_current_country,24.0,0,3,3,6,False
-1960,France,France,,no_current_country,25.0,0,2,3,5,False
-1960,Belgium,Belgium,,no_current_country,26.0,0,2,2,4,False
-1960,Iran,Iran,,no_current_country,27.0,0,1,3,4,False
-1960,Netherlands,Netherlands,,no_current_country,28.0,0,1,2,3,False
-1960,South Africa,South Africa,,no_current_country,,0,1,2,3,False
-1960,Argentina,Argentina,,no_current_country,30.0,0,1,1,2,False
-1960,United Arab Republic,United Arab Republic,,no_current_country,,0,1,1,2,False
-1960,Canada,Canada,,no_current_country,32.0,0,1,0,1,False
-1960,Formosa,Formosa,,no_current_country,,0,1,0,1,False
-1960,Ghana,Ghana,,no_current_country,,0,1,0,1,False
-1960,India,India,,no_current_country,,0,1,0,1,False
-1960,Morocco,Morocco,,no_current_country,,0,1,0,1,False
-1960,Portugal,Portugal,,no_current_country,,0,1,0,1,False
-1960,Singapore,Singapore,,no_current_country,,0,1,0,1,False
-1960,Brazil,Brazil,,no_current_country,39.0,0,0,2,2,False
-1960,British West Indies,British West Indies,,no_current_country,,0,0,2,2,False
-1960,Iraq,Iraq,,no_current_country,41.0,0,0,1,1,False
-1960,Mexico,Mexico,,no_current_country,,0,0,1,1,False
-1960,Spain,Spain,,no_current_country,,0,0,1,1,False
-1960,Venezuela,Venezuela,,no_current_country,,0,0,1,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+1960,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,43,29,31,103,False
+1960,United States,United States,USA,same,2.0,2.0,34,21,16,71,False
+1960,Italy,Italy,ITA,same,3.0,3.0,13,10,13,36,True
+1960,United Team of Germany,United Team of Germany,DEU,successor,4.0,4.0,12,19,11,42,False
+1960,Australia,Australia,AUS,same,5.0,5.0,8,8,6,22,False
+1960,Turkey,Turkey,TUR,same,6.0,6.0,7,2,0,9,False
+1960,Hungary,Hungary,HUN,same,7.0,7.0,6,8,7,21,False
+1960,Japan,Japan,JPN,same,8.0,8.0,4,7,7,18,False
+1960,Poland,Poland,POL,same,9.0,9.0,4,6,11,21,False
+1960,Czechoslovakia,Czechoslovakia,,no_current_country,10.0,10.0,3,2,3,8,False
+1960,Romania,Romania,ROU,same,11.0,11.0,3,1,6,10,False
+1960,Great Britain,Great Britain,GBR,same,12.0,12.0,2,6,12,20,False
+1960,Denmark,Denmark,DNK,same,13.0,13.0,2,3,1,6,False
+1960,New Zealand,New Zealand,NZL,same,14.0,14.0,2,0,1,3,False
+1960,Bulgaria,Bulgaria,BGR,same,15.0,15.0,1,3,3,7,False
+1960,Sweden,Sweden,SWE,same,16.0,16.0,1,2,3,6,False
+1960,Finland,Finland,FIN,same,17.0,17.0,1,1,3,5,False
+1960,Austria,Austria,AUT,same,18.0,18.0,1,1,0,2,False
+1960,Yugoslavia,Yugoslavia,,no_current_country,,18.0,1,1,0,2,False
+1960,Pakistan,Pakistan,PAK,same,20.0,20.0,1,0,1,2,False
+1960,Ethiopia,Ethiopia,ETH,same,21.0,21.0,1,0,0,1,False
+1960,Greece,Greece,GRC,same,,21.0,1,0,0,1,False
+1960,Norway,Norway,NOR,same,,21.0,1,0,0,1,False
+1960,Switzerland,Switzerland,CHE,same,24.0,24.0,0,3,3,6,False
+1960,France,France,FRA,same,25.0,25.0,0,2,3,5,False
+1960,Belgium,Belgium,BEL,same,26.0,26.0,0,2,2,4,False
+1960,Iran,Iran,IRN,same,27.0,27.0,0,1,3,4,False
+1960,Netherlands,Netherlands,NLD,same,28.0,28.0,0,1,2,3,False
+1960,South Africa,South Africa,ZAF,same,,28.0,0,1,2,3,False
+1960,Argentina,Argentina,ARG,same,30.0,30.0,0,1,1,2,False
+1960,United Arab Republic,United Arab Republic,EGY,historical_to_current,,30.0,0,1,1,2,False
+1960,Canada,Canada,CAN,same,32.0,32.0,0,1,0,1,False
+1960,Formosa,Formosa,,no_current_country,,32.0,0,1,0,1,False
+1960,Ghana,Ghana,GHA,same,,32.0,0,1,0,1,False
+1960,India,India,IND,same,,32.0,0,1,0,1,False
+1960,Morocco,Morocco,MAR,same,,32.0,0,1,0,1,False
+1960,Portugal,Portugal,PRT,same,,32.0,0,1,0,1,False
+1960,Singapore,Singapore,SGP,same,,32.0,0,1,0,1,False
+1960,Brazil,Brazil,BRA,same,39.0,39.0,0,0,2,2,False
+1960,British West Indies,British West Indies,,no_current_country,,39.0,0,0,2,2,False
+1960,Iraq,Iraq,IRQ,same,41.0,41.0,0,0,1,1,False
+1960,Mexico,Mexico,MEX,same,,41.0,0,0,1,1,False
+1960,Spain,Spain,ESP,same,,41.0,0,0,1,1,False
+1960,Venezuela,Venezuela,VEN,same,,41.0,0,0,1,1,False

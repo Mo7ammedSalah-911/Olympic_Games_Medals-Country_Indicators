@@ -1,65 +1,65 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-1992,Unified Team,Unified Team,,no_current_country,1.0,45,38,29,112,True
-1992,United States,United States,,no_current_country,2.0,37,34,37,108,False
-1992,Germany,Germany,,no_current_country,3.0,33,21,28,82,False
-1992,China,China,,no_current_country,4.0,16,22,16,54,False
-1992,Cuba,Cuba,,no_current_country,5.0,14,6,11,31,False
-1992,Spain,Spain,,no_current_country,6.0,13,7,2,22,True
-1992,South Korea,South Korea,,no_current_country,7.0,12,5,12,29,False
-1992,Hungary,Hungary,,no_current_country,8.0,11,12,7,30,False
-1992,France,France,,no_current_country,9.0,8,5,16,29,False
-1992,Australia,Australia,,no_current_country,10.0,7,9,11,27,False
-1992,Canada,Canada,,no_current_country,11.0,7,4,7,18,False
-1992,Italy,Italy,,no_current_country,12.0,6,5,8,19,False
-1992,Great Britain,Great Britain,,no_current_country,13.0,5,3,12,20,False
-1992,Romania,Romania,,no_current_country,14.0,4,6,8,18,False
-1992,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,4,2,1,7,False
-1992,North Korea,North Korea,,no_current_country,16.0,4,0,5,9,False
-1992,Japan,Japan,,no_current_country,17.0,3,8,11,22,False
-1992,Bulgaria,Bulgaria,,no_current_country,18.0,3,7,6,16,False
-1992,Poland,Poland,,no_current_country,19.0,3,6,10,19,False
-1992,Netherlands,Netherlands,,no_current_country,20.0,2,6,7,15,False
-1992,Kenya,Kenya,,no_current_country,21.0,2,4,2,8,False
-1992,Norway,Norway,,no_current_country,22.0,2,4,1,7,False
-1992,Turkey,Turkey,,no_current_country,23.0,2,2,2,6,False
-1992,Indonesia,Indonesia,,no_current_country,24.0,2,2,1,5,False
-1992,Brazil,Brazil,,no_current_country,25.0,2,1,0,3,False
-1992,Greece,Greece,,no_current_country,26.0,2,0,0,2,False
-1992,Sweden,Sweden,,no_current_country,27.0,1,7,4,12,False
-1992,New Zealand,New Zealand,,no_current_country,28.0,1,4,5,10,False
-1992,Finland,Finland,,no_current_country,29.0,1,2,2,5,False
-1992,Denmark,Denmark,,no_current_country,30.0,1,1,4,6,False
-1992,Morocco,Morocco,,no_current_country,31.0,1,1,1,3,False
-1992,Ireland,Ireland,,no_current_country,32.0,1,1,0,2,False
-1992,Ethiopia,Ethiopia,,no_current_country,33.0,1,0,2,3,False
-1992,Algeria,Algeria,,no_current_country,34.0,1,0,1,2,False
-1992,Estonia,Estonia,,no_current_country,,1,0,1,2,False
-1992,Lithuania,Lithuania,,no_current_country,,1,0,1,2,False
-1992,Switzerland,Switzerland,,no_current_country,37.0,1,0,0,1,False
-1992,Jamaica,Jamaica,,no_current_country,38.0,0,3,1,4,False
-1992,Nigeria,Nigeria,,no_current_country,,0,3,1,4,False
-1992,Latvia,Latvia,,no_current_country,40.0,0,2,1,3,False
-1992,Austria,Austria,,no_current_country,41.0,0,2,0,2,False
-1992,Namibia,Namibia,,no_current_country,,0,2,0,2,False
-1992,South Africa,South Africa,,no_current_country,,0,2,0,2,False
-1992,Belgium,Belgium,,no_current_country,44.0,0,1,2,3,False
-1992,Croatia,Croatia,,no_current_country,,0,1,2,3,False
-1992,Independent Olympic Participants,Independent Olympic Participants,,no_current_country,,0,1,2,3,False
-1992,Iran,Iran,,no_current_country,,0,1,2,3,False
-1992,Israel,Israel,,no_current_country,48.0,0,1,1,2,False
-1992,Chinese Taipei,Chinese Taipei,,no_current_country,49.0,0,1,0,1,False
-1992,Mexico,Mexico,,no_current_country,,0,1,0,1,False
-1992,Peru,Peru,,no_current_country,,0,1,0,1,False
-1992,Mongolia,Mongolia,,no_current_country,52.0,0,0,2,2,False
-1992,Slovenia,Slovenia,,no_current_country,,0,0,2,2,False
-1992,Argentina,Argentina,,no_current_country,54.0,0,0,1,1,False
-1992,Bahamas,Bahamas,,no_current_country,,0,0,1,1,False
-1992,Colombia,Colombia,,no_current_country,,0,0,1,1,False
-1992,Ghana,Ghana,,no_current_country,,0,0,1,1,False
-1992,Malaysia,Malaysia,,no_current_country,,0,0,1,1,False
-1992,Pakistan,Pakistan,,no_current_country,,0,0,1,1,False
-1992,Philippines,Philippines,,no_current_country,,0,0,1,1,False
-1992,Puerto Rico,Puerto Rico,,no_current_country,,0,0,1,1,False
-1992,Qatar,Qatar,,no_current_country,,0,0,1,1,False
-1992,Suriname,Suriname,,no_current_country,,0,0,1,1,False
-1992,Thailand,Thailand,,no_current_country,,0,0,1,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+1992,Unified Team,Unified Team,,no_current_country,1.0,1.0,45,38,29,112,False
+1992,United States,United States,USA,same,2.0,2.0,37,34,37,108,False
+1992,Germany,Germany,DEU,same,3.0,3.0,33,21,28,82,False
+1992,China,China,CHN,same,4.0,4.0,16,22,16,54,False
+1992,Cuba,Cuba,CUB,same,5.0,5.0,14,6,11,31,False
+1992,Spain,Spain,ESP,same,6.0,6.0,13,7,2,22,True
+1992,South Korea,South Korea,KOR,same,7.0,7.0,12,5,12,29,False
+1992,Hungary,Hungary,HUN,same,8.0,8.0,11,12,7,30,False
+1992,France,France,FRA,same,9.0,9.0,8,5,16,29,False
+1992,Australia,Australia,AUS,same,10.0,10.0,7,9,11,27,False
+1992,Canada,Canada,CAN,same,11.0,11.0,7,4,7,18,False
+1992,Italy,Italy,ITA,same,12.0,12.0,6,5,8,19,False
+1992,Great Britain,Great Britain,GBR,same,13.0,13.0,5,3,12,20,False
+1992,Romania,Romania,ROU,same,14.0,14.0,4,6,8,18,False
+1992,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,15.0,4,2,1,7,False
+1992,North Korea,North Korea,PRK,same,16.0,16.0,4,0,5,9,False
+1992,Japan,Japan,JPN,same,17.0,17.0,3,8,11,22,False
+1992,Bulgaria,Bulgaria,BGR,same,18.0,18.0,3,7,6,16,False
+1992,Poland,Poland,POL,same,19.0,19.0,3,6,10,19,False
+1992,Netherlands,Netherlands,NLD,same,20.0,20.0,2,6,7,15,False
+1992,Kenya,Kenya,KEN,same,21.0,21.0,2,4,2,8,False
+1992,Norway,Norway,NOR,same,22.0,22.0,2,4,1,7,False
+1992,Turkey,Turkey,TUR,same,23.0,23.0,2,2,2,6,False
+1992,Indonesia,Indonesia,IDN,same,24.0,24.0,2,2,1,5,False
+1992,Brazil,Brazil,BRA,same,25.0,25.0,2,1,0,3,False
+1992,Greece,Greece,GRC,same,26.0,26.0,2,0,0,2,False
+1992,Sweden,Sweden,SWE,same,27.0,27.0,1,7,4,12,False
+1992,New Zealand,New Zealand,NZL,same,28.0,28.0,1,4,5,10,False
+1992,Finland,Finland,FIN,same,29.0,29.0,1,2,2,5,False
+1992,Denmark,Denmark,DNK,same,30.0,30.0,1,1,4,6,False
+1992,Morocco,Morocco,MAR,same,31.0,31.0,1,1,1,3,False
+1992,Ireland,Ireland,IRL,same,32.0,32.0,1,1,0,2,False
+1992,Ethiopia,Ethiopia,ETH,same,33.0,33.0,1,0,2,3,False
+1992,Algeria,Algeria,DZA,same,34.0,34.0,1,0,1,2,False
+1992,Estonia,Estonia,EST,same,,34.0,1,0,1,2,False
+1992,Lithuania,Lithuania,LTU,same,,34.0,1,0,1,2,False
+1992,Switzerland,Switzerland,CHE,same,37.0,37.0,1,0,0,1,False
+1992,Jamaica,Jamaica,JAM,same,38.0,38.0,0,3,1,4,False
+1992,Nigeria,Nigeria,NGA,same,,38.0,0,3,1,4,False
+1992,Latvia,Latvia,LVA,same,40.0,40.0,0,2,1,3,False
+1992,Austria,Austria,AUT,same,41.0,41.0,0,2,0,2,False
+1992,Namibia,Namibia,NAM,same,,41.0,0,2,0,2,False
+1992,South Africa,South Africa,ZAF,same,,41.0,0,2,0,2,False
+1992,Belgium,Belgium,BEL,same,44.0,44.0,0,1,2,3,False
+1992,Croatia,Croatia,HRV,same,,44.0,0,1,2,3,False
+1992,Independent Olympic Participants,Independent Olympic Participants,,no_current_country,,44.0,0,1,2,3,False
+1992,Iran,Iran,IRN,same,,44.0,0,1,2,3,False
+1992,Israel,Israel,ISR,same,48.0,48.0,0,1,1,2,False
+1992,Chinese Taipei,Chinese Taipei,TWN,same,49.0,49.0,0,1,0,1,False
+1992,Mexico,Mexico,MEX,same,,49.0,0,1,0,1,False
+1992,Peru,Peru,PER,same,,49.0,0,1,0,1,False
+1992,Mongolia,Mongolia,MNG,same,52.0,52.0,0,0,2,2,False
+1992,Slovenia,Slovenia,SVN,same,,52.0,0,0,2,2,False
+1992,Argentina,Argentina,ARG,same,54.0,54.0,0,0,1,1,False
+1992,Bahamas,Bahamas,BHS,same,,54.0,0,0,1,1,False
+1992,Colombia,Colombia,COL,same,,54.0,0,0,1,1,False
+1992,Ghana,Ghana,GHA,same,,54.0,0,0,1,1,False
+1992,Malaysia,Malaysia,MYS,same,,54.0,0,0,1,1,False
+1992,Pakistan,Pakistan,PAK,same,,54.0,0,0,1,1,False
+1992,Philippines,Philippines,PHL,same,,54.0,0,0,1,1,False
+1992,Puerto Rico,Puerto Rico,PRI,same,,54.0,0,0,1,1,False
+1992,Qatar,Qatar,QAT,same,,54.0,0,0,1,1,False
+1992,Suriname,Suriname,SUR,same,,54.0,0,0,1,1,False
+1992,Thailand,Thailand,THA,same,,54.0,0,0,1,1,False

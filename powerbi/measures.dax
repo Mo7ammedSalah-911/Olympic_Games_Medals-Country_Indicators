@@ -1,0 +1,98 @@
+// Olympic Games Medals & Country Indicators - DAX measure library
+// Generated from author_pbit.py. Home table in brackets.
+
+// FactMedals  |  format: #,0
+Total Medals =
+    SUM(FactMedals[total_calc])
+
+// FactMedals  |  format: #,0
+Medal Gold =
+    SUM(FactMedals[gold])
+
+// FactMedals  |  format: #,0
+Medal Silver =
+    SUM(FactMedals[silver])
+
+// FactMedals  |  format: #,0
+Medal Bronze =
+    SUM(FactMedals[bronze])
+
+// FactMedals  |  format: #,0
+Rows in Final Table =
+    COUNTROWS(FactMedals)
+
+// DimTeam  |  format: #,0
+Teams =
+    DISTINCTCOUNT(DimTeam[team_clean])
+
+// DimGames  |  format: #,0
+Games =
+    DISTINCTCOUNT(DimGames[games_year])
+
+// FactMedals  |  format: #,0
+Medals per Games =
+    DIVIDE([Total Medals], [Games])
+
+// FactMedals  |  format: #,0
+Host Medals =
+    CALCULATE([Total Medals], FactMedals[host_flag] = TRUE())
+
+// FactMedals  |  format: 0.0%
+Host Share % =
+    DIVIDE([Host Medals], [Total Medals])
+
+// FactMedals  |  format: 0.0%
+Gold Share % =
+    DIVIDE([Medal Gold], [Total Medals])
+
+// FactMedals  |  format: 0.0%
+Indicator Coverage % =
+    DIVIDE(CALCULATE(COUNTROWS(FactMedals), FactMedals[indicator_available] = TRUE()), COUNTROWS(FactMedals))
+
+// FactMedals  |  format: #,0.000
+Medals per Million =
+    DIVIDE(SUM(FactMedals[total_calc]), DIVIDE(SUM(FactMedals[population]), 1000000))
+
+// FactMedals  |  format: #,0.000
+Medals per Billion GDP =
+    DIVIDE(SUM(FactMedals[total_calc]), DIVIDE(SUM(FactMedals[gdp_usd]), 1000000000))
+
+// DimTeam  |  format: #,0
+Egypt Medals =
+    CALCULATE([Total Medals], DimTeam[country_code] = "EGY")
+
+// DimTeam  |  format: #,0
+Egypt Population =
+    CALCULATE(SUM(FactMedals[population]), DimTeam[country_code] = "EGY")
+
+// DimTeam  |  format: #,0
+Egypt GDP =
+    CALCULATE(SUM(FactMedals[gdp_usd]), DimTeam[country_code] = "EGY")
+
+// DimTeam  |  format: #,0.000
+Egypt Medals per Million =
+    CALCULATE([Medals per Million], DimTeam[country_code] = "EGY")
+
+// DimTeam  |  format: #,0
+Unmapped Rows =
+    CALCULATE(COUNTROWS(FactMedals), FILTER(DimTeam, ISBLANK(DimTeam[country_code])))
+
+// DimTeam  |  format: #,0
+Rank by Medals =
+    RANKX(ALL(DimTeam[team_clean]), [Total Medals], , DESC, Dense)
+
+// FactEfficiency  |  format: #,0
+Countries Ranked =
+    DISTINCTCOUNT(FactEfficiency[country_code])
+
+// QualityChecks  |  format: #,0
+Checks Passed =
+    COUNTROWS(FILTER(QualityChecks, QualityChecks[passed] = TRUE()))
+
+// DimTeam  |  format: #,0.000
+Best Medals per Million =
+    MAXX(VALUES(DimTeam[team_clean]), [Medals per Million])
+
+// MissingByColumn  |  format: #,0
+Missing Values =
+    SUM(MissingByColumn[missing])

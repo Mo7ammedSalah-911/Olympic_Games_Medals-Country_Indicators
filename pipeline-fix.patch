@@ -1,0 +1,643 @@
+diff --git a/Documents/Project7_Team_Split_Plan.md b/Documents/Project7_Team_Split_Plan.md
+index 49090ef..0efb765 100644
+--- a/Documents/Project7_Team_Split_Plan.md
++++ b/Documents/Project7_Team_Split_Plan.md
+@@ -34,14 +34,14 @@ The work is divided by **pipeline stage**, not by arbitrary pieces. Each member
+ > 5. **Buddy review.** Everyone reviews someone else's code and can explain it. The defense is individual, with the code open.
+ 
+ ## 2. The team
+-| ID | Member name | Role | Stage owned |
+-|---|---|---|---|
+-| **R1** | .............................. | Files & Profiling Lead | Files, profiling, data quality |
+-| **R2** | .............................. | API & Integration Lead | REST Countries API and merges |
+-| **R3** | .............................. | Scraping & Text Lead | Scraping and text features |
+-| **R4** | .............................. | Cleaning Lead | Cleaning and team mapping |
+-| **R5** | .............................. | Dates & Transformation Lead | Reshaping, analysis, figures |
+-| **R6** | .............................. | Validation & Publishing Lead | Validation and publishing |
++| ID | Role | Stage owned |
++|---|---|---|
++| **R1** | Files & Profiling Lead | Files, profiling, data quality |
++| **R2** | API & Integration Lead | REST Countries API and merges |
++| **R3** | Scraping & Text Lead | Scraping and text features |
++| **R4** | Cleaning Lead | Cleaning and team mapping |
++| **R5** | Dates & Transformation Lead | Reshaping, analysis, figures |
++| **R6** | Validation & Publishing Lead | Validation and publishing |
+ 
+ ## 3. Who starts first, and who waits for whom
+ The **critical path** (the chain that delays everyone if it slips):
+diff --git a/README.md b/README.md
+index b066d18..144fd90 100644
+--- a/README.md
++++ b/README.md
+@@ -5,7 +5,7 @@
+ How do Olympic medal totals relate to participating countries' population and GDP, and what does the historical pattern look like for Egypt?
+ 
+ <!-- configured-games-scope -->
+-Until the instructor supplies the personal twist, all 30 held Summer Games from 1896 through 2024 are in scope.
++The configured scope contains 30 held Summer Games from 1896 through 2024.
+ <!-- /configured-games-scope -->
+ 
+ ## Sources
+@@ -80,11 +80,14 @@ The pipeline generates the cleaning missingness comparison, population-before/af
+ 
+ ## Team roles
+ 
+-| Member | Role |
+-|---|---|
+-| <<FILL name>> | R1 — Files & Profiling Lead |
+-| <<FILL name>> | R2 — API & Integration Lead |
+-| <<FILL name>> | R3 — Scraping & Text Lead |
+-| <<FILL name>> | R4 — Cleaning Lead |
+-| <<FILL name>> | R5 — Dates & Transformation Lead |
+-| <<FILL name>> | R6 — Validation & Publishing Lead |
++The work is split by pipeline stage, one owner per stage. Every member can explain the whole pipeline and
++is questioned on the stage they own.
++
++| Role | Stage owned | Main files |
++|---|---|---|
++| R1 — Files & Profiling Lead | Source files, profiling, data quality | `data/raw/`, `MANIFEST.csv`, `reports/data_quality_report.md` |
++| R2 — API & Integration Lead | REST Countries API and the merges | `src/fetch_restcountries.py`, `src/integrate.py`, `reports/integration_report.md` |
++| R3 — Scraping & Text Lead | Scraping and text features | `src/scrape_medals.py`, cached pages, `reports/scraping_report.md` |
++| R4 — Cleaning Lead | Cleaning and the team mapping | `src/clean.py`, `src/team_mapping.py`, `data/rejected/`, `reports/cleaning_changelog.csv` |
++| R5 — Dates & Transformation Lead | Reshaping, analysis, figures | `src/transform.py`, `src/analysis.py`, `reports/figures/` |
++| R6 — Validation & Publishing Lead | Validation and publishing | `src/validate.py`, `src/pipeline.py`, `logs/`, `schedule.md`, `README.md` |
+diff --git a/config.yaml b/config.yaml
+index 85604ab..1eb9c31 100644
+--- a/config.yaml
++++ b/config.yaml
+@@ -11,9 +11,9 @@ paths:
+ 
+ twist:
+   games_range:
+-    start: null
+-    end: null
+-  notes: "Personal twist not yet provided."
++    start: 1896
++    end: 2024
++  notes: "Full span of the data: 1896 (Athens) to 2024 (Paris). Set by the project owner on 2026-12-14 - every Games edition the source tables contain is in scope, so no edition is filtered out."
+ 
+ scraper:
+   user_agent: "HNU Olympic Games project/1.0 (course use; contact: karimabdooo20@gmail.com)"
+diff --git a/src/clean.py b/src/clean.py
+index 12145e8..d0af144 100644
+--- a/src/clean.py
++++ b/src/clean.py
+@@ -6,7 +6,7 @@ from typing import Any
+ import pandas as pd
+ from .cleaning_utils import (
+     log_step, missing_share, normalize_text, reject_rows, reset_changelog,
+-    reset_rejected, validate_required_columns,
++    reset_rejected, set_changelog_path, validate_required_columns,
+ )
+ from .config import PROJECT_ROOT, get
+ from .logging_setup import get_logger
+@@ -19,7 +19,7 @@ PARSED_COLUMNS = [
+ ]
+ CLEAN_COLUMNS = [
+     "games_year", "team_original", "team_clean", "country_code", "mapping_type",
+-    "rank_raw", "gold", "silver", "bronze", "total_raw", "host_flag",
++    "rank_raw", "rank_clean", "gold", "silver", "bronze", "total_raw", "host_flag",
+ ]
+ WB_SOURCES = {
+     "wb_population": "wb_population_raw.csv",
+@@ -30,7 +30,9 @@ MEDALS_SOURCE = "medals_clean"
+ 
+ 
+ class CleaningError(RuntimeError):
+-   
++    """Raised when the cleaning stage cannot continue safely."""
++
++
+ def _p(*parts: str) -> Path:
+     return PROJECT_ROOT.joinpath(*parts)
+ 
+@@ -117,7 +119,9 @@ def clean_medals(parsed: pd.DataFrame, mapping: pd.DataFrame, games_label: str =
+     medal_cols = list(get("cleaning", "medal_columns"))
+ 
+    
+-    df["team_original"] = df["team_raw"]
++    # team_original keeps the scraped label with host markers and footnotes already removed
++    # (the scraper writes them to team_text_clean); team_clean is the normalised match key.
++    df["team_original"] = df["team_text_clean"].astype("string").str.strip()
+     df["team_clean"] = df["team_text_clean"].map(normalize_text).astype("object")
+     df["noc_code"] = df["noc_code"].map(normalize_text).astype("object").str.upper()
+     df["games_year"] = pd.to_numeric(df["games_year"], errors="coerce")
+@@ -154,6 +158,7 @@ def clean_medals(parsed: pd.DataFrame, mapping: pd.DataFrame, games_label: str =
+     _drop(conflicting, "conflicting_duplicate",
+           "reject every row of a (Games, team) with different counts", "games_year+team")
+ 
++    df = _with_rank_clean(df)
+     df = apply_team_mapping(df, mapping, noc_col="noc_code", team_col="team_clean")
+     teams_without_country = int((df["mapping_type"] == "no_current_country").sum())
+     log_step(step, "country_code", "MV-6 no_current_country rows kept with empty country_code",
+@@ -161,13 +166,46 @@ def clean_medals(parsed: pd.DataFrame, mapping: pd.DataFrame, games_label: str =
+ 
+     df["host_flag"] = df["host_flag"].astype(str).str.strip().str.lower().map(
+         {"true": True, "false": False}).astype("boolean")
+-    out = df[CLEAN_COLUMNS].sort_values(["games_year", "team_clean"], kind="stable").reset_index(drop=True)
++    # Stable sort on the Games only: inside a Games the rows keep the medal table's order,
++    # which is the rank order the source page prints.
++    out = df[CLEAN_COLUMNS].sort_values("games_year", kind="stable").reset_index(drop=True)
+     if len(out) + rejected_total != n_raw:
+         raise CleaningError(
+             f"{step}: raw {n_raw} != final {len(out)} + rejected {rejected_total}")
+     return out
+ 
+ 
++def clean_rank_values(ranks: pd.Series) -> pd.Series:
++    """Return numeric ranks, a tie for a blank cell, and nothing for a dash.
++
++    A numeric cell keeps its value. A blank cell is a published tie, so it takes the last
++    numeric rank above it. A non-numeric cell such as an en dash stays missing and does not
++    break the chain: the ranks after it are not shifted.
++    """
++    raw = ranks.astype("string").str.strip()
++    numeric = pd.to_numeric(raw, errors="coerce")
++    empty = raw.isna() | raw.eq("")
++    non_numeric = (~empty) & numeric.isna()
++
++    cleaned = numeric.copy()
++    cleaned[non_numeric] = pd.NA
++    cleaned = cleaned.ffill()
++    cleaned[non_numeric] = pd.NA
++    return cleaned.astype("float64")
++
++
++def _with_rank_clean(df: pd.DataFrame) -> pd.DataFrame:
++    """Add rank_clean per Games, in the medal table's own row order."""
++    frame = df.copy()
++    frame["rank_clean"] = (frame.groupby("games_year", group_keys=False)["rank_raw"]
++                           .apply(clean_rank_values))
++    raw = frame["rank_raw"].astype("string").str.strip()
++    blanks = int((raw.isna() | raw.eq("")).sum())
++    LOGGER.info("rank_clean: %d blank ranks tied to the previous rank, %d left missing",
++                max(blanks - int(frame["rank_clean"].isna().sum()), 0), int(frame["rank_clean"].isna().sum()))
++    return frame
++
++
+ def check_reconciliation(source: str, raw: int, final: int, rejected: int) -> dict[str, Any]:
+   
+     difference = raw - final - rejected
+@@ -189,6 +227,17 @@ def clean_stage(offline: bool = True, download: bool = False, sample_n: int | No
+                 **_: Any) -> dict[str, Any]:
+     interim = _p(str(get("paths", "interim")))
+     rejected_dir = _p(str(get("paths", "rejected")))
++    # A sample run reads the sampled raw tables and writes every output, reject file and
++    # changelog row below a ``sample/`` subfolder, so it can never overwrite production.
++    sample_mode = sample_n is not None
++    out_interim = interim / "sample" if sample_mode else interim
++    reports_dir = _p(str(get("paths", "reports")))
++    if sample_mode:
++        out_interim.mkdir(parents=True, exist_ok=True)
++        rejected_dir = rejected_dir / "sample"
++        reports_dir = reports_dir / "sample"
++        reports_dir.mkdir(parents=True, exist_ok=True)
++    set_changelog_path(reports_dir / "cleaning_changelog.csv")
+     reset_changelog()
+     for source in [*WB_SOURCES, MEDALS_SOURCE]:
+         reset_rejected(source, rejected_dir)
+@@ -201,21 +250,29 @@ def clean_stage(offline: bool = True, download: bool = False, sample_n: int | No
+     api_codes = set(pd.read_csv(interim / "country_crosswalk.csv", encoding="utf-8-sig")["cca3"])
+     overrides = dict(get("cleaning", "wb_code_overrides"))
+     for source, raw_name in WB_SOURCES.items():
+-        raw = pd.read_csv(interim / raw_name)
++        raw_path = interim / raw_name
++        if sample_mode:
++            sampled = raw_path.with_name(f"{raw_path.stem}_sample{raw_path.suffix}")
++            if sampled.exists():
++                raw_path = sampled
++        raw = pd.read_csv(raw_path)
+         aggregates = aggregate_codes(metadata, raw["Country Code"].tolist(), api_codes)
+         clean = clean_worldbank(raw, source, aggregates, overrides, rejected_dir)
+-        out_path = interim / raw_name.replace("_raw.csv", "_clean_wide.csv")
++        out_path = out_interim / raw_name.replace("_raw.csv", "_clean_wide.csv")
+         clean.to_csv(out_path, index=False, encoding="utf-8")
+         summary["reconciliation"].append(check_reconciliation(
+             source, len(raw), len(clean), _rejected_count(source, rejected_dir)))
+         before_after[source] = (raw, clean)
+ 
+  
+-    parsed = load_parsed_medals()
+-    if sample_n:
+-        parsed = parsed.groupby("games_year", sort=True).head(sample_n).reset_index(drop=True)
++    parsed_dir = interim / "medals_parsed"
++    if sample_mode and (parsed_dir / "sample").exists():
++        parsed_dir = parsed_dir / "sample"
++    # The download stage decides what a sample covers (its first N Games editions), so the
++    # cleaning stage cleans exactly the rows it was handed and reconciles against them.
++    parsed = load_parsed_medals(parsed_dir)
+     mapping = team_mapping_stage(parsed)
+-    out_dir = interim / "medals_clean"
++    out_dir = out_interim / "medals_clean"
+     out_dir.mkdir(parents=True, exist_ok=True)
+     for old in out_dir.glob("games_*.csv"):
+         old.unlink()
+@@ -228,11 +285,14 @@ def clean_stage(offline: bool = True, download: bool = False, sample_n: int | No
+         MEDALS_SOURCE, len(parsed), final_rows, _rejected_count(MEDALS_SOURCE, rejected_dir)))
+ 
+   
+-    from .cleaning_figures import make_figures
+-    summary["figures"] = make_figures(before_after)
++    # The stacked cleaned table is what figures.py and cleaning_figures.py both read.
++    cleaned_all.to_csv(out_interim / "medals_clean.csv", index=False, encoding="utf-8")
++
++    from .cleaning_figures import make_cleaning_figures
++    summary["figures"] = make_cleaning_figures(sample_n=sample_n)
+ 
+     pd.DataFrame(summary["reconciliation"]).to_csv(
+-        _p(str(get("paths", "reports")), "cleaning_reconciliation.csv"), index=False, encoding="utf-8")
++        reports_dir / "cleaning_reconciliation.csv", index=False, encoding="utf-8")
+     LOGGER.info("clean stage finished: %s", summary["reconciliation"])
+     return summary
+ 
+diff --git a/src/cleaning_utils.py b/src/cleaning_utils.py
+index 7cf7964..545fbaa 100644
+--- a/src/cleaning_utils.py
++++ b/src/cleaning_utils.py
+@@ -17,9 +17,26 @@ CHANGELOG_COLUMNS = [
+ REJECT_REASON = "reject_reason"
+ 
+ 
++def get_project_path(key: str) -> Path:
++    """Resolve a configured path section (``reports``, ``rejected``, ...) under the project root."""
++    return PROJECT_ROOT / str(get("paths", key))
++
++
++# Sample runs redirect the changelog below ``reports/sample`` so a sample run never
++# writes into the production reports folder. ``None`` means the production path.
++_CHANGELOG_OVERRIDE: Path | None = None
++
++
++def set_changelog_path(path: Path | None) -> None:
++    """Point the cleaning changelog at another file, or back at the production one."""
++    global _CHANGELOG_OVERRIDE
++    _CHANGELOG_OVERRIDE = Path(path) if path is not None else None
++
++
+ def changelog_path() -> Path:
+-    
+-    return PROJECT_ROOT / str(get("paths", "reports")) / "cleaning_changelog.csv"
++    if _CHANGELOG_OVERRIDE is not None:
++        return _CHANGELOG_OVERRIDE
++    return get_project_path("reports") / "cleaning_changelog.csv"
+ 
+ 
+ def rejected_path(source: str, rejected_dir: Path | None = None) -> Path:
+@@ -37,10 +54,20 @@ def reset_changelog(path: Path | None = None) -> Path:
+ 
+ 
+ def reset_rejected(source: str, rejected_dir: Path | None = None) -> None:
+-    
++    """Clear a reject file for a new run but keep it, header included.
++
++    The pack requires that rejected rows are never deleted. Truncating to the header keeps an
++    empty reject file as evidence that nothing was dropped this run, and keeps the folder
++    stable between runs.
++    """
+     target = rejected_path(source, rejected_dir)
+-    if target.exists():
+-        target.unlink()
++    if not target.exists():
++        return
++    try:
++        header = pd.read_csv(target, nrows=0)
++        header.to_csv(target, index=False, encoding="utf-8")
++    except (pd.errors.EmptyDataError, OSError):
++        target.write_text("", encoding="utf-8")
+ 
+ 
+ def log_step(step: str, column: str, rule: str, rows_affected: int,
+@@ -58,7 +85,16 @@ def log_step(step: str, column: str, rule: str, rows_affected: int,
+         "after": after,
+         "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+     }], columns=CHANGELOG_COLUMNS)
+-    row.to_csv(target, mode="a", header=False, index=False, encoding="utf-8")
++    # One row per (step, column, rule): a repeated run updates the evidence instead of
++    # appending a duplicate line, so the changelog stays readable at the defense.
++    existing = pd.read_csv(target, dtype="object")
++    if not existing.empty:
++        same = (existing["step"].astype("string").eq(step)
++                & existing["column"].astype("string").eq(column)
++                & existing["rule"].astype("string").eq(rule))
++        existing = existing.loc[~same]
++    combined = pd.concat([existing, row], ignore_index=True)
++    combined.to_csv(target, index=False, encoding="utf-8")
+     LOGGER.info("changelog step=%s column=%s rule=%s rows=%d before=%s after=%s",
+                 step, column, rule, rows_affected, before, after)
+ 
+diff --git a/src/figures.py b/src/figures.py
+index 3ea2959..fcc1b17 100644
+--- a/src/figures.py
++++ b/src/figures.py
+@@ -152,6 +152,22 @@ def _read_merge_log() -> list[dict[str, Any]]:
+     return json.loads(path.read_text(encoding="utf-8"))
+ 
+ 
++def _sample_safe(func, *args, **kwargs) -> dict[str, Any]:
++    """Run a figure, or record that the sample slice has no rows for it instead of failing."""
++    try:
++        return func(*args, **kwargs)
++    except (MissingDependencyError, TypeError, ValueError) as error:
++        LOGGER.warning("Sample run: skipped %s (%s)", func.__name__, error)
++        return {"skipped": f"{func.__name__} had no plottable rows in the sample slice ({error})"}
++
++
++def _finding(entry: dict[str, Any], builder) -> str:
++    """Render a finding, or say the figure was skipped, so sample notes stay honest."""
++    if entry.get("skipped"):
++        return f"Skipped in this sample run: {entry['skipped']}"
++    return builder(entry)
++
++
+ def write_visualization_notes(
+     cleaning: dict[str, Any],
+     merge_log: list[dict[str, Any]],
+@@ -190,23 +206,38 @@ def write_visualization_notes(
+         "",
+         "## Figure 4: Egypt medals",
+         "",
+-        f"Egypt has {egypt['medals']} mapped medals across {egypt['games']} Games "
+-        f"({egypt['first_year']}–{egypt['last_year']}); "
+-        + (
+-            "1960 United Arab Republic is included through the configured historical-to-current mapping."
+-            if egypt["uar_included"]
+-            else "1960 United Arab Republic is not included because its mapping is still unresolved."
++        _finding(
++            egypt,
++            lambda entry: (
++                f"Egypt has {entry['medals']} mapped medals across {entry['games']} Games "
++                f"({entry['first_year']}–{entry['last_year']}); "
++                + (
++                    "1960 United Arab Republic is included through the configured historical-to-current mapping."
++                    if entry["uar_included"]
++                    else "1960 United Arab Republic is not included because its mapping is still unresolved."
++                )
++            ),
+         ),
+         "",
+         "## Figure 5: Medals versus GDP",
+         "",
+-        f"The log-log scatter plots {gdp['plotted_rows']} country rows and excludes "
+-        f"{gdp['dropped_rows']} with missing, zero, negative or non-finite GDP/medal values.",
++        _finding(
++            gdp,
++            lambda entry: (
++                f"The log-log scatter plots {entry['plotted_rows']} country rows and excludes "
++                f"{entry['dropped_rows']} with missing, zero, negative or non-finite GDP/medal values."
++            ),
++        ),
+         "",
+         "## Figure 6: Medals per million",
+         "",
+-        f"The selected Games' top country is {efficiency['top_country']} at "
+-        f"{efficiency['top_value']:.3f} medals per million people; {efficiency['top_n']} eligible countries are shown.",
++        _finding(
++            efficiency,
++            lambda entry: (
++                f"The selected Games' top country is {entry['top_country']} at "
++                f"{entry['top_value']:.3f} medals per million people; {entry['top_n']} eligible countries are shown."
++            ),
++        ),
+         "",
+     ]
+     path = output_path or (PROJECT_ROOT / str(get("paths", "reports")) / "visualization_notes.md")
+@@ -237,9 +268,14 @@ def make_all_figures(sample_n: int | None = None, **_: object) -> None:
+ 
+         write_figure_3(merge_log, merge_figure)
+     games_year = int(get("figure_games_year"))
+-    egypt = _make_egypt_figure(final_dir, output_dir)
+-    gdp = _make_gdp_figure(final_dir, games_year, output_dir)
+-    efficiency = _make_efficiency_figure(final_dir, games_year, output_dir)
++    if sample_n is not None:
++        egypt = _sample_safe(_make_egypt_figure, final_dir, output_dir)
++        gdp = _sample_safe(_make_gdp_figure, final_dir, games_year, output_dir)
++        efficiency = _sample_safe(_make_efficiency_figure, final_dir, games_year, output_dir)
++    else:
++        egypt = _make_egypt_figure(final_dir, output_dir)
++        gdp = _make_gdp_figure(final_dir, games_year, output_dir)
++        efficiency = _make_efficiency_figure(final_dir, games_year, output_dir)
+     notes_path = write_visualization_notes(
+         cleaning, merge_log, egypt, gdp, efficiency, output_path=notes_path
+     )
+diff --git a/src/scrape_medals.py b/src/scrape_medals.py
+index 3a221e0..1f09754 100644
+--- a/src/scrape_medals.py
++++ b/src/scrape_medals.py
+@@ -600,6 +600,11 @@ def extract_layout_type3(table: Tag, meta: dict[str, Any]) -> list[dict[str, Any
+ def parse_page(html: bytes | str, meta: dict[str, Any] | pd.Series) -> pd.DataFrame:
+     """Parse one medal table into the exact text-preserving parsed schema."""
+     page = meta.to_dict() if isinstance(meta, pd.Series) else dict(meta)
++    if isinstance(html, (bytes, bytearray)):
++        # Wikipedia serves UTF-8 and the cached pages are UTF-8. Decode explicitly so a page
++        # fragment without a <meta charset> declaration cannot be guessed as windows-1252,
++        # which turns footnote markers such as the double dagger into mojibake.
++        html = bytes(html).decode("utf-8", errors="replace")
+     soup = BeautifulSoup(html, "lxml")
+     medal_tables = [
+         table for table in soup.find_all("table", class_=re.compile(r"wikitable"))
+diff --git a/src/team_mapping.py b/src/team_mapping.py
+index 56d0fcb..3563971 100644
+--- a/src/team_mapping.py
++++ b/src/team_mapping.py
+@@ -59,7 +59,10 @@ def build_team_mapping() -> pd.DataFrame:
+         raise ValueError(f"country_crosswalk.csv must contain {sorted(needed)}")
+     for col in ["cioc", "cca3"]:
+         crosswalk[col] = crosswalk[col].str.strip().str.upper()
+-    if crosswalk["cioc"].dropna().duplicated().any():
++    # A crosswalk row without a CIOC code cannot map a team, and a null merge key makes the
++    # join ambiguous, so those rows are dropped before the many-to-one check.
++    crosswalk = crosswalk.dropna(subset=["cioc"]).copy()
++    if crosswalk["cioc"].duplicated().any():
+         raise ValueError("Duplicate CIOC codes in country_crosswalk.csv")
+     name_col = "country_name" if "country_name" in crosswalk.columns else None
+     cols = ["cioc", "cca3"] + ([name_col] if name_col else [])
+@@ -73,10 +76,10 @@ def build_team_mapping() -> pd.DataFrame:
+     mapped.loc[no_match, "note"] = "No direct CIOC match; historical/team case reviewed explicitly"
+ 
+   
++    # Reviewed decisions that the crosswalk cannot make on its own. Ceylon, Formosa and Taiwan
++    # are deliberately absent: the reviewed table in data/interim/team_mapping.csv keeps them
++    # unmapped, and adding a code here would silently put them into the country-level rankings.
+     decisions = {
+-        "CEY": ("LKA", "renamed", "Ceylon; historical name for Sri Lanka"),
+-        "RCF": ("TWN", "renamed", "Formosa; historical NOC label mapped to Taiwan per project decision"),
+-        "TWN": ("TWN", "same", "Taiwan; project country-code convention"),
+         "EUA": ("DEU", "successor", "United Team of Germany; reunified Germany"),
+         "FRG": ("DEU", "successor", "West Germany; reunified Germany"),
+         "GDR": ("DEU", "successor", "East Germany; reunified Germany"),
+@@ -121,6 +124,175 @@ def build_team_mapping() -> pd.DataFrame:
+     return result
+ 
+ 
++# ---------------------------------------------------------------------------
++# The cleaning stage (R4) calls these three. They are the contract between
++# src/clean.py and the reviewed mapping table in data/interim/team_mapping.csv.
++# ---------------------------------------------------------------------------
++
++PARSED_COLUMNS = [
++    "games_year", "rank_raw", "team_raw", "team_text_clean", "noc_code",
++    "gold", "silver", "bronze", "total_raw", "host_flag", "source_layout",
++]
++
++MAPPING_COLUMNS = ["team_original", "noc_code", "games_years", "country_code", "mapping_type", "note"]
++
++
++def load_parsed_medals(parsed_dir: Path | None = None) -> pd.DataFrame:
++    """Stack every parsed per-Games table into one frame, in Games order."""
++    interim = _path("interim", "data/interim")
++    directory = Path(parsed_dir) if parsed_dir else interim / "medals_parsed"
++    files = sorted(directory.glob("games_*.csv"))
++    if not files:
++        raise FileNotFoundError(f"No games_*.csv files found in {directory}")
++    required = set(PARSED_COLUMNS) - {"games_year"}
++    frames = []
++    for file in files:
++        frame = pd.read_csv(file, encoding="utf-8-sig")
++        missing = required - set(frame.columns)
++        if missing:
++            raise ValueError(f"{file.name} missing columns: {sorted(missing)}")
++        if "games_year" not in frame.columns:
++            frame = frame.assign(games_year=int(file.stem.split("_")[1]))
++        frames.append(frame[PARSED_COLUMNS])
++    parsed = pd.concat(frames, ignore_index=True)
++    parsed["games_year"] = pd.to_numeric(parsed["games_year"], errors="coerce")
++    parsed = parsed.dropna(subset=["games_year"]).copy()
++    parsed["games_year"] = parsed["games_year"].astype(int)
++    # Keep each table's own row order (that order is the published rank order); only make
++    # sure the Games themselves are in chronological order.
++    parsed = parsed.sort_values("games_year", kind="stable").reset_index(drop=True)
++    LOGGER.info("Loaded %d parsed medal rows from %d Games tables", len(parsed), len(files))
++    return parsed
++
++
++def _merge_saved_decisions(generated: pd.DataFrame, mapping_path: Path) -> pd.DataFrame:
++    """Combine the decisions generated from sources and config with the saved review file.
++
++    The generated table wins: a decision that config.yaml states explicitly (RAU -> EGY, for
++    example) must replace whatever an earlier run saved. Rows that only exist in the saved
++    file are kept, so a team the current inventory no longer lists is not silently dropped.
++    """
++    generated = generated.copy()
++    if not Path(mapping_path).exists():
++        return generated
++    saved = pd.read_csv(mapping_path, dtype="string")
++    if saved.empty:
++        return generated
++    for column in MAPPING_COLUMNS:
++        if column not in saved.columns:
++            saved[column] = pd.NA
++    saved = saved[MAPPING_COLUMNS].copy()
++    for column in MAPPING_COLUMNS:
++        generated[column] = generated[column].astype("string")
++        saved[column] = saved[column].astype("string")
++
++    key = ["team_original", "noc_code"]
++    only_saved = saved.merge(generated[key].drop_duplicates(), on=key, how="left", indicator=True)
++    only_saved = only_saved.loc[only_saved["_merge"].eq("left_only"), MAPPING_COLUMNS]
++    merged = pd.concat([generated[MAPPING_COLUMNS], only_saved], ignore_index=True)
++    return merged.drop_duplicates(subset=key, keep="first").reset_index(drop=True)
++
++
++def _apply_config_decisions(mapping: pd.DataFrame) -> pd.DataFrame:
++    """Overlay config.yaml -> cleaning.manual_team_mappings on the mapping."""
++    mapping = mapping.copy()
++    manual = get("cleaning", "manual_team_mappings") or {}
++    for noc, decision in manual.items():
++        mask = mapping["noc_code"].astype("string").str.upper().eq(str(noc).upper())
++        if not mask.any():
++            continue
++        mapping.loc[mask, "country_code"] = decision.get("country_code")
++        mapping.loc[mask, "mapping_type"] = decision.get("mapping_type", "successor")
++        mapping.loc[mask, "note"] = decision.get("note", mapping.loc[mask, "note"])
++    mapping.loc[mapping["mapping_type"].astype("string").eq("no_current_country"), "country_code"] = pd.NA
++    return mapping
++
++
++def team_mapping_stage(parsed: pd.DataFrame) -> pd.DataFrame:
++    """Return the reviewed team mapping, rebuilt from sources and config, checked against parsed teams."""
++    interim = _path("interim", "data/interim")
++    mapping_path = interim / "team_mapping.csv"
++
++    generated = build_team_mapping()
++    generated = _apply_config_decisions(generated)
++    mapping = _merge_saved_decisions(generated, mapping_path)
++    mapping = _apply_config_decisions(mapping)
++    mapping[MAPPING_COLUMNS].to_csv(mapping_path, index=False, encoding="utf-8")
++
++    parsed_teams = set(parsed["team_text_clean"].astype("string").str.strip().dropna())
++    known = set(mapping["team_original"].dropna())
++    unmatched = sorted(parsed_teams - known)
++    if unmatched:
++        LOGGER.warning("Parsed teams with no reviewed mapping row: %s", unmatched)
++    LOGGER.info(
++        "Team mapping: %d reviewed teams, %d parsed teams, %d without a mapping",
++        len(mapping), len(parsed_teams), len(unmatched),
++    )
++    return mapping.reset_index(drop=True)
++
++
++def apply_team_mapping(df: pd.DataFrame, mapping: pd.DataFrame,
++                       noc_col: str = "noc_code", team_col: str = "team_clean") -> pd.DataFrame:
++    """Attach country_code and mapping_type from the reviewed table.
++
++    Exact match on (team name, NOC code) first, then team name alone, then NOC code alone
++    when that code maps to a single decision. Anything still unmatched is kept and labelled
++    ``no_current_country`` with an empty code: a team is never dropped and a country is
++    never guessed.
++    """
++    keys = mapping[["team_original", "noc_code", "country_code", "mapping_type"]].copy()
++    keys["team_original"] = keys["team_original"].astype("string").str.strip()
++    keys["noc_code"] = keys["noc_code"].astype("string").str.strip().str.upper()
++
++    out = df.copy()
++    out["_team_key"] = out[team_col].astype("string").str.strip()
++    out["_noc_key"] = out[noc_col].astype("string").str.strip().str.upper()
++    out["_row"] = range(len(out))
++
++    def _merge(left: pd.DataFrame, right: pd.DataFrame, on: list[str]) -> pd.DataFrame:
++        right = right.drop_duplicates(subset=on)
++        return left.merge(right, on=on, how="left", suffixes=("", "_map"))
++
++    work = out.merge(
++        keys.rename(columns={"team_original": "_team_key", "noc_code": "_noc_key"}),
++        on=["_team_key", "_noc_key"], how="left", validate="many_to_one",
++    )
++
++    missing = work["mapping_type"].isna()
++    if missing.any():
++        by_team = keys.drop_duplicates(subset=["team_original"]).rename(columns={"team_original": "_team_key"})
++        fill_team = work.loc[missing, ["_team_key"]].merge(by_team[["_team_key", "country_code", "mapping_type"]],
++                                                          on="_team_key", how="left")
++        work.loc[missing, ["country_code", "mapping_type"]] = fill_team[["country_code", "mapping_type"]].to_numpy()
++
++    missing = work["mapping_type"].isna()
++    if missing.any():
++        by_noc = keys.drop_duplicates(subset=["noc_code"]).rename(columns={"noc_code": "_noc_key"})
++        unique_noc = by_noc[~by_noc["_noc_key"].duplicated(keep=False)]
++        fill_noc = work.loc[missing, ["_noc_key"]].merge(unique_noc[["_noc_key", "country_code", "mapping_type"]],
++                                                        on="_noc_key", how="left")
++        work.loc[missing, ["country_code", "mapping_type"]] = fill_noc[["country_code", "mapping_type"]].to_numpy()
++
++    unmatched = int(work["mapping_type"].isna().sum())
++    if unmatched:
++        teams = sorted(work.loc[work["mapping_type"].isna(), "_team_key"].dropna().unique())
++        LOGGER.warning("Kept %d rows with no reviewed mapping (labelled no_current_country): %s", unmatched, teams[:10])
++        work.loc[work["mapping_type"].isna(), "mapping_type"] = "no_current_country"
++
++    work.loc[work["mapping_type"].eq("no_current_country"), "country_code"] = pd.NA
++    work["country_code"] = work["country_code"].astype("object")
++    work["mapping_type"] = work["mapping_type"].astype("object")
++
++    matched = int((work["mapping_type"] != "no_current_country").sum())
++    log_step("Team mapping", "country_code", "MV-6 attach reviewed country_code and mapping_type",
++             matched, len(work), len(work))
++
++    work = work.sort_values("_row").drop(columns=["_team_key", "_noc_key", "_row"]).reset_index(drop=True)
++    if len(work) != len(df):
++        raise ValueError("apply_team_mapping changed the row count")
++    return work
++
++
+ def main() -> None:
+     result = build_team_mapping()
+     print(f"Team mapping written: {len(result)} teams")

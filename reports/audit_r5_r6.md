@@ -11,7 +11,7 @@
 - R4 writes 1431 cleaned medal rows with zero medal-clean rejections.
 - R5 transformation runs: `indicators_long.csv` contains 14388 long rows and `medals_stacked.csv` contains 1431 rows.
 - Cleaning Figures 1 and 2 exist in `reports/figures`.
-- Stale `data/interim/medals_cleaned/` was not used or deleted.
+- The stale `data/interim/medals_cleaned/` folder was removed after the audit.
 
 ## Broken or not yet available
 

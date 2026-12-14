@@ -1,42 +1,42 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-1976,Soviet Union,Soviet Union,,no_current_country,1.0,49,41,35,125,False
-1976,East Germany,East Germany,DEU,successor,2.0,40,25,25,90,False
-1976,United States,United States,,no_current_country,3.0,34,35,25,94,False
-1976,West Germany,West Germany,DEU,successor,4.0,10,12,17,39,False
-1976,Japan,Japan,,no_current_country,5.0,9,6,10,25,False
-1976,Poland,Poland,,no_current_country,6.0,7,6,13,26,False
-1976,Bulgaria,Bulgaria,,no_current_country,7.0,6,9,7,22,False
-1976,Cuba,Cuba,,no_current_country,8.0,6,4,3,13,False
-1976,Romania,Romania,,no_current_country,9.0,4,9,14,27,False
-1976,Hungary,Hungary,,no_current_country,10.0,4,5,13,22,False
-1976,Finland,Finland,,no_current_country,11.0,4,2,0,6,False
-1976,Sweden,Sweden,,no_current_country,12.0,4,1,0,5,False
-1976,Great Britain,Great Britain,,no_current_country,13.0,3,5,5,13,False
-1976,Italy,Italy,,no_current_country,14.0,2,7,4,13,False
-1976,France,France,,no_current_country,15.0,2,3,4,9,False
-1976,Yugoslavia,Yugoslavia,,no_current_country,16.0,2,3,3,8,False
-1976,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,2,2,4,8,False
-1976,New Zealand,New Zealand,,no_current_country,18.0,2,1,1,4,False
-1976,South Korea,South Korea,,no_current_country,19.0,1,1,4,6,False
-1976,Switzerland,Switzerland,,no_current_country,20.0,1,1,2,4,False
-1976,Jamaica,Jamaica,,no_current_country,21.0,1,1,0,2,False
-1976,North Korea,North Korea,,no_current_country,,1,1,0,2,False
-1976,Norway,Norway,,no_current_country,,1,1,0,2,False
-1976,Denmark,Denmark,,no_current_country,24.0,1,0,2,3,False
-1976,Mexico,Mexico,,no_current_country,25.0,1,0,1,2,False
-1976,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,26.0,1,0,0,1,False
-1976,Canada,Canada,,no_current_country,27.0,0,5,6,11,True
-1976,Belgium,Belgium,,no_current_country,28.0,0,3,3,6,False
-1976,Netherlands,Netherlands,,no_current_country,29.0,0,2,3,5,False
-1976,Portugal,Portugal,,no_current_country,30.0,0,2,0,2,False
-1976,Spain,Spain,,no_current_country,,0,2,0,2,False
-1976,Australia,Australia,,no_current_country,32.0,0,1,4,5,False
-1976,Iran,Iran,,no_current_country,33.0,0,1,1,2,False
-1976,Mongolia,Mongolia,,no_current_country,34.0,0,1,0,1,False
-1976,Venezuela,Venezuela,,no_current_country,,0,1,0,1,False
-1976,Brazil,Brazil,,no_current_country,36.0,0,0,2,2,False
-1976,Austria,Austria,,no_current_country,37.0,0,0,1,1,False
-1976,Bermuda,Bermuda,,no_current_country,,0,0,1,1,False
-1976,Pakistan,Pakistan,,no_current_country,,0,0,1,1,False
-1976,Puerto Rico,Puerto Rico,,no_current_country,,0,0,1,1,False
-1976,Thailand,Thailand,,no_current_country,,0,0,1,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+1976,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,49,41,35,125,False
+1976,East Germany,East Germany,DEU,successor,2.0,2.0,40,25,25,90,False
+1976,United States,United States,USA,same,3.0,3.0,34,35,25,94,False
+1976,West Germany,West Germany,DEU,successor,4.0,4.0,10,12,17,39,False
+1976,Japan,Japan,JPN,same,5.0,5.0,9,6,10,25,False
+1976,Poland,Poland,POL,same,6.0,6.0,7,6,13,26,False
+1976,Bulgaria,Bulgaria,BGR,same,7.0,7.0,6,9,7,22,False
+1976,Cuba,Cuba,CUB,same,8.0,8.0,6,4,3,13,False
+1976,Romania,Romania,ROU,same,9.0,9.0,4,9,14,27,False
+1976,Hungary,Hungary,HUN,same,10.0,10.0,4,5,13,22,False
+1976,Finland,Finland,FIN,same,11.0,11.0,4,2,0,6,False
+1976,Sweden,Sweden,SWE,same,12.0,12.0,4,1,0,5,False
+1976,Great Britain,Great Britain,GBR,same,13.0,13.0,3,5,5,13,False
+1976,Italy,Italy,ITA,same,14.0,14.0,2,7,4,13,False
+1976,France,France,FRA,same,15.0,15.0,2,3,4,9,False
+1976,Yugoslavia,Yugoslavia,,no_current_country,16.0,16.0,2,3,3,8,False
+1976,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17.0,2,2,4,8,False
+1976,New Zealand,New Zealand,NZL,same,18.0,18.0,2,1,1,4,False
+1976,South Korea,South Korea,KOR,same,19.0,19.0,1,1,4,6,False
+1976,Switzerland,Switzerland,CHE,same,20.0,20.0,1,1,2,4,False
+1976,Jamaica,Jamaica,JAM,same,21.0,21.0,1,1,0,2,False
+1976,North Korea,North Korea,PRK,same,,21.0,1,1,0,2,False
+1976,Norway,Norway,NOR,same,,21.0,1,1,0,2,False
+1976,Denmark,Denmark,DNK,same,24.0,24.0,1,0,2,3,False
+1976,Mexico,Mexico,MEX,same,25.0,25.0,1,0,1,2,False
+1976,Trinidad and Tobago,Trinidad and Tobago,TTO,same,26.0,26.0,1,0,0,1,False
+1976,Canada,Canada,CAN,same,27.0,27.0,0,5,6,11,True
+1976,Belgium,Belgium,BEL,same,28.0,28.0,0,3,3,6,False
+1976,Netherlands,Netherlands,NLD,same,29.0,29.0,0,2,3,5,False
+1976,Portugal,Portugal,PRT,same,30.0,30.0,0,2,0,2,False
+1976,Spain,Spain,ESP,same,,30.0,0,2,0,2,False
+1976,Australia,Australia,AUS,same,32.0,32.0,0,1,4,5,False
+1976,Iran,Iran,IRN,same,33.0,33.0,0,1,1,2,False
+1976,Mongolia,Mongolia,MNG,same,34.0,34.0,0,1,0,1,False
+1976,Venezuela,Venezuela,VEN,same,,34.0,0,1,0,1,False
+1976,Brazil,Brazil,BRA,same,36.0,36.0,0,0,2,2,False
+1976,Austria,Austria,AUT,same,37.0,37.0,0,0,1,1,False
+1976,Bermuda,Bermuda,BMU,same,,37.0,0,0,1,1,False
+1976,Pakistan,Pakistan,PAK,same,,37.0,0,0,1,1,False
+1976,Puerto Rico,Puerto Rico,PRI,same,,37.0,0,0,1,1,False
+1976,Thailand,Thailand,THA,same,,37.0,0,0,1,1,False

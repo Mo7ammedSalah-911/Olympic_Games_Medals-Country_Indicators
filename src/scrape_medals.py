@@ -600,6 +600,11 @@ def extract_layout_type3(table: Tag, meta: dict[str, Any]) -> list[dict[str, Any
 def parse_page(html: bytes | str, meta: dict[str, Any] | pd.Series) -> pd.DataFrame:
     """Parse one medal table into the exact text-preserving parsed schema."""
     page = meta.to_dict() if isinstance(meta, pd.Series) else dict(meta)
+    if isinstance(html, (bytes, bytearray)):
+        # Wikipedia serves UTF-8 and the cached pages are UTF-8. Decode explicitly so a page
+        # fragment without a <meta charset> declaration cannot be guessed as windows-1252,
+        # which turns footnote markers such as the double dagger into mojibake.
+        html = bytes(html).decode("utf-8", errors="replace")
     soup = BeautifulSoup(html, "lxml")
     medal_tables = [
         table for table in soup.find_all("table", class_=re.compile(r"wikitable"))

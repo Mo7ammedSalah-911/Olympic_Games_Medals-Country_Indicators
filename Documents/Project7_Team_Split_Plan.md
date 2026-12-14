@@ -34,14 +34,14 @@ The work is divided by **pipeline stage**, not by arbitrary pieces. Each member 
 > 5. **Buddy review.** Everyone reviews someone else's code and can explain it. The defense is individual, with the code open.
 
 ## 2. The team
-| ID | Member name | Role | Stage owned |
-|---|---|---|---|
-| **R1** | .............................. | Files & Profiling Lead | Files, profiling, data quality |
-| **R2** | .............................. | API & Integration Lead | REST Countries API and merges |
-| **R3** | .............................. | Scraping & Text Lead | Scraping and text features |
-| **R4** | .............................. | Cleaning Lead | Cleaning and team mapping |
-| **R5** | .............................. | Dates & Transformation Lead | Reshaping, analysis, figures |
-| **R6** | .............................. | Validation & Publishing Lead | Validation and publishing |
+| ID | Role | Stage owned |
+|---|---|---|
+| **R1** | Files & Profiling Lead | Files, profiling, data quality |
+| **R2** | API & Integration Lead | REST Countries API and merges |
+| **R3** | Scraping & Text Lead | Scraping and text features |
+| **R4** | Cleaning Lead | Cleaning and team mapping |
+| **R5** | Dates & Transformation Lead | Reshaping, analysis, figures |
+| **R6** | Validation & Publishing Lead | Validation and publishing |
 
 ## 3. Who starts first, and who waits for whom
 The **critical path** (the chain that delays everyone if it slips):

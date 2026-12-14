@@ -33,4 +33,4 @@
 
 The REST Countries v3.1 endpoint and legacy mirror both returned HTTP API-deprecation JSON. No real country records were downloaded or invented.
 
-Do not use `data/interim/medals_cleaned/`; it is stale and remains untouched.
+`data/interim/medals_cleaned/` was stale and has been removed.

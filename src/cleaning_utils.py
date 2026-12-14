@@ -17,9 +17,26 @@ CHANGELOG_COLUMNS = [
 REJECT_REASON = "reject_reason"
 
 
+def get_project_path(key: str) -> Path:
+    """Resolve a configured path section (``reports``, ``rejected``, ...) under the project root."""
+    return PROJECT_ROOT / str(get("paths", key))
+
+
+# Sample runs redirect the changelog below ``reports/sample`` so a sample run never
+# writes into the production reports folder. ``None`` means the production path.
+_CHANGELOG_OVERRIDE: Path | None = None
+
+
+def set_changelog_path(path: Path | None) -> None:
+    """Point the cleaning changelog at another file, or back at the production one."""
+    global _CHANGELOG_OVERRIDE
+    _CHANGELOG_OVERRIDE = Path(path) if path is not None else None
+
+
 def changelog_path() -> Path:
-    
-    return PROJECT_ROOT / str(get("paths", "reports")) / "cleaning_changelog.csv"
+    if _CHANGELOG_OVERRIDE is not None:
+        return _CHANGELOG_OVERRIDE
+    return get_project_path("reports") / "cleaning_changelog.csv"
 
 
 def rejected_path(source: str, rejected_dir: Path | None = None) -> Path:
@@ -37,10 +54,20 @@ def reset_changelog(path: Path | None = None) -> Path:
 
 
 def reset_rejected(source: str, rejected_dir: Path | None = None) -> None:
-    
+    """Clear a reject file for a new run but keep it, header included.
+
+    The pack requires that rejected rows are never deleted. Truncating to the header keeps an
+    empty reject file as evidence that nothing was dropped this run, and keeps the folder
+    stable between runs.
+    """
     target = rejected_path(source, rejected_dir)
-    if target.exists():
-        target.unlink()
+    if not target.exists():
+        return
+    try:
+        header = pd.read_csv(target, nrows=0)
+        header.to_csv(target, index=False, encoding="utf-8")
+    except (pd.errors.EmptyDataError, OSError):
+        target.write_text("", encoding="utf-8")
 
 
 def log_step(step: str, column: str, rule: str, rows_affected: int,
@@ -58,7 +85,16 @@ def log_step(step: str, column: str, rule: str, rows_affected: int,
         "after": after,
         "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }], columns=CHANGELOG_COLUMNS)
-    row.to_csv(target, mode="a", header=False, index=False, encoding="utf-8")
+    # One row per (step, column, rule): a repeated run updates the evidence instead of
+    # appending a duplicate line, so the changelog stays readable at the defense.
+    existing = pd.read_csv(target, dtype="object")
+    if not existing.empty:
+        same = (existing["step"].astype("string").eq(step)
+                & existing["column"].astype("string").eq(column)
+                & existing["rule"].astype("string").eq(rule))
+        existing = existing.loc[~same]
+    combined = pd.concat([existing, row], ignore_index=True)
+    combined.to_csv(target, index=False, encoding="utf-8")
     LOGGER.info("changelog step=%s column=%s rule=%s rows=%d before=%s after=%s",
                 step, column, rule, rows_affected, before, after)
 

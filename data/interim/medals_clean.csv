@@ -1,1432 +1,1432 @@
 games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
-1896,United States,United States,USA,same,1,1,11,7,2,20,False
-1896,Greece,Greece,GRC,same,2,2,10,18,19,47,True
-1896,Germany,Germany,DEU,same,3,3,6,5,2,13,False
-1896,France,France,FRA,same,4,4,5,4,2,11,False
-1896,Great Britain,Great Britain,GBR,same,5,5,2,3,2,7,False
-1896,Hungary,Hungary,HUN,same,6,6,2,1,3,6,False
-1896,Austria,Austria,AUT,same,7,7,2,1,2,5,False
-1896,Australia,Australia,AUS,same,8,8,2,0,0,2,False
-1896,Denmark,Denmark,DNK,same,9,9,1,2,3,6,False
-1896,Switzerland,Switzerland,CHE,same,10,10,1,2,0,3,False
-1896,Mixed team,Mixed team,,no_current_country,11,11,1,0,1,2,False
-1900,France,France,FRA,same,1.0,1,31,41,40,112,True
-1900,United States,United States,USA,same,2.0,2,20,13,15,48,False
-1900,Great Britain,Great Britain,GBR,same,3.0,3,20,8,9,37,False
-1900,Belgium,Belgium,BEL,same,4.0,4,6,6,6,18,False
-1900,Switzerland,Switzerland,CHE,same,5.0,5,6,3,1,10,False
-1900,Germany,Germany,DEU,same,6.0,6,4,3,2,9,False
-1900,Italy,Italy,ITA,same,7.0,7,3,2,0,5,False
-1900,Denmark,Denmark,DNK,same,8.0,8,1,3,2,6,False
-1900,Mixed team,Mixed team,,no_current_country,9.0,9,1,2,3,6,False
-1900,Netherlands,Netherlands,NLD,same,,9,1,2,3,6,False
-1900,Hungary,Hungary,HUN,same,11.0,11,1,2,2,5,False
-1900,Cuba,Cuba,CUB,same,12.0,12,1,1,0,2,False
-1900,Spain,Spain,ESP,same,13.0,13,1,0,0,1,False
-1900,Austria,Austria,AUT,same,14.0,14,0,3,3,6,False
-1900,Norway,Norway,NOR,same,15.0,15,0,2,3,5,False
-1900,India,India,IND,same,16.0,16,0,2,0,2,False
-1900,Bohemia,Bohemia,,no_current_country,17.0,17,0,1,1,2,False
-1900,Australia,Australia,AUS,same,18.0,18,0,0,3,3,False
-1900,Sweden,Sweden,SWE,same,19.0,19,0,0,1,1,False
-1904,United States,United States,USA,same,1,1,80,85,83,248,True
-1904,Germany,Germany,DEU,same,2,2,5,4,5,14,False
-1904,Canada,Canada,CAN,same,3,3,4,1,1,6,False
-1904,Cuba,Cuba,CUB,same,4,4,3,0,0,3,False
-1904,Hungary,Hungary,HUN,same,5,5,2,1,1,4,False
-1904,Great Britain,Great Britain,GBR,same,6,6,1,1,0,2,False
-1904,Greece,Greece,GRC,same,7,7,1,0,1,2,False
-1904,Mixed team,Mixed team,,no_current_country,8,8,1,0,0,1,False
-1908,Great Britain,Great Britain,GBR,same,1.0,1,56,51,39,146,True
-1908,United States,United States,USA,same,2.0,2,23,12,12,47,False
-1908,Sweden,Sweden,SWE,same,3.0,3,8,6,11,25,False
-1908,France,France,FRA,same,4.0,4,5,5,9,19,False
-1908,Germany,Germany,DEU,same,5.0,5,3,5,5,13,False
-1908,Hungary,Hungary,HUN,same,6.0,6,3,4,2,9,False
-1908,Canada,Canada,CAN,same,7.0,7,3,3,10,16,False
-1908,Norway,Norway,NOR,same,8.0,8,2,3,3,8,False
-1908,Italy,Italy,ITA,same,9.0,9,2,2,0,4,False
-1908,Belgium,Belgium,BEL,same,10.0,10,1,5,2,8,False
-1908,Australasia,Australasia,,no_current_country,11.0,11,1,2,2,5,False
-1908,Russian Empire,Russian Empire,,no_current_country,12.0,12,1,2,0,3,False
-1908,Finland,Finland,FIN,same,13.0,13,1,1,3,5,False
-1908,South Africa,South Africa,ZAF,same,14.0,14,1,1,0,2,False
-1908,Greece,Greece,GRC,same,15.0,15,0,3,1,4,False
-1908,Denmark,Denmark,DNK,same,16.0,16,0,2,3,5,False
-1908,Bohemia,Bohemia,,no_current_country,17.0,17,0,0,2,2,False
-1908,Netherlands,Netherlands,NLD,same,,17,0,0,2,2,False
-1908,Austria,Austria,AUT,same,19.0,19,0,0,1,1,False
-1912,United States,United States,USA,same,1.0,1,26,19,19,64,False
-1912,Sweden,Sweden,SWE,same,2.0,2,23,25,17,65,True
-1912,Great Britain,Great Britain,GBR,same,3.0,3,10,15,16,41,False
-1912,Finland,Finland,FIN,same,4.0,4,9,8,9,26,False
-1912,France,France,FRA,same,5.0,5,7,5,3,15,False
-1912,Germany,Germany,DEU,same,6.0,6,6,13,7,26,False
-1912,South Africa,South Africa,ZAF,same,7.0,7,4,2,0,6,False
-1912,Norway,Norway,NOR,same,8.0,8,3,2,5,10,False
-1912,Canada,Canada,CAN,same,9.0,9,3,2,3,8,False
-1912,Hungary,Hungary,HUN,same,,9,3,2,3,8,False
-1912,Italy,Italy,ITA,same,11.0,11,3,1,2,6,False
-1912,Australasia,Australasia,,no_current_country,12.0,12,2,2,3,7,False
-1912,Belgium,Belgium,BEL,same,13.0,13,2,1,3,6,False
-1912,Denmark,Denmark,DNK,same,14.0,14,1,6,5,12,False
-1912,Greece,Greece,GRC,same,15.0,15,1,0,1,2,False
-1912,Switzerland,Switzerland,CHE,same,16.0,16,1,0,0,1,False
-1912,Russian Empire,Russian Empire,,no_current_country,17.0,17,0,2,3,5,False
-1912,Austria,Austria,AUT,same,18.0,18,0,2,2,4,False
-1912,Netherlands,Netherlands,NLD,same,19.0,19,0,0,3,3,False
-1920,United States,United States,USA,same,1.0,1,41,27,27,95,False
-1920,Sweden,Sweden,SWE,same,2.0,2,19,20,25,64,False
-1920,Finland,Finland,FIN,same,3.0,3,15,10,9,34,False
-1920,Great Britain,Great Britain,GBR,same,4.0,4,14,15,13,42,False
-1920,Belgium,Belgium,BEL,same,5.0,5,14,11,11,36,True
-1920,Norway,Norway,NOR,same,6.0,6,13,9,9,31,False
-1920,Italy,Italy,ITA,same,7.0,7,13,5,5,23,False
-1920,France,France,FRA,same,8.0,8,9,19,13,41,False
-1920,Netherlands,Netherlands,NLD,same,9.0,9,4,2,5,11,False
-1920,Denmark,Denmark,DNK,same,10.0,10,3,9,1,13,False
-1920,South Africa,South Africa,ZAF,same,11.0,11,3,4,3,10,False
-1920,Canada,Canada,CAN,same,12.0,12,3,3,3,9,False
-1920,Switzerland,Switzerland,CHE,same,13.0,13,2,2,7,11,False
-1920,Estonia,Estonia,EST,same,14.0,14,1,2,0,3,False
-1920,Brazil,Brazil,BRA,same,15.0,15,1,1,1,3,False
-1920,Australia,Australia,AUS,same,16.0,16,0,2,1,3,False
-1920,Japan,Japan,JPN,same,17.0,17,0,2,0,2,False
-1920,Spain,Spain,ESP,same,,17,0,2,0,2,False
-1920,Greece,Greece,GRC,same,19.0,19,0,1,0,1,False
-1920,Luxembourg,Luxembourg,LUX,same,,19,0,1,0,1,False
-1920,Czechoslovakia,Czechoslovakia,,no_current_country,21.0,21,0,0,2,2,False
-1920,New Zealand,New Zealand,NZL,same,22.0,22,0,0,1,1,False
-1924,United States,United States,USA,same,1.0,1,45,27,27,99,False
-1924,Finland,Finland,FIN,same,2.0,2,14,13,10,37,False
-1924,France,France,FRA,same,3.0,3,13,15,10,38,True
-1924,Great Britain,Great Britain,GBR,same,4.0,4,9,13,12,34,False
-1924,Italy,Italy,ITA,same,5.0,5,8,3,5,16,False
-1924,Switzerland,Switzerland,CHE,same,6.0,6,7,8,10,25,False
-1924,Norway,Norway,NOR,same,7.0,7,5,2,3,10,False
-1924,Sweden,Sweden,SWE,same,8.0,8,4,13,12,29,False
-1924,Netherlands,Netherlands,NLD,same,9.0,9,4,1,5,10,False
-1924,Belgium,Belgium,BEL,same,10.0,10,3,7,3,13,False
-1924,Australia,Australia,AUS,same,11.0,11,3,1,2,6,False
-1924,Denmark,Denmark,DNK,same,12.0,12,2,5,2,9,False
-1924,Hungary,Hungary,HUN,same,13.0,13,2,3,4,9,False
-1924,Yugoslavia,Yugoslavia,,no_current_country,14.0,14,2,0,0,2,False
-1924,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,15,1,4,5,10,False
-1924,Argentina,Argentina,ARG,same,16.0,16,1,3,2,6,False
-1924,Estonia,Estonia,EST,same,17.0,17,1,1,4,6,False
-1924,South Africa,South Africa,ZAF,same,18.0,18,1,1,1,3,False
-1924,Uruguay,Uruguay,URY,same,19.0,19,1,0,0,1,False
-1924,Austria,Austria,AUT,same,20.0,20,0,3,1,4,False
-1924,Canada,Canada,CAN,same,,20,0,3,1,4,False
-1924,Poland,Poland,POL,same,22.0,22,0,1,1,2,False
-1924,Haiti,Haiti,HTI,same,23.0,23,0,0,1,1,False
-1924,Japan,Japan,JPN,same,,23,0,0,1,1,False
-1924,New Zealand,New Zealand,NZL,same,,23,0,0,1,1,False
-1924,Portugal,Portugal,PRT,same,,23,0,0,1,1,False
-1924,Romania,Romania,ROU,same,,23,0,0,1,1,False
-1928,United States,United States,USA,same,1.0,1,22,18,16,56,False
-1928,Germany,Germany,DEU,same,2.0,2,10,7,14,31,False
-1928,Finland,Finland,FIN,same,3.0,3,8,8,9,25,False
-1928,Sweden,Sweden,SWE,same,4.0,4,7,6,12,25,False
-1928,Italy,Italy,ITA,same,5.0,5,7,5,7,19,False
-1928,Switzerland,Switzerland,CHE,same,6.0,6,7,4,4,15,False
-1928,France,France,FRA,same,7.0,7,6,10,5,21,False
-1928,Netherlands,Netherlands,NLD,same,8.0,8,6,9,4,19,True
-1928,Hungary,Hungary,HUN,same,9.0,9,4,5,0,9,False
-1928,Canada,Canada,CAN,same,10.0,10,4,4,7,15,False
-1928,Great Britain,Great Britain,GBR,same,11.0,11,3,10,7,20,False
-1928,Argentina,Argentina,ARG,same,12.0,12,3,3,1,7,False
-1928,Denmark,Denmark,DNK,same,13.0,13,3,1,2,6,False
-1928,Czechoslovakia,Czechoslovakia,,no_current_country,14.0,14,2,5,2,9,False
-1928,Japan,Japan,JPN,same,15.0,15,2,2,1,5,False
-1928,Estonia,Estonia,EST,same,16.0,16,2,1,2,5,False
-1928,Egypt,Egypt,EGY,same,17.0,17,2,1,1,4,False
-1928,Austria,Austria,AUT,same,18.0,18,2,0,1,3,False
-1928,Australia,Australia,AUS,same,19.0,19,1,2,1,4,False
-1928,Norway,Norway,NOR,same,,19,1,2,1,4,False
-1928,Poland,Poland,POL,same,21.0,21,1,1,3,5,False
-1928,Yugoslavia,Yugoslavia,,no_current_country,,21,1,1,3,5,False
-1928,South Africa,South Africa,ZAF,same,23.0,23,1,0,2,3,False
-1928,India,India,IND,same,24.0,24,1,0,0,1,False
-1928,Ireland,Ireland,IRL,same,,24,1,0,0,1,False
-1928,New Zealand,New Zealand,NZL,same,,24,1,0,0,1,False
-1928,Spain,Spain,ESP,same,,24,1,0,0,1,False
-1928,Uruguay,Uruguay,URY,same,,24,1,0,0,1,False
-1928,Belgium,Belgium,BEL,same,29.0,29,0,1,2,3,False
-1928,Chile,Chile,CHL,same,30.0,30,0,1,0,1,False
-1928,Haiti,Haiti,HTI,same,,30,0,1,0,1,False
-1928,Philippines,Philippines,PHL,same,32.0,32,0,0,1,1,False
-1928,Portugal,Portugal,PRT,same,,32,0,0,1,1,False
-1932,United States,United States,USA,same,1.0,1,44,36,30,110,True
-1932,Italy,Italy,ITA,same,2.0,2,12,12,12,36,False
-1932,France,France,FRA,same,3.0,3,11,5,4,20,False
-1932,Sweden,Sweden,SWE,same,4.0,4,10,5,9,24,False
-1932,Japan,Japan,JPN,same,5.0,5,7,7,4,18,False
-1932,Hungary,Hungary,HUN,same,6.0,6,6,5,5,16,False
-1932,Germany,Germany,DEU,same,7.0,7,5,12,7,24,False
-1932,Finland,Finland,FIN,same,8.0,8,5,8,12,25,False
-1932,Great Britain,Great Britain,GBR,same,9.0,9,5,7,5,17,False
-1932,Poland,Poland,POL,same,10.0,10,3,2,4,9,False
-1932,Australia,Australia,AUS,same,11.0,11,3,1,1,5,False
-1932,Argentina,Argentina,ARG,same,12.0,12,3,1,0,4,False
-1932,Canada,Canada,CAN,same,13.0,13,2,5,9,16,False
-1932,Netherlands,Netherlands,NLD,same,14.0,14,2,5,1,8,False
-1932,South Africa,South Africa,ZAF,same,15.0,15,2,0,3,5,False
-1932,Ireland,Ireland,IRL,same,16.0,16,2,0,0,2,False
-1932,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17,1,3,2,6,False
-1932,Austria,Austria,AUT,same,18.0,18,1,1,3,5,False
-1932,India,India,IND,same,19.0,19,1,0,0,1,False
-1932,Denmark,Denmark,DNK,same,20.0,20,0,5,3,8,False
-1932,Mexico,Mexico,MEX,same,21.0,21,0,2,0,2,False
-1932,Latvia,Latvia,LVA,same,22.0,22,0,1,0,1,False
-1932,New Zealand,New Zealand,NZL,same,,22,0,1,0,1,False
-1932,Switzerland,Switzerland,CHE,same,,22,0,1,0,1,False
-1932,Philippines,Philippines,PHL,same,25.0,25,0,0,3,3,False
-1932,Belgium,Belgium,BEL,same,26.0,26,0,0,1,1,False
-1932,Spain,Spain,ESP,same,,26,0,0,1,1,False
-1932,Uruguay,Uruguay,URY,same,,26,0,0,1,1,False
-1936,Germany,Germany,DEU,same,1.0,1,38,31,32,101,True
-1936,United States,United States,USA,same,2.0,2,24,21,12,57,False
-1936,Hungary,Hungary,HUN,same,3.0,3,10,1,5,16,False
-1936,Italy,Italy,ITA,same,4.0,4,9,13,5,27,False
-1936,Finland,Finland,FIN,same,5.0,5,8,6,6,20,False
-1936,France,France,FRA,same,6.0,6,7,6,6,19,False
-1936,Sweden,Sweden,SWE,same,7.0,7,6,5,10,21,False
-1936,Japan,Japan,JPN,same,8.0,8,6,4,10,20,False
-1936,Netherlands,Netherlands,NLD,same,9.0,9,6,4,7,17,False
-1936,Austria,Austria,AUT,same,10.0,10,5,7,5,17,False
-1936,Switzerland,Switzerland,CHE,same,11.0,11,4,9,5,18,False
-1936,Great Britain,Great Britain,GBR,same,12.0,12,4,7,3,14,False
-1936,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,13,3,5,1,9,False
-1936,Argentina,Argentina,ARG,same,14.0,14,2,2,3,7,False
-1936,Estonia,Estonia,EST,same,,14,2,2,3,7,False
-1936,Egypt,Egypt,EGY,same,16.0,16,2,1,2,5,False
-1936,Canada,Canada,CAN,same,17.0,17,1,3,5,9,False
-1936,Norway,Norway,NOR,same,18.0,18,1,3,2,6,False
-1936,Turkey,Turkey,TUR,same,19.0,19,1,0,1,2,False
-1936,India,India,IND,same,20.0,20,1,0,0,1,False
-1936,New Zealand,New Zealand,NZL,same,,20,1,0,0,1,False
-1936,Poland,Poland,POL,same,22.0,22,0,4,5,9,False
-1936,Denmark,Denmark,DNK,same,23.0,23,0,2,3,5,False
-1936,Latvia,Latvia,LVA,same,24.0,24,0,1,1,2,False
-1936,Romania,Romania,ROU,same,25.0,25,0,1,0,1,False
-1936,South Africa,South Africa,ZAF,same,,25,0,1,0,1,False
-1936,Yugoslavia,Yugoslavia,,no_current_country,,25,0,1,0,1,False
-1936,Belgium,Belgium,BEL,same,28.0,28,0,0,3,3,False
-1936,Mexico,Mexico,MEX,same,,28,0,0,3,3,False
-1936,Australia,Australia,AUS,same,30.0,30,0,0,1,1,False
-1936,Philippines,Philippines,PHL,same,,30,0,0,1,1,False
-1936,Portugal,Portugal,PRT,same,,30,0,0,1,1,False
-1948,United States,United States,USA,same,1.0,1,38,27,19,84,False
-1948,Sweden,Sweden,SWE,same,2.0,2,17,11,18,46,False
-1948,France,France,FRA,same,3.0,3,11,6,15,32,False
-1948,Finland,Finland,FIN,same,4.0,4,10,8,6,24,False
-1948,Hungary,Hungary,HUN,same,5.0,5,10,5,13,28,False
-1948,Italy,Italy,ITA,same,6.0,6,9,12,10,31,False
-1948,Turkey,Turkey,TUR,same,7.0,7,6,4,2,12,False
-1948,Czechoslovakia,Czechoslovakia,,no_current_country,8.0,8,6,2,3,11,False
-1948,Switzerland,Switzerland,CHE,same,9.0,9,5,12,6,23,False
-1948,Denmark,Denmark,DNK,same,10.0,10,5,8,9,22,False
-1948,Netherlands,Netherlands,NLD,same,11.0,11,5,2,9,16,False
-1948,Great Britain,Great Britain,GBR,same,12.0,12,4,16,7,27,True
-1948,Argentina,Argentina,ARG,same,13.0,13,3,3,1,7,False
-1948,Australia,Australia,AUS,same,14.0,14,2,6,5,13,False
-1948,Belgium,Belgium,BEL,same,15.0,15,2,2,3,7,False
-1948,South Africa,South Africa,ZAF,same,16.0,16,2,2,2,6,False
-1948,Egypt,Egypt,EGY,same,17.0,17,2,2,1,5,False
-1948,Mexico,Mexico,MEX,same,18.0,18,2,1,2,5,False
-1948,Norway,Norway,NOR,same,19.0,19,1,3,3,7,False
-1948,Jamaica,Jamaica,JAM,same,20.0,20,1,2,0,3,False
-1948,Austria,Austria,AUT,same,21.0,21,1,0,3,4,False
-1948,Poland,Poland,POL,same,22.0,22,1,0,1,2,False
-1948,India,India,IND,same,23.0,23,1,0,0,1,False
-1948,Peru,Peru,PER,same,,23,1,0,0,1,False
-1948,Canada,Canada,CAN,same,25.0,25,0,2,2,4,False
-1948,Yugoslavia,Yugoslavia,,no_current_country,26.0,26,0,2,0,2,False
-1948,Portugal,Portugal,PRT,same,27.0,27,0,1,1,2,False
-1948,Uruguay,Uruguay,URY,same,,27,0,1,1,2,False
-1948,Ceylon,Ceylon,,no_current_country,29.0,29,0,1,0,1,False
-1948,Cuba,Cuba,CUB,same,,29,0,1,0,1,False
-1948,Spain,Spain,ESP,same,,29,0,1,0,1,False
-1948,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,29,0,1,0,1,False
-1948,Panama,Panama,PAN,same,33.0,33,0,0,2,2,False
-1948,South Korea,South Korea,KOR,same,,33,0,0,2,2,False
-1948,Brazil,Brazil,BRA,same,35.0,35,0,0,1,1,False
-1948,Iran,Iran,IRN,same,,35,0,0,1,1,False
-1948,Ireland,Ireland,IRL,same,,35,0,0,1,1,False
-1948,Puerto Rico,Puerto Rico,PRI,same,,35,0,0,1,1,False
-1952,United States,United States,USA,same,1.0,1,40,19,17,76,False
-1952,Soviet Union,Soviet Union,,no_current_country,2.0,2,22,30,19,71,False
-1952,Hungary,Hungary,HUN,same,3.0,3,16,10,16,42,False
-1952,Sweden,Sweden,SWE,same,4.0,4,12,13,10,35,False
-1952,Italy,Italy,ITA,same,5.0,5,8,9,4,21,False
-1952,Czechoslovakia,Czechoslovakia,,no_current_country,6.0,6,7,3,3,13,False
-1952,France,France,FRA,same,7.0,7,6,6,6,18,False
-1952,Finland,Finland,FIN,same,8.0,8,6,3,13,22,True
-1952,Australia,Australia,AUS,same,9.0,9,6,2,3,11,False
-1952,Norway,Norway,NOR,same,10.0,10,3,2,0,5,False
-1952,Switzerland,Switzerland,CHE,same,11.0,11,2,6,6,14,False
-1952,South Africa,South Africa,ZAF,same,12.0,12,2,4,4,10,False
-1952,Jamaica,Jamaica,JAM,same,13.0,13,2,3,0,5,False
-1952,Belgium,Belgium,BEL,same,14.0,14,2,2,0,4,False
-1952,Denmark,Denmark,DNK,same,15.0,15,2,1,3,6,False
-1952,Turkey,Turkey,TUR,same,16.0,16,2,0,1,3,False
-1952,Japan,Japan,JPN,same,17.0,17,1,6,2,9,False
-1952,Great Britain,Great Britain,GBR,same,18.0,18,1,2,8,11,False
-1952,Argentina,Argentina,ARG,same,19.0,19,1,2,2,5,False
-1952,Poland,Poland,POL,same,20.0,20,1,2,1,4,False
-1952,Canada,Canada,CAN,same,21.0,21,1,2,0,3,False
-1952,Yugoslavia,Yugoslavia,,no_current_country,,21,1,2,0,3,False
-1952,Romania,Romania,ROU,same,23.0,23,1,1,2,4,False
-1952,Brazil,Brazil,BRA,same,24.0,24,1,0,2,3,False
-1952,New Zealand,New Zealand,NZL,same,,24,1,0,2,3,False
-1952,India,India,IND,same,26.0,26,1,0,1,2,False
-1952,Luxembourg,Luxembourg,LUX,same,27.0,27,1,0,0,1,False
-1952,Germany,Germany,DEU,same,28.0,28,0,7,17,24,False
-1952,Netherlands,Netherlands,NLD,same,29.0,29,0,5,0,5,False
-1952,Iran,Iran,IRN,same,30.0,30,0,3,4,7,False
-1952,Chile,Chile,CHL,same,31.0,31,0,2,0,2,False
-1952,Austria,Austria,AUT,same,32.0,32,0,1,1,2,False
-1952,Lebanon,Lebanon,LBN,same,,32,0,1,1,2,False
-1952,Ireland,Ireland,IRL,same,34.0,34,0,1,0,1,False
-1952,Mexico,Mexico,MEX,same,,34,0,1,0,1,False
-1952,Spain,Spain,ESP,same,,34,0,1,0,1,False
-1952,South Korea,South Korea,KOR,same,37.0,37,0,0,2,2,False
-1952,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,37,0,0,2,2,False
-1952,Uruguay,Uruguay,URY,same,,37,0,0,2,2,False
-1952,Bulgaria,Bulgaria,BGR,same,40.0,40,0,0,1,1,False
-1952,Egypt,Egypt,EGY,same,,40,0,0,1,1,False
-1952,Portugal,Portugal,PRT,same,,40,0,0,1,1,False
-1952,Venezuela,Venezuela,VEN,same,,40,0,0,1,1,False
-1956,Soviet Union,Soviet Union,,no_current_country,1.0,1,37,29,32,98,False
-1956,United States,United States,USA,same,2.0,2,32,25,17,74,False
-1956,Australia,Australia,AUS,same,3.0,3,13,8,14,35,True
-1956,Hungary,Hungary,HUN,same,4.0,4,9,10,7,26,False
-1956,Italy,Italy,ITA,same,5.0,5,8,8,9,25,False
-1956,Sweden,Sweden,SWE,same,6.0,6,8,5,6,19,False
-1956,United Team of Germany,United Team of Germany,DEU,successor,7.0,7,6,13,7,26,False
-1956,Great Britain,Great Britain,GBR,same,8.0,8,6,7,11,24,False
-1956,Romania,Romania,ROU,same,9.0,9,5,3,5,13,False
-1956,Japan,Japan,JPN,same,10.0,10,4,10,5,19,False
-1956,France,France,FRA,same,11.0,11,4,4,6,14,False
-1956,Turkey,Turkey,TUR,same,12.0,12,3,2,2,7,False
-1956,Finland,Finland,FIN,same,13.0,13,3,1,11,15,False
-1956,Iran,Iran,IRN,same,14.0,14,2,2,1,5,False
-1956,Canada,Canada,CAN,same,15.0,15,2,1,3,6,False
-1956,New Zealand,New Zealand,NZL,same,16.0,16,2,0,0,2,False
-1956,Poland,Poland,POL,same,17.0,17,1,4,4,9,False
-1956,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,18,1,4,1,6,False
-1956,Bulgaria,Bulgaria,BGR,same,19.0,19,1,3,1,5,False
-1956,Denmark,Denmark,DNK,same,20.0,20,1,2,1,4,False
-1956,Ireland,Ireland,IRL,same,21.0,21,1,1,3,5,False
-1956,Norway,Norway,NOR,same,22.0,22,1,0,2,3,False
-1956,Mexico,Mexico,MEX,same,23.0,23,1,0,1,2,False
-1956,Brazil,Brazil,BRA,same,24.0,24,1,0,0,1,False
-1956,India,India,IND,same,,24,1,0,0,1,False
-1956,Yugoslavia,Yugoslavia,,no_current_country,26.0,26,0,3,0,3,False
-1956,Chile,Chile,CHL,same,27.0,27,0,2,2,4,False
-1956,Belgium,Belgium,BEL,same,28.0,28,0,2,0,2,False
-1956,Argentina,Argentina,ARG,same,29.0,29,0,1,1,2,False
-1956,South Korea,South Korea,KOR,same,,29,0,1,1,2,False
-1956,Iceland,Iceland,ISL,same,31.0,31,0,1,0,1,False
-1956,Pakistan,Pakistan,PAK,same,,31,0,1,0,1,False
-1956,South Africa,South Africa,ZAF,same,33.0,33,0,0,4,4,False
-1956,Austria,Austria,AUT,same,34.0,34,0,0,2,2,False
-1956,Bahamas,Bahamas,BHS,same,35.0,35,0,0,1,1,False
-1956,Greece,Greece,GRC,same,,35,0,0,1,1,False
-1956,Switzerland,Switzerland,CHE,same,,35,0,0,1,1,False
-1956,Uruguay,Uruguay,URY,same,,35,0,0,1,1,False
-1960,Soviet Union,Soviet Union,,no_current_country,1.0,1,43,29,31,103,False
-1960,United States,United States,USA,same,2.0,2,34,21,16,71,False
-1960,Italy,Italy,ITA,same,3.0,3,13,10,13,36,True
-1960,United Team of Germany,United Team of Germany,DEU,successor,4.0,4,12,19,11,42,False
-1960,Australia,Australia,AUS,same,5.0,5,8,8,6,22,False
-1960,Turkey,Turkey,TUR,same,6.0,6,7,2,0,9,False
-1960,Hungary,Hungary,HUN,same,7.0,7,6,8,7,21,False
-1960,Japan,Japan,JPN,same,8.0,8,4,7,7,18,False
-1960,Poland,Poland,POL,same,9.0,9,4,6,11,21,False
-1960,Czechoslovakia,Czechoslovakia,,no_current_country,10.0,10,3,2,3,8,False
-1960,Romania,Romania,ROU,same,11.0,11,3,1,6,10,False
-1960,Great Britain,Great Britain,GBR,same,12.0,12,2,6,12,20,False
-1960,Denmark,Denmark,DNK,same,13.0,13,2,3,1,6,False
-1960,New Zealand,New Zealand,NZL,same,14.0,14,2,0,1,3,False
-1960,Bulgaria,Bulgaria,BGR,same,15.0,15,1,3,3,7,False
-1960,Sweden,Sweden,SWE,same,16.0,16,1,2,3,6,False
-1960,Finland,Finland,FIN,same,17.0,17,1,1,3,5,False
-1960,Austria,Austria,AUT,same,18.0,18,1,1,0,2,False
-1960,Yugoslavia,Yugoslavia,,no_current_country,,18,1,1,0,2,False
-1960,Pakistan,Pakistan,PAK,same,20.0,20,1,0,1,2,False
-1960,Ethiopia,Ethiopia,ETH,same,21.0,21,1,0,0,1,False
-1960,Greece,Greece,GRC,same,,21,1,0,0,1,False
-1960,Norway,Norway,NOR,same,,21,1,0,0,1,False
-1960,Switzerland,Switzerland,CHE,same,24.0,24,0,3,3,6,False
-1960,France,France,FRA,same,25.0,25,0,2,3,5,False
-1960,Belgium,Belgium,BEL,same,26.0,26,0,2,2,4,False
-1960,Iran,Iran,IRN,same,27.0,27,0,1,3,4,False
-1960,Netherlands,Netherlands,NLD,same,28.0,28,0,1,2,3,False
-1960,South Africa,South Africa,ZAF,same,,28,0,1,2,3,False
-1960,Argentina,Argentina,ARG,same,30.0,30,0,1,1,2,False
-1960,United Arab Republic,United Arab Republic,EGY,historical_to_current,,30,0,1,1,2,False
-1960,Canada,Canada,CAN,same,32.0,32,0,1,0,1,False
-1960,Formosa,Formosa,,no_current_country,,32,0,1,0,1,False
-1960,Ghana,Ghana,GHA,same,,32,0,1,0,1,False
-1960,India,India,IND,same,,32,0,1,0,1,False
-1960,Morocco,Morocco,MAR,same,,32,0,1,0,1,False
-1960,Portugal,Portugal,PRT,same,,32,0,1,0,1,False
-1960,Singapore,Singapore,SGP,same,,32,0,1,0,1,False
-1960,Brazil,Brazil,BRA,same,39.0,39,0,0,2,2,False
-1960,British West Indies,British West Indies,,no_current_country,,39,0,0,2,2,False
-1960,Iraq,Iraq,IRQ,same,41.0,41,0,0,1,1,False
-1960,Mexico,Mexico,MEX,same,,41,0,0,1,1,False
-1960,Spain,Spain,ESP,same,,41,0,0,1,1,False
-1960,Venezuela,Venezuela,VEN,same,,41,0,0,1,1,False
-1964,United States,United States,USA,same,1.0,1,36,26,28,90,False
-1964,Soviet Union,Soviet Union,,no_current_country,2.0,2,30,31,35,96,False
-1964,Japan,Japan,JPN,same,3.0,3,16,5,8,29,True
-1964,United Team of Germany,United Team of Germany,DEU,successor,4.0,4,10,22,18,50,False
-1964,Italy,Italy,ITA,same,5.0,5,10,10,7,27,False
-1964,Hungary,Hungary,HUN,same,6.0,6,10,7,5,22,False
-1964,Poland,Poland,POL,same,7.0,7,7,6,10,23,False
-1964,Australia,Australia,AUS,same,8.0,8,6,2,10,18,False
-1964,Czechoslovakia,Czechoslovakia,,no_current_country,9.0,9,5,6,3,14,False
-1964,Great Britain,Great Britain,GBR,same,10.0,10,4,12,2,18,False
-1964,Bulgaria,Bulgaria,BGR,same,11.0,11,3,5,2,10,False
-1964,Finland,Finland,FIN,same,12.0,12,3,0,2,5,False
-1964,New Zealand,New Zealand,NZL,same,,12,3,0,2,5,False
-1964,Romania,Romania,ROU,same,14.0,14,2,4,6,12,False
-1964,Netherlands,Netherlands,NLD,same,15.0,15,2,4,4,10,False
-1964,Turkey,Turkey,TUR,same,16.0,16,2,3,1,6,False
-1964,Sweden,Sweden,SWE,same,17.0,17,2,2,4,8,False
-1964,Denmark,Denmark,DNK,same,18.0,18,2,1,3,6,False
-1964,Yugoslavia,Yugoslavia,,no_current_country,19.0,19,2,1,2,5,False
-1964,Belgium,Belgium,BEL,same,20.0,20,2,0,1,3,False
-1964,France,France,FRA,same,21.0,21,1,8,6,15,False
-1964,Canada,Canada,CAN,same,22.0,22,1,2,1,4,False
-1964,Switzerland,Switzerland,CHE,same,,22,1,2,1,4,False
-1964,Bahamas,Bahamas,BHS,same,24.0,24,1,0,0,1,False
-1964,Ethiopia,Ethiopia,ETH,same,,24,1,0,0,1,False
-1964,India,India,IND,same,,24,1,0,0,1,False
-1964,South Korea,South Korea,KOR,same,27.0,27,0,2,1,3,False
-1964,Trinidad and Tobago,Trinidad and Tobago,TTO,same,28.0,28,0,1,2,3,False
-1964,Tunisia,Tunisia,TUN,same,29.0,29,0,1,1,2,False
-1964,Argentina,Argentina,ARG,same,30.0,30,0,1,0,1,False
-1964,Cuba,Cuba,CUB,same,,30,0,1,0,1,False
-1964,Pakistan,Pakistan,PAK,same,,30,0,1,0,1,False
-1964,Philippines,Philippines,PHL,same,,30,0,1,0,1,False
-1964,Iran,Iran,IRN,same,34.0,34,0,0,2,2,False
-1964,Brazil,Brazil,BRA,same,35.0,35,0,0,1,1,False
-1964,Ghana,Ghana,GHA,same,,35,0,0,1,1,False
-1964,Ireland,Ireland,IRL,same,,35,0,0,1,1,False
-1964,Kenya,Kenya,KEN,same,,35,0,0,1,1,False
-1964,Mexico,Mexico,MEX,same,,35,0,0,1,1,False
-1964,Nigeria,Nigeria,NGA,same,,35,0,0,1,1,False
-1964,Uruguay,Uruguay,URY,same,,35,0,0,1,1,False
-1968,United States,United States,USA,same,1.0,1,45,28,34,107,False
-1968,Soviet Union,Soviet Union,,no_current_country,2.0,2,29,32,30,91,False
-1968,Japan,Japan,JPN,same,3.0,3,11,7,7,25,False
-1968,Hungary,Hungary,HUN,same,4.0,4,10,10,12,32,False
-1968,East Germany,East Germany,DEU,successor,5.0,5,9,9,7,25,False
-1968,France,France,FRA,same,6.0,6,7,3,5,15,False
-1968,Czechoslovakia,Czechoslovakia,,no_current_country,7.0,7,7,2,4,13,False
-1968,West Germany,West Germany,DEU,successor,8.0,8,5,11,10,26,False
-1968,Australia,Australia,AUS,same,9.0,9,5,7,5,17,False
-1968,Great Britain,Great Britain,GBR,same,10.0,10,5,5,3,13,False
-1968,Poland,Poland,POL,same,11.0,11,5,2,11,18,False
-1968,Romania,Romania,ROU,same,12.0,12,4,6,5,15,False
-1968,Italy,Italy,ITA,same,13.0,13,3,4,9,16,False
-1968,Kenya,Kenya,KEN,same,14.0,14,3,4,2,9,False
-1968,Mexico,Mexico,MEX,same,15.0,15,3,3,3,9,True
-1968,Yugoslavia,Yugoslavia,,no_current_country,16.0,16,3,3,2,8,False
-1968,Netherlands,Netherlands,NLD,same,17.0,17,3,3,1,7,False
-1968,Bulgaria,Bulgaria,BGR,same,18.0,18,2,4,3,9,False
-1968,Iran,Iran,IRN,same,19.0,19,2,1,2,5,False
-1968,Sweden,Sweden,SWE,same,20.0,20,2,1,1,4,False
-1968,Turkey,Turkey,TUR,same,21.0,21,2,0,0,2,False
-1968,Denmark,Denmark,DNK,same,22.0,22,1,4,3,8,False
-1968,Canada,Canada,CAN,same,23.0,23,1,3,1,5,False
-1968,Finland,Finland,FIN,same,24.0,24,1,2,1,4,False
-1968,Ethiopia,Ethiopia,ETH,same,25.0,25,1,1,0,2,False
-1968,Norway,Norway,NOR,same,,25,1,1,0,2,False
-1968,New Zealand,New Zealand,NZL,same,27.0,27,1,0,2,3,False
-1968,Tunisia,Tunisia,TUN,same,28.0,28,1,0,1,2,False
-1968,Pakistan,Pakistan,PAK,same,29.0,29,1,0,0,1,False
-1968,Venezuela,Venezuela,VEN,same,,29,1,0,0,1,False
-1968,Cuba,Cuba,CUB,same,31.0,31,0,4,0,4,False
-1968,Austria,Austria,AUT,same,32.0,32,0,2,2,4,False
-1968,Switzerland,Switzerland,CHE,same,33.0,33,0,1,4,5,False
-1968,Mongolia,Mongolia,MNG,same,34.0,34,0,1,3,4,False
-1968,Brazil,Brazil,BRA,same,35.0,35,0,1,2,3,False
-1968,Belgium,Belgium,BEL,same,36.0,36,0,1,1,2,False
-1968,South Korea,South Korea,KOR,same,,36,0,1,1,2,False
-1968,Uganda,Uganda,UGA,same,,36,0,1,1,2,False
-1968,Cameroon,Cameroon,CMR,same,39.0,39,0,1,0,1,False
-1968,Jamaica,Jamaica,JAM,same,,39,0,1,0,1,False
-1968,Argentina,Argentina,ARG,same,41.0,41,0,0,2,2,False
-1968,Greece,Greece,GRC,same,42.0,42,0,0,1,1,False
-1968,India,India,IND,same,,42,0,0,1,1,False
-1968,Taiwan,Taiwan,,no_current_country,,42,0,0,1,1,False
-1972,Soviet Union,Soviet Union,,no_current_country,1.0,1,50,27,22,99,False
-1972,United States,United States,USA,same,2.0,2,33,31,30,94,False
-1972,East Germany,East Germany,DEU,successor,3.0,3,20,23,23,66,False
-1972,West Germany,West Germany,DEU,successor,4.0,4,13,11,16,40,True
-1972,Japan,Japan,JPN,same,5.0,5,13,8,8,29,False
-1972,Australia,Australia,AUS,same,6.0,6,8,7,2,17,False
-1972,Poland,Poland,POL,same,7.0,7,7,5,9,21,False
-1972,Hungary,Hungary,HUN,same,8.0,8,6,13,16,35,False
-1972,Bulgaria,Bulgaria,BGR,same,9.0,9,6,10,5,21,False
-1972,Italy,Italy,ITA,same,10.0,10,5,3,10,18,False
-1972,Sweden,Sweden,SWE,same,11.0,11,4,6,6,16,False
-1972,Great Britain,Great Britain,GBR,same,12.0,12,4,5,9,18,False
-1972,Romania,Romania,ROU,same,13.0,13,3,6,7,16,False
-1972,Cuba,Cuba,CUB,same,14.0,14,3,1,4,8,False
-1972,Finland,Finland,FIN,same,,14,3,1,4,8,False
-1972,Netherlands,Netherlands,NLD,same,16.0,16,3,1,1,5,False
-1972,France,France,FRA,same,17.0,17,2,4,7,13,False
-1972,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,18,2,4,2,8,False
-1972,Kenya,Kenya,KEN,same,19.0,19,2,3,4,9,False
-1972,Yugoslavia,Yugoslavia,,no_current_country,20.0,20,2,1,2,5,False
-1972,Norway,Norway,NOR,same,21.0,21,2,1,1,4,False
-1972,North Korea,North Korea,PRK,same,22.0,22,1,1,3,5,False
-1972,New Zealand,New Zealand,NZL,same,23.0,23,1,1,1,3,False
-1972,Uganda,Uganda,UGA,same,24.0,24,1,1,0,2,False
-1972,Denmark,Denmark,DNK,same,25.0,25,1,0,0,1,False
-1972,Switzerland,Switzerland,CHE,same,26.0,26,0,3,0,3,False
-1972,Canada,Canada,CAN,same,27.0,27,0,2,3,5,False
-1972,Iran,Iran,IRN,same,28.0,28,0,2,1,3,False
-1972,Belgium,Belgium,BEL,same,29.0,29,0,2,0,2,False
-1972,Greece,Greece,GRC,same,,29,0,2,0,2,False
-1972,Austria,Austria,AUT,same,31.0,31,0,1,2,3,False
-1972,Colombia,Colombia,COL,same,,31,0,1,2,3,False
-1972,Argentina,Argentina,ARG,same,33.0,33,0,1,0,1,False
-1972,Lebanon,Lebanon,LBN,same,,33,0,1,0,1,False
-1972,Mexico,Mexico,MEX,same,,33,0,1,0,1,False
-1972,Mongolia,Mongolia,MNG,same,,33,0,1,0,1,False
-1972,Pakistan,Pakistan,PAK,same,,33,0,1,0,1,False
-1972,South Korea,South Korea,KOR,same,,33,0,1,0,1,False
-1972,Tunisia,Tunisia,TUN,same,,33,0,1,0,1,False
-1972,Turkey,Turkey,TUR,same,,33,0,1,0,1,False
-1972,Brazil,Brazil,BRA,same,41.0,41,0,0,2,2,False
-1972,Ethiopia,Ethiopia,ETH,same,,41,0,0,2,2,False
-1972,Ghana,Ghana,GHA,same,43.0,43,0,0,1,1,False
-1972,India,India,IND,same,,43,0,0,1,1,False
-1972,Jamaica,Jamaica,JAM,same,,43,0,0,1,1,False
-1972,Niger,Niger,NER,same,,43,0,0,1,1,False
-1972,Nigeria,Nigeria,NGA,same,,43,0,0,1,1,False
-1972,Spain,Spain,ESP,same,,43,0,0,1,1,False
-1976,Soviet Union,Soviet Union,,no_current_country,1.0,1,49,41,35,125,False
-1976,East Germany,East Germany,DEU,successor,2.0,2,40,25,25,90,False
-1976,United States,United States,USA,same,3.0,3,34,35,25,94,False
-1976,West Germany,West Germany,DEU,successor,4.0,4,10,12,17,39,False
-1976,Japan,Japan,JPN,same,5.0,5,9,6,10,25,False
-1976,Poland,Poland,POL,same,6.0,6,7,6,13,26,False
-1976,Bulgaria,Bulgaria,BGR,same,7.0,7,6,9,7,22,False
-1976,Cuba,Cuba,CUB,same,8.0,8,6,4,3,13,False
-1976,Romania,Romania,ROU,same,9.0,9,4,9,14,27,False
-1976,Hungary,Hungary,HUN,same,10.0,10,4,5,13,22,False
-1976,Finland,Finland,FIN,same,11.0,11,4,2,0,6,False
-1976,Sweden,Sweden,SWE,same,12.0,12,4,1,0,5,False
-1976,Great Britain,Great Britain,GBR,same,13.0,13,3,5,5,13,False
-1976,Italy,Italy,ITA,same,14.0,14,2,7,4,13,False
-1976,France,France,FRA,same,15.0,15,2,3,4,9,False
-1976,Yugoslavia,Yugoslavia,,no_current_country,16.0,16,2,3,3,8,False
-1976,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17,2,2,4,8,False
-1976,New Zealand,New Zealand,NZL,same,18.0,18,2,1,1,4,False
-1976,South Korea,South Korea,KOR,same,19.0,19,1,1,4,6,False
-1976,Switzerland,Switzerland,CHE,same,20.0,20,1,1,2,4,False
-1976,Jamaica,Jamaica,JAM,same,21.0,21,1,1,0,2,False
-1976,North Korea,North Korea,PRK,same,,21,1,1,0,2,False
-1976,Norway,Norway,NOR,same,,21,1,1,0,2,False
-1976,Denmark,Denmark,DNK,same,24.0,24,1,0,2,3,False
-1976,Mexico,Mexico,MEX,same,25.0,25,1,0,1,2,False
-1976,Trinidad and Tobago,Trinidad and Tobago,TTO,same,26.0,26,1,0,0,1,False
-1976,Canada,Canada,CAN,same,27.0,27,0,5,6,11,True
-1976,Belgium,Belgium,BEL,same,28.0,28,0,3,3,6,False
-1976,Netherlands,Netherlands,NLD,same,29.0,29,0,2,3,5,False
-1976,Portugal,Portugal,PRT,same,30.0,30,0,2,0,2,False
-1976,Spain,Spain,ESP,same,,30,0,2,0,2,False
-1976,Australia,Australia,AUS,same,32.0,32,0,1,4,5,False
-1976,Iran,Iran,IRN,same,33.0,33,0,1,1,2,False
-1976,Mongolia,Mongolia,MNG,same,34.0,34,0,1,0,1,False
-1976,Venezuela,Venezuela,VEN,same,,34,0,1,0,1,False
-1976,Brazil,Brazil,BRA,same,36.0,36,0,0,2,2,False
-1976,Austria,Austria,AUT,same,37.0,37,0,0,1,1,False
-1976,Bermuda,Bermuda,BMU,same,,37,0,0,1,1,False
-1976,Pakistan,Pakistan,PAK,same,,37,0,0,1,1,False
-1976,Puerto Rico,Puerto Rico,PRI,same,,37,0,0,1,1,False
-1976,Thailand,Thailand,THA,same,,37,0,0,1,1,False
-1980,Soviet Union,Soviet Union,,no_current_country,1.0,1,80,69,46,195,True
-1980,East Germany,East Germany,DEU,successor,2.0,2,47,37,42,126,False
-1980,Bulgaria,Bulgaria,BGR,same,3.0,3,8,16,17,41,False
-1980,Cuba,Cuba,CUB,same,4.0,4,8,7,5,20,False
-1980,Italy,Italy,ITA,same,5.0,5,8,3,4,15,False
-1980,Hungary,Hungary,HUN,same,6.0,6,7,10,15,32,False
-1980,Romania,Romania,ROU,same,7.0,7,6,6,13,25,False
-1980,France,France,FRA,same,8.0,8,6,5,3,14,False
-1980,Great Britain,Great Britain,GBR,same,9.0,9,5,7,9,21,False
-1980,Poland,Poland,POL,same,10.0,10,3,14,15,32,False
-1980,Sweden,Sweden,SWE,same,11.0,11,3,3,6,12,False
-1980,Finland,Finland,FIN,same,12.0,12,3,1,4,8,False
-1980,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,13,2,3,9,14,False
-1980,Yugoslavia,Yugoslavia,,no_current_country,14.0,14,2,3,4,9,False
-1980,Australia,Australia,AUS,same,15.0,15,2,2,5,9,False
-1980,Denmark,Denmark,DNK,same,16.0,16,2,1,2,5,False
-1980,Brazil,Brazil,BRA,same,17.0,17,2,0,2,4,False
-1980,Ethiopia,Ethiopia,ETH,same,,17,2,0,2,4,False
-1980,Switzerland,Switzerland,CHE,same,19.0,19,2,0,0,2,False
-1980,Spain,Spain,ESP,same,20.0,20,1,3,2,6,False
-1980,Austria,Austria,AUT,same,21.0,21,1,2,1,4,False
-1980,Greece,Greece,GRC,same,22.0,22,1,0,2,3,False
-1980,Belgium,Belgium,BEL,same,23.0,23,1,0,0,1,False
-1980,India,India,IND,same,,23,1,0,0,1,False
-1980,Zimbabwe,Zimbabwe,ZWE,same,,23,1,0,0,1,False
-1980,North Korea,North Korea,PRK,same,26.0,26,0,3,2,5,False
-1980,Mongolia,Mongolia,MNG,same,27.0,27,0,2,2,4,False
-1980,Tanzania,Tanzania,TZA,same,28.0,28,0,2,0,2,False
-1980,Mexico,Mexico,MEX,same,29.0,29,0,1,3,4,False
-1980,Netherlands,Netherlands,NLD,same,30.0,30,0,1,2,3,False
-1980,Ireland,Ireland,IRL,same,31.0,31,0,1,1,2,False
-1980,Uganda,Uganda,UGA,same,32.0,32,0,1,0,1,False
-1980,Venezuela,Venezuela,VEN,same,,32,0,1,0,1,False
-1980,Jamaica,Jamaica,JAM,same,34.0,34,0,0,3,3,False
-1980,Guyana,Guyana,GUY,same,35.0,35,0,0,1,1,False
-1980,Lebanon,Lebanon,LBN,same,,35,0,0,1,1,False
-1984,United States,United States,USA,same,1.0,1,83,61,30,174,True
-1984,Romania,Romania,ROU,same,2.0,2,20,16,17,53,False
-1984,West Germany,West Germany,DEU,successor,3.0,3,17,19,23,59,False
-1984,China,China,CHN,same,4.0,4,15,8,9,32,False
-1984,Italy,Italy,ITA,same,5.0,5,14,6,12,32,False
-1984,Canada,Canada,CAN,same,6.0,6,10,18,16,44,False
-1984,Japan,Japan,JPN,same,7.0,7,10,8,14,32,False
-1984,New Zealand,New Zealand,NZL,same,8.0,8,8,1,2,11,False
-1984,Yugoslavia,Yugoslavia,,no_current_country,9.0,9,7,4,7,18,False
-1984,South Korea,South Korea,KOR,same,10.0,10,6,6,7,19,False
-1984,Great Britain,Great Britain,GBR,same,11.0,11,5,11,21,37,False
-1984,France,France,FRA,same,12.0,12,5,7,16,28,False
-1984,Netherlands,Netherlands,NLD,same,13.0,13,5,2,6,13,False
-1984,Australia,Australia,AUS,same,14.0,14,4,8,12,24,False
-1984,Finland,Finland,FIN,same,15.0,15,4,2,6,12,False
-1984,Sweden,Sweden,SWE,same,16.0,16,2,11,6,19,False
-1984,Mexico,Mexico,MEX,same,17.0,17,2,3,1,6,False
-1984,Morocco,Morocco,MAR,same,18.0,18,2,0,0,2,False
-1984,Brazil,Brazil,BRA,same,19.0,19,1,5,2,8,False
-1984,Spain,Spain,ESP,same,20.0,20,1,2,2,5,False
-1984,Belgium,Belgium,BEL,same,21.0,21,1,1,2,4,False
-1984,Austria,Austria,AUT,same,22.0,22,1,1,1,3,False
-1984,Kenya,Kenya,KEN,same,23.0,23,1,0,2,3,False
-1984,Portugal,Portugal,PRT,same,,23,1,0,2,3,False
-1984,Pakistan,Pakistan,PAK,same,25.0,25,1,0,0,1,False
-1984,Switzerland,Switzerland,CHE,same,26.0,26,0,4,4,8,False
-1984,Denmark,Denmark,DNK,same,27.0,27,0,3,3,6,False
-1984,Jamaica,Jamaica,JAM,same,28.0,28,0,1,2,3,False
-1984,Norway,Norway,NOR,same,,28,0,1,2,3,False
-1984,Greece,Greece,GRC,same,30.0,30,0,1,1,2,False
-1984,Nigeria,Nigeria,NGA,same,,30,0,1,1,2,False
-1984,Puerto Rico,Puerto Rico,PRI,same,,30,0,1,1,2,False
-1984,Colombia,Colombia,COL,same,33.0,33,0,1,0,1,False
-1984,Egypt,Egypt,EGY,same,,33,0,1,0,1,False
-1984,Ireland,Ireland,IRL,same,,33,0,1,0,1,False
-1984,Ivory Coast,Ivory Coast,CIV,same,,33,0,1,0,1,False
-1984,Peru,Peru,PER,same,,33,0,1,0,1,False
-1984,Syria,Syria,SYR,same,,33,0,1,0,1,False
-1984,Thailand,Thailand,THA,same,,33,0,1,0,1,False
-1984,Turkey,Turkey,TUR,same,40.0,40,0,0,3,3,False
-1984,Venezuela,Venezuela,VEN,same,,40,0,0,3,3,False
-1984,Algeria,Algeria,DZA,same,42.0,42,0,0,2,2,False
-1984,Cameroon,Cameroon,CMR,same,43.0,43,0,0,1,1,False
-1984,Chinese Taipei,Chinese Taipei,TWN,same,,43,0,0,1,1,False
-1984,Dominican Republic,Dominican Republic,DOM,same,,43,0,0,1,1,False
-1984,Iceland,Iceland,ISL,same,,43,0,0,1,1,False
-1984,Zambia,Zambia,ZMB,same,,43,0,0,1,1,False
-1988,Soviet Union,Soviet Union,,no_current_country,1.0,1,55,31,46,132,False
-1988,East Germany,East Germany,DEU,successor,2.0,2,37,35,30,102,False
-1988,United States,United States,USA,same,3.0,3,36,31,27,94,False
-1988,South Korea,South Korea,KOR,same,4.0,4,12,10,11,33,True
-1988,West Germany,West Germany,DEU,successor,5.0,5,11,14,15,40,False
-1988,Hungary,Hungary,HUN,same,6.0,6,11,6,6,23,False
-1988,Bulgaria,Bulgaria,BGR,same,7.0,7,10,12,13,35,False
-1988,Romania,Romania,ROU,same,8.0,8,7,11,6,24,False
-1988,France,France,FRA,same,9.0,9,6,4,6,16,False
-1988,Italy,Italy,ITA,same,10.0,10,6,4,4,14,False
-1988,China,China,CHN,same,11.0,11,5,11,12,28,False
-1988,Great Britain,Great Britain,GBR,same,12.0,12,5,10,9,24,False
-1988,Kenya,Kenya,KEN,same,13.0,13,5,2,2,9,False
-1988,Japan,Japan,JPN,same,14.0,14,4,3,7,14,False
-1988,Australia,Australia,AUS,same,15.0,15,3,6,5,14,False
-1988,Yugoslavia,Yugoslavia,,no_current_country,16.0,16,3,4,5,12,False
-1988,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17,3,3,2,8,False
-1988,New Zealand,New Zealand,NZL,same,18.0,18,3,2,8,13,False
-1988,Canada,Canada,CAN,same,19.0,19,3,2,5,10,False
-1988,Poland,Poland,POL,same,20.0,20,2,5,9,16,False
-1988,Norway,Norway,NOR,same,21.0,21,2,3,0,5,False
-1988,Netherlands,Netherlands,NLD,same,22.0,22,2,2,5,9,False
-1988,Denmark,Denmark,DNK,same,23.0,23,2,1,1,4,False
-1988,Brazil,Brazil,BRA,same,24.0,24,1,2,3,6,False
-1988,Finland,Finland,FIN,same,25.0,25,1,1,2,4,False
-1988,Spain,Spain,ESP,same,,25,1,1,2,4,False
-1988,Turkey,Turkey,TUR,same,27.0,27,1,1,0,2,False
-1988,Morocco,Morocco,MAR,same,28.0,28,1,0,2,3,False
-1988,Austria,Austria,AUT,same,29.0,29,1,0,0,1,False
-1988,Portugal,Portugal,PRT,same,,29,1,0,0,1,False
-1988,Suriname,Suriname,SUR,same,,29,1,0,0,1,False
-1988,Sweden,Sweden,SWE,same,32.0,32,0,4,7,11,False
-1988,Switzerland,Switzerland,CHE,same,33.0,33,0,2,2,4,False
-1988,Jamaica,Jamaica,JAM,same,34.0,34,0,2,0,2,False
-1988,Argentina,Argentina,ARG,same,35.0,35,0,1,1,2,False
-1988,Chile,Chile,CHL,same,36.0,36,0,1,0,1,False
-1988,Costa Rica,Costa Rica,CRI,same,,36,0,1,0,1,False
-1988,Indonesia,Indonesia,IDN,same,,36,0,1,0,1,False
-1988,Iran,Iran,IRN,same,,36,0,1,0,1,False
-1988,Netherlands Antilles,Netherlands Antilles,,no_current_country,,36,0,1,0,1,False
-1988,Peru,Peru,PER,same,,36,0,1,0,1,False
-1988,Senegal,Senegal,SEN,same,,36,0,1,0,1,False
-1988,Virgin Islands,Virgin Islands,VIR,same,,36,0,1,0,1,False
-1988,Belgium,Belgium,BEL,same,44.0,44,0,0,2,2,False
-1988,Mexico,Mexico,MEX,same,,44,0,0,2,2,False
-1988,Colombia,Colombia,COL,same,46.0,46,0,0,1,1,False
-1988,Djibouti,Djibouti,DJI,same,,46,0,0,1,1,False
-1988,Greece,Greece,GRC,same,,46,0,0,1,1,False
-1988,Mongolia,Mongolia,MNG,same,,46,0,0,1,1,False
-1988,Pakistan,Pakistan,PAK,same,,46,0,0,1,1,False
-1988,Philippines,Philippines,PHL,same,,46,0,0,1,1,False
-1988,Thailand,Thailand,THA,same,,46,0,0,1,1,False
-1992,Unified Team,Unified Team,,no_current_country,1.0,1,45,38,29,112,False
-1992,United States,United States,USA,same,2.0,2,37,34,37,108,False
-1992,Germany,Germany,DEU,same,3.0,3,33,21,28,82,False
-1992,China,China,CHN,same,4.0,4,16,22,16,54,False
-1992,Cuba,Cuba,CUB,same,5.0,5,14,6,11,31,False
-1992,Spain,Spain,ESP,same,6.0,6,13,7,2,22,True
-1992,South Korea,South Korea,KOR,same,7.0,7,12,5,12,29,False
-1992,Hungary,Hungary,HUN,same,8.0,8,11,12,7,30,False
-1992,France,France,FRA,same,9.0,9,8,5,16,29,False
-1992,Australia,Australia,AUS,same,10.0,10,7,9,11,27,False
-1992,Canada,Canada,CAN,same,11.0,11,7,4,7,18,False
-1992,Italy,Italy,ITA,same,12.0,12,6,5,8,19,False
-1992,Great Britain,Great Britain,GBR,same,13.0,13,5,3,12,20,False
-1992,Romania,Romania,ROU,same,14.0,14,4,6,8,18,False
-1992,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,15,4,2,1,7,False
-1992,North Korea,North Korea,PRK,same,16.0,16,4,0,5,9,False
-1992,Japan,Japan,JPN,same,17.0,17,3,8,11,22,False
-1992,Bulgaria,Bulgaria,BGR,same,18.0,18,3,7,6,16,False
-1992,Poland,Poland,POL,same,19.0,19,3,6,10,19,False
-1992,Netherlands,Netherlands,NLD,same,20.0,20,2,6,7,15,False
-1992,Kenya,Kenya,KEN,same,21.0,21,2,4,2,8,False
-1992,Norway,Norway,NOR,same,22.0,22,2,4,1,7,False
-1992,Turkey,Turkey,TUR,same,23.0,23,2,2,2,6,False
-1992,Indonesia,Indonesia,IDN,same,24.0,24,2,2,1,5,False
-1992,Brazil,Brazil,BRA,same,25.0,25,2,1,0,3,False
-1992,Greece,Greece,GRC,same,26.0,26,2,0,0,2,False
-1992,Sweden,Sweden,SWE,same,27.0,27,1,7,4,12,False
-1992,New Zealand,New Zealand,NZL,same,28.0,28,1,4,5,10,False
-1992,Finland,Finland,FIN,same,29.0,29,1,2,2,5,False
-1992,Denmark,Denmark,DNK,same,30.0,30,1,1,4,6,False
-1992,Morocco,Morocco,MAR,same,31.0,31,1,1,1,3,False
-1992,Ireland,Ireland,IRL,same,32.0,32,1,1,0,2,False
-1992,Ethiopia,Ethiopia,ETH,same,33.0,33,1,0,2,3,False
-1992,Algeria,Algeria,DZA,same,34.0,34,1,0,1,2,False
-1992,Estonia,Estonia,EST,same,,34,1,0,1,2,False
-1992,Lithuania,Lithuania,LTU,same,,34,1,0,1,2,False
-1992,Switzerland,Switzerland,CHE,same,37.0,37,1,0,0,1,False
-1992,Jamaica,Jamaica,JAM,same,38.0,38,0,3,1,4,False
-1992,Nigeria,Nigeria,NGA,same,,38,0,3,1,4,False
-1992,Latvia,Latvia,LVA,same,40.0,40,0,2,1,3,False
-1992,Austria,Austria,AUT,same,41.0,41,0,2,0,2,False
-1992,Namibia,Namibia,NAM,same,,41,0,2,0,2,False
-1992,South Africa,South Africa,ZAF,same,,41,0,2,0,2,False
-1992,Belgium,Belgium,BEL,same,44.0,44,0,1,2,3,False
-1992,Croatia,Croatia,HRV,same,,44,0,1,2,3,False
-1992,Independent Olympic Participants,Independent Olympic Participants,,no_current_country,,44,0,1,2,3,False
-1992,Iran,Iran,IRN,same,,44,0,1,2,3,False
-1992,Israel,Israel,ISR,same,48.0,48,0,1,1,2,False
-1992,Chinese Taipei,Chinese Taipei,TWN,same,49.0,49,0,1,0,1,False
-1992,Mexico,Mexico,MEX,same,,49,0,1,0,1,False
-1992,Peru,Peru,PER,same,,49,0,1,0,1,False
-1992,Mongolia,Mongolia,MNG,same,52.0,52,0,0,2,2,False
-1992,Slovenia,Slovenia,SVN,same,,52,0,0,2,2,False
-1992,Argentina,Argentina,ARG,same,54.0,54,0,0,1,1,False
-1992,Bahamas,Bahamas,BHS,same,,54,0,0,1,1,False
-1992,Colombia,Colombia,COL,same,,54,0,0,1,1,False
-1992,Ghana,Ghana,GHA,same,,54,0,0,1,1,False
-1992,Malaysia,Malaysia,MYS,same,,54,0,0,1,1,False
-1992,Pakistan,Pakistan,PAK,same,,54,0,0,1,1,False
-1992,Philippines,Philippines,PHL,same,,54,0,0,1,1,False
-1992,Puerto Rico,Puerto Rico,PRI,same,,54,0,0,1,1,False
-1992,Qatar,Qatar,QAT,same,,54,0,0,1,1,False
-1992,Suriname,Suriname,SUR,same,,54,0,0,1,1,False
-1992,Thailand,Thailand,THA,same,,54,0,0,1,1,False
-1996,United States,United States,USA,same,1.0,1,44,32,25,101,True
-1996,Russia,Russia,RUS,same,2.0,2,26,21,16,63,False
-1996,Germany,Germany,DEU,same,3.0,3,20,18,27,65,False
-1996,China,China,CHN,same,4.0,4,16,22,12,50,False
-1996,France,France,FRA,same,5.0,5,15,7,15,37,False
-1996,Italy,Italy,ITA,same,6.0,6,13,10,12,35,False
-1996,Australia,Australia,AUS,same,7.0,7,9,9,23,41,False
-1996,Cuba,Cuba,CUB,same,8.0,8,9,8,8,25,False
-1996,Ukraine,Ukraine,UKR,same,9.0,9,9,2,12,23,False
-1996,South Korea,South Korea,KOR,same,10.0,10,7,15,5,27,False
-1996,Poland,Poland,POL,same,11.0,11,7,5,5,17,False
-1996,Hungary,Hungary,HUN,same,12.0,12,7,4,10,21,False
-1996,Spain,Spain,ESP,same,13.0,13,5,6,6,17,False
-1996,Romania,Romania,ROU,same,14.0,14,4,7,9,20,False
-1996,Netherlands,Netherlands,NLD,same,15.0,15,4,5,10,19,False
-1996,Greece,Greece,GRC,same,16.0,16,4,4,0,8,False
-1996,Czech Republic,Czech Republic,CZE,same,17.0,17,4,3,4,11,False
-1996,Switzerland,Switzerland,CHE,same,18.0,18,4,3,0,7,False
-1996,Denmark,Denmark,DNK,same,19.0,19,4,1,1,6,False
-1996,Turkey,Turkey,TUR,same,,19,4,1,1,6,False
-1996,Canada,Canada,CAN,same,21.0,21,3,11,8,22,False
-1996,Bulgaria,Bulgaria,BGR,same,22.0,22,3,7,5,15,False
-1996,Japan,Japan,JPN,same,23.0,23,3,6,5,14,False
-1996,Kazakhstan,Kazakhstan,KAZ,same,24.0,24,3,4,4,11,False
-1996,Brazil,Brazil,BRA,same,25.0,25,3,3,9,15,False
-1996,New Zealand,New Zealand,NZL,same,26.0,26,3,2,1,6,False
-1996,South Africa,South Africa,ZAF,same,27.0,27,3,1,1,5,False
-1996,Ireland,Ireland,IRL,same,28.0,28,3,0,1,4,False
-1996,Sweden,Sweden,SWE,same,29.0,29,2,4,2,8,False
-1996,Norway,Norway,NOR,same,30.0,30,2,2,3,7,False
-1996,Belgium,Belgium,BEL,same,31.0,31,2,2,2,6,False
-1996,Nigeria,Nigeria,NGA,same,32.0,32,2,1,3,6,False
-1996,North Korea,North Korea,PRK,same,33.0,33,2,1,2,5,False
-1996,Algeria,Algeria,DZA,same,34.0,34,2,0,1,3,False
-1996,Ethiopia,Ethiopia,ETH,same,,34,2,0,1,3,False
-1996,Great Britain,Great Britain,GBR,same,36.0,36,1,8,6,15,False
-1996,Belarus,Belarus,BLR,same,37.0,37,1,6,8,15,False
-1996,Kenya,Kenya,KEN,same,38.0,38,1,4,3,8,False
-1996,Jamaica,Jamaica,JAM,same,39.0,39,1,3,2,6,False
-1996,Finland,Finland,FIN,same,40.0,40,1,2,1,4,False
-1996,FR Yugoslavia,FR Yugoslavia,,no_current_country,41.0,41,1,1,2,4,False
-1996,Indonesia,Indonesia,IDN,same,,41,1,1,2,4,False
-1996,Iran,Iran,IRN,same,43.0,43,1,1,1,3,False
-1996,Slovakia,Slovakia,SVK,same,,43,1,1,1,3,False
-1996,Armenia,Armenia,ARM,same,45.0,45,1,1,0,2,False
-1996,Croatia,Croatia,HRV,same,,45,1,1,0,2,False
-1996,Portugal,Portugal,PRT,same,47.0,47,1,0,1,2,False
-1996,Thailand,Thailand,THA,same,,47,1,0,1,2,False
-1996,Burundi,Burundi,BDI,same,49.0,49,1,0,0,1,False
-1996,Costa Rica,Costa Rica,CRI,same,,49,1,0,0,1,False
-1996,Ecuador,Ecuador,ECU,same,,49,1,0,0,1,False
-1996,Hong Kong,Hong Kong,HKG,same,,49,1,0,0,1,False
-1996,Syria,Syria,SYR,same,,49,1,0,0,1,False
-1996,Argentina,Argentina,ARG,same,54.0,54,0,2,1,3,False
-1996,Namibia,Namibia,NAM,same,55.0,55,0,2,0,2,False
-1996,Slovenia,Slovenia,SVN,same,,55,0,2,0,2,False
-1996,Austria,Austria,AUT,same,57.0,57,0,1,2,3,False
-1996,Malaysia,Malaysia,MYS,same,58.0,58,0,1,1,2,False
-1996,Moldova,Moldova,MDA,same,,58,0,1,1,2,False
-1996,Uzbekistan,Uzbekistan,UZB,same,,58,0,1,1,2,False
-1996,Azerbaijan,Azerbaijan,AZE,same,61.0,61,0,1,0,1,False
-1996,Bahamas,Bahamas,BHS,same,,61,0,1,0,1,False
-1996,Chinese Taipei,Chinese Taipei,TWN,same,,61,0,1,0,1,False
-1996,Latvia,Latvia,LVA,same,,61,0,1,0,1,False
-1996,Philippines,Philippines,PHL,same,,61,0,1,0,1,False
-1996,Tonga,Tonga,TON,same,,61,0,1,0,1,False
-1996,Zambia,Zambia,ZMB,same,,61,0,1,0,1,False
-1996,Georgia,Georgia,GEO,same,68.0,68,0,0,2,2,False
-1996,Morocco,Morocco,MAR,same,,68,0,0,2,2,False
-1996,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,68,0,0,2,2,False
-1996,India,India,IND,same,71.0,71,0,0,1,1,False
-1996,Israel,Israel,ISR,same,,71,0,0,1,1,False
-1996,Lithuania,Lithuania,LTU,same,,71,0,0,1,1,False
-1996,Mexico,Mexico,MEX,same,,71,0,0,1,1,False
-1996,Mongolia,Mongolia,MNG,same,,71,0,0,1,1,False
-1996,Mozambique,Mozambique,MOZ,same,,71,0,0,1,1,False
-1996,Puerto Rico,Puerto Rico,PRI,same,,71,0,0,1,1,False
-1996,Tunisia,Tunisia,TUN,same,,71,0,0,1,1,False
-1996,Uganda,Uganda,UGA,same,,71,0,0,1,1,False
-2000,United States,United States,USA,same,1.0,1,37,24,32,93,False
-2000,Russia,Russia,RUS,same,2.0,2,32,28,29,89,False
-2000,China,China,CHN,same,3.0,3,28,16,14,58,False
-2000,Australia,Australia,AUS,same,4.0,4,16,25,17,58,True
-2000,Germany,Germany,DEU,same,5.0,5,13,17,26,56,False
-2000,France,France,FRA,same,6.0,6,13,14,11,38,False
-2000,Italy,Italy,ITA,same,7.0,7,13,8,13,34,False
-2000,Netherlands,Netherlands,NLD,same,8.0,8,12,9,4,25,False
-2000,Cuba,Cuba,CUB,same,9.0,9,11,11,7,29,False
-2000,Great Britain,Great Britain,GBR,same,10.0,10,11,10,7,28,False
-2000,Romania,Romania,ROU,same,11.0,11,11,6,9,26,False
-2000,South Korea,South Korea,KOR,same,12.0,12,8,10,10,28,False
-2000,Hungary,Hungary,HUN,same,13.0,13,8,6,3,17,False
-2000,Poland,Poland,POL,same,14.0,14,6,5,3,14,False
-2000,Japan,Japan,JPN,same,15.0,15,5,8,5,18,False
-2000,Bulgaria,Bulgaria,BGR,same,16.0,16,5,6,2,13,False
-2000,Greece,Greece,GRC,same,17.0,17,4,6,3,13,False
-2000,Sweden,Sweden,SWE,same,18.0,18,4,5,3,12,False
-2000,Norway,Norway,NOR,same,19.0,19,4,3,3,10,False
-2000,Ethiopia,Ethiopia,ETH,same,20.0,20,4,1,3,8,False
-2000,Ukraine,Ukraine,UKR,same,21.0,21,3,10,10,23,False
-2000,Kazakhstan,Kazakhstan,KAZ,same,22.0,22,3,4,0,7,False
-2000,Belarus,Belarus,BLR,same,23.0,23,3,3,11,17,False
-2000,Canada,Canada,CAN,same,24.0,24,3,3,8,14,False
-2000,Spain,Spain,ESP,same,25.0,25,3,3,5,11,False
-2000,Turkey,Turkey,TUR,same,26.0,26,3,0,2,5,False
-2000,Iran,Iran,IRN,same,27.0,27,3,0,1,4,False
-2000,Czech Republic,Czech Republic,CZE,same,28.0,28,2,3,3,8,False
-2000,Kenya,Kenya,KEN,same,29.0,29,2,3,2,7,False
-2000,Denmark,Denmark,DNK,same,30.0,30,2,3,1,6,False
-2000,Finland,Finland,FIN,same,31.0,31,2,1,1,4,False
-2000,Austria,Austria,AUT,same,32.0,32,2,1,0,3,False
-2000,Lithuania,Lithuania,LTU,same,33.0,33,2,0,3,5,False
-2000,Azerbaijan,Azerbaijan,AZE,same,34.0,34,2,0,1,3,False
-2000,Bahamas,Bahamas,BHS,same,,34,2,0,1,3,False
-2000,Slovenia,Slovenia,SVN,same,36.0,36,2,0,0,2,False
-2000,Switzerland,Switzerland,CHE,same,37.0,37,1,6,2,9,False
-2000,Indonesia,Indonesia,IDN,same,38.0,38,1,3,2,6,False
-2000,Slovakia,Slovakia,SVK,same,39.0,39,1,3,1,5,False
-2000,Mexico,Mexico,MEX,same,40.0,40,1,2,3,6,False
-2000,Nigeria,Nigeria,NGA,same,41.0,41,1,2,0,3,False
-2000,Algeria,Algeria,DZA,same,42.0,42,1,1,3,5,False
-2000,Uzbekistan,Uzbekistan,UZB,same,43.0,43,1,1,2,4,False
-2000,FR Yugoslavia,FR Yugoslavia,,no_current_country,44.0,44,1,1,1,3,False
-2000,Latvia,Latvia,LVA,same,,44,1,1,1,3,False
-2000,New Zealand,New Zealand,NZL,same,46.0,46,1,0,3,4,False
-2000,Estonia,Estonia,EST,same,47.0,47,1,0,2,3,False
-2000,Thailand,Thailand,THA,same,,47,1,0,2,3,False
-2000,Croatia,Croatia,HRV,same,49.0,49,1,0,1,2,False
-2000,Cameroon,Cameroon,CMR,same,50.0,50,1,0,0,1,False
-2000,Colombia,Colombia,COL,same,,50,1,0,0,1,False
-2000,Mozambique,Mozambique,MOZ,same,,50,1,0,0,1,False
-2000,Brazil,Brazil,BRA,same,53.0,53,0,6,6,12,False
-2000,Jamaica,Jamaica,JAM,same,54.0,54,0,6,3,9,False
-2000,Belgium,Belgium,BEL,same,55.0,55,0,2,3,5,False
-2000,South Africa,South Africa,ZAF,same,,55,0,2,3,5,False
-2000,Argentina,Argentina,ARG,same,57.0,57,0,2,2,4,False
-2000,Chinese Taipei,Chinese Taipei,TWN,same,58.0,58,0,1,4,5,False
-2000,Morocco,Morocco,MAR,same,,58,0,1,4,5,False
-2000,North Korea,North Korea,PRK,same,60.0,60,0,1,3,4,False
-2000,Moldova,Moldova,MDA,same,61.0,61,0,1,1,2,False
-2000,Saudi Arabia,Saudi Arabia,SAU,same,,61,0,1,1,2,False
-2000,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,61,0,1,1,2,False
-2000,Ireland,Ireland,IRL,same,64.0,64,0,1,0,1,False
-2000,Sri Lanka,Sri Lanka,LKA,same,,64,0,1,0,1,False
-2000,Uruguay,Uruguay,URY,same,,64,0,1,0,1,False
-2000,Vietnam,Vietnam,VNM,same,,64,0,1,0,1,False
-2000,Georgia,Georgia,GEO,same,68.0,68,0,0,6,6,False
-2000,Costa Rica,Costa Rica,CRI,same,69.0,69,0,0,2,2,False
-2000,Portugal,Portugal,PRT,same,,69,0,0,2,2,False
-2000,Armenia,Armenia,ARM,same,71.0,71,0,0,1,1,False
-2000,Barbados,Barbados,BRB,same,,71,0,0,1,1,False
-2000,Chile,Chile,CHL,same,,71,0,0,1,1,False
-2000,Iceland,Iceland,ISL,same,,71,0,0,1,1,False
-2000,India,India,IND,same,,71,0,0,1,1,False
-2000,Israel,Israel,ISR,same,,71,0,0,1,1,False
-2000,Kuwait,Kuwait,KWT,same,,71,0,0,1,1,False
-2000,Kyrgyzstan,Kyrgyzstan,KGZ,same,,71,0,0,1,1,False
-2000,Macedonia,Macedonia,MKD,same,,71,0,0,1,1,False
-2000,Qatar,Qatar,QAT,same,,71,0,0,1,1,False
-2004,United States,United States,USA,same,1.0,1,36,39,26,101,False
-2004,China,China,CHN,same,2.0,2,32,17,14,63,False
-2004,Russia,Russia,RUS,same,3.0,3,28,26,36,90,False
-2004,Australia,Australia,AUS,same,4.0,4,17,16,17,50,False
-2004,Japan,Japan,JPN,same,5.0,5,16,9,12,37,False
-2004,Germany,Germany,DEU,same,6.0,6,13,16,20,49,False
-2004,France,France,FRA,same,7.0,7,11,9,13,33,False
-2004,Italy,Italy,ITA,same,8.0,8,10,11,11,32,False
-2004,South Korea,South Korea,KOR,same,9.0,9,9,12,9,30,False
-2004,Great Britain,Great Britain,GBR,same,10.0,10,9,9,12,30,False
-2004,Cuba,Cuba,CUB,same,11.0,11,9,7,11,27,False
-2004,Hungary,Hungary,HUN,same,12.0,12,8,6,3,17,False
-2004,Ukraine,Ukraine,UKR,same,13.0,13,8,5,9,22,False
-2004,Romania,Romania,ROU,same,14.0,14,8,5,6,19,False
-2004,Greece,Greece,GRC,same,15.0,15,6,6,4,16,True
-2004,Brazil,Brazil,BRA,same,16.0,16,5,2,3,10,False
-2004,Norway,Norway,NOR,same,17.0,17,5,0,1,6,False
-2004,Netherlands,Netherlands,NLD,same,18.0,18,4,9,9,22,False
-2004,Sweden,Sweden,SWE,same,19.0,19,4,2,1,7,False
-2004,Spain,Spain,ESP,same,20.0,20,3,11,6,20,False
-2004,Canada,Canada,CAN,same,21.0,21,3,6,3,12,False
-2004,Turkey,Turkey,TUR,same,22.0,22,3,3,4,10,False
-2004,Poland,Poland,POL,same,23.0,23,3,2,5,10,False
-2004,New Zealand,New Zealand,NZL,same,24.0,24,3,2,0,5,False
-2004,Thailand,Thailand,THA,same,25.0,25,3,1,4,8,False
-2004,Belarus,Belarus,BLR,same,26.0,26,2,5,6,13,False
-2004,Austria,Austria,AUT,same,27.0,27,2,4,1,7,False
-2004,Ethiopia,Ethiopia,ETH,same,28.0,28,2,3,2,7,False
-2004,Iran,Iran,IRN,same,29.0,29,2,2,2,6,False
-2004,Slovakia,Slovakia,SVK,same,,29,2,2,2,6,False
-2004,Chinese Taipei,Chinese Taipei,TWN,same,31.0,31,2,2,1,5,False
-2004,Georgia,Georgia,GEO,same,32.0,32,2,2,0,4,False
-2004,Bulgaria,Bulgaria,BGR,same,33.0,33,2,1,9,12,False
-2004,Denmark,Denmark,DNK,same,34.0,34,2,1,5,8,False
-2004,Jamaica,Jamaica,JAM,same,35.0,35,2,1,2,5,False
-2004,Uzbekistan,Uzbekistan,UZB,same,,35,2,1,2,5,False
-2004,Morocco,Morocco,MAR,same,37.0,37,2,1,0,3,False
-2004,Argentina,Argentina,ARG,same,38.0,38,2,0,4,6,False
-2004,Chile,Chile,CHL,same,39.0,39,2,0,1,3,False
-2004,Kazakhstan,Kazakhstan,KAZ,same,40.0,40,1,4,3,8,False
-2004,Kenya,Kenya,KEN,same,41.0,41,1,4,2,7,False
-2004,Czech Republic,Czech Republic,CZE,same,42.0,42,1,3,5,9,False
-2004,South Africa,South Africa,ZAF,same,43.0,43,1,3,2,6,False
-2004,Croatia,Croatia,HRV,same,44.0,44,1,2,2,5,False
-2004,Lithuania,Lithuania,LTU,same,45.0,45,1,2,0,3,False
-2004,Egypt,Egypt,EGY,same,46.0,46,1,1,3,5,False
-2004,Switzerland,Switzerland,CHE,same,,46,1,1,3,5,False
-2004,Indonesia,Indonesia,IDN,same,48.0,48,1,1,2,4,False
-2004,Zimbabwe,Zimbabwe,ZWE,same,49.0,49,1,1,1,3,False
-2004,Azerbaijan,Azerbaijan,AZE,same,50.0,50,1,0,4,5,False
-2004,Belgium,Belgium,BEL,same,51.0,51,1,0,2,3,False
-2004,Bahamas,Bahamas,BHS,same,52.0,52,1,0,1,2,False
-2004,Israel,Israel,ISR,same,,52,1,0,1,2,False
-2004,Cameroon,Cameroon,CMR,same,54.0,54,1,0,0,1,False
-2004,Dominican Republic,Dominican Republic,DOM,same,,54,1,0,0,1,False
-2004,United Arab Emirates,United Arab Emirates,ARE,same,,54,1,0,0,1,False
-2004,North Korea,North Korea,PRK,same,57.0,57,0,4,1,5,False
-2004,Latvia,Latvia,LVA,same,58.0,58,0,4,0,4,False
-2004,Mexico,Mexico,MEX,same,59.0,59,0,3,1,4,False
-2004,Portugal,Portugal,PRT,same,60.0,60,0,2,1,3,False
-2004,Finland,Finland,FIN,same,61.0,61,0,2,0,2,False
-2004,Serbia and Montenegro,Serbia and Montenegro,,no_current_country,,61,0,2,0,2,False
-2004,Slovenia,Slovenia,SVN,same,63.0,63,0,1,3,4,False
-2004,Estonia,Estonia,EST,same,64.0,64,0,1,2,3,False
-2004,Hong Kong,Hong Kong,HKG,same,65.0,65,0,1,0,1,False
-2004,India,India,IND,same,,65,0,1,0,1,False
-2004,Paraguay,Paraguay,PRY,same,,65,0,1,0,1,False
-2004,Colombia,Colombia,COL,same,68.0,68,0,0,2,2,False
-2004,Nigeria,Nigeria,NGA,same,,68,0,0,2,2,False
-2004,Venezuela,Venezuela,VEN,same,,68,0,0,2,2,False
-2004,Eritrea,Eritrea,ERI,same,71.0,71,0,0,1,1,False
-2004,Mongolia,Mongolia,MNG,same,,71,0,0,1,1,False
-2004,Syria,Syria,SYR,same,,71,0,0,1,1,False
-2004,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,71,0,0,1,1,False
-2008,China,China,CHN,same,1.0,1,48,22,30,100,True
-2008,United States,United States,USA,same,2.0,2,36,39,37,112,False
-2008,Russia,Russia,RUS,same,3.0,3,24,13,23,60,False
-2008,Great Britain,Great Britain,GBR,same,4.0,4,19,13,19,51,False
-2008,Germany,Germany,DEU,same,5.0,5,16,11,14,41,False
-2008,Australia,Australia,AUS,same,6.0,6,14,15,17,46,False
-2008,South Korea,South Korea,KOR,same,7.0,7,13,11,8,32,False
-2008,Japan,Japan,JPN,same,8.0,8,9,8,8,25,False
-2008,Italy,Italy,ITA,same,9.0,9,8,9,10,27,False
-2008,France,France,FRA,same,10.0,10,7,16,20,43,False
-2008,Netherlands,Netherlands,NLD,same,11.0,11,7,5,4,16,False
-2008,Ukraine,Ukraine,UKR,same,12.0,12,7,4,11,22,False
-2008,Kenya,Kenya,KEN,same,13.0,13,6,4,6,16,False
-2008,Spain,Spain,ESP,same,14.0,14,5,11,3,19,False
-2008,Jamaica,Jamaica,JAM,same,15.0,15,5,4,2,11,False
-2008,Poland,Poland,POL,same,16.0,16,4,5,2,11,False
-2008,Ethiopia,Ethiopia,ETH,same,17.0,17,4,2,1,7,False
-2008,Romania,Romania,ROU,same,18.0,18,4,1,4,9,False
-2008,Cuba,Cuba,CUB,same,19.0,19,3,10,17,30,False
-2008,Canada,Canada,CAN,same,20.0,20,3,9,8,20,False
-2008,Hungary,Hungary,HUN,same,21.0,21,3,5,2,10,False
-2008,Norway,Norway,NOR,same,22.0,22,3,5,1,9,False
-2008,Brazil,Brazil,BRA,same,23.0,23,3,4,10,17,False
-2008,Belarus,Belarus,BLR,same,24.0,24,3,4,7,14,False
-2008,Czech Republic,Czech Republic,CZE,same,25.0,25,3,3,1,7,False
-2008,Slovakia,Slovakia,SVK,same,26.0,26,3,3,0,6,False
-2008,New Zealand,New Zealand,NZL,same,27.0,27,3,2,4,9,False
-2008,Georgia,Georgia,GEO,same,28.0,28,3,2,2,7,False
-2008,Kazakhstan,Kazakhstan,KAZ,same,29.0,29,2,3,4,9,False
-2008,Denmark,Denmark,DNK,same,30.0,30,2,2,3,7,False
-2008,North Korea,North Korea,PRK,same,31.0,31,2,2,2,6,False
-2008,Thailand,Thailand,THA,same,,31,2,2,2,6,False
-2008,Mongolia,Mongolia,MNG,same,33.0,33,2,2,0,4,False
-2008,Switzerland,Switzerland,CHE,same,34.0,34,2,1,4,7,False
-2008,Argentina,Argentina,ARG,same,35.0,35,2,0,4,6,False
-2008,Mexico,Mexico,MEX,same,36.0,36,2,0,2,4,False
-2008,Belgium,Belgium,BEL,same,37.0,37,2,0,0,2,False
-2008,Zimbabwe,Zimbabwe,ZWE,same,38.0,38,1,3,0,4,False
-2008,Slovenia,Slovenia,SVN,same,39.0,39,1,2,2,5,False
-2008,Azerbaijan,Azerbaijan,AZE,same,40.0,40,1,1,4,6,False
-2008,Indonesia,Indonesia,IDN,same,,40,1,1,4,6,False
-2008,Bulgaria,Bulgaria,BGR,same,42.0,42,1,1,3,5,False
-2008,Turkey,Turkey,TUR,same,,42,1,1,3,5,False
-2008,Chinese Taipei,Chinese Taipei,TWN,same,44.0,44,1,1,2,4,False
-2008,Finland,Finland,FIN,same,,44,1,1,2,4,False
-2008,Latvia,Latvia,LVA,same,46.0,46,1,1,1,3,False
-2008,Dominican Republic,Dominican Republic,DOM,same,47.0,47,1,1,0,2,False
-2008,Estonia,Estonia,EST,same,,47,1,1,0,2,False
-2008,Portugal,Portugal,PRT,same,,47,1,1,0,2,False
-2008,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,47,1,1,0,2,False
-2008,India,India,IND,same,51.0,51,1,0,2,3,False
-2008,Iran,Iran,IRN,same,52.0,52,1,0,1,2,False
-2008,Cameroon,Cameroon,CMR,same,53.0,53,1,0,0,1,False
-2008,Panama,Panama,PAN,same,,53,1,0,0,1,False
-2008,Tunisia,Tunisia,TUN,same,,53,1,0,0,1,False
-2008,Sweden,Sweden,SWE,same,56.0,56,0,4,1,5,False
-2008,Lithuania,Lithuania,LTU,same,57.0,57,0,3,2,5,False
-2008,Nigeria,Nigeria,NGA,same,,57,0,3,2,5,False
-2008,Croatia,Croatia,HRV,same,59.0,59,0,2,3,5,False
-2008,Colombia,Colombia,COL,same,60.0,60,0,2,1,3,False
-2008,Greece,Greece,GRC,same,,60,0,2,1,3,False
-2008,Armenia,Armenia,ARM,same,62.0,62,0,1,4,5,False
-2008,Uzbekistan,Uzbekistan,UZB,same,63.0,63,0,1,3,4,False
-2008,Austria,Austria,AUT,same,64.0,64,0,1,2,3,False
-2008,Ireland,Ireland,IRL,same,,64,0,1,2,3,False
-2008,Kyrgyzstan,Kyrgyzstan,KGZ,same,,64,0,1,2,3,False
-2008,Serbia,Serbia,SRB,same,,64,0,1,2,3,False
-2008,Algeria,Algeria,DZA,same,68.0,68,0,1,1,2,False
-2008,Bahamas,Bahamas,BHS,same,,68,0,1,1,2,False
-2008,Morocco,Morocco,MAR,same,,68,0,1,1,2,False
-2008,Tajikistan,Tajikistan,TJK,same,,68,0,1,1,2,False
-2008,Chile,Chile,CHL,same,72.0,72,0,1,0,1,False
-2008,Ecuador,Ecuador,ECU,same,,72,0,1,0,1,False
-2008,Iceland,Iceland,ISL,same,,72,0,1,0,1,False
-2008,Malaysia,Malaysia,MYS,same,,72,0,1,0,1,False
-2008,Samoa,Samoa,WSM,same,,72,0,1,0,1,False
-2008,Singapore,Singapore,SGP,same,,72,0,1,0,1,False
-2008,South Africa,South Africa,ZAF,same,,72,0,1,0,1,False
-2008,Sudan,Sudan,SDN,same,,72,0,1,0,1,False
-2008,Vietnam,Vietnam,VNM,same,,72,0,1,0,1,False
-2008,Egypt,Egypt,EGY,same,81.0,81,0,0,2,2,False
-2008,Afghanistan,Afghanistan,AFG,same,82.0,82,0,0,1,1,False
-2008,Israel,Israel,ISR,same,,82,0,0,1,1,False
-2008,Mauritius,Mauritius,MUS,same,,82,0,0,1,1,False
-2008,Moldova,Moldova,MDA,same,,82,0,0,1,1,False
-2008,Togo,Togo,TGO,same,,82,0,0,1,1,False
-2008,Venezuela,Venezuela,VEN,same,,82,0,0,1,1,False
-2012,United States,United States,USA,same,1.0,1,48,26,32,106,False
-2012,China,China,CHN,same,2.0,2,39,31,22,92,False
-2012,Great Britain,Great Britain,GBR,same,3.0,3,29,18,18,65,True
-2012,Russia,Russia,RUS,same,4.0,4,18,19,26,63,False
-2012,South Korea,South Korea,KOR,same,5.0,5,13,9,9,31,False
-2012,Germany,Germany,DEU,same,6.0,6,11,20,13,44,False
-2012,France,France,FRA,same,7.0,7,11,11,13,35,False
-2012,Australia,Australia,AUS,same,8.0,8,8,15,12,35,False
-2012,Italy,Italy,ITA,same,9.0,9,8,9,11,28,False
-2012,Hungary,Hungary,HUN,same,10.0,10,8,4,6,18,False
-2012,Japan,Japan,JPN,same,11.0,11,7,14,17,38,False
-2012,Iran,Iran,IRN,same,12.0,12,7,5,1,13,False
-2012,Netherlands,Netherlands,NLD,same,13.0,13,6,6,8,20,False
-2012,New Zealand,New Zealand,NZL,same,14.0,14,6,2,5,13,False
-2012,Ukraine,Ukraine,UKR,same,15.0,15,5,4,10,19,False
-2012,Cuba,Cuba,CUB,same,16.0,16,5,3,7,15,False
-2012,Spain,Spain,ESP,same,17.0,17,4,10,6,20,False
-2012,Jamaica,Jamaica,JAM,same,18.0,18,4,5,4,13,False
-2012,Czech Republic,Czech Republic,CZE,same,19.0,19,4,4,3,11,False
-2012,South Africa,South Africa,ZAF,same,20.0,20,4,1,1,6,False
-2012,North Korea,North Korea,PRK,same,21.0,21,4,0,3,7,False
-2012,Brazil,Brazil,BRA,same,22.0,22,3,5,9,17,False
-2012,Ethiopia,Ethiopia,ETH,same,23.0,23,3,3,2,8,False
-2012,Kazakhstan,Kazakhstan,KAZ,same,24.0,24,3,2,6,11,False
-2012,Poland,Poland,POL,same,,24,3,2,6,11,False
-2012,Croatia,Croatia,HRV,same,26.0,26,3,1,2,6,False
-2012,Canada,Canada,CAN,same,27.0,27,2,6,10,18,False
-2012,Kenya,Kenya,KEN,same,28.0,28,2,5,6,13,False
-2012,Belarus,Belarus,BLR,same,29.0,29,2,5,3,10,False
-2012,Denmark,Denmark,DNK,same,30.0,30,2,4,3,9,False
-2012,Romania,Romania,ROU,same,31.0,31,2,4,1,7,False
-2012,Azerbaijan,Azerbaijan,AZE,same,32.0,32,2,2,5,9,False
-2012,Switzerland,Switzerland,CHE,same,33.0,33,2,2,0,4,False
-2012,Norway,Norway,NOR,same,34.0,34,2,1,1,4,False
-2012,Lithuania,Lithuania,LTU,same,35.0,35,2,0,3,5,False
-2012,Tunisia,Tunisia,TUN,same,36.0,36,2,0,1,3,False
-2012,Sweden,Sweden,SWE,same,37.0,37,1,4,3,8,False
-2012,Colombia,Colombia,COL,same,38.0,38,1,3,5,9,False
-2012,Mexico,Mexico,MEX,same,39.0,39,1,3,4,8,False
-2012,Georgia,Georgia,GEO,same,40.0,40,1,2,3,6,False
-2012,Ireland,Ireland,IRL,same,41.0,41,1,1,4,6,False
-2012,Argentina,Argentina,ARG,same,42.0,42,1,1,2,4,False
-2012,Serbia,Serbia,SRB,same,,42,1,1,2,4,False
-2012,Slovenia,Slovenia,SVN,same,,42,1,1,2,4,False
-2012,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,42,1,1,2,4,False
-2012,Turkey,Turkey,TUR,same,46.0,46,1,1,1,3,False
-2012,Dominican Republic,Dominican Republic,DOM,same,47.0,47,1,1,0,2,False
-2012,Chinese Taipei,Chinese Taipei,TWN,same,48.0,48,1,0,1,2,False
-2012,Latvia,Latvia,LVA,same,,48,1,0,1,2,False
-2012,Algeria,Algeria,DZA,same,50.0,50,1,0,0,1,False
-2012,Bahamas,Bahamas,BHS,same,,50,1,0,0,1,False
-2012,Bahrain,Bahrain,,no_current_country,,50,1,0,0,1,False
-2012,Grenada,Grenada,GRD,same,,50,1,0,0,1,False
-2012,Uganda,Uganda,UGA,same,,50,1,0,0,1,False
-2012,Venezuela,Venezuela,VEN,same,,50,1,0,0,1,False
-2012,Egypt,Egypt,EGY,same,56.0,56,0,3,1,4,False
-2012,India,India,IND,same,57.0,57,0,2,4,6,False
-2012,Mongolia,Mongolia,MNG,same,58.0,58,0,2,3,5,False
-2012,Thailand,Thailand,THA,same,59.0,59,0,2,2,4,False
-2012,Bulgaria,Bulgaria,BGR,same,60.0,60,0,2,1,3,False
-2012,Finland,Finland,FIN,same,,60,0,2,1,3,False
-2012,Indonesia,Indonesia,IDN,same,,60,0,2,1,3,False
-2012,Slovakia,Slovakia,SVK,same,63.0,63,0,1,3,4,False
-2012,Belgium,Belgium,BEL,same,64.0,64,0,1,2,3,False
-2012,Armenia,Armenia,ARM,same,65.0,65,0,1,1,2,False
-2012,Estonia,Estonia,EST,same,,65,0,1,1,2,False
-2012,Malaysia,Malaysia,MYS,same,,65,0,1,1,2,False
-2012,Puerto Rico,Puerto Rico,PRI,same,,65,0,1,1,2,False
-2012,Qatar,Qatar,QAT,same,,65,0,1,1,2,False
-2012,Botswana,Botswana,BWA,same,70.0,70,0,1,0,1,False
-2012,Cyprus,Cyprus,CYP,same,,70,0,1,0,1,False
-2012,Gabon,Gabon,GAB,same,,70,0,1,0,1,False
-2012,Guatemala,Guatemala,GTM,same,,70,0,1,0,1,False
-2012,Montenegro,Montenegro,MNE,same,,70,0,1,0,1,False
-2012,Portugal,Portugal,PRT,same,,70,0,1,0,1,False
-2012,Uzbekistan,Uzbekistan,UZB,same,76.0,76,0,0,3,3,False
-2012,Greece,Greece,GRC,same,77.0,77,0,0,2,2,False
-2012,Singapore,Singapore,SGP,same,,77,0,0,2,2,False
-2012,Afghanistan,Afghanistan,AFG,same,79.0,79,0,0,1,1,False
-2012,Cameroon,Cameroon,CMR,same,,79,0,0,1,1,False
-2012,Hong Kong,Hong Kong,HKG,same,,79,0,0,1,1,False
-2012,Kuwait,Kuwait,KWT,same,,79,0,0,1,1,False
-2012,Morocco,Morocco,MAR,same,,79,0,0,1,1,False
-2012,Saudi Arabia,Saudi Arabia,SAU,same,,79,0,0,1,1,False
-2012,Tajikistan,Tajikistan,TJK,same,,79,0,0,1,1,False
-2012,Vietnam,Vietnam,VNM,same,,79,0,0,1,1,False
-2016,United States,United States,USA,same,1.0,1,46,37,38,121,False
-2016,Great Britain,Great Britain,GBR,same,2.0,2,27,23,17,67,False
-2016,China,China,CHN,same,3.0,3,26,18,26,70,False
-2016,Russia,Russia,RUS,same,4.0,4,19,17,20,56,False
-2016,Germany,Germany,DEU,same,5.0,5,17,10,15,42,False
-2016,Japan,Japan,JPN,same,6.0,6,12,8,21,41,False
-2016,France,France,FRA,same,7.0,7,10,18,14,42,False
-2016,South Korea,South Korea,KOR,same,8.0,8,9,3,9,21,False
-2016,Italy,Italy,ITA,same,9.0,9,8,12,8,28,False
-2016,Australia,Australia,AUS,same,10.0,10,8,11,10,29,False
-2016,Netherlands,Netherlands,NLD,same,11.0,11,8,7,4,19,False
-2016,Hungary,Hungary,HUN,same,12.0,12,8,3,4,15,False
-2016,Brazil,Brazil,BRA,same,13.0,13,7,6,6,19,True
-2016,Spain,Spain,ESP,same,14.0,14,7,4,6,17,False
-2016,Kenya,Kenya,KEN,same,15.0,15,6,6,1,13,False
-2016,Jamaica,Jamaica,JAM,same,16.0,16,6,3,2,11,False
-2016,Croatia,Croatia,HRV,same,17.0,17,5,3,2,10,False
-2016,Cuba,Cuba,CUB,same,18.0,18,5,2,4,11,False
-2016,New Zealand,New Zealand,NZL,same,19.0,19,4,9,5,18,False
-2016,Canada,Canada,CAN,same,20.0,20,4,3,15,22,False
-2016,Uzbekistan,Uzbekistan,UZB,same,21.0,21,4,2,7,13,False
-2016,Colombia,Colombia,COL,same,22.0,22,3,2,3,8,False
-2016,Switzerland,Switzerland,CHE,same,23.0,23,3,2,2,7,False
-2016,Iran,Iran,IRN,same,24.0,24,3,1,4,8,False
-2016,Greece,Greece,GRC,same,25.0,25,3,1,2,6,False
-2016,Argentina,Argentina,ARG,same,26.0,26,3,1,0,4,False
-2016,Denmark,Denmark,DNK,same,27.0,27,2,6,7,15,False
-2016,Sweden,Sweden,SWE,same,28.0,28,2,6,3,11,False
-2016,South Africa,South Africa,ZAF,same,29.0,29,2,6,2,10,False
-2016,Kazakhstan,Kazakhstan,KAZ,same,30.0,30,2,5,10,17,False
-2016,Ukraine,Ukraine,UKR,same,31.0,31,2,5,4,11,False
-2016,Serbia,Serbia,SRB,same,32.0,32,2,4,2,8,False
-2016,Poland,Poland,POL,same,33.0,33,2,3,6,11,False
-2016,North Korea,North Korea,PRK,same,34.0,34,2,3,2,7,False
-2016,Belgium,Belgium,BEL,same,35.0,35,2,2,2,6,False
-2016,Thailand,Thailand,THA,same,,35,2,2,2,6,False
-2016,Slovakia,Slovakia,SVK,same,37.0,37,2,2,0,4,False
-2016,Georgia,Georgia,GEO,same,38.0,38,2,1,4,7,False
-2016,Azerbaijan,Azerbaijan,AZE,same,39.0,39,1,7,10,18,False
-2016,Belarus,Belarus,BLR,same,40.0,40,1,4,4,9,False
-2016,Turkey,Turkey,TUR,same,41.0,41,1,3,4,8,False
-2016,Armenia,Armenia,ARM,same,42.0,42,1,3,0,4,False
-2016,Czech Republic,Czech Republic,CZE,same,43.0,43,1,2,7,10,False
-2016,Ethiopia,Ethiopia,ETH,same,44.0,44,1,2,5,8,False
-2016,Slovenia,Slovenia,SVN,same,45.0,45,1,2,1,4,False
-2016,Indonesia,Indonesia,IDN,same,46.0,46,1,2,0,3,False
-2016,Romania,Romania,ROU,same,47.0,47,1,1,2,4,False
-2016,Bahrain,Bahrain,,no_current_country,48.0,48,1,1,0,2,False
-2016,Vietnam,Vietnam,VNM,same,,48,1,1,0,2,False
-2016,Chinese Taipei,Chinese Taipei,TWN,same,50.0,50,1,0,2,3,False
-2016,Bahamas,Bahamas,BHS,same,51.0,51,1,0,1,2,False
-2016,Independent Olympic Athletes,Independent Olympic Athletes,,no_current_country,,51,1,0,1,2,False
-2016,Ivory Coast,Ivory Coast,CIV,same,,51,1,0,1,2,False
-2016,Fiji,Fiji,FJI,same,54.0,54,1,0,0,1,False
-2016,Jordan,Jordan,JOR,same,,54,1,0,0,1,False
-2016,Kosovo,Kosovo,UNK,same,,54,1,0,0,1,False
-2016,Puerto Rico,Puerto Rico,PRI,same,,54,1,0,0,1,False
-2016,Singapore,Singapore,SGP,same,,54,1,0,0,1,False
-2016,Tajikistan,Tajikistan,TJK,same,,54,1,0,0,1,False
-2016,Malaysia,Malaysia,MYS,same,60.0,60,0,4,1,5,False
-2016,Mexico,Mexico,MEX,same,61.0,61,0,3,2,5,False
-2016,Venezuela,Venezuela,VEN,same,62.0,62,0,2,1,3,False
-2016,Algeria,Algeria,DZA,same,63.0,63,0,2,0,2,False
-2016,Ireland,Ireland,IRL,same,,63,0,2,0,2,False
-2016,Lithuania,Lithuania,LTU,same,65.0,65,0,1,3,4,False
-2016,Bulgaria,Bulgaria,BGR,same,66.0,66,0,1,2,3,False
-2016,India,India,IND,same,67.0,67,0,1,1,2,False
-2016,Mongolia,Mongolia,MNG,same,,67,0,1,1,2,False
-2016,Burundi,Burundi,BDI,same,69.0,69,0,1,0,1,False
-2016,Grenada,Grenada,GRD,same,,69,0,1,0,1,False
-2016,Niger,Niger,NER,same,,69,0,1,0,1,False
-2016,Philippines,Philippines,PHL,same,,69,0,1,0,1,False
-2016,Qatar,Qatar,QAT,same,,69,0,1,0,1,False
-2016,Norway,Norway,NOR,same,74.0,74,0,0,4,4,False
-2016,Egypt,Egypt,EGY,same,75.0,75,0,0,3,3,False
-2016,Tunisia,Tunisia,TUN,same,,75,0,0,3,3,False
-2016,Israel,Israel,ISR,same,77.0,77,0,0,2,2,False
-2016,Austria,Austria,AUT,same,78.0,78,0,0,1,1,False
-2016,Dominican Republic,Dominican Republic,DOM,same,,78,0,0,1,1,False
-2016,Estonia,Estonia,EST,same,,78,0,0,1,1,False
-2016,Finland,Finland,FIN,same,,78,0,0,1,1,False
-2016,Morocco,Morocco,MAR,same,,78,0,0,1,1,False
-2016,Nigeria,Nigeria,NGA,same,,78,0,0,1,1,False
-2016,Portugal,Portugal,PRT,same,,78,0,0,1,1,False
-2016,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,78,0,0,1,1,False
-2016,United Arab Emirates,United Arab Emirates,ARE,same,,78,0,0,1,1,False
-2020,United States,United States,USA,same,1.0,1,39,41,33,113,False
-2020,China,China,CHN,same,2.0,2,38,32,19,89,False
-2020,Japan,Japan,JPN,same,3.0,3,27,14,17,58,True
-2020,Great Britain,Great Britain,GBR,same,4.0,4,22,20,22,64,False
-2020,ROC,ROC,,no_current_country,5.0,5,20,28,23,71,False
-2020,Australia,Australia,AUS,same,6.0,6,17,7,22,46,False
-2020,Netherlands,Netherlands,NLD,same,7.0,7,10,12,14,36,False
-2020,France,France,FRA,same,8.0,8,10,12,11,33,False
-2020,Germany,Germany,DEU,same,9.0,9,10,11,16,37,False
-2020,Italy,Italy,ITA,same,10.0,10,10,10,20,40,False
-2020,Canada,Canada,CAN,same,11.0,11,7,7,10,24,False
-2020,Brazil,Brazil,BRA,same,12.0,12,7,6,8,21,False
-2020,New Zealand,New Zealand,NZL,same,13.0,13,7,6,7,20,False
-2020,Cuba,Cuba,CUB,same,14.0,14,7,3,5,15,False
-2020,Hungary,Hungary,HUN,same,15.0,15,6,7,7,20,False
-2020,South Korea,South Korea,KOR,same,16.0,16,6,4,10,20,False
-2020,Poland,Poland,POL,same,17.0,17,4,5,5,14,False
-2020,Czech Republic,Czech Republic,CZE,same,18.0,18,4,4,3,11,False
-2020,Kenya,Kenya,KEN,same,19.0,19,4,4,2,10,False
-2020,Norway,Norway,NOR,same,20.0,20,4,2,2,8,False
-2020,Jamaica,Jamaica,JAM,same,21.0,21,4,1,4,9,False
-2020,Spain,Spain,ESP,same,22.0,22,3,8,6,17,False
-2020,Sweden,Sweden,SWE,same,23.0,23,3,6,0,9,False
-2020,Switzerland,Switzerland,CHE,same,24.0,24,3,4,6,13,False
-2020,Denmark,Denmark,DNK,same,25.0,25,3,4,4,11,False
-2020,Croatia,Croatia,HRV,same,26.0,26,3,3,3,9,False
-2020,Iran,Iran,IRN,same,27.0,27,3,2,2,7,False
-2020,Serbia,Serbia,SRB,same,28.0,28,3,1,4,8,False
-2020,Belgium,Belgium,BEL,same,29.0,29,3,1,3,7,False
-2020,Bulgaria,Bulgaria,BGR,same,30.0,30,3,1,2,6,False
-2020,Slovenia,Slovenia,SVN,same,31.0,31,3,1,1,5,False
-2020,Uzbekistan,Uzbekistan,UZB,same,32.0,32,3,0,2,5,False
-2020,Georgia,Georgia,GEO,same,33.0,33,2,5,1,8,False
-2020,Chinese Taipei,Chinese Taipei,TWN,same,34.0,34,2,4,6,12,False
-2020,Turkey,Turkey,TUR,same,35.0,35,2,2,9,13,False
-2020,Greece,Greece,GRC,same,36.0,36,2,1,1,4,False
-2020,Uganda,Uganda,UGA,same,,36,2,1,1,4,False
-2020,Ecuador,Ecuador,ECU,same,38.0,38,2,1,0,3,False
-2020,Ireland,Ireland,IRL,same,39.0,39,2,0,2,4,False
-2020,Israel,Israel,ISR,same,,39,2,0,2,4,False
-2020,Qatar,Qatar,QAT,same,41.0,41,2,0,1,3,False
-2020,Bahamas,Bahamas,BHS,same,42.0,42,2,0,0,2,False
-2020,Kosovo,Kosovo,UNK,same,,42,2,0,0,2,False
-2020,Ukraine,Ukraine,UKR,same,44.0,44,1,6,12,19,False
-2020,Belarus,Belarus,BLR,same,45.0,45,1,3,3,7,False
-2020,Romania,Romania,ROU,same,46.0,46,1,3,0,4,False
-2020,Venezuela,Venezuela,VEN,same,,46,1,3,0,4,False
-2020,India,India,IND,same,48.0,48,1,2,4,7,False
-2020,Hong Kong,Hong Kong,HKG,same,49.0,49,1,2,3,6,False
-2020,Philippines,Philippines,PHL,same,50.0,50,1,2,1,4,False
-2020,Slovakia,Slovakia,SVK,same,,50,1,2,1,4,False
-2020,South Africa,South Africa,ZAF,same,52.0,52,1,2,0,3,False
-2020,Austria,Austria,AUT,same,53.0,53,1,1,5,7,False
-2020,Egypt,Egypt,EGY,same,54.0,54,1,1,4,6,False
-2020,Indonesia,Indonesia,IDN,same,55.0,55,1,1,3,5,False
-2020,Ethiopia,Ethiopia,ETH,same,56.0,56,1,1,2,4,False
-2020,Portugal,Portugal,PRT,same,,56,1,1,2,4,False
-2020,Tunisia,Tunisia,TUN,same,58.0,58,1,1,0,2,False
-2020,Estonia,Estonia,EST,same,59.0,59,1,0,1,2,False
-2020,Fiji,Fiji,FJI,same,,59,1,0,1,2,False
-2020,Latvia,Latvia,LVA,same,,59,1,0,1,2,False
-2020,Thailand,Thailand,THA,same,,59,1,0,1,2,False
-2020,Bermuda,Bermuda,BMU,same,63.0,63,1,0,0,1,False
-2020,Morocco,Morocco,MAR,same,,63,1,0,0,1,False
-2020,Puerto Rico,Puerto Rico,PRI,same,,63,1,0,0,1,False
-2020,Colombia,Colombia,COL,same,66.0,66,0,4,1,5,False
-2020,Azerbaijan,Azerbaijan,AZE,same,67.0,67,0,3,4,7,False
-2020,Dominican Republic,Dominican Republic,DOM,same,68.0,68,0,3,2,5,False
-2020,Armenia,Armenia,ARM,same,69.0,69,0,2,2,4,False
-2020,Kyrgyzstan,Kyrgyzstan,KGZ,same,70.0,70,0,2,1,3,False
-2020,Mongolia,Mongolia,MNG,same,71.0,71,0,1,3,4,False
-2020,Argentina,Argentina,ARG,same,72.0,72,0,1,2,3,False
-2020,San Marino,San Marino,SMR,same,,72,0,1,2,3,False
-2020,Jordan,Jordan,JOR,same,74.0,74,0,1,1,2,False
-2020,Malaysia,Malaysia,MYS,same,,74,0,1,1,2,False
-2020,Nigeria,Nigeria,NGA,same,,74,0,1,1,2,False
-2020,Bahrain,Bahrain,,no_current_country,77.0,77,0,1,0,1,False
-2020,Lithuania,Lithuania,LTU,same,,77,0,1,0,1,False
-2020,Namibia,Namibia,NAM,same,,77,0,1,0,1,False
-2020,North Macedonia,North Macedonia,MKD,same,,77,0,1,0,1,False
-2020,Saudi Arabia,Saudi Arabia,SAU,same,,77,0,1,0,1,False
-2020,Turkmenistan,Turkmenistan,TKM,same,,77,0,1,0,1,False
-2020,Kazakhstan,Kazakhstan,KAZ,same,83.0,83,0,0,8,8,False
-2020,Mexico,Mexico,MEX,same,84.0,84,0,0,4,4,False
-2020,Finland,Finland,FIN,same,85.0,85,0,0,2,2,False
-2020,Botswana,Botswana,BWA,same,86.0,86,0,0,1,1,False
-2020,Burkina Faso,Burkina Faso,BFA,same,,86,0,0,1,1,False
-2020,Ghana,Ghana,GHA,same,,86,0,0,1,1,False
-2020,Grenada,Grenada,GRD,same,,86,0,0,1,1,False
-2020,Ivory Coast,Ivory Coast,CIV,same,,86,0,0,1,1,False
-2020,Kuwait,Kuwait,KWT,same,,86,0,0,1,1,False
-2020,Moldova,Moldova,MDA,same,,86,0,0,1,1,False
-2020,Syria,Syria,SYR,same,,86,0,0,1,1,False
-2024,United States,United States,USA,same,1,1,40,44,42,126,False
-2024,China,China,CHN,same,2,2,40,27,24,91,False
-2024,Japan,Japan,JPN,same,3,3,20,12,13,45,False
-2024,Australia,Australia,AUS,same,4,4,18,19,16,53,False
-2024,France,France,FRA,same,5,5,16,26,22,64,True
-2024,Netherlands,Netherlands,NLD,same,6,6,15,7,12,34,False
-2024,Great Britain,Great Britain,GBR,same,7,7,14,22,29,65,False
-2024,South Korea,South Korea,KOR,same,8,8,13,9,10,32,False
-2024,Italy,Italy,ITA,same,9,9,12,13,15,40,False
-2024,Germany,Germany,DEU,same,10,10,12,13,8,33,False
-2024,New Zealand,New Zealand,NZL,same,11,11,10,7,3,20,False
-2024,Canada,Canada,CAN,same,12,12,9,7,11,27,False
-2024,Uzbekistan,Uzbekistan,UZB,same,13,13,8,2,3,13,False
-2024,Hungary,Hungary,HUN,same,14,14,6,7,6,19,False
-2024,Spain,Spain,ESP,same,15,15,5,4,9,18,False
-2024,Sweden,Sweden,SWE,same,16,16,4,4,3,11,False
-2024,Kenya,Kenya,KEN,same,17,17,4,2,5,11,False
-2024,Norway,Norway,NOR,same,18,18,4,1,3,8,False
-2024,Ireland,Ireland,IRL,same,19,19,4,0,3,7,False
-2024,Brazil,Brazil,BRA,same,20,20,3,7,10,20,False
-2024,Iran,Iran,IRN,same,21,21,3,6,3,12,False
-2024,Ukraine,Ukraine,UKR,same,22,22,3,5,4,12,False
-2024,Romania,Romania,ROU,same,23,23,3,4,2,9,False
-2024,Georgia,Georgia,GEO,same,24,24,3,3,1,7,False
-2024,Belgium,Belgium,BEL,same,25,25,3,1,6,10,False
-2024,Bulgaria,Bulgaria,BGR,same,26,26,3,1,3,7,False
-2024,Serbia,Serbia,SRB,same,27,27,3,1,1,5,False
-2024,Czech Republic,Czech Republic,CZE,same,28,28,3,0,2,5,False
-2024,Denmark,Denmark,DNK,same,29,29,2,2,5,9,False
-2024,Azerbaijan,Azerbaijan,AZE,same,30,30,2,2,3,7,False
-2024,Croatia,Croatia,HRV,same,,30,2,2,3,7,False
-2024,Cuba,Cuba,CUB,same,32,32,2,1,6,9,False
-2024,Bahrain,Bahrain,,no_current_country,33,33,2,1,1,4,False
-2024,Slovenia,Slovenia,SVN,same,34,34,2,1,0,3,False
-2024,Chinese Taipei,Chinese Taipei,TWN,same,35,35,2,0,5,7,False
-2024,Austria,Austria,AUT,same,36,36,2,0,3,5,False
-2024,Hong Kong,Hong Kong,HKG,same,37,37,2,0,2,4,False
-2024,Philippines,Philippines,PHL,same,,37,2,0,2,4,False
-2024,Algeria,Algeria,DZA,same,39,39,2,0,1,3,False
-2024,Indonesia,Indonesia,IDN,same,,39,2,0,1,3,False
-2024,Israel,Israel,ISR,same,41,41,1,5,1,7,False
-2024,Poland,Poland,POL,same,42,42,1,4,5,10,False
-2024,Kazakhstan,Kazakhstan,KAZ,same,43,43,1,3,3,7,False
-2024,Jamaica,Jamaica,JAM,same,44,44,1,3,2,6,False
-2024,South Africa,South Africa,ZAF,same,,44,1,3,2,6,False
-2024,Thailand,Thailand,THA,same,,44,1,3,2,6,False
+1896,United States,United States,USA,same,1,1.0,11,7,2,20,False
+1896,Greece,Greece,GRC,same,2,2.0,10,18,19,47,True
+1896,Germany,Germany,DEU,same,3,3.0,6,5,2,13,False
+1896,France,France,FRA,same,4,4.0,5,4,2,11,False
+1896,Great Britain,Great Britain,GBR,same,5,5.0,2,3,2,7,False
+1896,Hungary,Hungary,HUN,same,6,6.0,2,1,3,6,False
+1896,Austria,Austria,AUT,same,7,7.0,2,1,2,5,False
+1896,Australia,Australia,AUS,same,8,8.0,2,0,0,2,False
+1896,Denmark,Denmark,DNK,same,9,9.0,1,2,3,6,False
+1896,Switzerland,Switzerland,CHE,same,10,10.0,1,2,0,3,False
+1896,Mixed team,Mixed team,,no_current_country,11,11.0,1,0,1,2,False
+1900,France,France,FRA,same,1.0,1.0,31,41,40,112,True
+1900,United States,United States,USA,same,2.0,2.0,20,13,15,48,False
+1900,Great Britain,Great Britain,GBR,same,3.0,3.0,20,8,9,37,False
+1900,Belgium,Belgium,BEL,same,4.0,4.0,6,6,6,18,False
+1900,Switzerland,Switzerland,CHE,same,5.0,5.0,6,3,1,10,False
+1900,Germany,Germany,DEU,same,6.0,6.0,4,3,2,9,False
+1900,Italy,Italy,ITA,same,7.0,7.0,3,2,0,5,False
+1900,Denmark,Denmark,DNK,same,8.0,8.0,1,3,2,6,False
+1900,Mixed team,Mixed team,,no_current_country,9.0,9.0,1,2,3,6,False
+1900,Netherlands,Netherlands,NLD,same,,9.0,1,2,3,6,False
+1900,Hungary,Hungary,HUN,same,11.0,11.0,1,2,2,5,False
+1900,Cuba,Cuba,CUB,same,12.0,12.0,1,1,0,2,False
+1900,Spain,Spain,ESP,same,13.0,13.0,1,0,0,1,False
+1900,Austria,Austria,AUT,same,14.0,14.0,0,3,3,6,False
+1900,Norway,Norway,NOR,same,15.0,15.0,0,2,3,5,False
+1900,India,India,IND,same,16.0,16.0,0,2,0,2,False
+1900,Bohemia,Bohemia,,no_current_country,17.0,17.0,0,1,1,2,False
+1900,Australia,Australia,AUS,same,18.0,18.0,0,0,3,3,False
+1900,Sweden,Sweden,SWE,same,19.0,19.0,0,0,1,1,False
+1904,United States,United States,USA,same,1,1.0,80,85,83,248,True
+1904,Germany,Germany,DEU,same,2,2.0,5,4,5,14,False
+1904,Canada,Canada,CAN,same,3,3.0,4,1,1,6,False
+1904,Cuba,Cuba,CUB,same,4,4.0,3,0,0,3,False
+1904,Hungary,Hungary,HUN,same,5,5.0,2,1,1,4,False
+1904,Great Britain,Great Britain,GBR,same,6,6.0,1,1,0,2,False
+1904,Greece,Greece,GRC,same,7,7.0,1,0,1,2,False
+1904,Mixed team,Mixed team,,no_current_country,8,8.0,1,0,0,1,False
+1908,Great Britain,Great Britain,GBR,same,1.0,1.0,56,51,39,146,True
+1908,United States,United States,USA,same,2.0,2.0,23,12,12,47,False
+1908,Sweden,Sweden,SWE,same,3.0,3.0,8,6,11,25,False
+1908,France,France,FRA,same,4.0,4.0,5,5,9,19,False
+1908,Germany,Germany,DEU,same,5.0,5.0,3,5,5,13,False
+1908,Hungary,Hungary,HUN,same,6.0,6.0,3,4,2,9,False
+1908,Canada,Canada,CAN,same,7.0,7.0,3,3,10,16,False
+1908,Norway,Norway,NOR,same,8.0,8.0,2,3,3,8,False
+1908,Italy,Italy,ITA,same,9.0,9.0,2,2,0,4,False
+1908,Belgium,Belgium,BEL,same,10.0,10.0,1,5,2,8,False
+1908,Australasia,Australasia,,no_current_country,11.0,11.0,1,2,2,5,False
+1908,Russian Empire,Russian Empire,,no_current_country,12.0,12.0,1,2,0,3,False
+1908,Finland,Finland,FIN,same,13.0,13.0,1,1,3,5,False
+1908,South Africa,South Africa,ZAF,same,14.0,14.0,1,1,0,2,False
+1908,Greece,Greece,GRC,same,15.0,15.0,0,3,1,4,False
+1908,Denmark,Denmark,DNK,same,16.0,16.0,0,2,3,5,False
+1908,Bohemia,Bohemia,,no_current_country,17.0,17.0,0,0,2,2,False
+1908,Netherlands,Netherlands,NLD,same,,17.0,0,0,2,2,False
+1908,Austria,Austria,AUT,same,19.0,19.0,0,0,1,1,False
+1912,United States,United States,USA,same,1.0,1.0,26,19,19,64,False
+1912,Sweden,Sweden,SWE,same,2.0,2.0,23,25,17,65,True
+1912,Great Britain,Great Britain,GBR,same,3.0,3.0,10,15,16,41,False
+1912,Finland,Finland,FIN,same,4.0,4.0,9,8,9,26,False
+1912,France,France,FRA,same,5.0,5.0,7,5,3,15,False
+1912,Germany,Germany,DEU,same,6.0,6.0,6,13,7,26,False
+1912,South Africa,South Africa,ZAF,same,7.0,7.0,4,2,0,6,False
+1912,Norway,Norway,NOR,same,8.0,8.0,3,2,5,10,False
+1912,Canada,Canada,CAN,same,9.0,9.0,3,2,3,8,False
+1912,Hungary,Hungary,HUN,same,,9.0,3,2,3,8,False
+1912,Italy,Italy,ITA,same,11.0,11.0,3,1,2,6,False
+1912,Australasia,Australasia,,no_current_country,12.0,12.0,2,2,3,7,False
+1912,Belgium,Belgium,BEL,same,13.0,13.0,2,1,3,6,False
+1912,Denmark,Denmark,DNK,same,14.0,14.0,1,6,5,12,False
+1912,Greece,Greece,GRC,same,15.0,15.0,1,0,1,2,False
+1912,Switzerland,Switzerland,CHE,same,16.0,16.0,1,0,0,1,False
+1912,Russian Empire,Russian Empire,,no_current_country,17.0,17.0,0,2,3,5,False
+1912,Austria,Austria,AUT,same,18.0,18.0,0,2,2,4,False
+1912,Netherlands,Netherlands,NLD,same,19.0,19.0,0,0,3,3,False
+1920,United States,United States,USA,same,1.0,1.0,41,27,27,95,False
+1920,Sweden,Sweden,SWE,same,2.0,2.0,19,20,25,64,False
+1920,Finland,Finland,FIN,same,3.0,3.0,15,10,9,34,False
+1920,Great Britain,Great Britain,GBR,same,4.0,4.0,14,15,13,42,False
+1920,Belgium,Belgium,BEL,same,5.0,5.0,14,11,11,36,True
+1920,Norway,Norway,NOR,same,6.0,6.0,13,9,9,31,False
+1920,Italy,Italy,ITA,same,7.0,7.0,13,5,5,23,False
+1920,France,France,FRA,same,8.0,8.0,9,19,13,41,False
+1920,Netherlands,Netherlands,NLD,same,9.0,9.0,4,2,5,11,False
+1920,Denmark,Denmark,DNK,same,10.0,10.0,3,9,1,13,False
+1920,South Africa,South Africa,ZAF,same,11.0,11.0,3,4,3,10,False
+1920,Canada,Canada,CAN,same,12.0,12.0,3,3,3,9,False
+1920,Switzerland,Switzerland,CHE,same,13.0,13.0,2,2,7,11,False
+1920,Estonia,Estonia,EST,same,14.0,14.0,1,2,0,3,False
+1920,Brazil,Brazil,BRA,same,15.0,15.0,1,1,1,3,False
+1920,Australia,Australia,AUS,same,16.0,16.0,0,2,1,3,False
+1920,Japan,Japan,JPN,same,17.0,17.0,0,2,0,2,False
+1920,Spain,Spain,ESP,same,,17.0,0,2,0,2,False
+1920,Greece,Greece,GRC,same,19.0,19.0,0,1,0,1,False
+1920,Luxembourg,Luxembourg,LUX,same,,19.0,0,1,0,1,False
+1920,Czechoslovakia,Czechoslovakia,,no_current_country,21.0,21.0,0,0,2,2,False
+1920,New Zealand,New Zealand,NZL,same,22.0,22.0,0,0,1,1,False
+1924,United States,United States,USA,same,1.0,1.0,45,27,27,99,False
+1924,Finland,Finland,FIN,same,2.0,2.0,14,13,10,37,False
+1924,France,France,FRA,same,3.0,3.0,13,15,10,38,True
+1924,Great Britain,Great Britain,GBR,same,4.0,4.0,9,13,12,34,False
+1924,Italy,Italy,ITA,same,5.0,5.0,8,3,5,16,False
+1924,Switzerland,Switzerland,CHE,same,6.0,6.0,7,8,10,25,False
+1924,Norway,Norway,NOR,same,7.0,7.0,5,2,3,10,False
+1924,Sweden,Sweden,SWE,same,8.0,8.0,4,13,12,29,False
+1924,Netherlands,Netherlands,NLD,same,9.0,9.0,4,1,5,10,False
+1924,Belgium,Belgium,BEL,same,10.0,10.0,3,7,3,13,False
+1924,Australia,Australia,AUS,same,11.0,11.0,3,1,2,6,False
+1924,Denmark,Denmark,DNK,same,12.0,12.0,2,5,2,9,False
+1924,Hungary,Hungary,HUN,same,13.0,13.0,2,3,4,9,False
+1924,Yugoslavia,Yugoslavia,,no_current_country,14.0,14.0,2,0,0,2,False
+1924,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,15.0,1,4,5,10,False
+1924,Argentina,Argentina,ARG,same,16.0,16.0,1,3,2,6,False
+1924,Estonia,Estonia,EST,same,17.0,17.0,1,1,4,6,False
+1924,South Africa,South Africa,ZAF,same,18.0,18.0,1,1,1,3,False
+1924,Uruguay,Uruguay,URY,same,19.0,19.0,1,0,0,1,False
+1924,Austria,Austria,AUT,same,20.0,20.0,0,3,1,4,False
+1924,Canada,Canada,CAN,same,,20.0,0,3,1,4,False
+1924,Poland,Poland,POL,same,22.0,22.0,0,1,1,2,False
+1924,Haiti,Haiti,HTI,same,23.0,23.0,0,0,1,1,False
+1924,Japan,Japan,JPN,same,,23.0,0,0,1,1,False
+1924,New Zealand,New Zealand,NZL,same,,23.0,0,0,1,1,False
+1924,Portugal,Portugal,PRT,same,,23.0,0,0,1,1,False
+1924,Romania,Romania,ROU,same,,23.0,0,0,1,1,False
+1928,United States,United States,USA,same,1.0,1.0,22,18,16,56,False
+1928,Germany,Germany,DEU,same,2.0,2.0,10,7,14,31,False
+1928,Finland,Finland,FIN,same,3.0,3.0,8,8,9,25,False
+1928,Sweden,Sweden,SWE,same,4.0,4.0,7,6,12,25,False
+1928,Italy,Italy,ITA,same,5.0,5.0,7,5,7,19,False
+1928,Switzerland,Switzerland,CHE,same,6.0,6.0,7,4,4,15,False
+1928,France,France,FRA,same,7.0,7.0,6,10,5,21,False
+1928,Netherlands,Netherlands,NLD,same,8.0,8.0,6,9,4,19,True
+1928,Hungary,Hungary,HUN,same,9.0,9.0,4,5,0,9,False
+1928,Canada,Canada,CAN,same,10.0,10.0,4,4,7,15,False
+1928,Great Britain,Great Britain,GBR,same,11.0,11.0,3,10,7,20,False
+1928,Argentina,Argentina,ARG,same,12.0,12.0,3,3,1,7,False
+1928,Denmark,Denmark,DNK,same,13.0,13.0,3,1,2,6,False
+1928,Czechoslovakia,Czechoslovakia,,no_current_country,14.0,14.0,2,5,2,9,False
+1928,Japan,Japan,JPN,same,15.0,15.0,2,2,1,5,False
+1928,Estonia,Estonia,EST,same,16.0,16.0,2,1,2,5,False
+1928,Egypt,Egypt,EGY,same,17.0,17.0,2,1,1,4,False
+1928,Austria,Austria,AUT,same,18.0,18.0,2,0,1,3,False
+1928,Australia,Australia,AUS,same,19.0,19.0,1,2,1,4,False
+1928,Norway,Norway,NOR,same,,19.0,1,2,1,4,False
+1928,Poland,Poland,POL,same,21.0,21.0,1,1,3,5,False
+1928,Yugoslavia,Yugoslavia,,no_current_country,,21.0,1,1,3,5,False
+1928,South Africa,South Africa,ZAF,same,23.0,23.0,1,0,2,3,False
+1928,India,India,IND,same,24.0,24.0,1,0,0,1,False
+1928,Ireland,Ireland,IRL,same,,24.0,1,0,0,1,False
+1928,New Zealand,New Zealand,NZL,same,,24.0,1,0,0,1,False
+1928,Spain,Spain,ESP,same,,24.0,1,0,0,1,False
+1928,Uruguay,Uruguay,URY,same,,24.0,1,0,0,1,False
+1928,Belgium,Belgium,BEL,same,29.0,29.0,0,1,2,3,False
+1928,Chile,Chile,CHL,same,30.0,30.0,0,1,0,1,False
+1928,Haiti,Haiti,HTI,same,,30.0,0,1,0,1,False
+1928,Philippines,Philippines,PHL,same,32.0,32.0,0,0,1,1,False
+1928,Portugal,Portugal,PRT,same,,32.0,0,0,1,1,False
+1932,United States,United States,USA,same,1.0,1.0,44,36,30,110,True
+1932,Italy,Italy,ITA,same,2.0,2.0,12,12,12,36,False
+1932,France,France,FRA,same,3.0,3.0,11,5,4,20,False
+1932,Sweden,Sweden,SWE,same,4.0,4.0,10,5,9,24,False
+1932,Japan,Japan,JPN,same,5.0,5.0,7,7,4,18,False
+1932,Hungary,Hungary,HUN,same,6.0,6.0,6,5,5,16,False
+1932,Germany,Germany,DEU,same,7.0,7.0,5,12,7,24,False
+1932,Finland,Finland,FIN,same,8.0,8.0,5,8,12,25,False
+1932,Great Britain,Great Britain,GBR,same,9.0,9.0,5,7,5,17,False
+1932,Poland,Poland,POL,same,10.0,10.0,3,2,4,9,False
+1932,Australia,Australia,AUS,same,11.0,11.0,3,1,1,5,False
+1932,Argentina,Argentina,ARG,same,12.0,12.0,3,1,0,4,False
+1932,Canada,Canada,CAN,same,13.0,13.0,2,5,9,16,False
+1932,Netherlands,Netherlands,NLD,same,14.0,14.0,2,5,1,8,False
+1932,South Africa,South Africa,ZAF,same,15.0,15.0,2,0,3,5,False
+1932,Ireland,Ireland,IRL,same,16.0,16.0,2,0,0,2,False
+1932,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17.0,1,3,2,6,False
+1932,Austria,Austria,AUT,same,18.0,18.0,1,1,3,5,False
+1932,India,India,IND,same,19.0,19.0,1,0,0,1,False
+1932,Denmark,Denmark,DNK,same,20.0,20.0,0,5,3,8,False
+1932,Mexico,Mexico,MEX,same,21.0,21.0,0,2,0,2,False
+1932,Latvia,Latvia,LVA,same,22.0,22.0,0,1,0,1,False
+1932,New Zealand,New Zealand,NZL,same,,22.0,0,1,0,1,False
+1932,Switzerland,Switzerland,CHE,same,,22.0,0,1,0,1,False
+1932,Philippines,Philippines,PHL,same,25.0,25.0,0,0,3,3,False
+1932,Belgium,Belgium,BEL,same,26.0,26.0,0,0,1,1,False
+1932,Spain,Spain,ESP,same,,26.0,0,0,1,1,False
+1932,Uruguay,Uruguay,URY,same,,26.0,0,0,1,1,False
+1936,Germany,Germany,DEU,same,1.0,1.0,38,31,32,101,True
+1936,United States,United States,USA,same,2.0,2.0,24,21,12,57,False
+1936,Hungary,Hungary,HUN,same,3.0,3.0,10,1,5,16,False
+1936,Italy,Italy,ITA,same,4.0,4.0,9,13,5,27,False
+1936,Finland,Finland,FIN,same,5.0,5.0,8,6,6,20,False
+1936,France,France,FRA,same,6.0,6.0,7,6,6,19,False
+1936,Sweden,Sweden,SWE,same,7.0,7.0,6,5,10,21,False
+1936,Japan,Japan,JPN,same,8.0,8.0,6,4,10,20,False
+1936,Netherlands,Netherlands,NLD,same,9.0,9.0,6,4,7,17,False
+1936,Austria,Austria,AUT,same,10.0,10.0,5,7,5,17,False
+1936,Switzerland,Switzerland,CHE,same,11.0,11.0,4,9,5,18,False
+1936,Great Britain,Great Britain,GBR,same,12.0,12.0,4,7,3,14,False
+1936,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,13.0,3,5,1,9,False
+1936,Argentina,Argentina,ARG,same,14.0,14.0,2,2,3,7,False
+1936,Estonia,Estonia,EST,same,,14.0,2,2,3,7,False
+1936,Egypt,Egypt,EGY,same,16.0,16.0,2,1,2,5,False
+1936,Canada,Canada,CAN,same,17.0,17.0,1,3,5,9,False
+1936,Norway,Norway,NOR,same,18.0,18.0,1,3,2,6,False
+1936,Turkey,Turkey,TUR,same,19.0,19.0,1,0,1,2,False
+1936,India,India,IND,same,20.0,20.0,1,0,0,1,False
+1936,New Zealand,New Zealand,NZL,same,,20.0,1,0,0,1,False
+1936,Poland,Poland,POL,same,22.0,22.0,0,4,5,9,False
+1936,Denmark,Denmark,DNK,same,23.0,23.0,0,2,3,5,False
+1936,Latvia,Latvia,LVA,same,24.0,24.0,0,1,1,2,False
+1936,Romania,Romania,ROU,same,25.0,25.0,0,1,0,1,False
+1936,South Africa,South Africa,ZAF,same,,25.0,0,1,0,1,False
+1936,Yugoslavia,Yugoslavia,,no_current_country,,25.0,0,1,0,1,False
+1936,Belgium,Belgium,BEL,same,28.0,28.0,0,0,3,3,False
+1936,Mexico,Mexico,MEX,same,,28.0,0,0,3,3,False
+1936,Australia,Australia,AUS,same,30.0,30.0,0,0,1,1,False
+1936,Philippines,Philippines,PHL,same,,30.0,0,0,1,1,False
+1936,Portugal,Portugal,PRT,same,,30.0,0,0,1,1,False
+1948,United States,United States,USA,same,1.0,1.0,38,27,19,84,False
+1948,Sweden,Sweden,SWE,same,2.0,2.0,17,11,18,46,False
+1948,France,France,FRA,same,3.0,3.0,11,6,15,32,False
+1948,Finland,Finland,FIN,same,4.0,4.0,10,8,6,24,False
+1948,Hungary,Hungary,HUN,same,5.0,5.0,10,5,13,28,False
+1948,Italy,Italy,ITA,same,6.0,6.0,9,12,10,31,False
+1948,Turkey,Turkey,TUR,same,7.0,7.0,6,4,2,12,False
+1948,Czechoslovakia,Czechoslovakia,,no_current_country,8.0,8.0,6,2,3,11,False
+1948,Switzerland,Switzerland,CHE,same,9.0,9.0,5,12,6,23,False
+1948,Denmark,Denmark,DNK,same,10.0,10.0,5,8,9,22,False
+1948,Netherlands,Netherlands,NLD,same,11.0,11.0,5,2,9,16,False
+1948,Great Britain,Great Britain,GBR,same,12.0,12.0,4,16,7,27,True
+1948,Argentina,Argentina,ARG,same,13.0,13.0,3,3,1,7,False
+1948,Australia,Australia,AUS,same,14.0,14.0,2,6,5,13,False
+1948,Belgium,Belgium,BEL,same,15.0,15.0,2,2,3,7,False
+1948,South Africa,South Africa,ZAF,same,16.0,16.0,2,2,2,6,False
+1948,Egypt,Egypt,EGY,same,17.0,17.0,2,2,1,5,False
+1948,Mexico,Mexico,MEX,same,18.0,18.0,2,1,2,5,False
+1948,Norway,Norway,NOR,same,19.0,19.0,1,3,3,7,False
+1948,Jamaica,Jamaica,JAM,same,20.0,20.0,1,2,0,3,False
+1948,Austria,Austria,AUT,same,21.0,21.0,1,0,3,4,False
+1948,Poland,Poland,POL,same,22.0,22.0,1,0,1,2,False
+1948,India,India,IND,same,23.0,23.0,1,0,0,1,False
+1948,Peru,Peru,PER,same,,23.0,1,0,0,1,False
+1948,Canada,Canada,CAN,same,25.0,25.0,0,2,2,4,False
+1948,Yugoslavia,Yugoslavia,,no_current_country,26.0,26.0,0,2,0,2,False
+1948,Portugal,Portugal,PRT,same,27.0,27.0,0,1,1,2,False
+1948,Uruguay,Uruguay,URY,same,,27.0,0,1,1,2,False
+1948,Ceylon,Ceylon,,no_current_country,29.0,29.0,0,1,0,1,False
+1948,Cuba,Cuba,CUB,same,,29.0,0,1,0,1,False
+1948,Spain,Spain,ESP,same,,29.0,0,1,0,1,False
+1948,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,29.0,0,1,0,1,False
+1948,Panama,Panama,PAN,same,33.0,33.0,0,0,2,2,False
+1948,South Korea,South Korea,KOR,same,,33.0,0,0,2,2,False
+1948,Brazil,Brazil,BRA,same,35.0,35.0,0,0,1,1,False
+1948,Iran,Iran,IRN,same,,35.0,0,0,1,1,False
+1948,Ireland,Ireland,IRL,same,,35.0,0,0,1,1,False
+1948,Puerto Rico,Puerto Rico,PRI,same,,35.0,0,0,1,1,False
+1952,United States,United States,USA,same,1.0,1.0,40,19,17,76,False
+1952,Soviet Union,Soviet Union,,no_current_country,2.0,2.0,22,30,19,71,False
+1952,Hungary,Hungary,HUN,same,3.0,3.0,16,10,16,42,False
+1952,Sweden,Sweden,SWE,same,4.0,4.0,12,13,10,35,False
+1952,Italy,Italy,ITA,same,5.0,5.0,8,9,4,21,False
+1952,Czechoslovakia,Czechoslovakia,,no_current_country,6.0,6.0,7,3,3,13,False
+1952,France,France,FRA,same,7.0,7.0,6,6,6,18,False
+1952,Finland,Finland,FIN,same,8.0,8.0,6,3,13,22,True
+1952,Australia,Australia,AUS,same,9.0,9.0,6,2,3,11,False
+1952,Norway,Norway,NOR,same,10.0,10.0,3,2,0,5,False
+1952,Switzerland,Switzerland,CHE,same,11.0,11.0,2,6,6,14,False
+1952,South Africa,South Africa,ZAF,same,12.0,12.0,2,4,4,10,False
+1952,Jamaica,Jamaica,JAM,same,13.0,13.0,2,3,0,5,False
+1952,Belgium,Belgium,BEL,same,14.0,14.0,2,2,0,4,False
+1952,Denmark,Denmark,DNK,same,15.0,15.0,2,1,3,6,False
+1952,Turkey,Turkey,TUR,same,16.0,16.0,2,0,1,3,False
+1952,Japan,Japan,JPN,same,17.0,17.0,1,6,2,9,False
+1952,Great Britain,Great Britain,GBR,same,18.0,18.0,1,2,8,11,False
+1952,Argentina,Argentina,ARG,same,19.0,19.0,1,2,2,5,False
+1952,Poland,Poland,POL,same,20.0,20.0,1,2,1,4,False
+1952,Canada,Canada,CAN,same,21.0,21.0,1,2,0,3,False
+1952,Yugoslavia,Yugoslavia,,no_current_country,,21.0,1,2,0,3,False
+1952,Romania,Romania,ROU,same,23.0,23.0,1,1,2,4,False
+1952,Brazil,Brazil,BRA,same,24.0,24.0,1,0,2,3,False
+1952,New Zealand,New Zealand,NZL,same,,24.0,1,0,2,3,False
+1952,India,India,IND,same,26.0,26.0,1,0,1,2,False
+1952,Luxembourg,Luxembourg,LUX,same,27.0,27.0,1,0,0,1,False
+1952,Germany,Germany,DEU,same,28.0,28.0,0,7,17,24,False
+1952,Netherlands,Netherlands,NLD,same,29.0,29.0,0,5,0,5,False
+1952,Iran,Iran,IRN,same,30.0,30.0,0,3,4,7,False
+1952,Chile,Chile,CHL,same,31.0,31.0,0,2,0,2,False
+1952,Austria,Austria,AUT,same,32.0,32.0,0,1,1,2,False
+1952,Lebanon,Lebanon,LBN,same,,32.0,0,1,1,2,False
+1952,Ireland,Ireland,IRL,same,34.0,34.0,0,1,0,1,False
+1952,Mexico,Mexico,MEX,same,,34.0,0,1,0,1,False
+1952,Spain,Spain,ESP,same,,34.0,0,1,0,1,False
+1952,South Korea,South Korea,KOR,same,37.0,37.0,0,0,2,2,False
+1952,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,37.0,0,0,2,2,False
+1952,Uruguay,Uruguay,URY,same,,37.0,0,0,2,2,False
+1952,Bulgaria,Bulgaria,BGR,same,40.0,40.0,0,0,1,1,False
+1952,Egypt,Egypt,EGY,same,,40.0,0,0,1,1,False
+1952,Portugal,Portugal,PRT,same,,40.0,0,0,1,1,False
+1952,Venezuela,Venezuela,VEN,same,,40.0,0,0,1,1,False
+1956,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,37,29,32,98,False
+1956,United States,United States,USA,same,2.0,2.0,32,25,17,74,False
+1956,Australia,Australia,AUS,same,3.0,3.0,13,8,14,35,True
+1956,Hungary,Hungary,HUN,same,4.0,4.0,9,10,7,26,False
+1956,Italy,Italy,ITA,same,5.0,5.0,8,8,9,25,False
+1956,Sweden,Sweden,SWE,same,6.0,6.0,8,5,6,19,False
+1956,United Team of Germany,United Team of Germany,DEU,successor,7.0,7.0,6,13,7,26,False
+1956,Great Britain,Great Britain,GBR,same,8.0,8.0,6,7,11,24,False
+1956,Romania,Romania,ROU,same,9.0,9.0,5,3,5,13,False
+1956,Japan,Japan,JPN,same,10.0,10.0,4,10,5,19,False
+1956,France,France,FRA,same,11.0,11.0,4,4,6,14,False
+1956,Turkey,Turkey,TUR,same,12.0,12.0,3,2,2,7,False
+1956,Finland,Finland,FIN,same,13.0,13.0,3,1,11,15,False
+1956,Iran,Iran,IRN,same,14.0,14.0,2,2,1,5,False
+1956,Canada,Canada,CAN,same,15.0,15.0,2,1,3,6,False
+1956,New Zealand,New Zealand,NZL,same,16.0,16.0,2,0,0,2,False
+1956,Poland,Poland,POL,same,17.0,17.0,1,4,4,9,False
+1956,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,18.0,1,4,1,6,False
+1956,Bulgaria,Bulgaria,BGR,same,19.0,19.0,1,3,1,5,False
+1956,Denmark,Denmark,DNK,same,20.0,20.0,1,2,1,4,False
+1956,Ireland,Ireland,IRL,same,21.0,21.0,1,1,3,5,False
+1956,Norway,Norway,NOR,same,22.0,22.0,1,0,2,3,False
+1956,Mexico,Mexico,MEX,same,23.0,23.0,1,0,1,2,False
+1956,Brazil,Brazil,BRA,same,24.0,24.0,1,0,0,1,False
+1956,India,India,IND,same,,24.0,1,0,0,1,False
+1956,Yugoslavia,Yugoslavia,,no_current_country,26.0,26.0,0,3,0,3,False
+1956,Chile,Chile,CHL,same,27.0,27.0,0,2,2,4,False
+1956,Belgium,Belgium,BEL,same,28.0,28.0,0,2,0,2,False
+1956,Argentina,Argentina,ARG,same,29.0,29.0,0,1,1,2,False
+1956,South Korea,South Korea,KOR,same,,29.0,0,1,1,2,False
+1956,Iceland,Iceland,ISL,same,31.0,31.0,0,1,0,1,False
+1956,Pakistan,Pakistan,PAK,same,,31.0,0,1,0,1,False
+1956,South Africa,South Africa,ZAF,same,33.0,33.0,0,0,4,4,False
+1956,Austria,Austria,AUT,same,34.0,34.0,0,0,2,2,False
+1956,Bahamas,Bahamas,BHS,same,35.0,35.0,0,0,1,1,False
+1956,Greece,Greece,GRC,same,,35.0,0,0,1,1,False
+1956,Switzerland,Switzerland,CHE,same,,35.0,0,0,1,1,False
+1956,Uruguay,Uruguay,URY,same,,35.0,0,0,1,1,False
+1960,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,43,29,31,103,False
+1960,United States,United States,USA,same,2.0,2.0,34,21,16,71,False
+1960,Italy,Italy,ITA,same,3.0,3.0,13,10,13,36,True
+1960,United Team of Germany,United Team of Germany,DEU,successor,4.0,4.0,12,19,11,42,False
+1960,Australia,Australia,AUS,same,5.0,5.0,8,8,6,22,False
+1960,Turkey,Turkey,TUR,same,6.0,6.0,7,2,0,9,False
+1960,Hungary,Hungary,HUN,same,7.0,7.0,6,8,7,21,False
+1960,Japan,Japan,JPN,same,8.0,8.0,4,7,7,18,False
+1960,Poland,Poland,POL,same,9.0,9.0,4,6,11,21,False
+1960,Czechoslovakia,Czechoslovakia,,no_current_country,10.0,10.0,3,2,3,8,False
+1960,Romania,Romania,ROU,same,11.0,11.0,3,1,6,10,False
+1960,Great Britain,Great Britain,GBR,same,12.0,12.0,2,6,12,20,False
+1960,Denmark,Denmark,DNK,same,13.0,13.0,2,3,1,6,False
+1960,New Zealand,New Zealand,NZL,same,14.0,14.0,2,0,1,3,False
+1960,Bulgaria,Bulgaria,BGR,same,15.0,15.0,1,3,3,7,False
+1960,Sweden,Sweden,SWE,same,16.0,16.0,1,2,3,6,False
+1960,Finland,Finland,FIN,same,17.0,17.0,1,1,3,5,False
+1960,Austria,Austria,AUT,same,18.0,18.0,1,1,0,2,False
+1960,Yugoslavia,Yugoslavia,,no_current_country,,18.0,1,1,0,2,False
+1960,Pakistan,Pakistan,PAK,same,20.0,20.0,1,0,1,2,False
+1960,Ethiopia,Ethiopia,ETH,same,21.0,21.0,1,0,0,1,False
+1960,Greece,Greece,GRC,same,,21.0,1,0,0,1,False
+1960,Norway,Norway,NOR,same,,21.0,1,0,0,1,False
+1960,Switzerland,Switzerland,CHE,same,24.0,24.0,0,3,3,6,False
+1960,France,France,FRA,same,25.0,25.0,0,2,3,5,False
+1960,Belgium,Belgium,BEL,same,26.0,26.0,0,2,2,4,False
+1960,Iran,Iran,IRN,same,27.0,27.0,0,1,3,4,False
+1960,Netherlands,Netherlands,NLD,same,28.0,28.0,0,1,2,3,False
+1960,South Africa,South Africa,ZAF,same,,28.0,0,1,2,3,False
+1960,Argentina,Argentina,ARG,same,30.0,30.0,0,1,1,2,False
+1960,United Arab Republic,United Arab Republic,EGY,historical_to_current,,30.0,0,1,1,2,False
+1960,Canada,Canada,CAN,same,32.0,32.0,0,1,0,1,False
+1960,Formosa,Formosa,,no_current_country,,32.0,0,1,0,1,False
+1960,Ghana,Ghana,GHA,same,,32.0,0,1,0,1,False
+1960,India,India,IND,same,,32.0,0,1,0,1,False
+1960,Morocco,Morocco,MAR,same,,32.0,0,1,0,1,False
+1960,Portugal,Portugal,PRT,same,,32.0,0,1,0,1,False
+1960,Singapore,Singapore,SGP,same,,32.0,0,1,0,1,False
+1960,Brazil,Brazil,BRA,same,39.0,39.0,0,0,2,2,False
+1960,British West Indies,British West Indies,,no_current_country,,39.0,0,0,2,2,False
+1960,Iraq,Iraq,IRQ,same,41.0,41.0,0,0,1,1,False
+1960,Mexico,Mexico,MEX,same,,41.0,0,0,1,1,False
+1960,Spain,Spain,ESP,same,,41.0,0,0,1,1,False
+1960,Venezuela,Venezuela,VEN,same,,41.0,0,0,1,1,False
+1964,United States,United States,USA,same,1.0,1.0,36,26,28,90,False
+1964,Soviet Union,Soviet Union,,no_current_country,2.0,2.0,30,31,35,96,False
+1964,Japan,Japan,JPN,same,3.0,3.0,16,5,8,29,True
+1964,United Team of Germany,United Team of Germany,DEU,successor,4.0,4.0,10,22,18,50,False
+1964,Italy,Italy,ITA,same,5.0,5.0,10,10,7,27,False
+1964,Hungary,Hungary,HUN,same,6.0,6.0,10,7,5,22,False
+1964,Poland,Poland,POL,same,7.0,7.0,7,6,10,23,False
+1964,Australia,Australia,AUS,same,8.0,8.0,6,2,10,18,False
+1964,Czechoslovakia,Czechoslovakia,,no_current_country,9.0,9.0,5,6,3,14,False
+1964,Great Britain,Great Britain,GBR,same,10.0,10.0,4,12,2,18,False
+1964,Bulgaria,Bulgaria,BGR,same,11.0,11.0,3,5,2,10,False
+1964,Finland,Finland,FIN,same,12.0,12.0,3,0,2,5,False
+1964,New Zealand,New Zealand,NZL,same,,12.0,3,0,2,5,False
+1964,Romania,Romania,ROU,same,14.0,14.0,2,4,6,12,False
+1964,Netherlands,Netherlands,NLD,same,15.0,15.0,2,4,4,10,False
+1964,Turkey,Turkey,TUR,same,16.0,16.0,2,3,1,6,False
+1964,Sweden,Sweden,SWE,same,17.0,17.0,2,2,4,8,False
+1964,Denmark,Denmark,DNK,same,18.0,18.0,2,1,3,6,False
+1964,Yugoslavia,Yugoslavia,,no_current_country,19.0,19.0,2,1,2,5,False
+1964,Belgium,Belgium,BEL,same,20.0,20.0,2,0,1,3,False
+1964,France,France,FRA,same,21.0,21.0,1,8,6,15,False
+1964,Canada,Canada,CAN,same,22.0,22.0,1,2,1,4,False
+1964,Switzerland,Switzerland,CHE,same,,22.0,1,2,1,4,False
+1964,Bahamas,Bahamas,BHS,same,24.0,24.0,1,0,0,1,False
+1964,Ethiopia,Ethiopia,ETH,same,,24.0,1,0,0,1,False
+1964,India,India,IND,same,,24.0,1,0,0,1,False
+1964,South Korea,South Korea,KOR,same,27.0,27.0,0,2,1,3,False
+1964,Trinidad and Tobago,Trinidad and Tobago,TTO,same,28.0,28.0,0,1,2,3,False
+1964,Tunisia,Tunisia,TUN,same,29.0,29.0,0,1,1,2,False
+1964,Argentina,Argentina,ARG,same,30.0,30.0,0,1,0,1,False
+1964,Cuba,Cuba,CUB,same,,30.0,0,1,0,1,False
+1964,Pakistan,Pakistan,PAK,same,,30.0,0,1,0,1,False
+1964,Philippines,Philippines,PHL,same,,30.0,0,1,0,1,False
+1964,Iran,Iran,IRN,same,34.0,34.0,0,0,2,2,False
+1964,Brazil,Brazil,BRA,same,35.0,35.0,0,0,1,1,False
+1964,Ghana,Ghana,GHA,same,,35.0,0,0,1,1,False
+1964,Ireland,Ireland,IRL,same,,35.0,0,0,1,1,False
+1964,Kenya,Kenya,KEN,same,,35.0,0,0,1,1,False
+1964,Mexico,Mexico,MEX,same,,35.0,0,0,1,1,False
+1964,Nigeria,Nigeria,NGA,same,,35.0,0,0,1,1,False
+1964,Uruguay,Uruguay,URY,same,,35.0,0,0,1,1,False
+1968,United States,United States,USA,same,1.0,1.0,45,28,34,107,False
+1968,Soviet Union,Soviet Union,,no_current_country,2.0,2.0,29,32,30,91,False
+1968,Japan,Japan,JPN,same,3.0,3.0,11,7,7,25,False
+1968,Hungary,Hungary,HUN,same,4.0,4.0,10,10,12,32,False
+1968,East Germany,East Germany,DEU,successor,5.0,5.0,9,9,7,25,False
+1968,France,France,FRA,same,6.0,6.0,7,3,5,15,False
+1968,Czechoslovakia,Czechoslovakia,,no_current_country,7.0,7.0,7,2,4,13,False
+1968,West Germany,West Germany,DEU,successor,8.0,8.0,5,11,10,26,False
+1968,Australia,Australia,AUS,same,9.0,9.0,5,7,5,17,False
+1968,Great Britain,Great Britain,GBR,same,10.0,10.0,5,5,3,13,False
+1968,Poland,Poland,POL,same,11.0,11.0,5,2,11,18,False
+1968,Romania,Romania,ROU,same,12.0,12.0,4,6,5,15,False
+1968,Italy,Italy,ITA,same,13.0,13.0,3,4,9,16,False
+1968,Kenya,Kenya,KEN,same,14.0,14.0,3,4,2,9,False
+1968,Mexico,Mexico,MEX,same,15.0,15.0,3,3,3,9,True
+1968,Yugoslavia,Yugoslavia,,no_current_country,16.0,16.0,3,3,2,8,False
+1968,Netherlands,Netherlands,NLD,same,17.0,17.0,3,3,1,7,False
+1968,Bulgaria,Bulgaria,BGR,same,18.0,18.0,2,4,3,9,False
+1968,Iran,Iran,IRN,same,19.0,19.0,2,1,2,5,False
+1968,Sweden,Sweden,SWE,same,20.0,20.0,2,1,1,4,False
+1968,Turkey,Turkey,TUR,same,21.0,21.0,2,0,0,2,False
+1968,Denmark,Denmark,DNK,same,22.0,22.0,1,4,3,8,False
+1968,Canada,Canada,CAN,same,23.0,23.0,1,3,1,5,False
+1968,Finland,Finland,FIN,same,24.0,24.0,1,2,1,4,False
+1968,Ethiopia,Ethiopia,ETH,same,25.0,25.0,1,1,0,2,False
+1968,Norway,Norway,NOR,same,,25.0,1,1,0,2,False
+1968,New Zealand,New Zealand,NZL,same,27.0,27.0,1,0,2,3,False
+1968,Tunisia,Tunisia,TUN,same,28.0,28.0,1,0,1,2,False
+1968,Pakistan,Pakistan,PAK,same,29.0,29.0,1,0,0,1,False
+1968,Venezuela,Venezuela,VEN,same,,29.0,1,0,0,1,False
+1968,Cuba,Cuba,CUB,same,31.0,31.0,0,4,0,4,False
+1968,Austria,Austria,AUT,same,32.0,32.0,0,2,2,4,False
+1968,Switzerland,Switzerland,CHE,same,33.0,33.0,0,1,4,5,False
+1968,Mongolia,Mongolia,MNG,same,34.0,34.0,0,1,3,4,False
+1968,Brazil,Brazil,BRA,same,35.0,35.0,0,1,2,3,False
+1968,Belgium,Belgium,BEL,same,36.0,36.0,0,1,1,2,False
+1968,South Korea,South Korea,KOR,same,,36.0,0,1,1,2,False
+1968,Uganda,Uganda,UGA,same,,36.0,0,1,1,2,False
+1968,Cameroon,Cameroon,CMR,same,39.0,39.0,0,1,0,1,False
+1968,Jamaica,Jamaica,JAM,same,,39.0,0,1,0,1,False
+1968,Argentina,Argentina,ARG,same,41.0,41.0,0,0,2,2,False
+1968,Greece,Greece,GRC,same,42.0,42.0,0,0,1,1,False
+1968,India,India,IND,same,,42.0,0,0,1,1,False
+1968,Taiwan,Taiwan,,no_current_country,,42.0,0,0,1,1,False
+1972,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,50,27,22,99,False
+1972,United States,United States,USA,same,2.0,2.0,33,31,30,94,False
+1972,East Germany,East Germany,DEU,successor,3.0,3.0,20,23,23,66,False
+1972,West Germany,West Germany,DEU,successor,4.0,4.0,13,11,16,40,True
+1972,Japan,Japan,JPN,same,5.0,5.0,13,8,8,29,False
+1972,Australia,Australia,AUS,same,6.0,6.0,8,7,2,17,False
+1972,Poland,Poland,POL,same,7.0,7.0,7,5,9,21,False
+1972,Hungary,Hungary,HUN,same,8.0,8.0,6,13,16,35,False
+1972,Bulgaria,Bulgaria,BGR,same,9.0,9.0,6,10,5,21,False
+1972,Italy,Italy,ITA,same,10.0,10.0,5,3,10,18,False
+1972,Sweden,Sweden,SWE,same,11.0,11.0,4,6,6,16,False
+1972,Great Britain,Great Britain,GBR,same,12.0,12.0,4,5,9,18,False
+1972,Romania,Romania,ROU,same,13.0,13.0,3,6,7,16,False
+1972,Cuba,Cuba,CUB,same,14.0,14.0,3,1,4,8,False
+1972,Finland,Finland,FIN,same,,14.0,3,1,4,8,False
+1972,Netherlands,Netherlands,NLD,same,16.0,16.0,3,1,1,5,False
+1972,France,France,FRA,same,17.0,17.0,2,4,7,13,False
+1972,Czechoslovakia,Czechoslovakia,,no_current_country,18.0,18.0,2,4,2,8,False
+1972,Kenya,Kenya,KEN,same,19.0,19.0,2,3,4,9,False
+1972,Yugoslavia,Yugoslavia,,no_current_country,20.0,20.0,2,1,2,5,False
+1972,Norway,Norway,NOR,same,21.0,21.0,2,1,1,4,False
+1972,North Korea,North Korea,PRK,same,22.0,22.0,1,1,3,5,False
+1972,New Zealand,New Zealand,NZL,same,23.0,23.0,1,1,1,3,False
+1972,Uganda,Uganda,UGA,same,24.0,24.0,1,1,0,2,False
+1972,Denmark,Denmark,DNK,same,25.0,25.0,1,0,0,1,False
+1972,Switzerland,Switzerland,CHE,same,26.0,26.0,0,3,0,3,False
+1972,Canada,Canada,CAN,same,27.0,27.0,0,2,3,5,False
+1972,Iran,Iran,IRN,same,28.0,28.0,0,2,1,3,False
+1972,Belgium,Belgium,BEL,same,29.0,29.0,0,2,0,2,False
+1972,Greece,Greece,GRC,same,,29.0,0,2,0,2,False
+1972,Austria,Austria,AUT,same,31.0,31.0,0,1,2,3,False
+1972,Colombia,Colombia,COL,same,,31.0,0,1,2,3,False
+1972,Argentina,Argentina,ARG,same,33.0,33.0,0,1,0,1,False
+1972,Lebanon,Lebanon,LBN,same,,33.0,0,1,0,1,False
+1972,Mexico,Mexico,MEX,same,,33.0,0,1,0,1,False
+1972,Mongolia,Mongolia,MNG,same,,33.0,0,1,0,1,False
+1972,Pakistan,Pakistan,PAK,same,,33.0,0,1,0,1,False
+1972,South Korea,South Korea,KOR,same,,33.0,0,1,0,1,False
+1972,Tunisia,Tunisia,TUN,same,,33.0,0,1,0,1,False
+1972,Turkey,Turkey,TUR,same,,33.0,0,1,0,1,False
+1972,Brazil,Brazil,BRA,same,41.0,41.0,0,0,2,2,False
+1972,Ethiopia,Ethiopia,ETH,same,,41.0,0,0,2,2,False
+1972,Ghana,Ghana,GHA,same,43.0,43.0,0,0,1,1,False
+1972,India,India,IND,same,,43.0,0,0,1,1,False
+1972,Jamaica,Jamaica,JAM,same,,43.0,0,0,1,1,False
+1972,Niger,Niger,NER,same,,43.0,0,0,1,1,False
+1972,Nigeria,Nigeria,NGA,same,,43.0,0,0,1,1,False
+1972,Spain,Spain,ESP,same,,43.0,0,0,1,1,False
+1976,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,49,41,35,125,False
+1976,East Germany,East Germany,DEU,successor,2.0,2.0,40,25,25,90,False
+1976,United States,United States,USA,same,3.0,3.0,34,35,25,94,False
+1976,West Germany,West Germany,DEU,successor,4.0,4.0,10,12,17,39,False
+1976,Japan,Japan,JPN,same,5.0,5.0,9,6,10,25,False
+1976,Poland,Poland,POL,same,6.0,6.0,7,6,13,26,False
+1976,Bulgaria,Bulgaria,BGR,same,7.0,7.0,6,9,7,22,False
+1976,Cuba,Cuba,CUB,same,8.0,8.0,6,4,3,13,False
+1976,Romania,Romania,ROU,same,9.0,9.0,4,9,14,27,False
+1976,Hungary,Hungary,HUN,same,10.0,10.0,4,5,13,22,False
+1976,Finland,Finland,FIN,same,11.0,11.0,4,2,0,6,False
+1976,Sweden,Sweden,SWE,same,12.0,12.0,4,1,0,5,False
+1976,Great Britain,Great Britain,GBR,same,13.0,13.0,3,5,5,13,False
+1976,Italy,Italy,ITA,same,14.0,14.0,2,7,4,13,False
+1976,France,France,FRA,same,15.0,15.0,2,3,4,9,False
+1976,Yugoslavia,Yugoslavia,,no_current_country,16.0,16.0,2,3,3,8,False
+1976,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17.0,2,2,4,8,False
+1976,New Zealand,New Zealand,NZL,same,18.0,18.0,2,1,1,4,False
+1976,South Korea,South Korea,KOR,same,19.0,19.0,1,1,4,6,False
+1976,Switzerland,Switzerland,CHE,same,20.0,20.0,1,1,2,4,False
+1976,Jamaica,Jamaica,JAM,same,21.0,21.0,1,1,0,2,False
+1976,North Korea,North Korea,PRK,same,,21.0,1,1,0,2,False
+1976,Norway,Norway,NOR,same,,21.0,1,1,0,2,False
+1976,Denmark,Denmark,DNK,same,24.0,24.0,1,0,2,3,False
+1976,Mexico,Mexico,MEX,same,25.0,25.0,1,0,1,2,False
+1976,Trinidad and Tobago,Trinidad and Tobago,TTO,same,26.0,26.0,1,0,0,1,False
+1976,Canada,Canada,CAN,same,27.0,27.0,0,5,6,11,True
+1976,Belgium,Belgium,BEL,same,28.0,28.0,0,3,3,6,False
+1976,Netherlands,Netherlands,NLD,same,29.0,29.0,0,2,3,5,False
+1976,Portugal,Portugal,PRT,same,30.0,30.0,0,2,0,2,False
+1976,Spain,Spain,ESP,same,,30.0,0,2,0,2,False
+1976,Australia,Australia,AUS,same,32.0,32.0,0,1,4,5,False
+1976,Iran,Iran,IRN,same,33.0,33.0,0,1,1,2,False
+1976,Mongolia,Mongolia,MNG,same,34.0,34.0,0,1,0,1,False
+1976,Venezuela,Venezuela,VEN,same,,34.0,0,1,0,1,False
+1976,Brazil,Brazil,BRA,same,36.0,36.0,0,0,2,2,False
+1976,Austria,Austria,AUT,same,37.0,37.0,0,0,1,1,False
+1976,Bermuda,Bermuda,BMU,same,,37.0,0,0,1,1,False
+1976,Pakistan,Pakistan,PAK,same,,37.0,0,0,1,1,False
+1976,Puerto Rico,Puerto Rico,PRI,same,,37.0,0,0,1,1,False
+1976,Thailand,Thailand,THA,same,,37.0,0,0,1,1,False
+1980,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,80,69,46,195,True
+1980,East Germany,East Germany,DEU,successor,2.0,2.0,47,37,42,126,False
+1980,Bulgaria,Bulgaria,BGR,same,3.0,3.0,8,16,17,41,False
+1980,Cuba,Cuba,CUB,same,4.0,4.0,8,7,5,20,False
+1980,Italy,Italy,ITA,same,5.0,5.0,8,3,4,15,False
+1980,Hungary,Hungary,HUN,same,6.0,6.0,7,10,15,32,False
+1980,Romania,Romania,ROU,same,7.0,7.0,6,6,13,25,False
+1980,France,France,FRA,same,8.0,8.0,6,5,3,14,False
+1980,Great Britain,Great Britain,GBR,same,9.0,9.0,5,7,9,21,False
+1980,Poland,Poland,POL,same,10.0,10.0,3,14,15,32,False
+1980,Sweden,Sweden,SWE,same,11.0,11.0,3,3,6,12,False
+1980,Finland,Finland,FIN,same,12.0,12.0,3,1,4,8,False
+1980,Czechoslovakia,Czechoslovakia,,no_current_country,13.0,13.0,2,3,9,14,False
+1980,Yugoslavia,Yugoslavia,,no_current_country,14.0,14.0,2,3,4,9,False
+1980,Australia,Australia,AUS,same,15.0,15.0,2,2,5,9,False
+1980,Denmark,Denmark,DNK,same,16.0,16.0,2,1,2,5,False
+1980,Brazil,Brazil,BRA,same,17.0,17.0,2,0,2,4,False
+1980,Ethiopia,Ethiopia,ETH,same,,17.0,2,0,2,4,False
+1980,Switzerland,Switzerland,CHE,same,19.0,19.0,2,0,0,2,False
+1980,Spain,Spain,ESP,same,20.0,20.0,1,3,2,6,False
+1980,Austria,Austria,AUT,same,21.0,21.0,1,2,1,4,False
+1980,Greece,Greece,GRC,same,22.0,22.0,1,0,2,3,False
+1980,Belgium,Belgium,BEL,same,23.0,23.0,1,0,0,1,False
+1980,India,India,IND,same,,23.0,1,0,0,1,False
+1980,Zimbabwe,Zimbabwe,ZWE,same,,23.0,1,0,0,1,False
+1980,North Korea,North Korea,PRK,same,26.0,26.0,0,3,2,5,False
+1980,Mongolia,Mongolia,MNG,same,27.0,27.0,0,2,2,4,False
+1980,Tanzania,Tanzania,TZA,same,28.0,28.0,0,2,0,2,False
+1980,Mexico,Mexico,MEX,same,29.0,29.0,0,1,3,4,False
+1980,Netherlands,Netherlands,NLD,same,30.0,30.0,0,1,2,3,False
+1980,Ireland,Ireland,IRL,same,31.0,31.0,0,1,1,2,False
+1980,Uganda,Uganda,UGA,same,32.0,32.0,0,1,0,1,False
+1980,Venezuela,Venezuela,VEN,same,,32.0,0,1,0,1,False
+1980,Jamaica,Jamaica,JAM,same,34.0,34.0,0,0,3,3,False
+1980,Guyana,Guyana,GUY,same,35.0,35.0,0,0,1,1,False
+1980,Lebanon,Lebanon,LBN,same,,35.0,0,0,1,1,False
+1984,United States,United States,USA,same,1.0,1.0,83,61,30,174,True
+1984,Romania,Romania,ROU,same,2.0,2.0,20,16,17,53,False
+1984,West Germany,West Germany,DEU,successor,3.0,3.0,17,19,23,59,False
+1984,China,China,CHN,same,4.0,4.0,15,8,9,32,False
+1984,Italy,Italy,ITA,same,5.0,5.0,14,6,12,32,False
+1984,Canada,Canada,CAN,same,6.0,6.0,10,18,16,44,False
+1984,Japan,Japan,JPN,same,7.0,7.0,10,8,14,32,False
+1984,New Zealand,New Zealand,NZL,same,8.0,8.0,8,1,2,11,False
+1984,Yugoslavia,Yugoslavia,,no_current_country,9.0,9.0,7,4,7,18,False
+1984,South Korea,South Korea,KOR,same,10.0,10.0,6,6,7,19,False
+1984,Great Britain,Great Britain,GBR,same,11.0,11.0,5,11,21,37,False
+1984,France,France,FRA,same,12.0,12.0,5,7,16,28,False
+1984,Netherlands,Netherlands,NLD,same,13.0,13.0,5,2,6,13,False
+1984,Australia,Australia,AUS,same,14.0,14.0,4,8,12,24,False
+1984,Finland,Finland,FIN,same,15.0,15.0,4,2,6,12,False
+1984,Sweden,Sweden,SWE,same,16.0,16.0,2,11,6,19,False
+1984,Mexico,Mexico,MEX,same,17.0,17.0,2,3,1,6,False
+1984,Morocco,Morocco,MAR,same,18.0,18.0,2,0,0,2,False
+1984,Brazil,Brazil,BRA,same,19.0,19.0,1,5,2,8,False
+1984,Spain,Spain,ESP,same,20.0,20.0,1,2,2,5,False
+1984,Belgium,Belgium,BEL,same,21.0,21.0,1,1,2,4,False
+1984,Austria,Austria,AUT,same,22.0,22.0,1,1,1,3,False
+1984,Kenya,Kenya,KEN,same,23.0,23.0,1,0,2,3,False
+1984,Portugal,Portugal,PRT,same,,23.0,1,0,2,3,False
+1984,Pakistan,Pakistan,PAK,same,25.0,25.0,1,0,0,1,False
+1984,Switzerland,Switzerland,CHE,same,26.0,26.0,0,4,4,8,False
+1984,Denmark,Denmark,DNK,same,27.0,27.0,0,3,3,6,False
+1984,Jamaica,Jamaica,JAM,same,28.0,28.0,0,1,2,3,False
+1984,Norway,Norway,NOR,same,,28.0,0,1,2,3,False
+1984,Greece,Greece,GRC,same,30.0,30.0,0,1,1,2,False
+1984,Nigeria,Nigeria,NGA,same,,30.0,0,1,1,2,False
+1984,Puerto Rico,Puerto Rico,PRI,same,,30.0,0,1,1,2,False
+1984,Colombia,Colombia,COL,same,33.0,33.0,0,1,0,1,False
+1984,Egypt,Egypt,EGY,same,,33.0,0,1,0,1,False
+1984,Ireland,Ireland,IRL,same,,33.0,0,1,0,1,False
+1984,Ivory Coast,Ivory Coast,CIV,same,,33.0,0,1,0,1,False
+1984,Peru,Peru,PER,same,,33.0,0,1,0,1,False
+1984,Syria,Syria,SYR,same,,33.0,0,1,0,1,False
+1984,Thailand,Thailand,THA,same,,33.0,0,1,0,1,False
+1984,Turkey,Turkey,TUR,same,40.0,40.0,0,0,3,3,False
+1984,Venezuela,Venezuela,VEN,same,,40.0,0,0,3,3,False
+1984,Algeria,Algeria,DZA,same,42.0,42.0,0,0,2,2,False
+1984,Cameroon,Cameroon,CMR,same,43.0,43.0,0,0,1,1,False
+1984,Chinese Taipei,Chinese Taipei,TWN,same,,43.0,0,0,1,1,False
+1984,Dominican Republic,Dominican Republic,DOM,same,,43.0,0,0,1,1,False
+1984,Iceland,Iceland,ISL,same,,43.0,0,0,1,1,False
+1984,Zambia,Zambia,ZMB,same,,43.0,0,0,1,1,False
+1988,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,55,31,46,132,False
+1988,East Germany,East Germany,DEU,successor,2.0,2.0,37,35,30,102,False
+1988,United States,United States,USA,same,3.0,3.0,36,31,27,94,False
+1988,South Korea,South Korea,KOR,same,4.0,4.0,12,10,11,33,True
+1988,West Germany,West Germany,DEU,successor,5.0,5.0,11,14,15,40,False
+1988,Hungary,Hungary,HUN,same,6.0,6.0,11,6,6,23,False
+1988,Bulgaria,Bulgaria,BGR,same,7.0,7.0,10,12,13,35,False
+1988,Romania,Romania,ROU,same,8.0,8.0,7,11,6,24,False
+1988,France,France,FRA,same,9.0,9.0,6,4,6,16,False
+1988,Italy,Italy,ITA,same,10.0,10.0,6,4,4,14,False
+1988,China,China,CHN,same,11.0,11.0,5,11,12,28,False
+1988,Great Britain,Great Britain,GBR,same,12.0,12.0,5,10,9,24,False
+1988,Kenya,Kenya,KEN,same,13.0,13.0,5,2,2,9,False
+1988,Japan,Japan,JPN,same,14.0,14.0,4,3,7,14,False
+1988,Australia,Australia,AUS,same,15.0,15.0,3,6,5,14,False
+1988,Yugoslavia,Yugoslavia,,no_current_country,16.0,16.0,3,4,5,12,False
+1988,Czechoslovakia,Czechoslovakia,,no_current_country,17.0,17.0,3,3,2,8,False
+1988,New Zealand,New Zealand,NZL,same,18.0,18.0,3,2,8,13,False
+1988,Canada,Canada,CAN,same,19.0,19.0,3,2,5,10,False
+1988,Poland,Poland,POL,same,20.0,20.0,2,5,9,16,False
+1988,Norway,Norway,NOR,same,21.0,21.0,2,3,0,5,False
+1988,Netherlands,Netherlands,NLD,same,22.0,22.0,2,2,5,9,False
+1988,Denmark,Denmark,DNK,same,23.0,23.0,2,1,1,4,False
+1988,Brazil,Brazil,BRA,same,24.0,24.0,1,2,3,6,False
+1988,Finland,Finland,FIN,same,25.0,25.0,1,1,2,4,False
+1988,Spain,Spain,ESP,same,,25.0,1,1,2,4,False
+1988,Turkey,Turkey,TUR,same,27.0,27.0,1,1,0,2,False
+1988,Morocco,Morocco,MAR,same,28.0,28.0,1,0,2,3,False
+1988,Austria,Austria,AUT,same,29.0,29.0,1,0,0,1,False
+1988,Portugal,Portugal,PRT,same,,29.0,1,0,0,1,False
+1988,Suriname,Suriname,SUR,same,,29.0,1,0,0,1,False
+1988,Sweden,Sweden,SWE,same,32.0,32.0,0,4,7,11,False
+1988,Switzerland,Switzerland,CHE,same,33.0,33.0,0,2,2,4,False
+1988,Jamaica,Jamaica,JAM,same,34.0,34.0,0,2,0,2,False
+1988,Argentina,Argentina,ARG,same,35.0,35.0,0,1,1,2,False
+1988,Chile,Chile,CHL,same,36.0,36.0,0,1,0,1,False
+1988,Costa Rica,Costa Rica,CRI,same,,36.0,0,1,0,1,False
+1988,Indonesia,Indonesia,IDN,same,,36.0,0,1,0,1,False
+1988,Iran,Iran,IRN,same,,36.0,0,1,0,1,False
+1988,Netherlands Antilles,Netherlands Antilles,,no_current_country,,36.0,0,1,0,1,False
+1988,Peru,Peru,PER,same,,36.0,0,1,0,1,False
+1988,Senegal,Senegal,SEN,same,,36.0,0,1,0,1,False
+1988,Virgin Islands,Virgin Islands,VIR,same,,36.0,0,1,0,1,False
+1988,Belgium,Belgium,BEL,same,44.0,44.0,0,0,2,2,False
+1988,Mexico,Mexico,MEX,same,,44.0,0,0,2,2,False
+1988,Colombia,Colombia,COL,same,46.0,46.0,0,0,1,1,False
+1988,Djibouti,Djibouti,DJI,same,,46.0,0,0,1,1,False
+1988,Greece,Greece,GRC,same,,46.0,0,0,1,1,False
+1988,Mongolia,Mongolia,MNG,same,,46.0,0,0,1,1,False
+1988,Pakistan,Pakistan,PAK,same,,46.0,0,0,1,1,False
+1988,Philippines,Philippines,PHL,same,,46.0,0,0,1,1,False
+1988,Thailand,Thailand,THA,same,,46.0,0,0,1,1,False
+1992,Unified Team,Unified Team,,no_current_country,1.0,1.0,45,38,29,112,False
+1992,United States,United States,USA,same,2.0,2.0,37,34,37,108,False
+1992,Germany,Germany,DEU,same,3.0,3.0,33,21,28,82,False
+1992,China,China,CHN,same,4.0,4.0,16,22,16,54,False
+1992,Cuba,Cuba,CUB,same,5.0,5.0,14,6,11,31,False
+1992,Spain,Spain,ESP,same,6.0,6.0,13,7,2,22,True
+1992,South Korea,South Korea,KOR,same,7.0,7.0,12,5,12,29,False
+1992,Hungary,Hungary,HUN,same,8.0,8.0,11,12,7,30,False
+1992,France,France,FRA,same,9.0,9.0,8,5,16,29,False
+1992,Australia,Australia,AUS,same,10.0,10.0,7,9,11,27,False
+1992,Canada,Canada,CAN,same,11.0,11.0,7,4,7,18,False
+1992,Italy,Italy,ITA,same,12.0,12.0,6,5,8,19,False
+1992,Great Britain,Great Britain,GBR,same,13.0,13.0,5,3,12,20,False
+1992,Romania,Romania,ROU,same,14.0,14.0,4,6,8,18,False
+1992,Czechoslovakia,Czechoslovakia,,no_current_country,15.0,15.0,4,2,1,7,False
+1992,North Korea,North Korea,PRK,same,16.0,16.0,4,0,5,9,False
+1992,Japan,Japan,JPN,same,17.0,17.0,3,8,11,22,False
+1992,Bulgaria,Bulgaria,BGR,same,18.0,18.0,3,7,6,16,False
+1992,Poland,Poland,POL,same,19.0,19.0,3,6,10,19,False
+1992,Netherlands,Netherlands,NLD,same,20.0,20.0,2,6,7,15,False
+1992,Kenya,Kenya,KEN,same,21.0,21.0,2,4,2,8,False
+1992,Norway,Norway,NOR,same,22.0,22.0,2,4,1,7,False
+1992,Turkey,Turkey,TUR,same,23.0,23.0,2,2,2,6,False
+1992,Indonesia,Indonesia,IDN,same,24.0,24.0,2,2,1,5,False
+1992,Brazil,Brazil,BRA,same,25.0,25.0,2,1,0,3,False
+1992,Greece,Greece,GRC,same,26.0,26.0,2,0,0,2,False
+1992,Sweden,Sweden,SWE,same,27.0,27.0,1,7,4,12,False
+1992,New Zealand,New Zealand,NZL,same,28.0,28.0,1,4,5,10,False
+1992,Finland,Finland,FIN,same,29.0,29.0,1,2,2,5,False
+1992,Denmark,Denmark,DNK,same,30.0,30.0,1,1,4,6,False
+1992,Morocco,Morocco,MAR,same,31.0,31.0,1,1,1,3,False
+1992,Ireland,Ireland,IRL,same,32.0,32.0,1,1,0,2,False
+1992,Ethiopia,Ethiopia,ETH,same,33.0,33.0,1,0,2,3,False
+1992,Algeria,Algeria,DZA,same,34.0,34.0,1,0,1,2,False
+1992,Estonia,Estonia,EST,same,,34.0,1,0,1,2,False
+1992,Lithuania,Lithuania,LTU,same,,34.0,1,0,1,2,False
+1992,Switzerland,Switzerland,CHE,same,37.0,37.0,1,0,0,1,False
+1992,Jamaica,Jamaica,JAM,same,38.0,38.0,0,3,1,4,False
+1992,Nigeria,Nigeria,NGA,same,,38.0,0,3,1,4,False
+1992,Latvia,Latvia,LVA,same,40.0,40.0,0,2,1,3,False
+1992,Austria,Austria,AUT,same,41.0,41.0,0,2,0,2,False
+1992,Namibia,Namibia,NAM,same,,41.0,0,2,0,2,False
+1992,South Africa,South Africa,ZAF,same,,41.0,0,2,0,2,False
+1992,Belgium,Belgium,BEL,same,44.0,44.0,0,1,2,3,False
+1992,Croatia,Croatia,HRV,same,,44.0,0,1,2,3,False
+1992,Independent Olympic Participants,Independent Olympic Participants,,no_current_country,,44.0,0,1,2,3,False
+1992,Iran,Iran,IRN,same,,44.0,0,1,2,3,False
+1992,Israel,Israel,ISR,same,48.0,48.0,0,1,1,2,False
+1992,Chinese Taipei,Chinese Taipei,TWN,same,49.0,49.0,0,1,0,1,False
+1992,Mexico,Mexico,MEX,same,,49.0,0,1,0,1,False
+1992,Peru,Peru,PER,same,,49.0,0,1,0,1,False
+1992,Mongolia,Mongolia,MNG,same,52.0,52.0,0,0,2,2,False
+1992,Slovenia,Slovenia,SVN,same,,52.0,0,0,2,2,False
+1992,Argentina,Argentina,ARG,same,54.0,54.0,0,0,1,1,False
+1992,Bahamas,Bahamas,BHS,same,,54.0,0,0,1,1,False
+1992,Colombia,Colombia,COL,same,,54.0,0,0,1,1,False
+1992,Ghana,Ghana,GHA,same,,54.0,0,0,1,1,False
+1992,Malaysia,Malaysia,MYS,same,,54.0,0,0,1,1,False
+1992,Pakistan,Pakistan,PAK,same,,54.0,0,0,1,1,False
+1992,Philippines,Philippines,PHL,same,,54.0,0,0,1,1,False
+1992,Puerto Rico,Puerto Rico,PRI,same,,54.0,0,0,1,1,False
+1992,Qatar,Qatar,QAT,same,,54.0,0,0,1,1,False
+1992,Suriname,Suriname,SUR,same,,54.0,0,0,1,1,False
+1992,Thailand,Thailand,THA,same,,54.0,0,0,1,1,False
+1996,United States,United States,USA,same,1.0,1.0,44,32,25,101,True
+1996,Russia,Russia,RUS,same,2.0,2.0,26,21,16,63,False
+1996,Germany,Germany,DEU,same,3.0,3.0,20,18,27,65,False
+1996,China,China,CHN,same,4.0,4.0,16,22,12,50,False
+1996,France,France,FRA,same,5.0,5.0,15,7,15,37,False
+1996,Italy,Italy,ITA,same,6.0,6.0,13,10,12,35,False
+1996,Australia,Australia,AUS,same,7.0,7.0,9,9,23,41,False
+1996,Cuba,Cuba,CUB,same,8.0,8.0,9,8,8,25,False
+1996,Ukraine,Ukraine,UKR,same,9.0,9.0,9,2,12,23,False
+1996,South Korea,South Korea,KOR,same,10.0,10.0,7,15,5,27,False
+1996,Poland,Poland,POL,same,11.0,11.0,7,5,5,17,False
+1996,Hungary,Hungary,HUN,same,12.0,12.0,7,4,10,21,False
+1996,Spain,Spain,ESP,same,13.0,13.0,5,6,6,17,False
+1996,Romania,Romania,ROU,same,14.0,14.0,4,7,9,20,False
+1996,Netherlands,Netherlands,NLD,same,15.0,15.0,4,5,10,19,False
+1996,Greece,Greece,GRC,same,16.0,16.0,4,4,0,8,False
+1996,Czech Republic,Czech Republic,CZE,same,17.0,17.0,4,3,4,11,False
+1996,Switzerland,Switzerland,CHE,same,18.0,18.0,4,3,0,7,False
+1996,Denmark,Denmark,DNK,same,19.0,19.0,4,1,1,6,False
+1996,Turkey,Turkey,TUR,same,,19.0,4,1,1,6,False
+1996,Canada,Canada,CAN,same,21.0,21.0,3,11,8,22,False
+1996,Bulgaria,Bulgaria,BGR,same,22.0,22.0,3,7,5,15,False
+1996,Japan,Japan,JPN,same,23.0,23.0,3,6,5,14,False
+1996,Kazakhstan,Kazakhstan,KAZ,same,24.0,24.0,3,4,4,11,False
+1996,Brazil,Brazil,BRA,same,25.0,25.0,3,3,9,15,False
+1996,New Zealand,New Zealand,NZL,same,26.0,26.0,3,2,1,6,False
+1996,South Africa,South Africa,ZAF,same,27.0,27.0,3,1,1,5,False
+1996,Ireland,Ireland,IRL,same,28.0,28.0,3,0,1,4,False
+1996,Sweden,Sweden,SWE,same,29.0,29.0,2,4,2,8,False
+1996,Norway,Norway,NOR,same,30.0,30.0,2,2,3,7,False
+1996,Belgium,Belgium,BEL,same,31.0,31.0,2,2,2,6,False
+1996,Nigeria,Nigeria,NGA,same,32.0,32.0,2,1,3,6,False
+1996,North Korea,North Korea,PRK,same,33.0,33.0,2,1,2,5,False
+1996,Algeria,Algeria,DZA,same,34.0,34.0,2,0,1,3,False
+1996,Ethiopia,Ethiopia,ETH,same,,34.0,2,0,1,3,False
+1996,Great Britain,Great Britain,GBR,same,36.0,36.0,1,8,6,15,False
+1996,Belarus,Belarus,BLR,same,37.0,37.0,1,6,8,15,False
+1996,Kenya,Kenya,KEN,same,38.0,38.0,1,4,3,8,False
+1996,Jamaica,Jamaica,JAM,same,39.0,39.0,1,3,2,6,False
+1996,Finland,Finland,FIN,same,40.0,40.0,1,2,1,4,False
+1996,FR Yugoslavia,FR Yugoslavia,,no_current_country,41.0,41.0,1,1,2,4,False
+1996,Indonesia,Indonesia,IDN,same,,41.0,1,1,2,4,False
+1996,Iran,Iran,IRN,same,43.0,43.0,1,1,1,3,False
+1996,Slovakia,Slovakia,SVK,same,,43.0,1,1,1,3,False
+1996,Armenia,Armenia,ARM,same,45.0,45.0,1,1,0,2,False
+1996,Croatia,Croatia,HRV,same,,45.0,1,1,0,2,False
+1996,Portugal,Portugal,PRT,same,47.0,47.0,1,0,1,2,False
+1996,Thailand,Thailand,THA,same,,47.0,1,0,1,2,False
+1996,Burundi,Burundi,BDI,same,49.0,49.0,1,0,0,1,False
+1996,Costa Rica,Costa Rica,CRI,same,,49.0,1,0,0,1,False
+1996,Ecuador,Ecuador,ECU,same,,49.0,1,0,0,1,False
+1996,Hong Kong,Hong Kong,HKG,same,,49.0,1,0,0,1,False
+1996,Syria,Syria,SYR,same,,49.0,1,0,0,1,False
+1996,Argentina,Argentina,ARG,same,54.0,54.0,0,2,1,3,False
+1996,Namibia,Namibia,NAM,same,55.0,55.0,0,2,0,2,False
+1996,Slovenia,Slovenia,SVN,same,,55.0,0,2,0,2,False
+1996,Austria,Austria,AUT,same,57.0,57.0,0,1,2,3,False
+1996,Malaysia,Malaysia,MYS,same,58.0,58.0,0,1,1,2,False
+1996,Moldova,Moldova,MDA,same,,58.0,0,1,1,2,False
+1996,Uzbekistan,Uzbekistan,UZB,same,,58.0,0,1,1,2,False
+1996,Azerbaijan,Azerbaijan,AZE,same,61.0,61.0,0,1,0,1,False
+1996,Bahamas,Bahamas,BHS,same,,61.0,0,1,0,1,False
+1996,Chinese Taipei,Chinese Taipei,TWN,same,,61.0,0,1,0,1,False
+1996,Latvia,Latvia,LVA,same,,61.0,0,1,0,1,False
+1996,Philippines,Philippines,PHL,same,,61.0,0,1,0,1,False
+1996,Tonga,Tonga,TON,same,,61.0,0,1,0,1,False
+1996,Zambia,Zambia,ZMB,same,,61.0,0,1,0,1,False
+1996,Georgia,Georgia,GEO,same,68.0,68.0,0,0,2,2,False
+1996,Morocco,Morocco,MAR,same,,68.0,0,0,2,2,False
+1996,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,68.0,0,0,2,2,False
+1996,India,India,IND,same,71.0,71.0,0,0,1,1,False
+1996,Israel,Israel,ISR,same,,71.0,0,0,1,1,False
+1996,Lithuania,Lithuania,LTU,same,,71.0,0,0,1,1,False
+1996,Mexico,Mexico,MEX,same,,71.0,0,0,1,1,False
+1996,Mongolia,Mongolia,MNG,same,,71.0,0,0,1,1,False
+1996,Mozambique,Mozambique,MOZ,same,,71.0,0,0,1,1,False
+1996,Puerto Rico,Puerto Rico,PRI,same,,71.0,0,0,1,1,False
+1996,Tunisia,Tunisia,TUN,same,,71.0,0,0,1,1,False
+1996,Uganda,Uganda,UGA,same,,71.0,0,0,1,1,False
+2000,United States,United States,USA,same,1.0,1.0,37,24,32,93,False
+2000,Russia,Russia,RUS,same,2.0,2.0,32,28,29,89,False
+2000,China,China,CHN,same,3.0,3.0,28,16,14,58,False
+2000,Australia,Australia,AUS,same,4.0,4.0,16,25,17,58,True
+2000,Germany,Germany,DEU,same,5.0,5.0,13,17,26,56,False
+2000,France,France,FRA,same,6.0,6.0,13,14,11,38,False
+2000,Italy,Italy,ITA,same,7.0,7.0,13,8,13,34,False
+2000,Netherlands,Netherlands,NLD,same,8.0,8.0,12,9,4,25,False
+2000,Cuba,Cuba,CUB,same,9.0,9.0,11,11,7,29,False
+2000,Great Britain,Great Britain,GBR,same,10.0,10.0,11,10,7,28,False
+2000,Romania,Romania,ROU,same,11.0,11.0,11,6,9,26,False
+2000,South Korea,South Korea,KOR,same,12.0,12.0,8,10,10,28,False
+2000,Hungary,Hungary,HUN,same,13.0,13.0,8,6,3,17,False
+2000,Poland,Poland,POL,same,14.0,14.0,6,5,3,14,False
+2000,Japan,Japan,JPN,same,15.0,15.0,5,8,5,18,False
+2000,Bulgaria,Bulgaria,BGR,same,16.0,16.0,5,6,2,13,False
+2000,Greece,Greece,GRC,same,17.0,17.0,4,6,3,13,False
+2000,Sweden,Sweden,SWE,same,18.0,18.0,4,5,3,12,False
+2000,Norway,Norway,NOR,same,19.0,19.0,4,3,3,10,False
+2000,Ethiopia,Ethiopia,ETH,same,20.0,20.0,4,1,3,8,False
+2000,Ukraine,Ukraine,UKR,same,21.0,21.0,3,10,10,23,False
+2000,Kazakhstan,Kazakhstan,KAZ,same,22.0,22.0,3,4,0,7,False
+2000,Belarus,Belarus,BLR,same,23.0,23.0,3,3,11,17,False
+2000,Canada,Canada,CAN,same,24.0,24.0,3,3,8,14,False
+2000,Spain,Spain,ESP,same,25.0,25.0,3,3,5,11,False
+2000,Turkey,Turkey,TUR,same,26.0,26.0,3,0,2,5,False
+2000,Iran,Iran,IRN,same,27.0,27.0,3,0,1,4,False
+2000,Czech Republic,Czech Republic,CZE,same,28.0,28.0,2,3,3,8,False
+2000,Kenya,Kenya,KEN,same,29.0,29.0,2,3,2,7,False
+2000,Denmark,Denmark,DNK,same,30.0,30.0,2,3,1,6,False
+2000,Finland,Finland,FIN,same,31.0,31.0,2,1,1,4,False
+2000,Austria,Austria,AUT,same,32.0,32.0,2,1,0,3,False
+2000,Lithuania,Lithuania,LTU,same,33.0,33.0,2,0,3,5,False
+2000,Azerbaijan,Azerbaijan,AZE,same,34.0,34.0,2,0,1,3,False
+2000,Bahamas,Bahamas,BHS,same,,34.0,2,0,1,3,False
+2000,Slovenia,Slovenia,SVN,same,36.0,36.0,2,0,0,2,False
+2000,Switzerland,Switzerland,CHE,same,37.0,37.0,1,6,2,9,False
+2000,Indonesia,Indonesia,IDN,same,38.0,38.0,1,3,2,6,False
+2000,Slovakia,Slovakia,SVK,same,39.0,39.0,1,3,1,5,False
+2000,Mexico,Mexico,MEX,same,40.0,40.0,1,2,3,6,False
+2000,Nigeria,Nigeria,NGA,same,41.0,41.0,1,2,0,3,False
+2000,Algeria,Algeria,DZA,same,42.0,42.0,1,1,3,5,False
+2000,Uzbekistan,Uzbekistan,UZB,same,43.0,43.0,1,1,2,4,False
+2000,FR Yugoslavia,FR Yugoslavia,,no_current_country,44.0,44.0,1,1,1,3,False
+2000,Latvia,Latvia,LVA,same,,44.0,1,1,1,3,False
+2000,New Zealand,New Zealand,NZL,same,46.0,46.0,1,0,3,4,False
+2000,Estonia,Estonia,EST,same,47.0,47.0,1,0,2,3,False
+2000,Thailand,Thailand,THA,same,,47.0,1,0,2,3,False
+2000,Croatia,Croatia,HRV,same,49.0,49.0,1,0,1,2,False
+2000,Cameroon,Cameroon,CMR,same,50.0,50.0,1,0,0,1,False
+2000,Colombia,Colombia,COL,same,,50.0,1,0,0,1,False
+2000,Mozambique,Mozambique,MOZ,same,,50.0,1,0,0,1,False
+2000,Brazil,Brazil,BRA,same,53.0,53.0,0,6,6,12,False
+2000,Jamaica,Jamaica,JAM,same,54.0,54.0,0,6,3,9,False
+2000,Belgium,Belgium,BEL,same,55.0,55.0,0,2,3,5,False
+2000,South Africa,South Africa,ZAF,same,,55.0,0,2,3,5,False
+2000,Argentina,Argentina,ARG,same,57.0,57.0,0,2,2,4,False
+2000,Chinese Taipei,Chinese Taipei,TWN,same,58.0,58.0,0,1,4,5,False
+2000,Morocco,Morocco,MAR,same,,58.0,0,1,4,5,False
+2000,North Korea,North Korea,PRK,same,60.0,60.0,0,1,3,4,False
+2000,Moldova,Moldova,MDA,same,61.0,61.0,0,1,1,2,False
+2000,Saudi Arabia,Saudi Arabia,SAU,same,,61.0,0,1,1,2,False
+2000,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,61.0,0,1,1,2,False
+2000,Ireland,Ireland,IRL,same,64.0,64.0,0,1,0,1,False
+2000,Sri Lanka,Sri Lanka,LKA,same,,64.0,0,1,0,1,False
+2000,Uruguay,Uruguay,URY,same,,64.0,0,1,0,1,False
+2000,Vietnam,Vietnam,VNM,same,,64.0,0,1,0,1,False
+2000,Georgia,Georgia,GEO,same,68.0,68.0,0,0,6,6,False
+2000,Costa Rica,Costa Rica,CRI,same,69.0,69.0,0,0,2,2,False
+2000,Portugal,Portugal,PRT,same,,69.0,0,0,2,2,False
+2000,Armenia,Armenia,ARM,same,71.0,71.0,0,0,1,1,False
+2000,Barbados,Barbados,BRB,same,,71.0,0,0,1,1,False
+2000,Chile,Chile,CHL,same,,71.0,0,0,1,1,False
+2000,Iceland,Iceland,ISL,same,,71.0,0,0,1,1,False
+2000,India,India,IND,same,,71.0,0,0,1,1,False
+2000,Israel,Israel,ISR,same,,71.0,0,0,1,1,False
+2000,Kuwait,Kuwait,KWT,same,,71.0,0,0,1,1,False
+2000,Kyrgyzstan,Kyrgyzstan,KGZ,same,,71.0,0,0,1,1,False
+2000,Macedonia,Macedonia,MKD,same,,71.0,0,0,1,1,False
+2000,Qatar,Qatar,QAT,same,,71.0,0,0,1,1,False
+2004,United States,United States,USA,same,1.0,1.0,36,39,26,101,False
+2004,China,China,CHN,same,2.0,2.0,32,17,14,63,False
+2004,Russia,Russia,RUS,same,3.0,3.0,28,26,36,90,False
+2004,Australia,Australia,AUS,same,4.0,4.0,17,16,17,50,False
+2004,Japan,Japan,JPN,same,5.0,5.0,16,9,12,37,False
+2004,Germany,Germany,DEU,same,6.0,6.0,13,16,20,49,False
+2004,France,France,FRA,same,7.0,7.0,11,9,13,33,False
+2004,Italy,Italy,ITA,same,8.0,8.0,10,11,11,32,False
+2004,South Korea,South Korea,KOR,same,9.0,9.0,9,12,9,30,False
+2004,Great Britain,Great Britain,GBR,same,10.0,10.0,9,9,12,30,False
+2004,Cuba,Cuba,CUB,same,11.0,11.0,9,7,11,27,False
+2004,Hungary,Hungary,HUN,same,12.0,12.0,8,6,3,17,False
+2004,Ukraine,Ukraine,UKR,same,13.0,13.0,8,5,9,22,False
+2004,Romania,Romania,ROU,same,14.0,14.0,8,5,6,19,False
+2004,Greece,Greece,GRC,same,15.0,15.0,6,6,4,16,True
+2004,Brazil,Brazil,BRA,same,16.0,16.0,5,2,3,10,False
+2004,Norway,Norway,NOR,same,17.0,17.0,5,0,1,6,False
+2004,Netherlands,Netherlands,NLD,same,18.0,18.0,4,9,9,22,False
+2004,Sweden,Sweden,SWE,same,19.0,19.0,4,2,1,7,False
+2004,Spain,Spain,ESP,same,20.0,20.0,3,11,6,20,False
+2004,Canada,Canada,CAN,same,21.0,21.0,3,6,3,12,False
+2004,Turkey,Turkey,TUR,same,22.0,22.0,3,3,4,10,False
+2004,Poland,Poland,POL,same,23.0,23.0,3,2,5,10,False
+2004,New Zealand,New Zealand,NZL,same,24.0,24.0,3,2,0,5,False
+2004,Thailand,Thailand,THA,same,25.0,25.0,3,1,4,8,False
+2004,Belarus,Belarus,BLR,same,26.0,26.0,2,5,6,13,False
+2004,Austria,Austria,AUT,same,27.0,27.0,2,4,1,7,False
+2004,Ethiopia,Ethiopia,ETH,same,28.0,28.0,2,3,2,7,False
+2004,Iran,Iran,IRN,same,29.0,29.0,2,2,2,6,False
+2004,Slovakia,Slovakia,SVK,same,,29.0,2,2,2,6,False
+2004,Chinese Taipei,Chinese Taipei,TWN,same,31.0,31.0,2,2,1,5,False
+2004,Georgia,Georgia,GEO,same,32.0,32.0,2,2,0,4,False
+2004,Bulgaria,Bulgaria,BGR,same,33.0,33.0,2,1,9,12,False
+2004,Denmark,Denmark,DNK,same,34.0,34.0,2,1,5,8,False
+2004,Jamaica,Jamaica,JAM,same,35.0,35.0,2,1,2,5,False
+2004,Uzbekistan,Uzbekistan,UZB,same,,35.0,2,1,2,5,False
+2004,Morocco,Morocco,MAR,same,37.0,37.0,2,1,0,3,False
+2004,Argentina,Argentina,ARG,same,38.0,38.0,2,0,4,6,False
+2004,Chile,Chile,CHL,same,39.0,39.0,2,0,1,3,False
+2004,Kazakhstan,Kazakhstan,KAZ,same,40.0,40.0,1,4,3,8,False
+2004,Kenya,Kenya,KEN,same,41.0,41.0,1,4,2,7,False
+2004,Czech Republic,Czech Republic,CZE,same,42.0,42.0,1,3,5,9,False
+2004,South Africa,South Africa,ZAF,same,43.0,43.0,1,3,2,6,False
+2004,Croatia,Croatia,HRV,same,44.0,44.0,1,2,2,5,False
+2004,Lithuania,Lithuania,LTU,same,45.0,45.0,1,2,0,3,False
+2004,Egypt,Egypt,EGY,same,46.0,46.0,1,1,3,5,False
+2004,Switzerland,Switzerland,CHE,same,,46.0,1,1,3,5,False
+2004,Indonesia,Indonesia,IDN,same,48.0,48.0,1,1,2,4,False
+2004,Zimbabwe,Zimbabwe,ZWE,same,49.0,49.0,1,1,1,3,False
+2004,Azerbaijan,Azerbaijan,AZE,same,50.0,50.0,1,0,4,5,False
+2004,Belgium,Belgium,BEL,same,51.0,51.0,1,0,2,3,False
+2004,Bahamas,Bahamas,BHS,same,52.0,52.0,1,0,1,2,False
+2004,Israel,Israel,ISR,same,,52.0,1,0,1,2,False
+2004,Cameroon,Cameroon,CMR,same,54.0,54.0,1,0,0,1,False
+2004,Dominican Republic,Dominican Republic,DOM,same,,54.0,1,0,0,1,False
+2004,United Arab Emirates,United Arab Emirates,ARE,same,,54.0,1,0,0,1,False
+2004,North Korea,North Korea,PRK,same,57.0,57.0,0,4,1,5,False
+2004,Latvia,Latvia,LVA,same,58.0,58.0,0,4,0,4,False
+2004,Mexico,Mexico,MEX,same,59.0,59.0,0,3,1,4,False
+2004,Portugal,Portugal,PRT,same,60.0,60.0,0,2,1,3,False
+2004,Finland,Finland,FIN,same,61.0,61.0,0,2,0,2,False
+2004,Serbia and Montenegro,Serbia and Montenegro,,no_current_country,,61.0,0,2,0,2,False
+2004,Slovenia,Slovenia,SVN,same,63.0,63.0,0,1,3,4,False
+2004,Estonia,Estonia,EST,same,64.0,64.0,0,1,2,3,False
+2004,Hong Kong,Hong Kong,HKG,same,65.0,65.0,0,1,0,1,False
+2004,India,India,IND,same,,65.0,0,1,0,1,False
+2004,Paraguay,Paraguay,PRY,same,,65.0,0,1,0,1,False
+2004,Colombia,Colombia,COL,same,68.0,68.0,0,0,2,2,False
+2004,Nigeria,Nigeria,NGA,same,,68.0,0,0,2,2,False
+2004,Venezuela,Venezuela,VEN,same,,68.0,0,0,2,2,False
+2004,Eritrea,Eritrea,ERI,same,71.0,71.0,0,0,1,1,False
+2004,Mongolia,Mongolia,MNG,same,,71.0,0,0,1,1,False
+2004,Syria,Syria,SYR,same,,71.0,0,0,1,1,False
+2004,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,71.0,0,0,1,1,False
+2008,China,China,CHN,same,1.0,1.0,48,22,30,100,True
+2008,United States,United States,USA,same,2.0,2.0,36,39,37,112,False
+2008,Russia,Russia,RUS,same,3.0,3.0,24,13,23,60,False
+2008,Great Britain,Great Britain,GBR,same,4.0,4.0,19,13,19,51,False
+2008,Germany,Germany,DEU,same,5.0,5.0,16,11,14,41,False
+2008,Australia,Australia,AUS,same,6.0,6.0,14,15,17,46,False
+2008,South Korea,South Korea,KOR,same,7.0,7.0,13,11,8,32,False
+2008,Japan,Japan,JPN,same,8.0,8.0,9,8,8,25,False
+2008,Italy,Italy,ITA,same,9.0,9.0,8,9,10,27,False
+2008,France,France,FRA,same,10.0,10.0,7,16,20,43,False
+2008,Netherlands,Netherlands,NLD,same,11.0,11.0,7,5,4,16,False
+2008,Ukraine,Ukraine,UKR,same,12.0,12.0,7,4,11,22,False
+2008,Kenya,Kenya,KEN,same,13.0,13.0,6,4,6,16,False
+2008,Spain,Spain,ESP,same,14.0,14.0,5,11,3,19,False
+2008,Jamaica,Jamaica,JAM,same,15.0,15.0,5,4,2,11,False
+2008,Poland,Poland,POL,same,16.0,16.0,4,5,2,11,False
+2008,Ethiopia,Ethiopia,ETH,same,17.0,17.0,4,2,1,7,False
+2008,Romania,Romania,ROU,same,18.0,18.0,4,1,4,9,False
+2008,Cuba,Cuba,CUB,same,19.0,19.0,3,10,17,30,False
+2008,Canada,Canada,CAN,same,20.0,20.0,3,9,8,20,False
+2008,Hungary,Hungary,HUN,same,21.0,21.0,3,5,2,10,False
+2008,Norway,Norway,NOR,same,22.0,22.0,3,5,1,9,False
+2008,Brazil,Brazil,BRA,same,23.0,23.0,3,4,10,17,False
+2008,Belarus,Belarus,BLR,same,24.0,24.0,3,4,7,14,False
+2008,Czech Republic,Czech Republic,CZE,same,25.0,25.0,3,3,1,7,False
+2008,Slovakia,Slovakia,SVK,same,26.0,26.0,3,3,0,6,False
+2008,New Zealand,New Zealand,NZL,same,27.0,27.0,3,2,4,9,False
+2008,Georgia,Georgia,GEO,same,28.0,28.0,3,2,2,7,False
+2008,Kazakhstan,Kazakhstan,KAZ,same,29.0,29.0,2,3,4,9,False
+2008,Denmark,Denmark,DNK,same,30.0,30.0,2,2,3,7,False
+2008,North Korea,North Korea,PRK,same,31.0,31.0,2,2,2,6,False
+2008,Thailand,Thailand,THA,same,,31.0,2,2,2,6,False
+2008,Mongolia,Mongolia,MNG,same,33.0,33.0,2,2,0,4,False
+2008,Switzerland,Switzerland,CHE,same,34.0,34.0,2,1,4,7,False
+2008,Argentina,Argentina,ARG,same,35.0,35.0,2,0,4,6,False
+2008,Mexico,Mexico,MEX,same,36.0,36.0,2,0,2,4,False
+2008,Belgium,Belgium,BEL,same,37.0,37.0,2,0,0,2,False
+2008,Zimbabwe,Zimbabwe,ZWE,same,38.0,38.0,1,3,0,4,False
+2008,Slovenia,Slovenia,SVN,same,39.0,39.0,1,2,2,5,False
+2008,Azerbaijan,Azerbaijan,AZE,same,40.0,40.0,1,1,4,6,False
+2008,Indonesia,Indonesia,IDN,same,,40.0,1,1,4,6,False
+2008,Bulgaria,Bulgaria,BGR,same,42.0,42.0,1,1,3,5,False
+2008,Turkey,Turkey,TUR,same,,42.0,1,1,3,5,False
+2008,Chinese Taipei,Chinese Taipei,TWN,same,44.0,44.0,1,1,2,4,False
+2008,Finland,Finland,FIN,same,,44.0,1,1,2,4,False
+2008,Latvia,Latvia,LVA,same,46.0,46.0,1,1,1,3,False
+2008,Dominican Republic,Dominican Republic,DOM,same,47.0,47.0,1,1,0,2,False
+2008,Estonia,Estonia,EST,same,,47.0,1,1,0,2,False
+2008,Portugal,Portugal,PRT,same,,47.0,1,1,0,2,False
+2008,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,47.0,1,1,0,2,False
+2008,India,India,IND,same,51.0,51.0,1,0,2,3,False
+2008,Iran,Iran,IRN,same,52.0,52.0,1,0,1,2,False
+2008,Cameroon,Cameroon,CMR,same,53.0,53.0,1,0,0,1,False
+2008,Panama,Panama,PAN,same,,53.0,1,0,0,1,False
+2008,Tunisia,Tunisia,TUN,same,,53.0,1,0,0,1,False
+2008,Sweden,Sweden,SWE,same,56.0,56.0,0,4,1,5,False
+2008,Lithuania,Lithuania,LTU,same,57.0,57.0,0,3,2,5,False
+2008,Nigeria,Nigeria,NGA,same,,57.0,0,3,2,5,False
+2008,Croatia,Croatia,HRV,same,59.0,59.0,0,2,3,5,False
+2008,Colombia,Colombia,COL,same,60.0,60.0,0,2,1,3,False
+2008,Greece,Greece,GRC,same,,60.0,0,2,1,3,False
+2008,Armenia,Armenia,ARM,same,62.0,62.0,0,1,4,5,False
+2008,Uzbekistan,Uzbekistan,UZB,same,63.0,63.0,0,1,3,4,False
+2008,Austria,Austria,AUT,same,64.0,64.0,0,1,2,3,False
+2008,Ireland,Ireland,IRL,same,,64.0,0,1,2,3,False
+2008,Kyrgyzstan,Kyrgyzstan,KGZ,same,,64.0,0,1,2,3,False
+2008,Serbia,Serbia,SRB,same,,64.0,0,1,2,3,False
+2008,Algeria,Algeria,DZA,same,68.0,68.0,0,1,1,2,False
+2008,Bahamas,Bahamas,BHS,same,,68.0,0,1,1,2,False
+2008,Morocco,Morocco,MAR,same,,68.0,0,1,1,2,False
+2008,Tajikistan,Tajikistan,TJK,same,,68.0,0,1,1,2,False
+2008,Chile,Chile,CHL,same,72.0,72.0,0,1,0,1,False
+2008,Ecuador,Ecuador,ECU,same,,72.0,0,1,0,1,False
+2008,Iceland,Iceland,ISL,same,,72.0,0,1,0,1,False
+2008,Malaysia,Malaysia,MYS,same,,72.0,0,1,0,1,False
+2008,Samoa,Samoa,WSM,same,,72.0,0,1,0,1,False
+2008,Singapore,Singapore,SGP,same,,72.0,0,1,0,1,False
+2008,South Africa,South Africa,ZAF,same,,72.0,0,1,0,1,False
+2008,Sudan,Sudan,SDN,same,,72.0,0,1,0,1,False
+2008,Vietnam,Vietnam,VNM,same,,72.0,0,1,0,1,False
+2008,Egypt,Egypt,EGY,same,81.0,81.0,0,0,2,2,False
+2008,Afghanistan,Afghanistan,AFG,same,82.0,82.0,0,0,1,1,False
+2008,Israel,Israel,ISR,same,,82.0,0,0,1,1,False
+2008,Mauritius,Mauritius,MUS,same,,82.0,0,0,1,1,False
+2008,Moldova,Moldova,MDA,same,,82.0,0,0,1,1,False
+2008,Togo,Togo,TGO,same,,82.0,0,0,1,1,False
+2008,Venezuela,Venezuela,VEN,same,,82.0,0,0,1,1,False
+2012,United States,United States,USA,same,1.0,1.0,48,26,32,106,False
+2012,China,China,CHN,same,2.0,2.0,39,31,22,92,False
+2012,Great Britain,Great Britain,GBR,same,3.0,3.0,29,18,18,65,True
+2012,Russia,Russia,RUS,same,4.0,4.0,18,19,26,63,False
+2012,South Korea,South Korea,KOR,same,5.0,5.0,13,9,9,31,False
+2012,Germany,Germany,DEU,same,6.0,6.0,11,20,13,44,False
+2012,France,France,FRA,same,7.0,7.0,11,11,13,35,False
+2012,Australia,Australia,AUS,same,8.0,8.0,8,15,12,35,False
+2012,Italy,Italy,ITA,same,9.0,9.0,8,9,11,28,False
+2012,Hungary,Hungary,HUN,same,10.0,10.0,8,4,6,18,False
+2012,Japan,Japan,JPN,same,11.0,11.0,7,14,17,38,False
+2012,Iran,Iran,IRN,same,12.0,12.0,7,5,1,13,False
+2012,Netherlands,Netherlands,NLD,same,13.0,13.0,6,6,8,20,False
+2012,New Zealand,New Zealand,NZL,same,14.0,14.0,6,2,5,13,False
+2012,Ukraine,Ukraine,UKR,same,15.0,15.0,5,4,10,19,False
+2012,Cuba,Cuba,CUB,same,16.0,16.0,5,3,7,15,False
+2012,Spain,Spain,ESP,same,17.0,17.0,4,10,6,20,False
+2012,Jamaica,Jamaica,JAM,same,18.0,18.0,4,5,4,13,False
+2012,Czech Republic,Czech Republic,CZE,same,19.0,19.0,4,4,3,11,False
+2012,South Africa,South Africa,ZAF,same,20.0,20.0,4,1,1,6,False
+2012,North Korea,North Korea,PRK,same,21.0,21.0,4,0,3,7,False
+2012,Brazil,Brazil,BRA,same,22.0,22.0,3,5,9,17,False
+2012,Ethiopia,Ethiopia,ETH,same,23.0,23.0,3,3,2,8,False
+2012,Kazakhstan,Kazakhstan,KAZ,same,24.0,24.0,3,2,6,11,False
+2012,Poland,Poland,POL,same,,24.0,3,2,6,11,False
+2012,Croatia,Croatia,HRV,same,26.0,26.0,3,1,2,6,False
+2012,Canada,Canada,CAN,same,27.0,27.0,2,6,10,18,False
+2012,Kenya,Kenya,KEN,same,28.0,28.0,2,5,6,13,False
+2012,Belarus,Belarus,BLR,same,29.0,29.0,2,5,3,10,False
+2012,Denmark,Denmark,DNK,same,30.0,30.0,2,4,3,9,False
+2012,Romania,Romania,ROU,same,31.0,31.0,2,4,1,7,False
+2012,Azerbaijan,Azerbaijan,AZE,same,32.0,32.0,2,2,5,9,False
+2012,Switzerland,Switzerland,CHE,same,33.0,33.0,2,2,0,4,False
+2012,Norway,Norway,NOR,same,34.0,34.0,2,1,1,4,False
+2012,Lithuania,Lithuania,LTU,same,35.0,35.0,2,0,3,5,False
+2012,Tunisia,Tunisia,TUN,same,36.0,36.0,2,0,1,3,False
+2012,Sweden,Sweden,SWE,same,37.0,37.0,1,4,3,8,False
+2012,Colombia,Colombia,COL,same,38.0,38.0,1,3,5,9,False
+2012,Mexico,Mexico,MEX,same,39.0,39.0,1,3,4,8,False
+2012,Georgia,Georgia,GEO,same,40.0,40.0,1,2,3,6,False
+2012,Ireland,Ireland,IRL,same,41.0,41.0,1,1,4,6,False
+2012,Argentina,Argentina,ARG,same,42.0,42.0,1,1,2,4,False
+2012,Serbia,Serbia,SRB,same,,42.0,1,1,2,4,False
+2012,Slovenia,Slovenia,SVN,same,,42.0,1,1,2,4,False
+2012,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,42.0,1,1,2,4,False
+2012,Turkey,Turkey,TUR,same,46.0,46.0,1,1,1,3,False
+2012,Dominican Republic,Dominican Republic,DOM,same,47.0,47.0,1,1,0,2,False
+2012,Chinese Taipei,Chinese Taipei,TWN,same,48.0,48.0,1,0,1,2,False
+2012,Latvia,Latvia,LVA,same,,48.0,1,0,1,2,False
+2012,Algeria,Algeria,DZA,same,50.0,50.0,1,0,0,1,False
+2012,Bahamas,Bahamas,BHS,same,,50.0,1,0,0,1,False
+2012,Bahrain,Bahrain,,no_current_country,,50.0,1,0,0,1,False
+2012,Grenada,Grenada,GRD,same,,50.0,1,0,0,1,False
+2012,Uganda,Uganda,UGA,same,,50.0,1,0,0,1,False
+2012,Venezuela,Venezuela,VEN,same,,50.0,1,0,0,1,False
+2012,Egypt,Egypt,EGY,same,56.0,56.0,0,3,1,4,False
+2012,India,India,IND,same,57.0,57.0,0,2,4,6,False
+2012,Mongolia,Mongolia,MNG,same,58.0,58.0,0,2,3,5,False
+2012,Thailand,Thailand,THA,same,59.0,59.0,0,2,2,4,False
+2012,Bulgaria,Bulgaria,BGR,same,60.0,60.0,0,2,1,3,False
+2012,Finland,Finland,FIN,same,,60.0,0,2,1,3,False
+2012,Indonesia,Indonesia,IDN,same,,60.0,0,2,1,3,False
+2012,Slovakia,Slovakia,SVK,same,63.0,63.0,0,1,3,4,False
+2012,Belgium,Belgium,BEL,same,64.0,64.0,0,1,2,3,False
+2012,Armenia,Armenia,ARM,same,65.0,65.0,0,1,1,2,False
+2012,Estonia,Estonia,EST,same,,65.0,0,1,1,2,False
+2012,Malaysia,Malaysia,MYS,same,,65.0,0,1,1,2,False
+2012,Puerto Rico,Puerto Rico,PRI,same,,65.0,0,1,1,2,False
+2012,Qatar,Qatar,QAT,same,,65.0,0,1,1,2,False
+2012,Botswana,Botswana,BWA,same,70.0,70.0,0,1,0,1,False
+2012,Cyprus,Cyprus,CYP,same,,70.0,0,1,0,1,False
+2012,Gabon,Gabon,GAB,same,,70.0,0,1,0,1,False
+2012,Guatemala,Guatemala,GTM,same,,70.0,0,1,0,1,False
+2012,Montenegro,Montenegro,MNE,same,,70.0,0,1,0,1,False
+2012,Portugal,Portugal,PRT,same,,70.0,0,1,0,1,False
+2012,Uzbekistan,Uzbekistan,UZB,same,76.0,76.0,0,0,3,3,False
+2012,Greece,Greece,GRC,same,77.0,77.0,0,0,2,2,False
+2012,Singapore,Singapore,SGP,same,,77.0,0,0,2,2,False
+2012,Afghanistan,Afghanistan,AFG,same,79.0,79.0,0,0,1,1,False
+2012,Cameroon,Cameroon,CMR,same,,79.0,0,0,1,1,False
+2012,Hong Kong,Hong Kong,HKG,same,,79.0,0,0,1,1,False
+2012,Kuwait,Kuwait,KWT,same,,79.0,0,0,1,1,False
+2012,Morocco,Morocco,MAR,same,,79.0,0,0,1,1,False
+2012,Saudi Arabia,Saudi Arabia,SAU,same,,79.0,0,0,1,1,False
+2012,Tajikistan,Tajikistan,TJK,same,,79.0,0,0,1,1,False
+2012,Vietnam,Vietnam,VNM,same,,79.0,0,0,1,1,False
+2016,United States,United States,USA,same,1.0,1.0,46,37,38,121,False
+2016,Great Britain,Great Britain,GBR,same,2.0,2.0,27,23,17,67,False
+2016,China,China,CHN,same,3.0,3.0,26,18,26,70,False
+2016,Russia,Russia,RUS,same,4.0,4.0,19,17,20,56,False
+2016,Germany,Germany,DEU,same,5.0,5.0,17,10,15,42,False
+2016,Japan,Japan,JPN,same,6.0,6.0,12,8,21,41,False
+2016,France,France,FRA,same,7.0,7.0,10,18,14,42,False
+2016,South Korea,South Korea,KOR,same,8.0,8.0,9,3,9,21,False
+2016,Italy,Italy,ITA,same,9.0,9.0,8,12,8,28,False
+2016,Australia,Australia,AUS,same,10.0,10.0,8,11,10,29,False
+2016,Netherlands,Netherlands,NLD,same,11.0,11.0,8,7,4,19,False
+2016,Hungary,Hungary,HUN,same,12.0,12.0,8,3,4,15,False
+2016,Brazil,Brazil,BRA,same,13.0,13.0,7,6,6,19,True
+2016,Spain,Spain,ESP,same,14.0,14.0,7,4,6,17,False
+2016,Kenya,Kenya,KEN,same,15.0,15.0,6,6,1,13,False
+2016,Jamaica,Jamaica,JAM,same,16.0,16.0,6,3,2,11,False
+2016,Croatia,Croatia,HRV,same,17.0,17.0,5,3,2,10,False
+2016,Cuba,Cuba,CUB,same,18.0,18.0,5,2,4,11,False
+2016,New Zealand,New Zealand,NZL,same,19.0,19.0,4,9,5,18,False
+2016,Canada,Canada,CAN,same,20.0,20.0,4,3,15,22,False
+2016,Uzbekistan,Uzbekistan,UZB,same,21.0,21.0,4,2,7,13,False
+2016,Colombia,Colombia,COL,same,22.0,22.0,3,2,3,8,False
+2016,Switzerland,Switzerland,CHE,same,23.0,23.0,3,2,2,7,False
+2016,Iran,Iran,IRN,same,24.0,24.0,3,1,4,8,False
+2016,Greece,Greece,GRC,same,25.0,25.0,3,1,2,6,False
+2016,Argentina,Argentina,ARG,same,26.0,26.0,3,1,0,4,False
+2016,Denmark,Denmark,DNK,same,27.0,27.0,2,6,7,15,False
+2016,Sweden,Sweden,SWE,same,28.0,28.0,2,6,3,11,False
+2016,South Africa,South Africa,ZAF,same,29.0,29.0,2,6,2,10,False
+2016,Kazakhstan,Kazakhstan,KAZ,same,30.0,30.0,2,5,10,17,False
+2016,Ukraine,Ukraine,UKR,same,31.0,31.0,2,5,4,11,False
+2016,Serbia,Serbia,SRB,same,32.0,32.0,2,4,2,8,False
+2016,Poland,Poland,POL,same,33.0,33.0,2,3,6,11,False
+2016,North Korea,North Korea,PRK,same,34.0,34.0,2,3,2,7,False
+2016,Belgium,Belgium,BEL,same,35.0,35.0,2,2,2,6,False
+2016,Thailand,Thailand,THA,same,,35.0,2,2,2,6,False
+2016,Slovakia,Slovakia,SVK,same,37.0,37.0,2,2,0,4,False
+2016,Georgia,Georgia,GEO,same,38.0,38.0,2,1,4,7,False
+2016,Azerbaijan,Azerbaijan,AZE,same,39.0,39.0,1,7,10,18,False
+2016,Belarus,Belarus,BLR,same,40.0,40.0,1,4,4,9,False
+2016,Turkey,Turkey,TUR,same,41.0,41.0,1,3,4,8,False
+2016,Armenia,Armenia,ARM,same,42.0,42.0,1,3,0,4,False
+2016,Czech Republic,Czech Republic,CZE,same,43.0,43.0,1,2,7,10,False
+2016,Ethiopia,Ethiopia,ETH,same,44.0,44.0,1,2,5,8,False
+2016,Slovenia,Slovenia,SVN,same,45.0,45.0,1,2,1,4,False
+2016,Indonesia,Indonesia,IDN,same,46.0,46.0,1,2,0,3,False
+2016,Romania,Romania,ROU,same,47.0,47.0,1,1,2,4,False
+2016,Bahrain,Bahrain,,no_current_country,48.0,48.0,1,1,0,2,False
+2016,Vietnam,Vietnam,VNM,same,,48.0,1,1,0,2,False
+2016,Chinese Taipei,Chinese Taipei,TWN,same,50.0,50.0,1,0,2,3,False
+2016,Bahamas,Bahamas,BHS,same,51.0,51.0,1,0,1,2,False
+2016,Independent Olympic Athletes,Independent Olympic Athletes,,no_current_country,,51.0,1,0,1,2,False
+2016,Ivory Coast,Ivory Coast,CIV,same,,51.0,1,0,1,2,False
+2016,Fiji,Fiji,FJI,same,54.0,54.0,1,0,0,1,False
+2016,Jordan,Jordan,JOR,same,,54.0,1,0,0,1,False
+2016,Kosovo,Kosovo,UNK,same,,54.0,1,0,0,1,False
+2016,Puerto Rico,Puerto Rico,PRI,same,,54.0,1,0,0,1,False
+2016,Singapore,Singapore,SGP,same,,54.0,1,0,0,1,False
+2016,Tajikistan,Tajikistan,TJK,same,,54.0,1,0,0,1,False
+2016,Malaysia,Malaysia,MYS,same,60.0,60.0,0,4,1,5,False
+2016,Mexico,Mexico,MEX,same,61.0,61.0,0,3,2,5,False
+2016,Venezuela,Venezuela,VEN,same,62.0,62.0,0,2,1,3,False
+2016,Algeria,Algeria,DZA,same,63.0,63.0,0,2,0,2,False
+2016,Ireland,Ireland,IRL,same,,63.0,0,2,0,2,False
+2016,Lithuania,Lithuania,LTU,same,65.0,65.0,0,1,3,4,False
+2016,Bulgaria,Bulgaria,BGR,same,66.0,66.0,0,1,2,3,False
+2016,India,India,IND,same,67.0,67.0,0,1,1,2,False
+2016,Mongolia,Mongolia,MNG,same,,67.0,0,1,1,2,False
+2016,Burundi,Burundi,BDI,same,69.0,69.0,0,1,0,1,False
+2016,Grenada,Grenada,GRD,same,,69.0,0,1,0,1,False
+2016,Niger,Niger,NER,same,,69.0,0,1,0,1,False
+2016,Philippines,Philippines,PHL,same,,69.0,0,1,0,1,False
+2016,Qatar,Qatar,QAT,same,,69.0,0,1,0,1,False
+2016,Norway,Norway,NOR,same,74.0,74.0,0,0,4,4,False
+2016,Egypt,Egypt,EGY,same,75.0,75.0,0,0,3,3,False
+2016,Tunisia,Tunisia,TUN,same,,75.0,0,0,3,3,False
+2016,Israel,Israel,ISR,same,77.0,77.0,0,0,2,2,False
+2016,Austria,Austria,AUT,same,78.0,78.0,0,0,1,1,False
+2016,Dominican Republic,Dominican Republic,DOM,same,,78.0,0,0,1,1,False
+2016,Estonia,Estonia,EST,same,,78.0,0,0,1,1,False
+2016,Finland,Finland,FIN,same,,78.0,0,0,1,1,False
+2016,Morocco,Morocco,MAR,same,,78.0,0,0,1,1,False
+2016,Nigeria,Nigeria,NGA,same,,78.0,0,0,1,1,False
+2016,Portugal,Portugal,PRT,same,,78.0,0,0,1,1,False
+2016,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,78.0,0,0,1,1,False
+2016,United Arab Emirates,United Arab Emirates,ARE,same,,78.0,0,0,1,1,False
+2020,United States,United States,USA,same,1.0,1.0,39,41,33,113,False
+2020,China,China,CHN,same,2.0,2.0,38,32,19,89,False
+2020,Japan,Japan,JPN,same,3.0,3.0,27,14,17,58,True
+2020,Great Britain,Great Britain,GBR,same,4.0,4.0,22,20,22,64,False
+2020,ROC,ROC,,no_current_country,5.0,5.0,20,28,23,71,False
+2020,Australia,Australia,AUS,same,6.0,6.0,17,7,22,46,False
+2020,Netherlands,Netherlands,NLD,same,7.0,7.0,10,12,14,36,False
+2020,France,France,FRA,same,8.0,8.0,10,12,11,33,False
+2020,Germany,Germany,DEU,same,9.0,9.0,10,11,16,37,False
+2020,Italy,Italy,ITA,same,10.0,10.0,10,10,20,40,False
+2020,Canada,Canada,CAN,same,11.0,11.0,7,7,10,24,False
+2020,Brazil,Brazil,BRA,same,12.0,12.0,7,6,8,21,False
+2020,New Zealand,New Zealand,NZL,same,13.0,13.0,7,6,7,20,False
+2020,Cuba,Cuba,CUB,same,14.0,14.0,7,3,5,15,False
+2020,Hungary,Hungary,HUN,same,15.0,15.0,6,7,7,20,False
+2020,South Korea,South Korea,KOR,same,16.0,16.0,6,4,10,20,False
+2020,Poland,Poland,POL,same,17.0,17.0,4,5,5,14,False
+2020,Czech Republic,Czech Republic,CZE,same,18.0,18.0,4,4,3,11,False
+2020,Kenya,Kenya,KEN,same,19.0,19.0,4,4,2,10,False
+2020,Norway,Norway,NOR,same,20.0,20.0,4,2,2,8,False
+2020,Jamaica,Jamaica,JAM,same,21.0,21.0,4,1,4,9,False
+2020,Spain,Spain,ESP,same,22.0,22.0,3,8,6,17,False
+2020,Sweden,Sweden,SWE,same,23.0,23.0,3,6,0,9,False
+2020,Switzerland,Switzerland,CHE,same,24.0,24.0,3,4,6,13,False
+2020,Denmark,Denmark,DNK,same,25.0,25.0,3,4,4,11,False
+2020,Croatia,Croatia,HRV,same,26.0,26.0,3,3,3,9,False
+2020,Iran,Iran,IRN,same,27.0,27.0,3,2,2,7,False
+2020,Serbia,Serbia,SRB,same,28.0,28.0,3,1,4,8,False
+2020,Belgium,Belgium,BEL,same,29.0,29.0,3,1,3,7,False
+2020,Bulgaria,Bulgaria,BGR,same,30.0,30.0,3,1,2,6,False
+2020,Slovenia,Slovenia,SVN,same,31.0,31.0,3,1,1,5,False
+2020,Uzbekistan,Uzbekistan,UZB,same,32.0,32.0,3,0,2,5,False
+2020,Georgia,Georgia,GEO,same,33.0,33.0,2,5,1,8,False
+2020,Chinese Taipei,Chinese Taipei,TWN,same,34.0,34.0,2,4,6,12,False
+2020,Turkey,Turkey,TUR,same,35.0,35.0,2,2,9,13,False
+2020,Greece,Greece,GRC,same,36.0,36.0,2,1,1,4,False
+2020,Uganda,Uganda,UGA,same,,36.0,2,1,1,4,False
+2020,Ecuador,Ecuador,ECU,same,38.0,38.0,2,1,0,3,False
+2020,Ireland,Ireland,IRL,same,39.0,39.0,2,0,2,4,False
+2020,Israel,Israel,ISR,same,,39.0,2,0,2,4,False
+2020,Qatar,Qatar,QAT,same,41.0,41.0,2,0,1,3,False
+2020,Bahamas,Bahamas,BHS,same,42.0,42.0,2,0,0,2,False
+2020,Kosovo,Kosovo,UNK,same,,42.0,2,0,0,2,False
+2020,Ukraine,Ukraine,UKR,same,44.0,44.0,1,6,12,19,False
+2020,Belarus,Belarus,BLR,same,45.0,45.0,1,3,3,7,False
+2020,Romania,Romania,ROU,same,46.0,46.0,1,3,0,4,False
+2020,Venezuela,Venezuela,VEN,same,,46.0,1,3,0,4,False
+2020,India,India,IND,same,48.0,48.0,1,2,4,7,False
+2020,Hong Kong,Hong Kong,HKG,same,49.0,49.0,1,2,3,6,False
+2020,Philippines,Philippines,PHL,same,50.0,50.0,1,2,1,4,False
+2020,Slovakia,Slovakia,SVK,same,,50.0,1,2,1,4,False
+2020,South Africa,South Africa,ZAF,same,52.0,52.0,1,2,0,3,False
+2020,Austria,Austria,AUT,same,53.0,53.0,1,1,5,7,False
+2020,Egypt,Egypt,EGY,same,54.0,54.0,1,1,4,6,False
+2020,Indonesia,Indonesia,IDN,same,55.0,55.0,1,1,3,5,False
+2020,Ethiopia,Ethiopia,ETH,same,56.0,56.0,1,1,2,4,False
+2020,Portugal,Portugal,PRT,same,,56.0,1,1,2,4,False
+2020,Tunisia,Tunisia,TUN,same,58.0,58.0,1,1,0,2,False
+2020,Estonia,Estonia,EST,same,59.0,59.0,1,0,1,2,False
+2020,Fiji,Fiji,FJI,same,,59.0,1,0,1,2,False
+2020,Latvia,Latvia,LVA,same,,59.0,1,0,1,2,False
+2020,Thailand,Thailand,THA,same,,59.0,1,0,1,2,False
+2020,Bermuda,Bermuda,BMU,same,63.0,63.0,1,0,0,1,False
+2020,Morocco,Morocco,MAR,same,,63.0,1,0,0,1,False
+2020,Puerto Rico,Puerto Rico,PRI,same,,63.0,1,0,0,1,False
+2020,Colombia,Colombia,COL,same,66.0,66.0,0,4,1,5,False
+2020,Azerbaijan,Azerbaijan,AZE,same,67.0,67.0,0,3,4,7,False
+2020,Dominican Republic,Dominican Republic,DOM,same,68.0,68.0,0,3,2,5,False
+2020,Armenia,Armenia,ARM,same,69.0,69.0,0,2,2,4,False
+2020,Kyrgyzstan,Kyrgyzstan,KGZ,same,70.0,70.0,0,2,1,3,False
+2020,Mongolia,Mongolia,MNG,same,71.0,71.0,0,1,3,4,False
+2020,Argentina,Argentina,ARG,same,72.0,72.0,0,1,2,3,False
+2020,San Marino,San Marino,SMR,same,,72.0,0,1,2,3,False
+2020,Jordan,Jordan,JOR,same,74.0,74.0,0,1,1,2,False
+2020,Malaysia,Malaysia,MYS,same,,74.0,0,1,1,2,False
+2020,Nigeria,Nigeria,NGA,same,,74.0,0,1,1,2,False
+2020,Bahrain,Bahrain,,no_current_country,77.0,77.0,0,1,0,1,False
+2020,Lithuania,Lithuania,LTU,same,,77.0,0,1,0,1,False
+2020,Namibia,Namibia,NAM,same,,77.0,0,1,0,1,False
+2020,North Macedonia,North Macedonia,MKD,same,,77.0,0,1,0,1,False
+2020,Saudi Arabia,Saudi Arabia,SAU,same,,77.0,0,1,0,1,False
+2020,Turkmenistan,Turkmenistan,TKM,same,,77.0,0,1,0,1,False
+2020,Kazakhstan,Kazakhstan,KAZ,same,83.0,83.0,0,0,8,8,False
+2020,Mexico,Mexico,MEX,same,84.0,84.0,0,0,4,4,False
+2020,Finland,Finland,FIN,same,85.0,85.0,0,0,2,2,False
+2020,Botswana,Botswana,BWA,same,86.0,86.0,0,0,1,1,False
+2020,Burkina Faso,Burkina Faso,BFA,same,,86.0,0,0,1,1,False
+2020,Ghana,Ghana,GHA,same,,86.0,0,0,1,1,False
+2020,Grenada,Grenada,GRD,same,,86.0,0,0,1,1,False
+2020,Ivory Coast,Ivory Coast,CIV,same,,86.0,0,0,1,1,False
+2020,Kuwait,Kuwait,KWT,same,,86.0,0,0,1,1,False
+2020,Moldova,Moldova,MDA,same,,86.0,0,0,1,1,False
+2020,Syria,Syria,SYR,same,,86.0,0,0,1,1,False
+2024,United States,United States,USA,same,1,1.0,40,44,42,126,False
+2024,China,China,CHN,same,2,2.0,40,27,24,91,False
+2024,Japan,Japan,JPN,same,3,3.0,20,12,13,45,False
+2024,Australia,Australia,AUS,same,4,4.0,18,19,16,53,False
+2024,France,France,FRA,same,5,5.0,16,26,22,64,True
+2024,Netherlands,Netherlands,NLD,same,6,6.0,15,7,12,34,False
+2024,Great Britain,Great Britain,GBR,same,7,7.0,14,22,29,65,False
+2024,South Korea,South Korea,KOR,same,8,8.0,13,9,10,32,False
+2024,Italy,Italy,ITA,same,9,9.0,12,13,15,40,False
+2024,Germany,Germany,DEU,same,10,10.0,12,13,8,33,False
+2024,New Zealand,New Zealand,NZL,same,11,11.0,10,7,3,20,False
+2024,Canada,Canada,CAN,same,12,12.0,9,7,11,27,False
+2024,Uzbekistan,Uzbekistan,UZB,same,13,13.0,8,2,3,13,False
+2024,Hungary,Hungary,HUN,same,14,14.0,6,7,6,19,False
+2024,Spain,Spain,ESP,same,15,15.0,5,4,9,18,False
+2024,Sweden,Sweden,SWE,same,16,16.0,4,4,3,11,False
+2024,Kenya,Kenya,KEN,same,17,17.0,4,2,5,11,False
+2024,Norway,Norway,NOR,same,18,18.0,4,1,3,8,False
+2024,Ireland,Ireland,IRL,same,19,19.0,4,0,3,7,False
+2024,Brazil,Brazil,BRA,same,20,20.0,3,7,10,20,False
+2024,Iran,Iran,IRN,same,21,21.0,3,6,3,12,False
+2024,Ukraine,Ukraine,UKR,same,22,22.0,3,5,4,12,False
+2024,Romania,Romania,ROU,same,23,23.0,3,4,2,9,False
+2024,Georgia,Georgia,GEO,same,24,24.0,3,3,1,7,False
+2024,Belgium,Belgium,BEL,same,25,25.0,3,1,6,10,False
+2024,Bulgaria,Bulgaria,BGR,same,26,26.0,3,1,3,7,False
+2024,Serbia,Serbia,SRB,same,27,27.0,3,1,1,5,False
+2024,Czech Republic,Czech Republic,CZE,same,28,28.0,3,0,2,5,False
+2024,Denmark,Denmark,DNK,same,29,29.0,2,2,5,9,False
+2024,Azerbaijan,Azerbaijan,AZE,same,30,30.0,2,2,3,7,False
+2024,Croatia,Croatia,HRV,same,,30.0,2,2,3,7,False
+2024,Cuba,Cuba,CUB,same,32,32.0,2,1,6,9,False
+2024,Bahrain,Bahrain,,no_current_country,33,33.0,2,1,1,4,False
+2024,Slovenia,Slovenia,SVN,same,34,34.0,2,1,0,3,False
+2024,Chinese Taipei,Chinese Taipei,TWN,same,35,35.0,2,0,5,7,False
+2024,Austria,Austria,AUT,same,36,36.0,2,0,3,5,False
+2024,Hong Kong,Hong Kong,HKG,same,37,37.0,2,0,2,4,False
+2024,Philippines,Philippines,PHL,same,,37.0,2,0,2,4,False
+2024,Algeria,Algeria,DZA,same,39,39.0,2,0,1,3,False
+2024,Indonesia,Indonesia,IDN,same,,39.0,2,0,1,3,False
+2024,Israel,Israel,ISR,same,41,41.0,1,5,1,7,False
+2024,Poland,Poland,POL,same,42,42.0,1,4,5,10,False
+2024,Kazakhstan,Kazakhstan,KAZ,same,43,43.0,1,3,3,7,False
+2024,Jamaica,Jamaica,JAM,same,44,44.0,1,3,2,6,False
+2024,South Africa,South Africa,ZAF,same,,44.0,1,3,2,6,False
+2024,Thailand,Thailand,THA,same,,44.0,1,3,2,6,False
 2024,Individual Neutral Athletes,Individual Neutral Athletes,,no_current_country,–,,1,3,1,5,False
-2024,Ethiopia,Ethiopia,ETH,same,47,47,1,3,0,4,False
-2024,Switzerland,Switzerland,CHE,same,48,48,1,2,5,8,False
-2024,Ecuador,Ecuador,ECU,same,49,49,1,2,2,5,False
-2024,Portugal,Portugal,PRT,same,50,50,1,2,1,4,False
-2024,Greece,Greece,GRC,same,51,51,1,1,6,8,False
-2024,Argentina,Argentina,ARG,same,52,52,1,1,1,3,False
-2024,Egypt,Egypt,EGY,same,,52,1,1,1,3,False
-2024,Tunisia,Tunisia,TUN,same,,52,1,1,1,3,False
-2024,Botswana,Botswana,BWA,same,55,55,1,1,0,2,False
-2024,Chile,Chile,CHL,same,,55,1,1,0,2,False
-2024,Saint Lucia,Saint Lucia,LCA,same,,55,1,1,0,2,False
-2024,Uganda,Uganda,UGA,same,,55,1,1,0,2,False
-2024,Dominican Republic,Dominican Republic,DOM,same,59,59,1,0,2,3,False
-2024,Guatemala,Guatemala,GTM,same,60,60,1,0,1,2,False
-2024,Morocco,Morocco,MAR,same,,60,1,0,1,2,False
-2024,Dominica,Dominica,DMA,same,62,62,1,0,0,1,False
-2024,Pakistan,Pakistan,PAK,same,,62,1,0,0,1,False
-2024,Turkey,Turkey,TUR,same,64,64,0,3,5,8,False
-2024,Mexico,Mexico,MEX,same,65,65,0,3,2,5,False
-2024,Armenia,Armenia,ARM,same,66,66,0,3,1,4,False
-2024,Colombia,Colombia,COL,same,,66,0,3,1,4,False
-2024,Kyrgyzstan,Kyrgyzstan,KGZ,same,68,68,0,2,4,6,False
-2024,North Korea,North Korea,PRK,same,,68,0,2,4,6,False
-2024,Lithuania,Lithuania,LTU,same,70,70,0,2,2,4,False
-2024,India,India,IND,same,71,71,0,1,5,6,False
-2024,Moldova,Moldova,MDA,same,72,72,0,1,3,4,False
-2024,Kosovo,Kosovo,UNK,same,73,73,0,1,1,2,False
-2024,Cyprus,Cyprus,CYP,same,74,74,0,1,0,1,False
-2024,Fiji,Fiji,FJI,same,,74,0,1,0,1,False
-2024,Jordan,Jordan,JOR,same,,74,0,1,0,1,False
-2024,Mongolia,Mongolia,MNG,same,,74,0,1,0,1,False
-2024,Panama,Panama,PAN,same,,74,0,1,0,1,False
-2024,Tajikistan,Tajikistan,TJK,same,79,79,0,0,3,3,False
-2024,Albania,Albania,ALB,same,80,80,0,0,2,2,False
-2024,Grenada,Grenada,GRD,same,,80,0,0,2,2,False
-2024,Malaysia,Malaysia,MYS,same,,80,0,0,2,2,False
-2024,Puerto Rico,Puerto Rico,PRI,same,,80,0,0,2,2,False
-2024,Cape Verde,Cape Verde,CPV,same,84,84,0,0,1,1,False
-2024,Ivory Coast,Ivory Coast,CIV,same,,84,0,0,1,1,False
-2024,Peru,Peru,PER,same,,84,0,0,1,1,False
-2024,Qatar,Qatar,QAT,same,,84,0,0,1,1,False
-2024,Refugee Olympic Team,Refugee Olympic Team,,no_current_country,,84,0,0,1,1,False
-2024,Singapore,Singapore,SGP,same,,84,0,0,1,1,False
-2024,Slovakia,Slovakia,SVK,same,,84,0,0,1,1,False
-2024,Zambia,Zambia,ZMB,same,,84,0,0,1,1,False
+2024,Ethiopia,Ethiopia,ETH,same,47,47.0,1,3,0,4,False
+2024,Switzerland,Switzerland,CHE,same,48,48.0,1,2,5,8,False
+2024,Ecuador,Ecuador,ECU,same,49,49.0,1,2,2,5,False
+2024,Portugal,Portugal,PRT,same,50,50.0,1,2,1,4,False
+2024,Greece,Greece,GRC,same,51,51.0,1,1,6,8,False
+2024,Argentina,Argentina,ARG,same,52,52.0,1,1,1,3,False
+2024,Egypt,Egypt,EGY,same,,52.0,1,1,1,3,False
+2024,Tunisia,Tunisia,TUN,same,,52.0,1,1,1,3,False
+2024,Botswana,Botswana,BWA,same,55,55.0,1,1,0,2,False
+2024,Chile,Chile,CHL,same,,55.0,1,1,0,2,False
+2024,Saint Lucia,Saint Lucia,LCA,same,,55.0,1,1,0,2,False
+2024,Uganda,Uganda,UGA,same,,55.0,1,1,0,2,False
+2024,Dominican Republic,Dominican Republic,DOM,same,59,59.0,1,0,2,3,False
+2024,Guatemala,Guatemala,GTM,same,60,60.0,1,0,1,2,False
+2024,Morocco,Morocco,MAR,same,,60.0,1,0,1,2,False
+2024,Dominica,Dominica,DMA,same,62,62.0,1,0,0,1,False
+2024,Pakistan,Pakistan,PAK,same,,62.0,1,0,0,1,False
+2024,Turkey,Turkey,TUR,same,64,64.0,0,3,5,8,False
+2024,Mexico,Mexico,MEX,same,65,65.0,0,3,2,5,False
+2024,Armenia,Armenia,ARM,same,66,66.0,0,3,1,4,False
+2024,Colombia,Colombia,COL,same,,66.0,0,3,1,4,False
+2024,Kyrgyzstan,Kyrgyzstan,KGZ,same,68,68.0,0,2,4,6,False
+2024,North Korea,North Korea,PRK,same,,68.0,0,2,4,6,False
+2024,Lithuania,Lithuania,LTU,same,70,70.0,0,2,2,4,False
+2024,India,India,IND,same,71,71.0,0,1,5,6,False
+2024,Moldova,Moldova,MDA,same,72,72.0,0,1,3,4,False
+2024,Kosovo,Kosovo,UNK,same,73,73.0,0,1,1,2,False
+2024,Cyprus,Cyprus,CYP,same,74,74.0,0,1,0,1,False
+2024,Fiji,Fiji,FJI,same,,74.0,0,1,0,1,False
+2024,Jordan,Jordan,JOR,same,,74.0,0,1,0,1,False
+2024,Mongolia,Mongolia,MNG,same,,74.0,0,1,0,1,False
+2024,Panama,Panama,PAN,same,,74.0,0,1,0,1,False
+2024,Tajikistan,Tajikistan,TJK,same,79,79.0,0,0,3,3,False
+2024,Albania,Albania,ALB,same,80,80.0,0,0,2,2,False
+2024,Grenada,Grenada,GRD,same,,80.0,0,0,2,2,False
+2024,Malaysia,Malaysia,MYS,same,,80.0,0,0,2,2,False
+2024,Puerto Rico,Puerto Rico,PRI,same,,80.0,0,0,2,2,False
+2024,Cape Verde,Cape Verde,CPV,same,84,84.0,0,0,1,1,False
+2024,Ivory Coast,Ivory Coast,CIV,same,,84.0,0,0,1,1,False
+2024,Peru,Peru,PER,same,,84.0,0,0,1,1,False
+2024,Qatar,Qatar,QAT,same,,84.0,0,0,1,1,False
+2024,Refugee Olympic Team,Refugee Olympic Team,,no_current_country,,84.0,0,0,1,1,False
+2024,Singapore,Singapore,SGP,same,,84.0,0,0,1,1,False
+2024,Slovakia,Slovakia,SVK,same,,84.0,0,0,1,1,False
+2024,Zambia,Zambia,ZMB,same,,84.0,0,0,1,1,False

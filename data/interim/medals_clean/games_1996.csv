@@ -1,80 +1,80 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-1996,United States,United States,,no_current_country,1.0,44,32,25,101,True
-1996,Russia,Russia,,no_current_country,2.0,26,21,16,63,False
-1996,Germany,Germany,,no_current_country,3.0,20,18,27,65,False
-1996,China,China,,no_current_country,4.0,16,22,12,50,False
-1996,France,France,,no_current_country,5.0,15,7,15,37,False
-1996,Italy,Italy,,no_current_country,6.0,13,10,12,35,False
-1996,Australia,Australia,,no_current_country,7.0,9,9,23,41,False
-1996,Cuba,Cuba,,no_current_country,8.0,9,8,8,25,False
-1996,Ukraine,Ukraine,,no_current_country,9.0,9,2,12,23,False
-1996,South Korea,South Korea,,no_current_country,10.0,7,15,5,27,False
-1996,Poland,Poland,,no_current_country,11.0,7,5,5,17,False
-1996,Hungary,Hungary,,no_current_country,12.0,7,4,10,21,False
-1996,Spain,Spain,,no_current_country,13.0,5,6,6,17,False
-1996,Romania,Romania,,no_current_country,14.0,4,7,9,20,False
-1996,Netherlands,Netherlands,,no_current_country,15.0,4,5,10,19,False
-1996,Greece,Greece,,no_current_country,16.0,4,4,0,8,False
-1996,Czech Republic,Czech Republic,,no_current_country,17.0,4,3,4,11,False
-1996,Switzerland,Switzerland,,no_current_country,18.0,4,3,0,7,False
-1996,Denmark,Denmark,,no_current_country,19.0,4,1,1,6,False
-1996,Turkey,Turkey,,no_current_country,,4,1,1,6,False
-1996,Canada,Canada,,no_current_country,21.0,3,11,8,22,False
-1996,Bulgaria,Bulgaria,,no_current_country,22.0,3,7,5,15,False
-1996,Japan,Japan,,no_current_country,23.0,3,6,5,14,False
-1996,Kazakhstan,Kazakhstan,,no_current_country,24.0,3,4,4,11,False
-1996,Brazil,Brazil,,no_current_country,25.0,3,3,9,15,False
-1996,New Zealand,New Zealand,,no_current_country,26.0,3,2,1,6,False
-1996,South Africa,South Africa,,no_current_country,27.0,3,1,1,5,False
-1996,Ireland,Ireland,,no_current_country,28.0,3,0,1,4,False
-1996,Sweden,Sweden,,no_current_country,29.0,2,4,2,8,False
-1996,Norway,Norway,,no_current_country,30.0,2,2,3,7,False
-1996,Belgium,Belgium,,no_current_country,31.0,2,2,2,6,False
-1996,Nigeria,Nigeria,,no_current_country,32.0,2,1,3,6,False
-1996,North Korea,North Korea,,no_current_country,33.0,2,1,2,5,False
-1996,Algeria,Algeria,,no_current_country,34.0,2,0,1,3,False
-1996,Ethiopia,Ethiopia,,no_current_country,,2,0,1,3,False
-1996,Great Britain,Great Britain,,no_current_country,36.0,1,8,6,15,False
-1996,Belarus,Belarus,,no_current_country,37.0,1,6,8,15,False
-1996,Kenya,Kenya,,no_current_country,38.0,1,4,3,8,False
-1996,Jamaica,Jamaica,,no_current_country,39.0,1,3,2,6,False
-1996,Finland,Finland,,no_current_country,40.0,1,2,1,4,False
-1996,FR Yugoslavia,FR Yugoslavia,,no_current_country,41.0,1,1,2,4,False
-1996,Indonesia,Indonesia,,no_current_country,,1,1,2,4,False
-1996,Iran,Iran,,no_current_country,43.0,1,1,1,3,False
-1996,Slovakia,Slovakia,,no_current_country,,1,1,1,3,False
-1996,Armenia,Armenia,,no_current_country,45.0,1,1,0,2,False
-1996,Croatia,Croatia,,no_current_country,,1,1,0,2,False
-1996,Portugal,Portugal,,no_current_country,47.0,1,0,1,2,False
-1996,Thailand,Thailand,,no_current_country,,1,0,1,2,False
-1996,Burundi,Burundi,,no_current_country,49.0,1,0,0,1,False
-1996,Costa Rica,Costa Rica,,no_current_country,,1,0,0,1,False
-1996,Ecuador,Ecuador,,no_current_country,,1,0,0,1,False
-1996,Hong Kong,Hong Kong,,no_current_country,,1,0,0,1,False
-1996,Syria,Syria,,no_current_country,,1,0,0,1,False
-1996,Argentina,Argentina,,no_current_country,54.0,0,2,1,3,False
-1996,Namibia,Namibia,,no_current_country,55.0,0,2,0,2,False
-1996,Slovenia,Slovenia,,no_current_country,,0,2,0,2,False
-1996,Austria,Austria,,no_current_country,57.0,0,1,2,3,False
-1996,Malaysia,Malaysia,,no_current_country,58.0,0,1,1,2,False
-1996,Moldova,Moldova,,no_current_country,,0,1,1,2,False
-1996,Uzbekistan,Uzbekistan,,no_current_country,,0,1,1,2,False
-1996,Azerbaijan,Azerbaijan,,no_current_country,61.0,0,1,0,1,False
-1996,Bahamas,Bahamas,,no_current_country,,0,1,0,1,False
-1996,Chinese Taipei,Chinese Taipei,,no_current_country,,0,1,0,1,False
-1996,Latvia,Latvia,,no_current_country,,0,1,0,1,False
-1996,Philippines,Philippines,,no_current_country,,0,1,0,1,False
-1996,Tonga,Tonga,,no_current_country,,0,1,0,1,False
-1996,Zambia,Zambia,,no_current_country,,0,1,0,1,False
-1996,Georgia,Georgia,,no_current_country,68.0,0,0,2,2,False
-1996,Morocco,Morocco,,no_current_country,,0,0,2,2,False
-1996,Trinidad and Tobago,Trinidad and Tobago,,no_current_country,,0,0,2,2,False
-1996,India,India,,no_current_country,71.0,0,0,1,1,False
-1996,Israel,Israel,,no_current_country,,0,0,1,1,False
-1996,Lithuania,Lithuania,,no_current_country,,0,0,1,1,False
-1996,Mexico,Mexico,,no_current_country,,0,0,1,1,False
-1996,Mongolia,Mongolia,,no_current_country,,0,0,1,1,False
-1996,Mozambique,Mozambique,,no_current_country,,0,0,1,1,False
-1996,Puerto Rico,Puerto Rico,,no_current_country,,0,0,1,1,False
-1996,Tunisia,Tunisia,,no_current_country,,0,0,1,1,False
-1996,Uganda,Uganda,,no_current_country,,0,0,1,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+1996,United States,United States,USA,same,1.0,1.0,44,32,25,101,True
+1996,Russia,Russia,RUS,same,2.0,2.0,26,21,16,63,False
+1996,Germany,Germany,DEU,same,3.0,3.0,20,18,27,65,False
+1996,China,China,CHN,same,4.0,4.0,16,22,12,50,False
+1996,France,France,FRA,same,5.0,5.0,15,7,15,37,False
+1996,Italy,Italy,ITA,same,6.0,6.0,13,10,12,35,False
+1996,Australia,Australia,AUS,same,7.0,7.0,9,9,23,41,False
+1996,Cuba,Cuba,CUB,same,8.0,8.0,9,8,8,25,False
+1996,Ukraine,Ukraine,UKR,same,9.0,9.0,9,2,12,23,False
+1996,South Korea,South Korea,KOR,same,10.0,10.0,7,15,5,27,False
+1996,Poland,Poland,POL,same,11.0,11.0,7,5,5,17,False
+1996,Hungary,Hungary,HUN,same,12.0,12.0,7,4,10,21,False
+1996,Spain,Spain,ESP,same,13.0,13.0,5,6,6,17,False
+1996,Romania,Romania,ROU,same,14.0,14.0,4,7,9,20,False
+1996,Netherlands,Netherlands,NLD,same,15.0,15.0,4,5,10,19,False
+1996,Greece,Greece,GRC,same,16.0,16.0,4,4,0,8,False
+1996,Czech Republic,Czech Republic,CZE,same,17.0,17.0,4,3,4,11,False
+1996,Switzerland,Switzerland,CHE,same,18.0,18.0,4,3,0,7,False
+1996,Denmark,Denmark,DNK,same,19.0,19.0,4,1,1,6,False
+1996,Turkey,Turkey,TUR,same,,19.0,4,1,1,6,False
+1996,Canada,Canada,CAN,same,21.0,21.0,3,11,8,22,False
+1996,Bulgaria,Bulgaria,BGR,same,22.0,22.0,3,7,5,15,False
+1996,Japan,Japan,JPN,same,23.0,23.0,3,6,5,14,False
+1996,Kazakhstan,Kazakhstan,KAZ,same,24.0,24.0,3,4,4,11,False
+1996,Brazil,Brazil,BRA,same,25.0,25.0,3,3,9,15,False
+1996,New Zealand,New Zealand,NZL,same,26.0,26.0,3,2,1,6,False
+1996,South Africa,South Africa,ZAF,same,27.0,27.0,3,1,1,5,False
+1996,Ireland,Ireland,IRL,same,28.0,28.0,3,0,1,4,False
+1996,Sweden,Sweden,SWE,same,29.0,29.0,2,4,2,8,False
+1996,Norway,Norway,NOR,same,30.0,30.0,2,2,3,7,False
+1996,Belgium,Belgium,BEL,same,31.0,31.0,2,2,2,6,False
+1996,Nigeria,Nigeria,NGA,same,32.0,32.0,2,1,3,6,False
+1996,North Korea,North Korea,PRK,same,33.0,33.0,2,1,2,5,False
+1996,Algeria,Algeria,DZA,same,34.0,34.0,2,0,1,3,False
+1996,Ethiopia,Ethiopia,ETH,same,,34.0,2,0,1,3,False
+1996,Great Britain,Great Britain,GBR,same,36.0,36.0,1,8,6,15,False
+1996,Belarus,Belarus,BLR,same,37.0,37.0,1,6,8,15,False
+1996,Kenya,Kenya,KEN,same,38.0,38.0,1,4,3,8,False
+1996,Jamaica,Jamaica,JAM,same,39.0,39.0,1,3,2,6,False
+1996,Finland,Finland,FIN,same,40.0,40.0,1,2,1,4,False
+1996,FR Yugoslavia,FR Yugoslavia,,no_current_country,41.0,41.0,1,1,2,4,False
+1996,Indonesia,Indonesia,IDN,same,,41.0,1,1,2,4,False
+1996,Iran,Iran,IRN,same,43.0,43.0,1,1,1,3,False
+1996,Slovakia,Slovakia,SVK,same,,43.0,1,1,1,3,False
+1996,Armenia,Armenia,ARM,same,45.0,45.0,1,1,0,2,False
+1996,Croatia,Croatia,HRV,same,,45.0,1,1,0,2,False
+1996,Portugal,Portugal,PRT,same,47.0,47.0,1,0,1,2,False
+1996,Thailand,Thailand,THA,same,,47.0,1,0,1,2,False
+1996,Burundi,Burundi,BDI,same,49.0,49.0,1,0,0,1,False
+1996,Costa Rica,Costa Rica,CRI,same,,49.0,1,0,0,1,False
+1996,Ecuador,Ecuador,ECU,same,,49.0,1,0,0,1,False
+1996,Hong Kong,Hong Kong,HKG,same,,49.0,1,0,0,1,False
+1996,Syria,Syria,SYR,same,,49.0,1,0,0,1,False
+1996,Argentina,Argentina,ARG,same,54.0,54.0,0,2,1,3,False
+1996,Namibia,Namibia,NAM,same,55.0,55.0,0,2,0,2,False
+1996,Slovenia,Slovenia,SVN,same,,55.0,0,2,0,2,False
+1996,Austria,Austria,AUT,same,57.0,57.0,0,1,2,3,False
+1996,Malaysia,Malaysia,MYS,same,58.0,58.0,0,1,1,2,False
+1996,Moldova,Moldova,MDA,same,,58.0,0,1,1,2,False
+1996,Uzbekistan,Uzbekistan,UZB,same,,58.0,0,1,1,2,False
+1996,Azerbaijan,Azerbaijan,AZE,same,61.0,61.0,0,1,0,1,False
+1996,Bahamas,Bahamas,BHS,same,,61.0,0,1,0,1,False
+1996,Chinese Taipei,Chinese Taipei,TWN,same,,61.0,0,1,0,1,False
+1996,Latvia,Latvia,LVA,same,,61.0,0,1,0,1,False
+1996,Philippines,Philippines,PHL,same,,61.0,0,1,0,1,False
+1996,Tonga,Tonga,TON,same,,61.0,0,1,0,1,False
+1996,Zambia,Zambia,ZMB,same,,61.0,0,1,0,1,False
+1996,Georgia,Georgia,GEO,same,68.0,68.0,0,0,2,2,False
+1996,Morocco,Morocco,MAR,same,,68.0,0,0,2,2,False
+1996,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,68.0,0,0,2,2,False
+1996,India,India,IND,same,71.0,71.0,0,0,1,1,False
+1996,Israel,Israel,ISR,same,,71.0,0,0,1,1,False
+1996,Lithuania,Lithuania,LTU,same,,71.0,0,0,1,1,False
+1996,Mexico,Mexico,MEX,same,,71.0,0,0,1,1,False
+1996,Mongolia,Mongolia,MNG,same,,71.0,0,0,1,1,False
+1996,Mozambique,Mozambique,MOZ,same,,71.0,0,0,1,1,False
+1996,Puerto Rico,Puerto Rico,PRI,same,,71.0,0,0,1,1,False
+1996,Tunisia,Tunisia,TUN,same,,71.0,0,0,1,1,False
+1996,Uganda,Uganda,UGA,same,,71.0,0,0,1,1,False

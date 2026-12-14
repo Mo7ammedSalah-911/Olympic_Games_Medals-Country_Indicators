@@ -1,93 +1,93 @@
-games_year,team_original,team_clean,country_code,mapping_type,rank_raw,gold,silver,bronze,total_raw,host_flag
-2024,United States,United States,,no_current_country,1,40,44,42,126,True
-2024,China,China,,no_current_country,2,40,27,24,91,False
-2024,Japan,Japan,,no_current_country,3,20,12,13,45,False
-2024,Australia,Australia,,no_current_country,4,18,19,16,53,False
-2024,France,France,,no_current_country,5,16,26,22,64,True
-2024,Netherlands,Netherlands,,no_current_country,6,15,7,12,34,False
-2024,Great Britain,Great Britain,,no_current_country,7,14,22,29,65,False
-2024,South Korea,South Korea,,no_current_country,8,13,9,10,32,False
-2024,Italy,Italy,,no_current_country,9,12,13,15,40,False
-2024,Germany,Germany,,no_current_country,10,12,13,8,33,False
-2024,New Zealand,New Zealand,,no_current_country,11,10,7,3,20,False
-2024,Canada,Canada,,no_current_country,12,9,7,11,27,False
-2024,Uzbekistan,Uzbekistan,,no_current_country,13,8,2,3,13,False
-2024,Hungary,Hungary,,no_current_country,14,6,7,6,19,False
-2024,Spain,Spain,,no_current_country,15,5,4,9,18,False
-2024,Sweden,Sweden,,no_current_country,16,4,4,3,11,False
-2024,Kenya,Kenya,,no_current_country,17,4,2,5,11,False
-2024,Norway,Norway,,no_current_country,18,4,1,3,8,False
-2024,Ireland,Ireland,,no_current_country,19,4,0,3,7,False
-2024,Brazil,Brazil,,no_current_country,20,3,7,10,20,False
-2024,Iran,Iran,,no_current_country,21,3,6,3,12,False
-2024,Ukraine,Ukraine,,no_current_country,22,3,5,4,12,False
-2024,Romania,Romania,,no_current_country,23,3,4,2,9,True
-2024,Georgia,Georgia,,no_current_country,24,3,3,1,7,False
-2024,Belgium,Belgium,,no_current_country,25,3,1,6,10,False
-2024,Bulgaria,Bulgaria,,no_current_country,26,3,1,3,7,False
-2024,Serbia,Serbia,,no_current_country,27,3,1,1,5,False
-2024,Czech Republic,Czech Republic,,no_current_country,28,3,0,2,5,False
-2024,Denmark,Denmark,,no_current_country,29,2,2,5,9,False
-2024,Azerbaijan,Azerbaijan,,no_current_country,30,2,2,3,7,False
-2024,Croatia,Croatia,,no_current_country,,2,2,3,7,False
-2024,Cuba,Cuba,,no_current_country,32,2,1,6,9,False
-2024,Bahrain,Bahrain,,no_current_country,33,2,1,1,4,False
-2024,Slovenia,Slovenia,,no_current_country,34,2,1,0,3,False
-2024,Chinese Taipei,Chinese Taipei,,no_current_country,35,2,0,5,7,False
-2024,Austria,Austria,,no_current_country,36,2,0,3,5,False
-2024,Hong Kong,Hong Kong,,no_current_country,37,2,0,2,4,False
-2024,Philippines,Philippines,,no_current_country,,2,0,2,4,False
-2024,Algeria,Algeria,,no_current_country,39,2,0,1,3,False
-2024,Indonesia,Indonesia,,no_current_country,,2,0,1,3,False
-2024,Israel,Israel,,no_current_country,41,1,5,1,7,False
-2024,Poland,Poland,,no_current_country,42,1,4,5,10,False
-2024,Kazakhstan,Kazakhstan,,no_current_country,43,1,3,3,7,False
-2024,Jamaica,Jamaica,,no_current_country,44,1,3,2,6,False
-2024,South Africa,South Africa,,no_current_country,,1,3,2,6,False
-2024,Thailand,Thailand,,no_current_country,,1,3,2,6,False
-2024,Individual Neutral Athletes,Individual Neutral Athletes,,no_current_country,–,1,3,1,5,False
-2024,Ethiopia,Ethiopia,,no_current_country,47,1,3,0,4,False
-2024,Switzerland,Switzerland,,no_current_country,48,1,2,5,8,False
-2024,Ecuador,Ecuador,,no_current_country,49,1,2,2,5,False
-2024,Portugal,Portugal,,no_current_country,50,1,2,1,4,False
-2024,Greece,Greece,,no_current_country,51,1,1,6,8,False
-2024,Argentina,Argentina,,no_current_country,52,1,1,1,3,False
-2024,Egypt,Egypt,,no_current_country,,1,1,1,3,False
-2024,Tunisia,Tunisia,,no_current_country,,1,1,1,3,False
-2024,Botswana,Botswana,,no_current_country,55,1,1,0,2,False
-2024,Chile,Chile,,no_current_country,,1,1,0,2,False
-2024,Saint Lucia,Saint Lucia,,no_current_country,,1,1,0,2,False
-2024,Uganda,Uganda,,no_current_country,,1,1,0,2,False
-2024,Dominican Republic,Dominican Republic,,no_current_country,59,1,0,2,3,False
-2024,Guatemala,Guatemala,,no_current_country,60,1,0,1,2,False
-2024,Morocco,Morocco,,no_current_country,,1,0,1,2,False
-2024,Dominica,Dominica,,no_current_country,62,1,0,0,1,False
-2024,Pakistan,Pakistan,,no_current_country,,1,0,0,1,False
-2024,Turkey,Turkey,,no_current_country,64,0,3,5,8,False
-2024,Mexico,Mexico,,no_current_country,65,0,3,2,5,False
-2024,Armenia,Armenia,,no_current_country,66,0,3,1,4,False
-2024,Colombia,Colombia,,no_current_country,,0,3,1,4,False
-2024,Kyrgyzstan,Kyrgyzstan,,no_current_country,68,0,2,4,6,False
-2024,North Korea,North Korea,,no_current_country,,0,2,4,6,False
-2024,Lithuania,Lithuania,,no_current_country,70,0,2,2,4,False
-2024,India,India,,no_current_country,71,0,1,5,6,False
-2024,Moldova,Moldova,,no_current_country,72,0,1,3,4,False
-2024,Kosovo,Kosovo,,no_current_country,73,0,1,1,2,False
-2024,Cyprus,Cyprus,,no_current_country,74,0,1,0,1,False
-2024,Fiji,Fiji,,no_current_country,,0,1,0,1,False
-2024,Jordan,Jordan,,no_current_country,,0,1,0,1,False
-2024,Mongolia,Mongolia,,no_current_country,,0,1,0,1,False
-2024,Panama,Panama,,no_current_country,,0,1,0,1,False
-2024,Tajikistan,Tajikistan,,no_current_country,79,0,0,3,3,False
-2024,Albania,Albania,,no_current_country,80,0,0,2,2,False
-2024,Grenada,Grenada,,no_current_country,,0,0,2,2,False
-2024,Malaysia,Malaysia,,no_current_country,,0,0,2,2,False
-2024,Puerto Rico,Puerto Rico,,no_current_country,,0,0,2,2,False
-2024,Cape Verde,Cape Verde,,no_current_country,84,0,0,1,1,False
-2024,Ivory Coast,Ivory Coast,,no_current_country,,0,0,1,1,False
-2024,Peru,Peru,,no_current_country,,0,0,1,1,False
-2024,Qatar,Qatar,,no_current_country,,0,0,1,1,False
-2024,Refugee Olympic Team,Refugee Olympic Team,,no_current_country,,0,0,1,1,False
-2024,Singapore,Singapore,,no_current_country,,0,0,1,1,False
-2024,Slovakia,Slovakia,,no_current_country,,0,0,1,1,False
-2024,Zambia,Zambia,,no_current_country,,0,0,1,1,False
+games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clean,gold,silver,bronze,total_raw,host_flag
+2024,United States,United States,USA,same,1,1.0,40,44,42,126,False
+2024,China,China,CHN,same,2,2.0,40,27,24,91,False
+2024,Japan,Japan,JPN,same,3,3.0,20,12,13,45,False
+2024,Australia,Australia,AUS,same,4,4.0,18,19,16,53,False
+2024,France,France,FRA,same,5,5.0,16,26,22,64,True
+2024,Netherlands,Netherlands,NLD,same,6,6.0,15,7,12,34,False
+2024,Great Britain,Great Britain,GBR,same,7,7.0,14,22,29,65,False
+2024,South Korea,South Korea,KOR,same,8,8.0,13,9,10,32,False
+2024,Italy,Italy,ITA,same,9,9.0,12,13,15,40,False
+2024,Germany,Germany,DEU,same,10,10.0,12,13,8,33,False
+2024,New Zealand,New Zealand,NZL,same,11,11.0,10,7,3,20,False
+2024,Canada,Canada,CAN,same,12,12.0,9,7,11,27,False
+2024,Uzbekistan,Uzbekistan,UZB,same,13,13.0,8,2,3,13,False
+2024,Hungary,Hungary,HUN,same,14,14.0,6,7,6,19,False
+2024,Spain,Spain,ESP,same,15,15.0,5,4,9,18,False
+2024,Sweden,Sweden,SWE,same,16,16.0,4,4,3,11,False
+2024,Kenya,Kenya,KEN,same,17,17.0,4,2,5,11,False
+2024,Norway,Norway,NOR,same,18,18.0,4,1,3,8,False
+2024,Ireland,Ireland,IRL,same,19,19.0,4,0,3,7,False
+2024,Brazil,Brazil,BRA,same,20,20.0,3,7,10,20,False
+2024,Iran,Iran,IRN,same,21,21.0,3,6,3,12,False
+2024,Ukraine,Ukraine,UKR,same,22,22.0,3,5,4,12,False
+2024,Romania,Romania,ROU,same,23,23.0,3,4,2,9,False
+2024,Georgia,Georgia,GEO,same,24,24.0,3,3,1,7,False
+2024,Belgium,Belgium,BEL,same,25,25.0,3,1,6,10,False
+2024,Bulgaria,Bulgaria,BGR,same,26,26.0,3,1,3,7,False
+2024,Serbia,Serbia,SRB,same,27,27.0,3,1,1,5,False
+2024,Czech Republic,Czech Republic,CZE,same,28,28.0,3,0,2,5,False
+2024,Denmark,Denmark,DNK,same,29,29.0,2,2,5,9,False
+2024,Azerbaijan,Azerbaijan,AZE,same,30,30.0,2,2,3,7,False
+2024,Croatia,Croatia,HRV,same,,30.0,2,2,3,7,False
+2024,Cuba,Cuba,CUB,same,32,32.0,2,1,6,9,False
+2024,Bahrain,Bahrain,,no_current_country,33,33.0,2,1,1,4,False
+2024,Slovenia,Slovenia,SVN,same,34,34.0,2,1,0,3,False
+2024,Chinese Taipei,Chinese Taipei,TWN,same,35,35.0,2,0,5,7,False
+2024,Austria,Austria,AUT,same,36,36.0,2,0,3,5,False
+2024,Hong Kong,Hong Kong,HKG,same,37,37.0,2,0,2,4,False
+2024,Philippines,Philippines,PHL,same,,37.0,2,0,2,4,False
+2024,Algeria,Algeria,DZA,same,39,39.0,2,0,1,3,False
+2024,Indonesia,Indonesia,IDN,same,,39.0,2,0,1,3,False
+2024,Israel,Israel,ISR,same,41,41.0,1,5,1,7,False
+2024,Poland,Poland,POL,same,42,42.0,1,4,5,10,False
+2024,Kazakhstan,Kazakhstan,KAZ,same,43,43.0,1,3,3,7,False
+2024,Jamaica,Jamaica,JAM,same,44,44.0,1,3,2,6,False
+2024,South Africa,South Africa,ZAF,same,,44.0,1,3,2,6,False
+2024,Thailand,Thailand,THA,same,,44.0,1,3,2,6,False
+2024,Individual Neutral Athletes,Individual Neutral Athletes,,no_current_country,–,,1,3,1,5,False
+2024,Ethiopia,Ethiopia,ETH,same,47,47.0,1,3,0,4,False
+2024,Switzerland,Switzerland,CHE,same,48,48.0,1,2,5,8,False
+2024,Ecuador,Ecuador,ECU,same,49,49.0,1,2,2,5,False
+2024,Portugal,Portugal,PRT,same,50,50.0,1,2,1,4,False
+2024,Greece,Greece,GRC,same,51,51.0,1,1,6,8,False
+2024,Argentina,Argentina,ARG,same,52,52.0,1,1,1,3,False
+2024,Egypt,Egypt,EGY,same,,52.0,1,1,1,3,False
+2024,Tunisia,Tunisia,TUN,same,,52.0,1,1,1,3,False
+2024,Botswana,Botswana,BWA,same,55,55.0,1,1,0,2,False
+2024,Chile,Chile,CHL,same,,55.0,1,1,0,2,False
+2024,Saint Lucia,Saint Lucia,LCA,same,,55.0,1,1,0,2,False
+2024,Uganda,Uganda,UGA,same,,55.0,1,1,0,2,False
+2024,Dominican Republic,Dominican Republic,DOM,same,59,59.0,1,0,2,3,False
+2024,Guatemala,Guatemala,GTM,same,60,60.0,1,0,1,2,False
+2024,Morocco,Morocco,MAR,same,,60.0,1,0,1,2,False
+2024,Dominica,Dominica,DMA,same,62,62.0,1,0,0,1,False
+2024,Pakistan,Pakistan,PAK,same,,62.0,1,0,0,1,False
+2024,Turkey,Turkey,TUR,same,64,64.0,0,3,5,8,False
+2024,Mexico,Mexico,MEX,same,65,65.0,0,3,2,5,False
+2024,Armenia,Armenia,ARM,same,66,66.0,0,3,1,4,False
+2024,Colombia,Colombia,COL,same,,66.0,0,3,1,4,False
+2024,Kyrgyzstan,Kyrgyzstan,KGZ,same,68,68.0,0,2,4,6,False
+2024,North Korea,North Korea,PRK,same,,68.0,0,2,4,6,False
+2024,Lithuania,Lithuania,LTU,same,70,70.0,0,2,2,4,False
+2024,India,India,IND,same,71,71.0,0,1,5,6,False
+2024,Moldova,Moldova,MDA,same,72,72.0,0,1,3,4,False
+2024,Kosovo,Kosovo,UNK,same,73,73.0,0,1,1,2,False
+2024,Cyprus,Cyprus,CYP,same,74,74.0,0,1,0,1,False
+2024,Fiji,Fiji,FJI,same,,74.0,0,1,0,1,False
+2024,Jordan,Jordan,JOR,same,,74.0,0,1,0,1,False
+2024,Mongolia,Mongolia,MNG,same,,74.0,0,1,0,1,False
+2024,Panama,Panama,PAN,same,,74.0,0,1,0,1,False
+2024,Tajikistan,Tajikistan,TJK,same,79,79.0,0,0,3,3,False
+2024,Albania,Albania,ALB,same,80,80.0,0,0,2,2,False
+2024,Grenada,Grenada,GRD,same,,80.0,0,0,2,2,False
+2024,Malaysia,Malaysia,MYS,same,,80.0,0,0,2,2,False
+2024,Puerto Rico,Puerto Rico,PRI,same,,80.0,0,0,2,2,False
+2024,Cape Verde,Cape Verde,CPV,same,84,84.0,0,0,1,1,False
+2024,Ivory Coast,Ivory Coast,CIV,same,,84.0,0,0,1,1,False
+2024,Peru,Peru,PER,same,,84.0,0,0,1,1,False
+2024,Qatar,Qatar,QAT,same,,84.0,0,0,1,1,False
+2024,Refugee Olympic Team,Refugee Olympic Team,,no_current_country,,84.0,0,0,1,1,False
+2024,Singapore,Singapore,SGP,same,,84.0,0,0,1,1,False
+2024,Slovakia,Slovakia,SVK,same,,84.0,0,0,1,1,False
+2024,Zambia,Zambia,ZMB,same,,84.0,0,0,1,1,False

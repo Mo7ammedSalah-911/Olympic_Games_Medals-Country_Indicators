@@ -152,6 +152,22 @@ def _read_merge_log() -> list[dict[str, Any]]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def _sample_safe(func, *args, **kwargs) -> dict[str, Any]:
+    """Run a figure, or record that the sample slice has no rows for it instead of failing."""
+    try:
+        return func(*args, **kwargs)
+    except (MissingDependencyError, TypeError, ValueError) as error:
+        LOGGER.warning("Sample run: skipped %s (%s)", func.__name__, error)
+        return {"skipped": f"{func.__name__} had no plottable rows in the sample slice ({error})"}
+
+
+def _finding(entry: dict[str, Any], builder) -> str:
+    """Render a finding, or say the figure was skipped, so sample notes stay honest."""
+    if entry.get("skipped"):
+        return f"Skipped in this sample run: {entry['skipped']}"
+    return builder(entry)
+
+
 def write_visualization_notes(
     cleaning: dict[str, Any],
     merge_log: list[dict[str, Any]],
@@ -190,23 +206,38 @@ def write_visualization_notes(
         "",
         "## Figure 4: Egypt medals",
         "",
-        f"Egypt has {egypt['medals']} mapped medals across {egypt['games']} Games "
-        f"({egypt['first_year']}–{egypt['last_year']}); "
-        + (
-            "1960 United Arab Republic is included through the configured historical-to-current mapping."
-            if egypt["uar_included"]
-            else "1960 United Arab Republic is not included because its mapping is still unresolved."
+        _finding(
+            egypt,
+            lambda entry: (
+                f"Egypt has {entry['medals']} mapped medals across {entry['games']} Games "
+                f"({entry['first_year']}–{entry['last_year']}); "
+                + (
+                    "1960 United Arab Republic is included through the configured historical-to-current mapping."
+                    if entry["uar_included"]
+                    else "1960 United Arab Republic is not included because its mapping is still unresolved."
+                )
+            ),
         ),
         "",
         "## Figure 5: Medals versus GDP",
         "",
-        f"The log-log scatter plots {gdp['plotted_rows']} country rows and excludes "
-        f"{gdp['dropped_rows']} with missing, zero, negative or non-finite GDP/medal values.",
+        _finding(
+            gdp,
+            lambda entry: (
+                f"The log-log scatter plots {entry['plotted_rows']} country rows and excludes "
+                f"{entry['dropped_rows']} with missing, zero, negative or non-finite GDP/medal values."
+            ),
+        ),
         "",
         "## Figure 6: Medals per million",
         "",
-        f"The selected Games' top country is {efficiency['top_country']} at "
-        f"{efficiency['top_value']:.3f} medals per million people; {efficiency['top_n']} eligible countries are shown.",
+        _finding(
+            efficiency,
+            lambda entry: (
+                f"The selected Games' top country is {entry['top_country']} at "
+                f"{entry['top_value']:.3f} medals per million people; {entry['top_n']} eligible countries are shown."
+            ),
+        ),
         "",
     ]
     path = output_path or (PROJECT_ROOT / str(get("paths", "reports")) / "visualization_notes.md")
@@ -237,9 +268,14 @@ def make_all_figures(sample_n: int | None = None, **_: object) -> None:
 
         write_figure_3(merge_log, merge_figure)
     games_year = int(get("figure_games_year"))
-    egypt = _make_egypt_figure(final_dir, output_dir)
-    gdp = _make_gdp_figure(final_dir, games_year, output_dir)
-    efficiency = _make_efficiency_figure(final_dir, games_year, output_dir)
+    if sample_n is not None:
+        egypt = _sample_safe(_make_egypt_figure, final_dir, output_dir)
+        gdp = _sample_safe(_make_gdp_figure, final_dir, games_year, output_dir)
+        efficiency = _sample_safe(_make_efficiency_figure, final_dir, games_year, output_dir)
+    else:
+        egypt = _make_egypt_figure(final_dir, output_dir)
+        gdp = _make_gdp_figure(final_dir, games_year, output_dir)
+        efficiency = _make_efficiency_figure(final_dir, games_year, output_dir)
     notes_path = write_visualization_notes(
         cleaning, merge_log, egypt, gdp, efficiency, output_path=notes_path
     )
