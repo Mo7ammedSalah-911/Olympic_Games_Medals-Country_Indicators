@@ -2,6 +2,7 @@
 
 from pathlib import Path
 import json
+import re
 import sys
 import pandas as pd
 
@@ -30,6 +31,34 @@ def layout_counts() -> dict[str, int]:
             for layout, count in frame["source_layout"].value_counts().items():
                 counts[str(layout)] = counts.get(str(layout), 0) + int(count)
     return counts
+
+
+def locate(module: str, function: str) -> str:
+    """Return the real line span of a function so the answers cannot drift from the code."""
+    path = PROJECT_ROOT / module
+    if not path.exists():
+        return "not found"
+    lines = path.read_text(encoding="utf-8").splitlines()
+    start = None
+    for index, line in enumerate(lines, start=1):
+        if line.startswith(f"def {function}("):
+            start = index
+            break
+    if start is None:
+        return "not found"
+    end = len(lines)
+    for index in range(start, len(lines)):
+        line = lines[index]
+        if line and not line[0].isspace() and not line.startswith(")"):
+            end = index
+            break
+    return f"{start}-{end}"
+
+
+def fix_line_references(text: str) -> str:
+    """Rewrite every '`file`: `function` at lines X-Y' claim with the measured span."""
+    pattern = re.compile(r"`([\w./]+\.py)`: `(\w+)` at (?:lines )?[0-9-]+\.")
+    return pattern.sub(lambda m: f"`{m.group(1)}`: `{m.group(2)}` at lines {locate(m.group(1), m.group(2))}.", text)
 
 
 def main() -> Path:
@@ -193,7 +222,7 @@ def main() -> Path:
     ]
     report = PROJECT_ROOT / "reports/defense_answers.md"
     report.parent.mkdir(parents=True, exist_ok=True)
-    report.write_text("\n".join(lines), encoding="utf-8")
+    report.write_text(fix_line_references("\n".join(lines)), encoding="utf-8")
     return report
 
 

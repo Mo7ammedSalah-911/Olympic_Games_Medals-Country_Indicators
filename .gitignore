@@ -6,3 +6,6 @@ logs/*.log
 .env
 .vscode/
 .idea/
+
+# The pipeline log is a course deliverable: keep it, with UTC timestamps.
+!logs/pipeline.log

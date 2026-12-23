@@ -57,7 +57,7 @@ def _make_egypt_figure(final_dir: Path, output_dir: Path) -> dict[str, Any]:
         "games_year",
         "total_calc",
         "figure_4_egypt_medals.png",
-        "Egypt medals across Summer Olympic Games",
+        "Egypt medals in the Summer Games where Egypt won at least one medal",
         "Games year (year)",
         "Total medals (count)",
         sort_by="games_year",
@@ -188,7 +188,7 @@ def write_visualization_notes(
         "",
         "## Figure 1: Missing values before and after cleaning",
         "",
-        f"Across {cleaning['figure_1_columns']} shared medal columns, mean missingness changed from "
+        f"Across {cleaning['figure_1_columns']} World Bank cell groups, mean missingness changed from "
         f"{cleaning['figure_1_before_missing_percent']:.2f}% before cleaning to "
         f"{cleaning['figure_1_after_missing_percent']:.2f}% after cleaning.",
         "",
@@ -210,7 +210,9 @@ def write_visualization_notes(
             egypt,
             lambda entry: (
                 f"Egypt has {entry['medals']} mapped medals across {entry['games']} Games "
-                f"({entry['first_year']}–{entry['last_year']}); "
+                f"({entry['first_year']}–{entry['last_year']}). The chart shows only the Games where "
+                f"Egypt won at least one medal: a source that proves Egyptian participation with zero "
+                f"medals is not part of this dataset, so those Games are not drawn; "
                 + (
                     "1960 United Arab Republic is included through the configured historical-to-current mapping."
                     if entry["uar_included"]
