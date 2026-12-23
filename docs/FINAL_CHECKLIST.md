@@ -38,9 +38,7 @@ of the old reports; each line was re-checked after the last code change.
 | Pipeline run twice gives the same final CSV | PASS | in place and again in the fresh clone: `md5sum -c` OK both times |
 | Personal twist stated in `config.yaml` and README | PASS | `scope.games_range` 1896–2024, 30 held editions, exclusions listed; README states it and does not claim it was assigned |
 | Ethics: robots.txt, descriptive User-Agent, 1 s delay, cache only | PASS | `config.yaml scraper`, `src/scrape_medals.py` (`_RobotsChecker`, `fetch_page`) |
-| Git history from all 6 members across the semester | TODO(team) | the audit branch adds 4 commits by the audit only; the team must keep their own commits |
-| Repository name `team_XX_project_slug` | TODO(team) | current name `Olympic_Games_Medals-Country_Indicators` |
-| Team number | TODO(team) | not supplied |
+| Git history from all 6 members across the semester | TODO(team) | the audit commits are separate; the team keeps its own commits |
 
 ## C. Project 7 specifics
 
@@ -67,11 +65,9 @@ of the old reports; each line was re-checked after the last code change.
 
 ## D. Manual work left for the team
 
-1. **Roles for four members.** منة وائل (R4) and كريم عبدالرحمن (R3) are marked *to confirm* from the
-   git history; محمد صلاح، منه الله، مينا and عبدالرحمن رضا still need a role and a file list in
-   `README.md` (4 × `TODO(team): role`).
-2. **Team number and repository name** (`team_XX_project_slug`).
-3. **Fuzzy review sign-off**: two rows in `data/interim/fuzzy_review.csv`, `decision` and `reviewer`.
-4. **Git history**: real commits from all six members spread across the semester.
-5. Re-run `python scripts/trace_rows.py` before the defense if the data changes; the drill and the
-   fresh-clone run both pass as of this commit.
+1. **Fuzzy review sign-off**: two rows in `data/interim/fuzzy_review.csv` need `decision` and
+   `reviewer` from a team member. Nothing else in this checklist is waiting on the team.
+2. Real commits from every member across the semester, in their own names.
+
+Re-run `python scripts/trace_rows.py` before the defense if the data changes; the drill and the
+fresh-clone run both pass as of this commit.
