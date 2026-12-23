@@ -1,0 +1,137 @@
+<!-- KPI cards: markup comes from components/cards.py, CSS and count-up live here. -->
+<style>
+  .kpi-grid[data-token="__TOKEN__"] {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 0.85rem;
+    margin: 0.1rem 0 0.4rem 0;
+  }
+
+  .kpi-grid[data-token="__TOKEN__"] .kpi-card {
+    position: relative;
+    background: #141b2d;
+    border: 1px solid rgba(154, 164, 191, 0.18);
+    border-radius: 16px;
+    padding: 0.95rem 1.05rem 0.9rem 1.05rem;
+    box-shadow: 0 10px 26px rgba(4, 8, 20, 0.42), 0 0 22px rgba(79, 140, 255, 0.07);
+    overflow: hidden;
+  }
+
+  .kpi-grid[data-token="__TOKEN__"] .kpi-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: linear-gradient(90deg, #4f8cff, rgba(79, 140, 255, 0));
+  }
+
+  .kpi-grid[data-token="__TOKEN__"] .kpi-card.gold::before {
+    background: linear-gradient(90deg, #f2c14e, rgba(242, 193, 78, 0));
+  }
+
+  .kpi-grid[data-token="__TOKEN__"] .kpi-label {
+    color: #9aa4bf;
+    font-size: 0.74rem;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .kpi-grid[data-token="__TOKEN__"] .kpi-value {
+    color: #f4f6fb;
+    font-size: 1.85rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0.28rem 0 0.12rem 0;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+
+  .kpi-grid[data-token="__TOKEN__"] .kpi-card.gold .kpi-value {
+    color: #f2c14e;
+  }
+
+  .kpi-grid[data-token="__TOKEN__"] .kpi-note {
+    color: #9aa4bf;
+    font-size: 0.78rem;
+    line-height: 1.35;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .kpi-grid[data-token="__TOKEN__"] .kpi-card {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .kpi-grid[data-token="__TOKEN__"] .kpi-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(79, 140, 255, 0.45);
+      box-shadow: 0 18px 38px rgba(4, 8, 20, 0.6), 0 0 26px rgba(79, 140, 255, 0.22);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .kpi-grid[data-token="__TOKEN__"] {
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.6rem;
+    }
+
+    .kpi-grid[data-token="__TOKEN__"] .kpi-value {
+      font-size: 1.5rem;
+    }
+  }
+</style>
+
+<div class="kpi-grid" data-token="__TOKEN__">
+__CARDS__
+</div>
+
+<script>
+  (function () {
+    var token = "__TOKEN__";
+    var reduce =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var selector = '.kpi-grid[data-token="' + token + '"] .kpi-value';
+
+    function format(value, decimals, grouped) {
+      return Number(value).toLocaleString("en-US", {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+        useGrouping: grouped !== "0",
+      });
+    }
+
+    function paint(node, value) {
+      var decimals = parseInt(node.getAttribute("data-decimals") || "0", 10);
+      node.textContent =
+        (node.getAttribute("data-prefix") || "") +
+        format(value, decimals, node.getAttribute("data-group") || "1") +
+        (node.getAttribute("data-suffix") || "");
+    }
+
+    function animate(node) {
+      var target = parseFloat(node.getAttribute("data-target") || "0");
+      if (!isFinite(target) || reduce) {
+        paint(node, target);
+        return;
+      }
+      var start = null;
+      var duration = 850;
+      function step(timestamp) {
+        if (start === null) {
+          start = timestamp;
+        }
+        var progress = Math.min((timestamp - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        paint(node, target * eased);
+        if (progress < 1) {
+          window.requestAnimationFrame(step);
+        }
+      }
+      window.requestAnimationFrame(step);
+    }
+
+    document.querySelectorAll(selector).forEach(function (node) {
+      animate(node);
+    });
+  })();
+</script>

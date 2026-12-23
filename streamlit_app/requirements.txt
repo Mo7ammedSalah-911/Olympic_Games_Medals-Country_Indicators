@@ -1,0 +1,7 @@
+# Runtime requirements for the dashboard, pinned to the versions it was built and verified with.
+streamlit==1.65.0
+plotly==6.5.0
+pandas==2.3.3
+numpy==2.2.6
+PyYAML==6.0.3
+pyarrow==22.0.0

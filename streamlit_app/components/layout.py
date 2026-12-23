@@ -1,0 +1,53 @@
+"""Page chrome: header, findings, notes, empty states and the CSS layer."""
+
+from __future__ import annotations
+
+import html
+
+import streamlit as st
+
+from data import ASSETS_DIR
+
+
+def inject_css() -> None:
+    """Load assets/style.css into the app (Streamlit wraps a CSS path in <style>)."""
+    st.html(ASSETS_DIR / "style.css")
+
+
+def page_header(eyebrow: str, title: str, subtitle: str) -> None:
+    """Consistent page header with a small eyebrow label."""
+    st.markdown(
+        f'<div class="page-header"><div class="eyebrow">{html.escape(eyebrow)}</div>'
+        f"<h1>{html.escape(title)}</h1><p>{html.escape(subtitle)}</p></div>",
+        unsafe_allow_html=True,
+    )
+
+
+def finding(text: str) -> None:
+    """The one-or-two sentence finding shown under a required chart."""
+    st.markdown(
+        f'<div class="finding"><span class="finding-label">Finding</span>'
+        f"<span>{html.escape(text)}</span></div>",
+        unsafe_allow_html=True,
+    )
+
+
+def note(text: str) -> None:
+    """Small muted note under a chart: exclusions, units, caveats."""
+    st.markdown(f'<div class="note">{html.escape(text)}</div>', unsafe_allow_html=True)
+
+
+def empty_state(text: str) -> None:
+    """Shown instead of a chart when the filters return nothing."""
+    st.markdown(f'<div class="empty-state">{html.escape(text)}</div>', unsafe_allow_html=True)
+
+
+def section(title: str) -> None:
+    """Section heading between blocks of a page."""
+    st.markdown(f'<div class="section-title">{html.escape(title)}</div>', unsafe_allow_html=True)
+
+
+def chip(text: str, muted: bool = False) -> str:
+    """One small pill describing an active filter."""
+    tone = " muted" if muted else ""
+    return f'<span class="filter-chip{tone}">{html.escape(text)}</span>'
