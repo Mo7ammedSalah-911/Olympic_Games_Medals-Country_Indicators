@@ -24,5 +24,5 @@ medals all Games,total_raw,MV-1 missing or non-numeric total_raw rejected,0,no m
 medals all Games,total_raw,MV-1 negative or fractional total_raw rejected,0,no matching row,no matching row
 medals all Games,games_year+team,"drop repeated identical (Games, team) row",0,no matching row,no matching row
 medals all Games,games_year+team,"reject every row of a (Games, team) with different counts",0,no matching row,no matching row
-Team mapping,country_code,MV-6 attach reviewed country_code and mapping_type,1372,United States,USA
 medals all Games,country_code,MV-6 no_current_country rows kept with empty country_code,59,Mixed team,empty country_code (row kept)
+Team mapping,country_code,MV-6 attach reviewed country_code and mapping_type,1,Egypt,EGY
