@@ -70,6 +70,12 @@ streamlit_app/
 └── tests/
 ```
 
+The look: a fixed background of three soft colour fields, a faint ring field and one large
+five-ring motif, drawn in CSS and inline SVG so it needs no network. Page titles are set in an
+editorial serif (`Iowan Old Style`/Palatino/Georgia stack) against a UI sans for everything else, with
+gold eyebrows and tabular numerals. Charts keep solid cards on top of the background, so decoration
+never sits under the data.
+
 The only JavaScript is the KPI count-up, in `assets/kpi_cards.html`. Charts are Plotly; the animated
 ones have Play and Pause buttons and never start on their own, so a reader who prefers reduced motion
 sees a still chart until they press Play. CSS animation (page fade-in, card hover) is inside
