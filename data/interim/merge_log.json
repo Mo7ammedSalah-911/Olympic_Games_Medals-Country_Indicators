@@ -7,9 +7,9 @@
     "expected": "many_to_one",
     "left_rows": 1431,
     "right_rows": 250,
-    "matched_rows": 1365,
-    "left_only_rows": 66,
-    "right_only_rows": 110,
+    "matched_rows": 1372,
+    "left_only_rows": 59,
+    "right_only_rows": 109,
     "rows_after": 1431
   },
   {
@@ -21,9 +21,9 @@
     "expected": "many_to_one",
     "left_rows": 1431,
     "right_rows": 14388,
-    "matched_rows": 1044,
-    "left_only_rows": 387,
-    "right_only_rows": 13348,
+    "matched_rows": 1048,
+    "left_only_rows": 383,
+    "right_only_rows": 13344,
     "rows_after": 1431
   }
 ]

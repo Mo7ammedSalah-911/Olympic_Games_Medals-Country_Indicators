@@ -27,7 +27,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 1948,Yugoslavia,Yugoslavia,,no_current_country,26.0,26.0,0,2,0,2,False
 1948,Portugal,Portugal,PRT,same,27.0,27.0,0,1,1,2,False
 1948,Uruguay,Uruguay,URY,same,,27.0,0,1,1,2,False
-1948,Ceylon,Ceylon,,no_current_country,29.0,29.0,0,1,0,1,False
+1948,Ceylon,Ceylon,LKA,historical_to_current,29.0,29.0,0,1,0,1,False
 1948,Cuba,Cuba,CUB,same,,29.0,0,1,0,1,False
 1948,Spain,Spain,ESP,same,,29.0,0,1,0,1,False
 1948,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,29.0,0,1,0,1,False

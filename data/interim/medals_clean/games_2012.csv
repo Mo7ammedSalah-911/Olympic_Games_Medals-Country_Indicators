@@ -50,7 +50,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 2012,Latvia,Latvia,LVA,same,,48.0,1,0,1,2,False
 2012,Algeria,Algeria,DZA,same,50.0,50.0,1,0,0,1,False
 2012,Bahamas,Bahamas,BHS,same,,50.0,1,0,0,1,False
-2012,Bahrain,Bahrain,,no_current_country,,50.0,1,0,0,1,False
+2012,Bahrain,Bahrain,BHR,same,,50.0,1,0,0,1,False
 2012,Grenada,Grenada,GRD,same,,50.0,1,0,0,1,False
 2012,Uganda,Uganda,UGA,same,,50.0,1,0,0,1,False
 2012,Venezuela,Venezuela,VEN,same,,50.0,1,0,0,1,False

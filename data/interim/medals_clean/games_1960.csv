@@ -31,7 +31,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 1960,Argentina,Argentina,ARG,same,30.0,30.0,0,1,1,2,False
 1960,United Arab Republic,United Arab Republic,EGY,historical_to_current,,30.0,0,1,1,2,False
 1960,Canada,Canada,CAN,same,32.0,32.0,0,1,0,1,False
-1960,Formosa,Formosa,,no_current_country,,32.0,0,1,0,1,False
+1960,Formosa,Formosa,TWN,historical_to_current,,32.0,0,1,0,1,False
 1960,Ghana,Ghana,GHA,same,,32.0,0,1,0,1,False
 1960,India,India,IND,same,,32.0,0,1,0,1,False
 1960,Morocco,Morocco,MAR,same,,32.0,0,1,0,1,False

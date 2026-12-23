@@ -46,7 +46,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 2016,Slovenia,Slovenia,SVN,same,45.0,45.0,1,2,1,4,False
 2016,Indonesia,Indonesia,IDN,same,46.0,46.0,1,2,0,3,False
 2016,Romania,Romania,ROU,same,47.0,47.0,1,1,2,4,False
-2016,Bahrain,Bahrain,,no_current_country,48.0,48.0,1,1,0,2,False
+2016,Bahrain,Bahrain,BHR,same,48.0,48.0,1,1,0,2,False
 2016,Vietnam,Vietnam,VNM,same,,48.0,1,1,0,2,False
 2016,Chinese Taipei,Chinese Taipei,TWN,same,50.0,50.0,1,0,2,3,False
 2016,Bahamas,Bahamas,BHS,same,51.0,51.0,1,0,1,2,False

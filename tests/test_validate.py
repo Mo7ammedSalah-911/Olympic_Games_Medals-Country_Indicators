@@ -73,3 +73,39 @@ def test_full_validation_fails_when_required_inputs_are_missing(tmp_path, monkey
 
     report = (tmp_path / "reports" / "validation_report.md").read_text(encoding="utf-8")
     assert "SKIPPED" in report
+
+
+def test_bahrain_must_appear_in_the_2024_ranking() -> None:
+    """The BRN to BHR mapping is only proven if Bahrain reaches the published ranking."""
+    from src.validate import check_bahrain_ranking
+
+    present = pd.DataFrame({"country_code": ["BHR", "USA"], "games_year": [2024, 2024]})
+    assert check_bahrain_ranking({"efficiency_ranking": present}).empty
+
+    missing = pd.DataFrame({"country_code": ["USA"], "games_year": [2024]})
+    failures = check_bahrain_ranking({"efficiency_ranking": missing})
+    assert len(failures) == 1
+    assert failures.loc[0, "country_code"] == "BHR"
+
+
+def test_teams_without_country_reports_a_reason() -> None:
+    """An unmapped team is published with the reason recorded in the mapping table."""
+    from src.integrate import teams_without_country
+
+    final = pd.DataFrame({
+        "team_original": ["Soviet Union", "Egypt"],
+        "mapping_type": ["no_current_country", "same"],
+        "games_year": [1952, 2024],
+    })
+    mapping = pd.DataFrame({
+        "team_original": ["Soviet Union"],
+        "noc_code": ["URS"],
+        "mapping_type": ["no_current_country"],
+        "note": ["predecessor state with several successors"],
+    })
+
+    table = teams_without_country(final, mapping)
+
+    assert list(table["team_original"]) == ["Soviet Union"]
+    assert table.loc[0, "noc_code"] == "URS"
+    assert table.loc[0, "reason"] == "predecessor state with several successors"

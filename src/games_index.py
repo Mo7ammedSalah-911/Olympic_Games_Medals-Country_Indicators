@@ -73,8 +73,8 @@ def build_games_index(
                 note = f"{note}; " if note else ""
                 note += f"HTTP {primary_status}"
         games_name = f"{held_year if held_year != year else year} Summer Olympics"
-        start = get("twist", "games_range").get("start")
-        end = get("twist", "games_range").get("end")
+        start = get("scope", "games_range").get("start")
+        end = get("scope", "games_range").get("end")
         include = status == "held" and (start is None or year >= int(start)) and (end is None or year <= int(end))
         rows.append({
             "games_year": year,

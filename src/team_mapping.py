@@ -78,40 +78,21 @@ def build_team_mapping() -> pd.DataFrame:
     mapped.loc[no_match, "note"] = "No direct CIOC match; historical/team case reviewed explicitly"
 
   
-    # Reviewed decisions that the crosswalk cannot make on its own. Ceylon, Formosa and Taiwan
-    # are deliberately absent: the reviewed table in data/interim/team_mapping.csv keeps them
-    # unmapped, and adding a code here would silently put them into the country-level rankings.
-    decisions = {
-        "EUA": ("DEU", "successor", "United Team of Germany; reunified Germany"),
-        "FRG": ("DEU", "successor", "West Germany; reunified Germany"),
-        "GDR": ("DEU", "successor", "East Germany; reunified Germany"),
-    }
-    for code, (country, kind, note) in decisions.items():
+    # Every manual decision lives in config.yaml (cleaning.manual_team_mappings and
+    # cleaning.no_current_country_reasons) so there is exactly one source of truth. The
+    # crosswalk cannot map a renamed or historical team on its own: Ceylon, Formosa and Taiwan
+    # have no CIOC entry, so they are stated in config and never inferred here.
+    reasons = get("cleaning", "no_current_country_reasons", default={}) or {}
+    listed = list(get("cleaning", "no_current_country_nocs", default=[]) or [])
+    for code in dict.fromkeys([*listed, *reasons]):
         mask = mapped["noc_code"].eq(code)
-        mapped.loc[mask, ["country_code", "mapping_type", "note"]] = [country, kind, note]
-    
-    no_country = {
-        "AHO": "Netherlands Antilles; historical team, no single current-country assignment",
-        "AIN": "Individual Neutral Athletes; Olympic designation, not a country",
-        "ANZ": "Australasia; combined historical team",
-        "BOH": "Bohemia; historical territory without a single current-country assignment under this project rule",
-        "BWI": "British West Indies; historical team representing multiple countries",
-        "EOR": "Refugee Olympic Team; not a country",
-        "EUN": "Unified Team; multi-country Olympic team",
-        "IOA": "Independent Olympic Athletes; not a country",
-        "IOP": "Independent Olympic Participants; not a country",
-        "RAU": "United Arab Republic; historical union of Egypt and Syria, not assigned to one current country",
-        "ROC": "Russian Olympic Committee; Olympic designation, not a country",
-        "RU1": "Russian Empire; historical state without a single current-country assignment",
-        "SCG": "Serbia and Montenegro; predecessor state that split into Serbia and Montenegro",
-        "TCH": "Czechoslovakia; predecessor state with multiple successor countries",
-        "URS": "Soviet Union; predecessor state with multiple successor countries",
-        "YUG": "Yugoslavia/FR Yugoslavia; predecessor state with multiple successor countries",
-        "ZZX": "Mixed team; not a single country",
-    }
-    for code, note in no_country.items():
-        mask = mapped["noc_code"].eq(code)
-        mapped.loc[mask, ["country_code", "mapping_type", "note"]] = [pd.NA, "no_current_country", note]
+        if not mask.any():
+            continue
+        mapped.loc[mask, ["country_code", "mapping_type", "note"]] = [
+            pd.NA, "no_current_country",
+            reasons.get(code, "Historical or combined team with no single current successor country"),
+        ]
+
     result = mapped.rename(columns={"team_text_clean": "team_original"})[[
         "team_original", "noc_code", "games_years", "country_code", "mapping_type", "note"
     ]].copy()

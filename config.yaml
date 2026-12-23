@@ -9,11 +9,19 @@ paths:
   figures: reports/figures
   logs: logs
 
-twist:
+# Scope of the project, chosen by the team (not assigned by the instructor).
+scope:
   games_range:
     start: 1896
     end: 2024
-  notes: "Full span of the data: 1896 (Athens) to 2024 (Paris). Set by the project owner on 2026-12-14 - every Games edition the source tables contain is in scope, so no edition is filtered out."
+  held_editions: 30
+  excluded_editions:
+    1906: "Intercalated Games - not part of the official Summer Olympics sequence"
+    1916: "Cancelled (First World War)"
+    1940: "Cancelled (Second World War)"
+    1944: "Cancelled (Second World War)"
+  indicator_first_year: 1960
+  notes: "Every held Summer Games from 1896 (Athens) to 2024 (Paris) is in scope: 30 editions, no year filter. The 1906 Intercalated Games and the cancelled 1916, 1940 and 1944 editions never enter the medal data. World Bank population and GDP start in 1960, so earlier Games keep their medal rows with missing indicators instead of being dropped."
 
 scraper:
   user_agent: "HNU Olympic Games project/1.0 (course use; contact: karimabdooo20@gmail.com)"
@@ -48,11 +56,18 @@ cleaning:
   reviewed_aggregate_codes: []
   wb_code_overrides:
     XKX: UNK
+  # Single source of truth for every decision the country crosswalk cannot make itself.
   manual_team_mappings:
     GDR: {country_code: DEU, mapping_type: successor, note: "East Germany mapped to the current German successor"}
     FRG: {country_code: DEU, mapping_type: successor, note: "West Germany mapped to the current German successor"}
     EUA: {country_code: DEU, mapping_type: successor, note: "United Team of Germany mapped to the German successor"}
     RAU: {country_code: EGY, mapping_type: historical_to_current, note: "United Arab Republic mapped to Egypt for the project case study"}
+    BRN: {country_code: BHR, mapping_type: same, note: "Bahrain competes as BRN in the medal tables; REST Countries lists its cioc as BHR, so the team maps to Bahrain by NOC alias"}
+    CEY: {country_code: LKA, mapping_type: historical_to_current, note: "Ceylon renamed Sri Lanka in 1972; the 1948 team maps to the current country"}
+    RCF: {country_code: TWN, mapping_type: historical_to_current, note: "Formosa was the Republic of China team that competed as RCF in 1960; it maps to Taiwan"}
+    TWN: {country_code: TWN, mapping_type: same, note: "Taiwan competes as TPE in the IOC list and REST Countries; TWN is the country code used here"}
+  # Teams that are kept in the dataset but carry no single current country. Each reason is
+  # printed into reports/teams_without_country.csv so an unmapped team is always explained.
   no_current_country_nocs:
     - URS
     - EUN
@@ -70,6 +85,23 @@ cleaning:
     - ANZ
     - AHO
     - BWI
+  no_current_country_reasons:
+    URS: "Soviet Union: predecessor state with 15 successor countries, so no single current country"
+    EUN: "Unified Team (1992): combined team of former Soviet republics, not one country"
+    ROC: "Russian Olympic Committee: Olympic designation, not a country"
+    RU1: "Russian Empire: historical state without a single current-country assignment"
+    TCH: "Czechoslovakia: split into the Czech Republic and Slovakia in 1993"
+    YUG: "Yugoslavia: predecessor state that split into several current countries"
+    SCG: "Serbia and Montenegro: predecessor state that split into two current countries"
+    ZZX: "Mixed team: athletes from several nations competing together, not a country"
+    AIN: "Individual Neutral Athletes: Olympic designation, not a country"
+    EOR: "Refugee Olympic Team: not a country"
+    IOA: "Independent Olympic Athletes: Olympic designation, not a country"
+    IOP: "Independent Olympic Participants: Olympic designation, not a country"
+    BOH: "Bohemia: historical territory without a single current-country assignment under this rule"
+    ANZ: "Australasia: combined team of Australia and New Zealand, not one country"
+    AHO: "Netherlands Antilles: dissolved in 2010 into several current countries"
+    BWI: "British West Indies: combined team representing several Caribbean countries"
 
 indicators:
   first_year: 1960

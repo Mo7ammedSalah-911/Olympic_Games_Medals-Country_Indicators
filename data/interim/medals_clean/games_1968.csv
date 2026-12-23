@@ -42,4 +42,4 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 1968,Argentina,Argentina,ARG,same,41.0,41.0,0,0,2,2,False
 1968,Greece,Greece,GRC,same,42.0,42.0,0,0,1,1,False
 1968,India,India,IND,same,,42.0,0,0,1,1,False
-1968,Taiwan,Taiwan,,no_current_country,,42.0,0,0,1,1,False
+1968,Taiwan,Taiwan,TWN,same,,42.0,0,0,1,1,False

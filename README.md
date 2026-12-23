@@ -5,7 +5,7 @@
 How do Olympic medal totals relate to participating countries' population and GDP, and what does the historical pattern look like for Egypt?
 
 <!-- configured-games-scope -->
-The configured scope contains 30 held Summer Games from 1896 through 2024.
+The scope set in `config.yaml` is 30 held Summer Games from 1896 through 2024. 4 editions stay out of the medal data: the 1906 Intercalated Games and the cancelled 1916, 1940 and 1944 Games.
 <!-- /configured-games-scope -->
 
 ## Sources
@@ -77,7 +77,7 @@ The pipeline generates the cleaning missingness comparison, population-before/af
 <!-- generated-limitations -->
 - World Bank population and GDP observations begin in 1960; earlier values remain missing.
 - Tokyo's Games-year label is 2020, but its held year is 2021.
-- 21 team mappings have no current country and are excluded from country-level rankings.
+- 17 team mappings have no current country and are excluded from country-level rankings.
 - United Arab Republic (RAU) is mapped to Egypt as historical-to-current for Games year(s) 1960.
 - The 2024 Wikipedia table parsed 92 rows while the totals row says 91 NOCs; parsed source rows are retained.
 <!-- /generated-limitations -->

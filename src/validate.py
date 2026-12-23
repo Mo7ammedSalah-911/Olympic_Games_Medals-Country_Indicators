@@ -125,6 +125,24 @@ def check_team_mapping(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
     return frame.loc[~(country_ok | no_country)]
 
 
+@register_check("bahrain_2024_ranking")
+def check_bahrain_ranking(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Require Bahrain, mapped from the BRN team label, to appear in the 2024 per-million ranking."""
+    if _missing(data, "efficiency_ranking"):
+        raise KeyError("efficiency_ranking")
+    ranking = data["efficiency_ranking"]
+    if not {"country_code", "games_year"}.issubset(ranking.columns):
+        raise KeyError("efficiency_ranking missing country_code/games_year")
+    year = pd.to_numeric(ranking["games_year"], errors="coerce")
+    rows = ranking.loc[year.eq(2024) & ranking["country_code"].astype("string").eq("BHR")]
+    if rows.empty:
+        return pd.DataFrame([{
+            "country_code": "BHR", "games_year": 2024,
+            "problem": "Bahrain is missing from the 2024 medals-per-million ranking",
+        }])
+    return rows.iloc[0:0]
+
+
 @register_check("population_positive")
 def check_population(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
     """Require every present population value to be numeric and greater than zero."""
@@ -267,6 +285,7 @@ def validate_stage(sample_n: int | None = None, **_: object) -> None:
         "indicators_long": interim / "indicators_long.csv",
         "final": final / "medals_by_games_team.csv",
         "wb_country_metadata": interim_root / "wb_country_metadata.csv",
+        "efficiency_ranking": final / "efficiency_ranking.csv",
     }
     for key, path in candidates.items():
         if path.exists():
