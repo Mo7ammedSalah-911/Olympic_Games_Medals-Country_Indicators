@@ -34,8 +34,8 @@ of the old reports; each line was re-checked after the last code change.
 | Raw is sacred, hashes verify | PASS | `verify_manifest()` over 40 paths, 0 mismatches; no file under `data/raw/` was edited |
 | Offline one-command run from saved raw | PASS | `python -m src.pipeline` with no flags, exit 0, no network call |
 | Row counts reconcile: raw = final + rejected | PASS | `reports/row_counts.csv`, difference 0 for all 5 sources |
-| Trace 3 random final rows back to raw and change-log steps | NOT TESTED | not yet performed; the join keys are `games_year` + `team_original` and the change log names each rule |
-| Pipeline run twice gives the same final CSV | PASS | second run: `medals_by_games_team.csv` md5 unchanged |
+| Trace 3 random final rows back to raw and change-log steps | PASS | `python scripts/trace_rows.py` (seed 7) writes `reports/trace_drill.md`: Japan 1956, Spain 1988 and Namibia 1996, each with its `team_raw` on the cached page, its parsed record, its mapping decision, its cleaned record and the change-log rules that apply |
+| Pipeline run twice gives the same final CSV | PASS | in place and again in the fresh clone: `md5sum -c` OK both times |
 | Personal twist stated in `config.yaml` and README | PASS | `scope.games_range` 1896–2024, 30 held editions, exclusions listed; README states it and does not claim it was assigned |
 | Ethics: robots.txt, descriptive User-Agent, 1 s delay, cache only | PASS | `config.yaml scraper`, `src/scrape_medals.py` (`_RobotsChecker`, `fetch_page`) |
 | Git history from all 6 members across the semester | TODO(team) | the audit branch adds 4 commits by the audit only; the team must keep their own commits |
@@ -63,7 +63,7 @@ of the old reports; each line was re-checked after the last code change.
 | All figures: title, units, sorted categories, no pie chart | PASS | `src/plot_utils.py`, `reports/visualization_notes.md` |
 | 6 defense questions answered from current code | PASS | `reports/defense_answers.md`, line spans measured by `scripts/generate_defense_answers.py` |
 | Ten-record download sample | NOT TESTED | needs network and `RESTCOUNTRIES_API_KEY`; the offline path is what was run |
-| Fresh clone in a new folder with a new virtual environment | NOT TESTED | not run in this pass; the offline run and the double-run check both passed in place |
+| Fresh clone in a new folder with a new virtual environment | PASS | `git clone --no-hardlinks` of the branch into `/workspace/fresh`, new `.venv`, `data/interim`, `data/final`, `data/rejected`, `reports/` and `logs/pipeline.log` deleted, then `python -m src.pipeline` (no flags): exit 0. `pytest` 214 passed. `--stage validate`: exit 0, 12 checks passed. `verify_manifest()`: 40 paths OK. Second run: `md5sum -c` OK. Row counts match the README: 1431 final rows, 1007 ranking rows |
 
 ## D. Manual work left for the team
 
@@ -73,5 +73,5 @@ of the old reports; each line was re-checked after the last code change.
 2. **Team number and repository name** (`team_XX_project_slug`).
 3. **Fuzzy review sign-off**: two rows in `data/interim/fuzzy_review.csv`, `decision` and `reviewer`.
 4. **Git history**: real commits from all six members spread across the semester.
-5. **Trace drill** (3 random rows) and the **fresh-clone run**, both scripted in
-   `scripts/` and quick to run before the defense.
+5. Re-run `python scripts/trace_rows.py` before the defense if the data changes; the drill and the
+   fresh-clone run both pass as of this commit.
