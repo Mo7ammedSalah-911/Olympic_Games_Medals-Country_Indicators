@@ -10,7 +10,9 @@ from .cleaning_utils import (
 )
 from .config import PROJECT_ROOT, get
 from .logging_setup import get_logger
-from .team_mapping import apply_team_mapping, load_parsed_medals, team_mapping_stage
+from .team_mapping import (
+    apply_team_mapping, load_parsed_medals, team_mapping_stage, write_fuzzy_review,
+)
 
 LOGGER = get_logger("clean")
 PARSED_COLUMNS = [
@@ -272,6 +274,12 @@ def clean_stage(offline: bool = True, download: bool = False, sample_n: int | No
     # cleaning stage cleans exactly the rows it was handed and reconciles against them.
     parsed = load_parsed_medals(parsed_dir)
     mapping = team_mapping_stage(parsed)
+    # Fuzzy name matches are review candidates only: this writes the review file and never
+    # feeds country_code. A rerun keeps whatever a reviewer already decided.
+    write_fuzzy_review(
+        pd.read_csv(interim / "team_inventory.csv", dtype="string"),
+        output=out_interim / "fuzzy_review.csv",
+    )
     out_dir = out_interim / "medals_clean"
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob("games_*.csv"):

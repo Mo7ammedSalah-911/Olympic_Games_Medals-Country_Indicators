@@ -1,6 +1,8 @@
 """Team mapping placeholder for R4."""
 
 from pathlib import Path
+from difflib import SequenceMatcher, get_close_matches
+
 import pandas as pd
 from .config import PROJECT_ROOT, get
 from .cleaning_utils import log_step, reject_rows
@@ -117,9 +119,6 @@ def build_team_mapping() -> pd.DataFrame:
         raise ValueError("Duplicate team identity rows in team_mapping.csv")
     result.to_csv(interim / "team_mapping.csv", index=False, encoding="utf-8")
     
-    fuzzy_path = interim / "fuzzy_review.csv"
-    if not fuzzy_path.exists():
-        pd.DataFrame(columns=["team", "candidate", "score", "decision", "reviewer"]).to_csv(fuzzy_path, index=False)
     LOGGER.info("Built team inventory (%d rows) and mapping (%d rows)", len(inventory), len(result))
     return result
 
@@ -291,6 +290,143 @@ def apply_team_mapping(df: pd.DataFrame, mapping: pd.DataFrame,
     if len(work) != len(df):
         raise ValueError("apply_team_mapping changed the row count")
     return work
+
+
+FUZZY_REVIEW_COLUMNS = [
+    "team", "noc_code", "candidate", "score", "decision", "reason", "reviewer",
+    "suggested_decision", "suggested_reason",
+]
+FUZZY_KEY = ["team", "noc_code", "candidate"]
+PENDING_DECISION = "pending"
+UNASSIGNED_REVIEWER = "unassigned"
+
+
+def fuzzy_reference(reference_path: Path | None = None) -> pd.DataFrame:
+    """Read the reviewed NOC name list that fuzzy candidates are matched against."""
+    path = Path(reference_path) if reference_path else (
+        _path("reference", "data/reference") / "noc_code_crosswalk.csv")
+    if not path.exists():
+        return pd.DataFrame(columns=["team_name", "noc_code"])
+    reference = pd.read_csv(path, dtype="string")
+    if "team_name" not in reference.columns:
+        raise ValueError(f"{path} must contain a team_name column")
+    reference = reference.dropna(subset=["team_name"]).copy()
+    reference["team_name"] = reference["team_name"].astype("string").str.strip()
+    reference = reference.loc[reference["team_name"].ne("")]
+    return reference.drop_duplicates(subset=["team_name"]).reset_index(drop=True)
+
+
+def suggest_fuzzy_decision(score: float, threshold: int) -> tuple[str, str]:
+    """Suggest, never apply, a decision for one candidate from its similarity score."""
+    accept_at = max(int(threshold), 95)
+    if score >= accept_at:
+        return "accept", (
+            f"Name similarity {score:.2f}% is at or above the {accept_at}% suggestion band "
+            f"(configured threshold {threshold}%); confirm the NOC code before accepting"
+        )
+    if score >= threshold:
+        return "review", (
+            f"Name similarity {score:.2f}% clears the configured threshold {threshold}% but is "
+            f"below the {accept_at}% band; check the team history before deciding"
+        )
+    return "reject", (
+        f"Name similarity {score:.2f}% is below the configured threshold {threshold}%"
+    )
+
+
+def _keep_human_decisions(review: pd.DataFrame, output: Path) -> pd.DataFrame:
+    """Carry a decision already written by a reviewer through a pipeline rerun."""
+    if not Path(output).exists():
+        return review
+    try:
+        existing = pd.read_csv(output, dtype="string")
+    except pd.errors.EmptyDataError:
+        return review
+    if existing.empty or not set(FUZZY_KEY + ["decision"]).issubset(existing.columns):
+        return review
+    decided = existing.loc[
+        existing["decision"].notna() & existing["decision"].ne(PENDING_DECISION)
+        & existing["decision"].ne("")
+    ]
+    if decided.empty:
+        return review
+    lookup = decided.drop_duplicates(subset=FUZZY_KEY, keep="last").set_index(FUZZY_KEY)
+    kept = 0
+    for index, row in review.iterrows():
+        key = (row["team"], row["noc_code"], row["candidate"])
+        if key not in lookup.index:
+            continue
+        saved = lookup.loc[key]
+        review.at[index, "decision"] = saved.get("decision", PENDING_DECISION)
+        for column in ["reason", "reviewer"]:
+            if column in saved.index and pd.notna(saved[column]):
+                review.at[index, column] = saved[column]
+        kept += 1
+    if kept:
+        LOGGER.info("Kept %d human fuzzy-review decisions from %s", kept, output)
+    return review
+
+
+def write_fuzzy_review(inventory: pd.DataFrame, output: Path | None = None,
+                       reference_path: Path | None = None,
+                       threshold: int | None = None) -> pd.DataFrame:
+    """Write scored name candidates for human review; nothing here changes a mapping.
+
+    Fuzzy matches are candidates only. The table never feeds ``team_mapping.csv`` or
+    ``country_code``; a reviewer fills ``decision`` and ``reviewer`` by hand, and a rerun
+    keeps whatever they wrote.
+    """
+    interim = _path("interim", "data/interim")
+    target = Path(output) if output else interim / "fuzzy_review.csv"
+    limit = int(threshold if threshold is not None else get("thresholds", "fuzzy_threshold"))
+    reference = fuzzy_reference(reference_path)
+    names = reference["team_name"].tolist() if "team_name" in reference else []
+    noc_by_name = (
+        dict(zip(reference["team_name"], reference["noc_code"]))
+        if {"team_name", "noc_code"}.issubset(reference.columns) else {}
+    )
+
+    rows: list[dict[str, object]] = []
+    team_column = next(
+        (name for name in ["team_original", "team_text_clean"] if name in inventory.columns), None)
+    if not inventory.empty and names and team_column and "noc_code" in inventory.columns:
+        pairs = inventory[[team_column, "noc_code"]].dropna(subset=[team_column])
+        for team, noc_code in pairs.drop_duplicates().itertuples(index=False):
+            team_text = str(team).strip()
+            if not team_text:
+                continue
+            for candidate in get_close_matches(team_text, names, n=3, cutoff=limit / 100):
+                score = round(SequenceMatcher(
+                    None, team_text.casefold(), str(candidate).casefold()).ratio() * 100, 2)
+                if score >= 100:
+                    continue
+                decision, reason = suggest_fuzzy_decision(score, limit)
+                candidate_noc = str(noc_by_name.get(candidate, "") or "")
+                rows.append({
+                    "team": team_text,
+                    "noc_code": str(noc_code or "").strip().upper(),
+                    "candidate": str(candidate).strip(),
+                    "score": score,
+                    "decision": PENDING_DECISION,
+                    "reason": "",
+                    "reviewer": UNASSIGNED_REVIEWER,
+                    "suggested_decision": decision,
+                    "suggested_reason": (
+                        f"{reason}; reference NOC for the candidate is "
+                        f"{candidate_noc or 'not listed'}"
+                    ),
+                })
+
+    review = pd.DataFrame(rows, columns=FUZZY_REVIEW_COLUMNS)
+    if not review.empty:
+        review = (review.sort_values(["score", "team", "candidate"], ascending=[False, True, True])
+                  .drop_duplicates(subset=FUZZY_KEY, keep="first")
+                  .reset_index(drop=True))
+    review = _keep_human_decisions(review, target)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    review.to_csv(target, index=False, encoding="utf-8")
+    LOGGER.info("Wrote %d fuzzy review candidates at threshold %d to %s", len(review), limit, target)
+    return review
 
 
 def main() -> None:
