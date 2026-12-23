@@ -1,8 +1,25 @@
+# Project 7 dependencies: the data pipeline and the Streamlit dashboard.
+#
+# Streamlit Community Cloud installs the first dependency file it finds, looking in the
+# directory of the app's entry point (streamlit_app/requirements.txt for
+# streamlit_app/app.py) and then in the repository root. This file must therefore be a
+# superset of streamlit_app/requirements.txt, so the app gets everything it imports
+# whichever of the two the host installs. Keep both files complete.
+
+# Pipeline
 pandas==2.3.3
+numpy==2.2.6
 requests==2.32.5
 beautifulsoup4==4.13.5
 lxml==6.0.2
 openpyxl==3.1.5
 matplotlib==3.10.7
 PyYAML==6.0.3
+
+# Dashboard (streamlit_app/)
+streamlit==1.65.0
+plotly==6.5.0
+pyarrow==22.0.0
+
+# Tests
 pytest==9.0.2

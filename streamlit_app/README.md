@@ -49,3 +49,16 @@ streamlit run app.py
 - Animated charts move only after you press Play, and CSS motion respects the reduced-motion setting.
 
 **Screenshot check:** `python tests/visual_check.py --width 1440 --height 900 --out /tmp/shots`
+
+<h2><img src="../assets/readme/h-use.gif" width="100%" alt="Deploying It"></h2>
+
+A host installs one dependency file: the first it finds next to the entry point, otherwise the one in the
+repository root. For `streamlit_app/app.py` that is `requirements.txt` here; a host that reads the root file
+gets the root `requirements.txt`. Both are kept complete, the root one a superset of this one, because
+anything imported at module level (`streamlit`, `plotly`, `pandas`, `numpy`, `PyYAML`, `pyarrow`) must be
+installed or the app stops at `ModuleNotFoundError`.
+
+Streamlit reads `.streamlit/config.toml` from the working directory, so the theme exists twice:
+`streamlit_app/.streamlit/config.toml` for `streamlit run app.py` from this folder, and
+`.streamlit/config.toml` at the repository root for `streamlit run streamlit_app/app.py` from the root, which
+is how a host launches it. Keep the two copies identical.

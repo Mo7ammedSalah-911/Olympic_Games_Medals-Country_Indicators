@@ -1,4 +1,10 @@
 # Runtime requirements for the dashboard, pinned to the versions it was built and verified with.
+#
+# Streamlit Community Cloud reads a requirements file next to the app's entry point first
+# and only then the repository root, and it uses just one of them. The root
+# requirements.txt is the superset, so a deployment that installs from the root still gets
+# every package below. Keep the two files in step: anything imported at module level in
+# streamlit_app/ (streamlit, plotly, pandas, numpy, PyYAML, pyarrow) belongs in both.
 streamlit==1.65.0
 plotly==6.5.0
 pandas==2.3.3
