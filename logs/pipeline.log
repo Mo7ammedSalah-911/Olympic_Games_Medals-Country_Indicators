@@ -6421,3 +6421,444 @@ Run with --download first.
 2026-12-23 21:16:28,062Z INFO transform Year alignment kept=1 rejected=0 available=1
 2026-12-23 21:16:28,064Z INFO transform Stacked medal shape after totals=(1, 15)
 2026-12-23 21:16:28,095Z INFO validate Validation finished: passed=0 failed=0 skipped=12
+2026-12-23 22:19:20,993Z INFO games_index Wrote games index: 34 rows
+2026-12-23 22:19:20,994Z INFO ingest_worldbank Offline mode: using saved raw ZIP F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\SP.POP.TOTL.zip
+2026-12-23 22:19:21,540Z INFO ingest_worldbank Wrote full World Bank country metadata: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\interim\wb_country_metadata.csv (265 rows)
+2026-12-23 22:19:21,541Z INFO ingest_worldbank Reading F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\SP.POP.TOTL\API_SP.POP.TOTL_DS2_EN_csv_v2_174149.csv shape before parsing: unknown
+2026-12-23 22:19:21,551Z INFO ingest_worldbank Shape after read_csv: (266, 71)
+2026-12-23 22:19:21,552Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 70']
+2026-12-23 22:19:21,559Z INFO ingest_worldbank Year column 2023: 265/266 populated; completely empty=False (retained)
+2026-12-23 22:19:21,560Z INFO ingest_worldbank Year column 2024: 265/266 populated; completely empty=False (retained)
+2026-12-23 22:19:21,560Z INFO ingest_worldbank Year column 2025: 265/266 populated; completely empty=False (retained)
+2026-12-23 22:19:21,590Z INFO ingest_worldbank Shape after cleaning: (266, 70)
+2026-12-23 22:19:21,590Z INFO ingest_worldbank Offline mode: using saved raw ZIP F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\NY.GDP.MKTP.CD.zip
+2026-12-23 22:19:21,642Z INFO ingest_worldbank Reading F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\NY.GDP.MKTP.CD\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_78382.csv shape before parsing: unknown
+2026-12-23 22:19:21,654Z INFO ingest_worldbank Shape after read_csv: (266, 71)
+2026-12-23 22:19:21,654Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 70']
+2026-12-23 22:19:21,661Z INFO ingest_worldbank Year column 2023: 252/266 populated; completely empty=False (retained)
+2026-12-23 22:19:21,663Z INFO ingest_worldbank Year column 2024: 248/266 populated; completely empty=False (retained)
+2026-12-23 22:19:21,666Z INFO ingest_worldbank Year column 2025: 234/266 populated; completely empty=False (retained)
+2026-12-23 22:19:21,701Z INFO ingest_worldbank Shape after cleaning: (266, 70)
+2026-12-23 22:19:23,219Z INFO profiling Profiled wb_population: 266 rows, 70 columns
+2026-12-23 22:19:23,965Z INFO profiling Profiled wb_gdp: 266 rows, 70 columns
+2026-12-23 22:19:23,973Z INFO profiling Profiled countries_api: 250 rows, 7 columns
+2026-12-23 22:19:23,976Z INFO profiling Profiled medals_parsed: 1431 rows, 11 columns
+2026-12-23 22:19:23,985Z INFO profiling Wrote data quality report: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\data_quality_report.md
+2026-12-23 22:19:23,986Z INFO fetch_restcountries Using saved raw REST Countries v5 response F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\restcountries_v5_all.json
+2026-12-23 22:19:23,991Z WARNING fetch_restcountries Excluded 4 REST Countries records without a real cca3 code: Abkhazia, Northern Cyprus, Somaliland, South Ossetia
+2026-12-23 22:19:23,994Z INFO fetch_restcountries Flattened 250 countries; 44 without cioc
+2026-12-23 22:19:24,073Z INFO fetch_restcountries Wrote F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\interim\countries_api.csv (250 rows); crosswalk has 44 unresolved rows
+2026-12-23 22:19:24,075Z INFO scrape_medals Games index: 34 total rows, 30 in scope.
+2026-12-23 22:19:24,076Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1896_medal_table.html
+2026-12-23 22:19:24,198Z INFO scrape_medals games_year=1896: parsed 11 rows (source=cache, layout=type2)
+2026-12-23 22:19:24,199Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1900_medal_table.html
+2026-12-23 22:19:24,374Z INFO scrape_medals games_year=1900: parsed 19 rows (source=cache, layout=type1)
+2026-12-23 22:19:24,375Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1904_medal_table.html
+2026-12-23 22:19:24,515Z INFO scrape_medals games_year=1904: parsed 8 rows (source=cache, layout=type2)
+2026-12-23 22:19:24,516Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1908_medal_table.html
+2026-12-23 22:19:24,595Z INFO scrape_medals games_year=1908: parsed 19 rows (source=cache, layout=type1)
+2026-12-23 22:19:24,596Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1912_medal_table.html
+2026-12-23 22:19:24,687Z INFO scrape_medals games_year=1912: parsed 19 rows (source=cache, layout=type1)
+2026-12-23 22:19:24,688Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1920_medal_table.html
+2026-12-23 22:19:24,783Z INFO scrape_medals games_year=1920: parsed 22 rows (source=cache, layout=type2)
+2026-12-23 22:19:24,784Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1924_medal_table.html
+2026-12-23 22:19:24,927Z INFO scrape_medals games_year=1924: parsed 27 rows (source=cache, layout=type2)
+2026-12-23 22:19:24,927Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1928_medal_table.html
+2026-12-23 22:19:25,019Z INFO scrape_medals games_year=1928: parsed 33 rows (source=cache, layout=type2)
+2026-12-23 22:19:25,020Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1932_medal_table.html
+2026-12-23 22:19:25,139Z INFO scrape_medals games_year=1932: parsed 28 rows (source=cache, layout=type1)
+2026-12-23 22:19:25,140Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1936_medal_table.html
+2026-12-23 22:19:25,276Z INFO scrape_medals games_year=1936: parsed 32 rows (source=cache, layout=type1)
+2026-12-23 22:19:25,277Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1948_medal_table.html
+2026-12-23 22:19:25,391Z INFO scrape_medals games_year=1948: parsed 38 rows (source=cache, layout=type2)
+2026-12-23 22:19:25,393Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1952_medal_table.html
+2026-12-23 22:19:25,528Z INFO scrape_medals games_year=1952: parsed 43 rows (source=cache, layout=type1)
+2026-12-23 22:19:25,529Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1956_medal_table.html
+2026-12-23 22:19:25,683Z INFO scrape_medals games_year=1956: parsed 38 rows (source=cache, layout=type2)
+2026-12-23 22:19:25,684Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1960_medal_table.html
+2026-12-23 22:19:25,801Z INFO scrape_medals games_year=1960: parsed 44 rows (source=cache, layout=type1)
+2026-12-23 22:19:25,802Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1964_medal_table.html
+2026-12-23 22:19:25,949Z INFO scrape_medals games_year=1964: parsed 41 rows (source=cache, layout=type1)
+2026-12-23 22:19:25,950Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1968_medal_table.html
+2026-12-23 22:19:26,102Z INFO scrape_medals games_year=1968: parsed 44 rows (source=cache, layout=type2)
+2026-12-23 22:19:26,103Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1972_medal_table.html
+2026-12-23 22:19:26,261Z INFO scrape_medals games_year=1972: parsed 48 rows (source=cache, layout=type1)
+2026-12-23 22:19:26,262Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1976_medal_table.html
+2026-12-23 22:19:26,460Z INFO scrape_medals games_year=1976: parsed 41 rows (source=cache, layout=type1)
+2026-12-23 22:19:26,461Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1980_medal_table.html
+2026-12-23 22:19:26,614Z INFO scrape_medals games_year=1980: parsed 36 rows (source=cache, layout=type1)
+2026-12-23 22:19:26,615Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1984_medal_table.html
+2026-12-23 22:19:26,771Z INFO scrape_medals games_year=1984: parsed 47 rows (source=cache, layout=type1)
+2026-12-23 22:19:26,772Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1988_medal_table.html
+2026-12-23 22:19:26,920Z INFO scrape_medals games_year=1988: parsed 52 rows (source=cache, layout=type1)
+2026-12-23 22:19:26,921Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1992_medal_table.html
+2026-12-23 22:19:27,219Z INFO scrape_medals games_year=1992: parsed 64 rows (source=cache, layout=type1)
+2026-12-23 22:19:27,220Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\1996_medal_table.html
+2026-12-23 22:19:27,393Z INFO scrape_medals games_year=1996: parsed 79 rows (source=cache, layout=type1)
+2026-12-23 22:19:27,394Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\2000_medal_table.html
+2026-12-23 22:19:27,590Z INFO scrape_medals games_year=2000: parsed 80 rows (source=cache, layout=type1)
+2026-12-23 22:19:27,591Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\2004_medal_table.html
+2026-12-23 22:19:27,804Z INFO scrape_medals games_year=2004: parsed 74 rows (source=cache, layout=type1)
+2026-12-23 22:19:27,806Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\2008_medal_table.html
+2026-12-23 22:19:28,281Z INFO scrape_medals games_year=2008: parsed 87 rows (source=cache, layout=type1)
+2026-12-23 22:19:28,282Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\2012_medal_table.html
+2026-12-23 22:19:28,645Z INFO scrape_medals games_year=2012: parsed 86 rows (source=cache, layout=type1)
+2026-12-23 22:19:28,646Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\2016_medal_table.html
+2026-12-23 22:19:28,904Z INFO scrape_medals games_year=2016: parsed 86 rows (source=cache, layout=type1)
+2026-12-23 22:19:28,905Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\2020_medal_table.html
+2026-12-23 22:19:29,378Z INFO scrape_medals games_year=2020: parsed 93 rows (source=cache, layout=type1)
+2026-12-23 22:19:29,379Z INFO scrape_medals Reading from cache: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\wikipedia\2024_medal_table.html
+2026-12-23 22:19:29,736Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 92 rows but Totals row says 91 NOCs
+2026-12-23 22:19:29,743Z INFO scrape_medals games_year=2024: parsed 92 rows (source=cache, layout=type1)
+2026-12-23 22:19:29,747Z INFO scrape_medals Scrape coverage invariant: 30 Games = 30 parsed files + 0 failures
+2026-12-23 22:19:29,749Z INFO scrape_medals live requests this run: 0
+2026-12-23 22:19:29,768Z INFO scrape_medals Wrote scraping report: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\scraping_report.md
+2026-12-23 22:19:31,195Z INFO profiling Profiled wb_population: 266 rows, 70 columns
+2026-12-23 22:19:32,268Z INFO profiling Profiled wb_gdp: 266 rows, 70 columns
+2026-12-23 22:19:32,283Z INFO profiling Profiled countries_api: 250 rows, 7 columns
+2026-12-23 22:19:32,289Z INFO profiling Profiled medals_parsed: 1431 rows, 11 columns
+2026-12-23 22:19:32,301Z INFO profiling Wrote data quality report: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\data_quality_report.md
+2026-12-23 22:19:32,302Z INFO scrape_medals scrape_stage complete: 1431 medal rows parsed.
+2026-12-23 22:19:32,426Z INFO cleaning rejected 48 rows from wb_population: aggregate
+2026-12-23 22:19:32,436Z INFO cleaning changelog step=wb_population column=Country Code rule=MV-5 regional aggregates removed (reason: aggregate) rows=48 before=Africa Eastern and Southern after=rejected: aggregate
+2026-12-23 22:19:32,453Z INFO cleaning changelog step=wb_population column=Country Code rule=standardise to ISO alpha-3 used by REST Countries XKX->UNK rows=1 before=XKX after=UNK
+2026-12-23 22:19:32,507Z INFO cleaning changelog step=wb_population column=year columns rule=MV-4 non-positive value set to NaN rows=0 before=no non-positive value after=no non-positive value
+2026-12-23 22:19:32,526Z INFO cleaning changelog step=wb_population column=year columns rule=MV-3 missing values kept as NaN (no filling) rows=96 before=empty cell after=NaN (kept, not filled)
+2026-12-23 22:19:32,570Z INFO clean reconciled wb_population: raw=266 final=218 rejected=48
+2026-12-23 22:19:32,602Z INFO cleaning rejected 48 rows from wb_gdp: aggregate
+2026-12-23 22:19:32,614Z INFO cleaning changelog step=wb_gdp column=Country Code rule=MV-5 regional aggregates removed (reason: aggregate) rows=48 before=Africa Eastern and Southern after=rejected: aggregate
+2026-12-23 22:19:32,623Z INFO cleaning changelog step=wb_gdp column=Country Code rule=standardise to ISO alpha-3 used by REST Countries XKX->UNK rows=1 before=XKX after=UNK
+2026-12-23 22:19:32,650Z INFO cleaning changelog step=wb_gdp column=year columns rule=MV-4 non-positive value set to NaN rows=0 before=no non-positive value after=no non-positive value
+2026-12-23 22:19:32,663Z INFO cleaning changelog step=wb_gdp column=year columns rule=MV-3 missing values kept as NaN (no filling) rows=2624 before=empty cell after=NaN (kept, not filled)
+2026-12-23 22:19:32,698Z INFO clean reconciled wb_gdp: raw=266 final=218 rejected=48
+2026-12-23 22:19:32,780Z INFO team_mapping Loaded 1431 parsed medal rows from 30 Games tables
+2026-12-23 22:19:32,913Z INFO team_mapping Built team inventory (166 rows) and mapping (166 rows)
+2026-12-23 22:19:32,977Z INFO team_mapping Team mapping: 166 reviewed teams, 166 parsed teams, 0 without a mapping
+2026-12-23 22:19:33,198Z INFO team_mapping Kept 2 human fuzzy-review decisions from F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\interim\fuzzy_review.csv
+2026-12-23 22:19:33,200Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\interim\fuzzy_review.csv
+2026-12-23 22:19:33,225Z INFO cleaning changelog step=medals all Games column=team_text_clean rule=Text-1 footnote markers removed from the team label rows=5 before=Greece [a] after=Greece
+2026-12-23 22:19:33,229Z INFO cleaning changelog step=medals all Games column=team_text_clean rule=Text-2 host marker removed from the team label rows=30 before=Greece * after=Greece
+2026-12-23 22:19:33,241Z INFO cleaning changelog step=medals all Games column=team_text_clean rule=Text-3 parenthetical note or dagger marker removed from the team label rows=135 before=Great Britain ‡ after=Great Britain
+2026-12-23 22:19:33,281Z INFO cleaning changelog step=medals all Games column=team_clean rule=Text-4 name normalisation (unicode NFC, NBSP, whitespace) rows=0 before=United States after=United States
+2026-12-23 22:19:33,292Z INFO cleaning changelog step=medals all Games column=games_year rule=reject non-numeric games_year rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,300Z INFO cleaning changelog step=medals all Games column=team_text_clean rule=reject empty team name rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,313Z INFO cleaning changelog step=medals all Games column=noc_code rule=reject team without NOC code rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,330Z INFO cleaning changelog step=medals all Games column=gold rule=MV-1 missing or non-numeric gold rejected rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,335Z INFO cleaning changelog step=medals all Games column=gold rule=MV-1 negative or fractional gold rejected rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,345Z INFO cleaning changelog step=medals all Games column=silver rule=MV-1 missing or non-numeric silver rejected rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,349Z INFO cleaning changelog step=medals all Games column=silver rule=MV-1 negative or fractional silver rejected rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,359Z INFO cleaning changelog step=medals all Games column=bronze rule=MV-1 missing or non-numeric bronze rejected rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,362Z INFO cleaning changelog step=medals all Games column=bronze rule=MV-1 negative or fractional bronze rejected rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,375Z INFO cleaning changelog step=medals all Games column=total_raw rule=MV-1 missing or non-numeric total_raw rejected rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,380Z INFO cleaning changelog step=medals all Games column=total_raw rule=MV-1 negative or fractional total_raw rejected rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,390Z INFO cleaning changelog step=medals all Games column=games_year+team rule=drop repeated identical (Games, team) row rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,396Z INFO cleaning changelog step=medals all Games column=games_year+team rule=reject every row of a (Games, team) with different counts rows=0 before=no matching row after=no matching row
+2026-12-23 22:19:33,485Z INFO clean rank_clean: 372 blank ranks tied to the previous rank, 1 left missing
+2026-12-23 22:19:33,498Z INFO cleaning changelog step=Team mapping column=country_code rule=MV-6 attach reviewed country_code and mapping_type rows=1372 before=United States after=USA
+2026-12-23 22:19:33,507Z INFO cleaning changelog step=medals all Games column=country_code rule=MV-6 no_current_country rows kept with empty country_code rows=59 before=Mixed team after=empty country_code (row kept)
+2026-12-23 22:19:33,561Z INFO clean reconciled medals_clean: raw=1431 final=1431 rejected=0
+2026-12-23 22:19:33,580Z INFO clean Wrote 1431 rows of text features with 6 feature columns
+2026-12-23 22:19:33,774Z INFO plot_utils Saved grouped figure F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\figures\figure_1_missingness_before_after.png with 4 categories
+2026-12-23 22:19:33,889Z INFO plot_utils Saved box plot F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\figures\figure_2_population_before_after.png with 2 numeric groups
+2026-12-23 22:19:33,890Z INFO cleaning_figures Generated cleaning figures: missingness columns=4; population before=265 after=217
+2026-12-23 22:19:33,891Z INFO clean clean stage finished: [{'source': 'wb_population', 'raw': 266, 'final': 218, 'rejected': 48, 'difference': 0}, {'source': 'wb_gdp', 'raw': 266, 'final': 218, 'rejected': 48, 'difference': 0}, {'source': 'medals_clean', 'raw': 1431, 'final': 1431, 'rejected': 0, 'difference': 0}]
+2026-12-23 22:19:37,055Z INFO games_dates Parsed Games dates for 30 of 30 held editions
+2026-12-23 22:19:37,057Z INFO transform Games dates: 30 of 30 editions parsed, 0 written to invalid_dates
+2026-12-23 22:19:37,065Z INFO transform wb_population shape before melt=(218, 70)
+2026-12-23 22:19:37,076Z INFO transform wb_population shape after melt before year conversion=(14388, 6)
+2026-12-23 22:19:37,092Z INFO transform wb_population shape after year conversion=(14388, 3)
+2026-12-23 22:19:37,101Z INFO transform wb_gdp shape before melt=(218, 70)
+2026-12-23 22:19:37,106Z INFO transform wb_gdp shape after melt before year conversion=(14388, 6)
+2026-12-23 22:19:37,119Z INFO transform wb_gdp shape after year conversion=(14388, 3)
+2026-12-23 22:19:37,120Z INFO transform Indicator shapes before merge: population=(14388, 3) gdp=(14388, 3)
+2026-12-23 22:19:37,128Z INFO transform Indicator shape after outer merge=(14388, 4)
+2026-12-23 22:19:37,174Z INFO transform Read medals_clean.csv shape=(1431, 12)
+2026-12-23 22:19:37,174Z INFO transform Stacked medal shape before year alignment=(1431, 12)
+2026-12-23 22:19:37,188Z INFO transform Year alignment kept=1431 rejected=0 available=1048
+2026-12-23 22:19:37,191Z INFO transform Stacked medal shape after totals=(1431, 15)
+2026-12-23 22:19:37,204Z INFO transform Wrote indicators and stacked medals raw=1431 final=1431
+2026-12-23 22:19:37,244Z INFO integrate country_code values not in REST Countries cca3: none
+2026-12-23 22:19:37,258Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=1431 right=250 matched=1372 left_only=59 right_only=109 after=1431
+2026-12-23 22:19:37,287Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=1431 right=14388 matched=1048 left_only=383 right_only=13344 after=1431
+2026-12-23 22:19:37,333Z INFO integration_report Wrote F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\integration_report.md
+2026-12-23 22:19:37,428Z INFO integration_report Wrote F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\figures\figure_3_merge_counts.png
+2026-12-23 22:19:37,428Z INFO integrate Integration complete: 1431 rows written to F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\final\medals_by_games_team.csv
+2026-12-23 22:19:37,445Z INFO data_dictionary Wrote data dictionary for 20 final columns to F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\final\data_dictionary.csv
+2026-12-23 22:19:37,455Z INFO data_dictionary Data dictionary now documents 26 columns (6 text features)
+2026-12-23 22:19:37,461Z INFO analysis Excluding 59 medal rows without country_code from ranking
+2026-12-23 22:19:37,516Z INFO analysis Wrote efficiency ranking: 1007 rows to F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\final\efficiency_ranking.csv
+2026-12-23 22:19:37,627Z INFO reconcile Wrote row-count reconciliation: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\row_counts.csv (5 sources)
+2026-12-23 22:19:37,786Z INFO validate Validation finished: passed=12 failed=0 skipped=0
+2026-12-23 22:19:37,985Z INFO plot_utils Saved grouped figure F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\figures\figure_1_missingness_before_after.png with 4 categories
+2026-12-23 22:19:38,094Z INFO plot_utils Saved box plot F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\figures\figure_2_population_before_after.png with 2 numeric groups
+2026-12-23 22:19:38,094Z INFO cleaning_figures Generated cleaning figures: missingness columns=4; population before=265 after=217
+2026-12-23 22:19:38,210Z INFO plot_utils Saved figure F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\figures\figure_4_egypt_medals.png with 12 plotted categories
+2026-12-23 22:19:38,677Z INFO plot_utils Saved scatter F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\figures\figure_5_medals_vs_gdp.png: plotted=87 dropped=3
+2026-12-23 22:19:38,796Z INFO plot_utils Saved figure F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\figures\figure_6_top15_medals_per_million.png with 15 plotted categories
+2026-12-23 22:19:38,799Z INFO figures Generated all six project figures and notes at F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\visualization_notes.md
+2026-12-23 22:20:36,395Z INFO analysis Excluding 1 medal rows without country_code from ranking
+2026-12-23 22:20:36,429Z INFO cleaning changelog step=remove_aggregates column=Country Code rule=metadata region rows=4 before=Arab World after=rejected: aggregate
+2026-12-23 22:20:36,433Z INFO cleaning changelog step=remove_aggregates column=Country Code rule=metadata region rows=5 before=World after=rejected: aggregate
+2026-12-23 22:20:36,446Z WARNING fetch_restcountries Excluded 1 REST Countries records without a real cca3 code: Abkhazia
+2026-12-23 22:20:36,481Z INFO fetch_restcountries Scraped NOC cross-check skipped: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_crosswalk_report_skips_no0\data\interim\medals_parsed is absent
+2026-12-23 22:20:36,486Z INFO fetch_restcountries Using saved raw REST Countries v5 response F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\restcountries_v5_all.json
+2026-12-23 22:20:36,488Z WARNING fetch_restcountries Excluded 4 REST Countries records without a real cca3 code: Abkhazia, Northern Cyprus, Somaliland, South Ossetia
+2026-12-23 22:20:36,489Z INFO fetch_restcountries Flattened 250 countries; 44 without cioc
+2026-12-23 22:20:36,499Z INFO fetch_restcountries Wrote C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_sample_mode_does_not_touc0\countries_api_sample.csv (2 rows); crosswalk has 0 unresolved rows
+2026-12-23 22:20:36,507Z INFO fetch_restcountries Flattened 2 countries; 0 without cioc
+2026-12-23 22:20:36,578Z INFO fetch_restcountries Wrote C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_v5_download_paginates_and0\interim\countries_api.csv (2 rows); crosswalk has 0 unresolved rows
+2026-12-23 22:20:36,803Z INFO plot_utils Saved scatter C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_log_scatter_drops_zero_an0\scatter.png: plotted=1 dropped=3
+2026-12-23 22:20:36,913Z INFO plot_utils Saved grouped figure C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_0\reports\figures\figure_1_missingness_before_after.png with 4 categories
+2026-12-23 22:20:36,978Z INFO plot_utils Saved box plot C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_0\reports\figures\figure_2_population_before_after.png with 2 numeric groups
+2026-12-23 22:20:36,978Z INFO cleaning_figures Generated cleaning figures: missingness columns=4; population before=2 after=2
+2026-12-23 22:20:37,048Z INFO integration_report Wrote C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_0\reports\figures\figure_3_merge_counts.png
+2026-12-23 22:20:37,103Z INFO plot_utils Saved figure C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_0\reports\figures\figure_4_egypt_medals.png with 3 plotted categories
+2026-12-23 22:20:37,316Z INFO plot_utils Saved scatter C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_0\reports\figures\figure_5_medals_vs_gdp.png: plotted=15 dropped=0
+2026-12-23 22:20:37,421Z INFO plot_utils Saved figure C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_0\reports\figures\figure_6_top15_medals_per_million.png with 15 plotted categories
+2026-12-23 22:20:37,422Z INFO figures Generated all six project figures and notes at C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_0\reports\visualization_notes.md
+2026-12-23 22:20:37,515Z INFO plot_utils Saved grouped figure C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_1\reports\sample\figures\figure_1_missingness_before_after.png with 4 categories
+2026-12-23 22:20:37,579Z INFO plot_utils Saved box plot C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_1\reports\sample\figures\figure_2_population_before_after.png with 2 numeric groups
+2026-12-23 22:20:37,579Z INFO cleaning_figures Generated cleaning figures: missingness columns=4; population before=2 after=2
+2026-12-23 22:20:37,644Z INFO integration_report Wrote C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_1\reports\sample\figures\figure_3_merge_counts.png
+2026-12-23 22:20:37,708Z INFO plot_utils Saved figure C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_1\reports\sample\figures\figure_4_egypt_medals.png with 3 plotted categories
+2026-12-23 22:20:37,889Z INFO plot_utils Saved scatter C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_1\reports\sample\figures\figure_5_medals_vs_gdp.png: plotted=15 dropped=0
+2026-12-23 22:20:37,986Z INFO plot_utils Saved figure C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_1\reports\sample\figures\figure_6_top15_medals_per_million.png with 15 plotted categories
+2026-12-23 22:20:37,987Z INFO figures Generated all six project figures and notes at C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_make_all_figures_creates_1\reports\sample\visualization_notes.md
+2026-12-23 22:20:38,031Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_fuzzy_review_has_the_revi0\fuzzy_review.csv
+2026-12-23 22:20:38,046Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_fuzzy_candidates_never_ca0\f.csv
+2026-12-23 22:20:38,059Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_scores_respect_the_config0\f.csv
+2026-12-23 22:20:38,073Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_rerun_keeps_a_decision_wr0\fuzzy_review.csv
+2026-12-23 22:20:38,088Z INFO team_mapping Kept 1 human fuzzy-review decisions from C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_rerun_keeps_a_decision_wr0\fuzzy_review.csv
+2026-12-23 22:20:38,089Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_rerun_keeps_a_decision_wr0\fuzzy_review.csv
+2026-12-23 22:20:38,101Z INFO team_mapping Wrote 0 fuzzy review candidates at threshold 90 to C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_fuzzy_review_runs_from_an0\data\interim\fuzzy_review.csv
+2026-12-23 22:20:38,111Z INFO team_mapping Wrote 0 fuzzy review candidates at threshold 90 to C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_missing_reference_file_do0\f.csv
+2026-12-23 22:20:38,121Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_a_fuzzy_candidate_is_neve0\fuzzy_review.csv
+2026-12-23 22:20:38,134Z INFO cleaning changelog step=Team mapping column=country_code rule=MV-6 attach reviewed country_code and mapping_type rows=0 before=no mapped team after=no mapped team
+2026-12-23 22:20:38,147Z INFO games_index Wrote games index: 34 rows
+2026-12-23 22:20:38,153Z INFO games_index Wrote games index: 34 rows
+2026-12-23 22:20:38,158Z INFO games_index Checked https://en.wikipedia.org/wiki/1896_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1900_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1904_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1906_Summer_Olympics: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1908_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1916_Summer_Olympics: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1920_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1924_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,159Z INFO games_index Checked https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1932_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1936_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1940_Summer_Olympics: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1944_Summer_Olympics: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1948_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1952_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1960_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1964_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1968_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1972_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1980_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1992_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,160Z INFO games_index Checked https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,161Z INFO games_index Checked https://en.wikipedia.org/wiki/2000_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,161Z INFO games_index Checked https://en.wikipedia.org/wiki/2004_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,161Z INFO games_index Checked https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,161Z INFO games_index Checked https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,161Z INFO games_index Checked https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,161Z INFO games_index Checked https://en.wikipedia.org/wiki/2020_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,161Z INFO games_index Checked https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table: HTTP 200
+2026-12-23 22:20:38,163Z INFO games_index Wrote games index: 34 rows
+2026-12-23 22:20:38,168Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=7.0s)
+2026-12-23 22:20:38,168Z WARNING http_utils Attempt 1/5 failed for https://example.test/x: timeout after 7.0s: slow
+2026-12-23 22:20:38,168Z INFO http_utils Backing off 2.00s before attempt 2/5 for https://example.test/x
+2026-12-23 22:20:38,168Z INFO http_utils GET https://example.test/x params=None attempt 2/5 (timeout=7.0s)
+2026-12-23 22:20:38,168Z WARNING http_utils Attempt 2/5 failed for https://example.test/x: HTTP 503
+2026-12-23 22:20:38,168Z INFO http_utils Backing off 4.00s before attempt 3/5 for https://example.test/x
+2026-12-23 22:20:38,168Z INFO http_utils GET https://example.test/x params=None attempt 3/5 (timeout=7.0s)
+2026-12-23 22:20:38,168Z WARNING http_utils Attempt 3/5 failed for https://example.test/x: invalid JSON: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:20:38,168Z INFO http_utils Backing off 8.00s before attempt 4/5 for https://example.test/x
+2026-12-23 22:20:38,168Z INFO http_utils GET https://example.test/x params=None attempt 4/5 (timeout=7.0s)
+2026-12-23 22:20:38,168Z INFO http_utils GET https://example.test/x succeeded on attempt 4/5 (HTTP 200, 20 bytes)
+2026-12-23 22:20:38,171Z INFO http_utils Saved and registered raw response: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_success_after_retries_use0\raw.json (2 records)
+2026-12-23 22:20:38,177Z INFO http_utils GET https://example.test/x params=None attempt 1/3 (timeout=30.0s)
+2026-12-23 22:20:38,178Z WARNING http_utils Attempt 1/3 failed for https://example.test/x: connection error: down
+2026-12-23 22:20:38,178Z INFO http_utils Backing off 1.00s before attempt 2/3 for https://example.test/x
+2026-12-23 22:20:38,178Z INFO http_utils GET https://example.test/x params=None attempt 2/3 (timeout=30.0s)
+2026-12-23 22:20:38,178Z WARNING http_utils Attempt 2/3 failed for https://example.test/x: connection error: down
+2026-12-23 22:20:38,178Z INFO http_utils Backing off 2.00s before attempt 3/3 for https://example.test/x
+2026-12-23 22:20:38,178Z INFO http_utils GET https://example.test/x params=None attempt 3/3 (timeout=30.0s)
+2026-12-23 22:20:38,178Z WARNING http_utils Attempt 3/3 failed for https://example.test/x: connection error: down
+2026-12-23 22:20:38,181Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=30.0s)
+2026-12-23 22:20:38,182Z WARNING http_utils Attempt 1/5 failed for https://example.test/x: HTTP 404
+2026-12-23 22:20:38,184Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=30.0s)
+2026-12-23 22:20:38,184Z INFO http_utils GET https://example.test/x succeeded on attempt 1/5 (HTTP 200, 2 bytes)
+2026-12-23 22:20:38,187Z INFO ingest_worldbank Reading C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_skiprows_and_numeric_year0\worldbank.csv shape before parsing: unknown
+2026-12-23 22:20:38,189Z INFO ingest_worldbank Shape after read_csv: (1, 7)
+2026-12-23 22:20:38,189Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 6']
+2026-12-23 22:20:38,189Z INFO ingest_worldbank Year column 1960: 1/1 populated; completely empty=False (retained)
+2026-12-23 22:20:38,190Z INFO ingest_worldbank Year column 2024: 1/1 populated; completely empty=False (retained)
+2026-12-23 22:20:38,193Z INFO ingest_worldbank Shape after cleaning: (1, 6)
+2026-12-23 22:20:38,199Z INFO ingest_worldbank Reading C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_sample_output_does_not_re0\source.csv shape before parsing: unknown
+2026-12-23 22:20:38,200Z INFO ingest_worldbank Shape after read_csv: (2, 3)
+2026-12-23 22:20:38,201Z INFO ingest_worldbank Year column 1960: 2/2 populated; completely empty=False (retained)
+2026-12-23 22:20:38,202Z INFO ingest_worldbank Shape after cleaning: (1, 3)
+2026-12-23 22:20:38,212Z INFO ingest_worldbank Wrote full World Bank country metadata: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_country_metadata_is_full_0\data\interim\wb_country_metadata.csv (2 rows)
+2026-12-23 22:20:38,218Z INFO games_index Wrote games index: 34 rows
+2026-12-23 22:20:38,218Z INFO ingest_worldbank Offline mode: using saved raw ZIP F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\SP.POP.TOTL.zip
+2026-12-23 22:20:38,264Z INFO ingest_worldbank Wrote full World Bank country metadata: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\interim\wb_country_metadata.csv (265 rows)
+2026-12-23 22:20:38,264Z INFO ingest_worldbank Reading F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\SP.POP.TOTL\API_SP.POP.TOTL_DS2_EN_csv_v2_174149.csv shape before parsing: unknown
+2026-12-23 22:20:38,269Z INFO ingest_worldbank Shape after read_csv: (266, 71)
+2026-12-23 22:20:38,269Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 70']
+2026-12-23 22:20:38,276Z INFO ingest_worldbank Year column 2023: 265/266 populated; completely empty=False (retained)
+2026-12-23 22:20:38,276Z INFO ingest_worldbank Year column 2024: 265/266 populated; completely empty=False (retained)
+2026-12-23 22:20:38,276Z INFO ingest_worldbank Year column 2025: 265/266 populated; completely empty=False (retained)
+2026-12-23 22:20:38,288Z INFO ingest_worldbank Shape after cleaning: (266, 70)
+2026-12-23 22:20:38,288Z INFO ingest_worldbank Offline mode: using saved raw ZIP F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\NY.GDP.MKTP.CD.zip
+2026-12-23 22:20:38,320Z INFO ingest_worldbank Reading F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\NY.GDP.MKTP.CD\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_78382.csv shape before parsing: unknown
+2026-12-23 22:20:38,326Z INFO ingest_worldbank Shape after read_csv: (266, 71)
+2026-12-23 22:20:38,326Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 70']
+2026-12-23 22:20:38,332Z INFO ingest_worldbank Year column 2023: 252/266 populated; completely empty=False (retained)
+2026-12-23 22:20:38,332Z INFO ingest_worldbank Year column 2024: 248/266 populated; completely empty=False (retained)
+2026-12-23 22:20:38,332Z INFO ingest_worldbank Year column 2025: 234/266 populated; completely empty=False (retained)
+2026-12-23 22:20:38,346Z INFO ingest_worldbank Shape after cleaning: (266, 70)
+2026-12-23 22:20:39,104Z INFO profiling Profiled wb_population: 266 rows, 70 columns
+2026-12-23 22:20:40,015Z INFO profiling Profiled wb_gdp: 266 rows, 70 columns
+2026-12-23 22:20:40,026Z INFO profiling Profiled countries_api: 250 rows, 7 columns
+2026-12-23 22:20:40,030Z INFO profiling Profiled medals_parsed: 1431 rows, 11 columns
+2026-12-23 22:20:40,038Z INFO profiling Wrote data quality report: F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\reports\data_quality_report.md
+2026-12-23 22:20:40,039Z INFO fetch_restcountries Using saved raw REST Countries v5 response F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\raw\restcountries_v5_all.json
+2026-12-23 22:20:40,046Z WARNING fetch_restcountries Excluded 4 REST Countries records without a real cca3 code: Abkhazia, Northern Cyprus, Somaliland, South Ossetia
+2026-12-23 22:20:40,047Z INFO fetch_restcountries Flattened 250 countries; 44 without cioc
+2026-12-23 22:20:40,168Z INFO fetch_restcountries Wrote F:\Faculty\Level4\Data wrangling\Olympic_Games_Medals-Country_Indicators_HNU\Olympic_Games_Medals-Country_Indicators\data\interim\countries_api.csv (250 rows); crosswalk has 44 unresolved rows
+2026-12-23 22:20:40,179Z INFO integrate merge demo keys=['code'] expected=many_to_one left=5 right=4 matched=3 left_only=2 right_only=2 after=5
+2026-12-23 22:20:40,196Z INFO integrate merge o2o keys=['k'] expected=one_to_one left=2 right=2 matched=2 left_only=0 right_only=0 after=2
+2026-12-23 22:20:40,220Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-23 22:20:40,233Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-23 22:20:40,248Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-23 22:20:40,259Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-23 22:20:40,298Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-23 22:20:40,307Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-23 22:20:40,309Z INFO integration_report Wrote C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_report_and_figure_from_lo0\r.md
+2026-12-23 22:20:40,391Z INFO integration_report Wrote C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_report_and_figure_from_lo0\f.png
+2026-12-23 22:20:40,398Z INFO utc_test UTC timestamp test
+2026-12-23 22:20:40,509Z ERROR pipeline stage integrate cannot run:
+countries_api.csv is missing
+2026-12-23 22:20:40,524Z INFO profiling Profiled countries_api: 2 rows, 2 columns
+2026-12-23 22:20:40,525Z INFO profiling Profiled medals_parsed: 2 rows, 7 columns
+2026-12-23 22:20:40,529Z INFO profiling Wrote data quality report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_run_profiling_reports_noc0\reports\data_quality_report.md
+2026-12-23 22:20:40,541Z INFO reconcile Wrote row-count reconciliation: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_build_row_counts_includes0\reports\row_counts.csv (1 sources)
+2026-12-23 22:20:40,611Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-23 22:20:40,631Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-23 22:20:40,670Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-23 22:20:40,681Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-23 22:20:40,692Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-23 22:20:40,706Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-23 22:20:40,725Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-23 22:20:40,735Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-23 22:20:40,748Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-23 22:20:40,768Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-23 22:20:40,776Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-23 22:20:40,798Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-23 22:20:40,807Z ERROR scrape_medals games_year=2024: unknown medal-table layout; no positional fallback
+2026-12-23 22:20:40,811Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-23 22:20:40,814Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-23 22:20:40,816Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-23 22:20:40,820Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_offline_reads_cache_witho0\2024_medal_table.html
+2026-12-23 22:20:40,835Z INFO scrape_medals Games index: 34 total rows, 30 in scope.
+2026-12-23 22:20:40,838Z INFO scrape_medals Games index: 34 total rows, 30 in scope.
+2026-12-23 22:20:40,866Z INFO scrape_medals Games index: 4 total rows, 4 in scope.
+2026-12-23 22:20:40,867Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_writes_one_parsed_file_pe0\data\raw\wikipedia\1896_medal_table.html
+2026-12-23 22:20:40,876Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-23 22:20:40,877Z INFO scrape_medals games_year=1896: parsed 5 rows (source=cache, layout=type3)
+2026-12-23 22:20:40,877Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_writes_one_parsed_file_pe0\data\raw\wikipedia\1964_medal_table.html
+2026-12-23 22:20:40,887Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-23 22:20:40,888Z INFO scrape_medals games_year=1964: parsed 8 rows (source=cache, layout=type2)
+2026-12-23 22:20:40,889Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_writes_one_parsed_file_pe0\data\raw\wikipedia\2020_medal_table.html
+2026-12-23 22:20:40,891Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-23 22:20:40,892Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-23 22:20:40,893Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_writes_one_parsed_file_pe0\data\raw\wikipedia\2024_medal_table.html
+2026-12-23 22:20:40,898Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-23 22:20:40,902Z INFO scrape_medals games_year=2024: parsed 7 rows (source=cache, layout=type1)
+2026-12-23 22:20:40,905Z INFO scrape_medals Scrape coverage invariant: 4 Games = 4 parsed files + 0 failures
+2026-12-23 22:20:40,906Z INFO scrape_medals live requests this run: 0
+2026-12-23 22:20:40,911Z INFO scrape_medals Wrote scraping report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_writes_one_parsed_file_pe0\reports\scraping_report.md
+2026-12-23 22:20:40,917Z INFO profiling Profiled medals_parsed: 25 rows, 11 columns
+2026-12-23 22:20:40,920Z INFO profiling Wrote data quality report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_writes_one_parsed_file_pe0\reports\data_quality_report.md
+2026-12-23 22:20:40,920Z INFO scrape_medals scrape_stage complete: 25 medal rows parsed.
+2026-12-23 22:20:40,941Z INFO scrape_medals Games index: 2 total rows, 2 in scope.
+2026-12-23 22:20:40,942Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_missing_page_is_rejected_0\data\raw\wikipedia\2020_medal_table.html
+2026-12-23 22:20:40,945Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-23 22:20:40,947Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-23 22:20:40,948Z ERROR scrape_medals games_year=2024: fetch failed: Offline mode: cached HTML missing for 2024. Expected: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_missing_page_is_rejected_0\data\raw\wikipedia\2024_medal_table.html
+Run with --download first.
+2026-12-23 22:20:40,951Z INFO scrape_medals Scrape coverage invariant: 2 Games = 1 parsed files + 1 failures
+2026-12-23 22:20:40,951Z INFO scrape_medals live requests this run: 0
+2026-12-23 22:20:40,957Z INFO scrape_medals Wrote scraping report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_missing_page_is_rejected_0\reports\scraping_report.md
+2026-12-23 22:20:40,961Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-23 22:20:40,963Z INFO profiling Wrote data quality report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_missing_page_is_rejected_0\reports\data_quality_report.md
+2026-12-23 22:20:40,963Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-23 22:20:40,973Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-23 22:20:40,975Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_second_offline_run_makes_0\data\raw\wikipedia\2020_medal_table.html
+2026-12-23 22:20:40,980Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-23 22:20:40,984Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-23 22:20:40,985Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-23 22:20:40,986Z INFO scrape_medals live requests this run: 0
+2026-12-23 22:20:40,989Z INFO scrape_medals Wrote scraping report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_second_offline_run_makes_0\reports\scraping_report.md
+2026-12-23 22:20:40,994Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-23 22:20:40,996Z INFO profiling Wrote data quality report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_second_offline_run_makes_0\reports\data_quality_report.md
+2026-12-23 22:20:40,996Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-23 22:20:40,998Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-23 22:20:40,999Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_second_offline_run_makes_0\data\raw\wikipedia\2020_medal_table.html
+2026-12-23 22:20:41,003Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-23 22:20:41,005Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-23 22:20:41,007Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-23 22:20:41,007Z INFO scrape_medals live requests this run: 0
+2026-12-23 22:20:41,009Z INFO scrape_medals Wrote scraping report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_second_offline_run_makes_0\reports\scraping_report.md
+2026-12-23 22:20:41,011Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-23 22:20:41,013Z INFO profiling Wrote data quality report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_second_offline_run_makes_0\reports\data_quality_report.md
+2026-12-23 22:20:41,013Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-23 22:20:41,029Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-23 22:20:41,030Z INFO scrape_medals Reading from cache: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_sample_writes_only_to_sam0\data\raw\wikipedia\2024_medal_table.html
+2026-12-23 22:20:41,034Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-23 22:20:41,036Z INFO scrape_medals games_year=2024: parsed 7 rows (source=cache, layout=type1)
+2026-12-23 22:20:41,037Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-23 22:20:41,038Z INFO scrape_medals live requests this run: 0
+2026-12-23 22:20:41,043Z INFO scrape_medals Wrote scraping report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_sample_writes_only_to_sam0\reports\sample\scraping_report.md
+2026-12-23 22:20:41,046Z INFO profiling Profiled medals_parsed: 7 rows, 11 columns
+2026-12-23 22:20:41,048Z INFO profiling Wrote data quality report: C:\Users\moham\AppData\Local\Temp\pytest-of-moham\pytest-0\test_sample_writes_only_to_sam0\reports\sample\data_quality_report.md
+2026-12-23 22:20:41,049Z INFO scrape_medals scrape_stage complete: 7 medal rows parsed.
+2026-12-23 22:20:41,051Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-23 22:20:41,051Z INFO scrape_medals robots.txt cached for domain https://en.wikipedia.org
+2026-12-23 22:20:41,051Z INFO scrape_medals robots.txt ALLOWS https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-23 22:20:41,051Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-23 22:20:41,052Z INFO scrape_medals robots.txt cached for domain https://en.wikipedia.org
+2026-12-23 22:20:41,054Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-23 22:20:41,058Z INFO scrape_medals Downloading: https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-23 22:20:41,058Z INFO scrape_medals Downloaded 7 bytes from https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-23 22:20:41,072Z INFO cleaning changelog step=Team mapping column=country_code rule=MV-6 attach reviewed country_code and mapping_type rows=1 before=Egypt after=EGY
+2026-12-23 22:20:41,215Z INFO transform worldbank shape before melt=(2, 6)
+2026-12-23 22:20:41,217Z INFO transform worldbank shape after melt before year conversion=(4, 6)
+2026-12-23 22:20:41,219Z INFO transform worldbank shape after year conversion=(4, 3)
+2026-12-23 22:20:41,225Z INFO transform Year alignment kept=1 rejected=0 available=0
+2026-12-23 22:20:41,233Z INFO transform Year alignment kept=1 rejected=0 available=1
+2026-12-23 22:20:41,242Z INFO transform Year alignment kept=1 rejected=0 available=0
+2026-12-23 22:20:41,250Z INFO transform Read games_2020.csv shape=(2, 11)
+2026-12-23 22:20:41,250Z INFO transform Stacked medal shape before year alignment=(2, 11)
+2026-12-23 22:20:41,254Z INFO transform Year alignment kept=2 rejected=0 available=1
+2026-12-23 22:20:41,257Z INFO transform Stacked medal shape after totals=(2, 14)
+2026-12-23 22:20:41,270Z INFO transform wb_population shape before melt=(1, 5)
+2026-12-23 22:20:41,273Z INFO transform wb_population shape after melt before year conversion=(1, 6)
+2026-12-23 22:20:41,275Z INFO transform wb_population shape after year conversion=(1, 3)
+2026-12-23 22:20:41,278Z INFO transform wb_gdp shape before melt=(1, 5)
+2026-12-23 22:20:41,280Z INFO transform wb_gdp shape after melt before year conversion=(1, 6)
+2026-12-23 22:20:41,281Z INFO transform wb_gdp shape after year conversion=(1, 3)
+2026-12-23 22:20:41,281Z INFO transform Indicator shapes before merge: population=(1, 3) gdp=(1, 3)
+2026-12-23 22:20:41,284Z INFO transform Indicator shape after outer merge=(1, 4)
+2026-12-23 22:20:41,289Z INFO transform Read medals_clean.csv shape=(1, 12)
+2026-12-23 22:20:41,289Z INFO transform Stacked medal shape before year alignment=(1, 12)
+2026-12-23 22:20:41,296Z INFO transform Year alignment kept=1 rejected=0 available=1
+2026-12-23 22:20:41,297Z INFO transform Stacked medal shape after totals=(1, 15)
+2026-12-23 22:20:41,364Z INFO validate Validation finished: passed=0 failed=0 skipped=12
