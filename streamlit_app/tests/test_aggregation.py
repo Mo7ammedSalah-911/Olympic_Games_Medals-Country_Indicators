@@ -192,9 +192,20 @@ def test_missingness_comparison_uses_shared_columns():
 
 
 def test_validation_report_parses_every_check():
-    """All ten validation checks are read from the markdown report."""
+    """Every check row in the markdown report is parsed, and all of them passed.
+
+    The count comes from the report itself: the fix branch added checks, and a
+    hard-coded number would have hidden that.
+    """
     validation = datalib.load_validation()
-    assert len(validation) == 10
+    report = (datalib.REPORTS_DIR / "validation_report.md").read_text(encoding="utf-8")
+    rows = [
+        line
+        for line in report.splitlines()
+        if line.strip().startswith("|") and "---" not in line and "| Name |" not in line
+    ]
+    assert len(validation) == len(rows)
+    assert len(validation) >= 10
     assert set(validation["status"]) == {"PASSED"}
     assert validation["failing_rows"].fillna(0).sum() == 0
 
