@@ -8,7 +8,7 @@ of the old reports; each line was re-checked after the last code change.
 
 | Requirement | Status | Evidence |
 |---|---|---|
-| `README.md` with the 8 required sections in order | PASS | `README.md`; `python scripts/fill_readme.py` reruns without erasing the written text |
+| `README.md` with the pack's sections in order | PASS, 7 of 8 | `README.md` holds Question, Sources, How to run, Row counts, Key cleaning decisions, Figures and Limitations in the pack's order; the team-roles section was removed on the owner's instruction (commit 0709b8a). `python scripts/fill_readme.py` reruns without erasing the written text |
 | `requirements.txt` with pinned versions | PASS | `requirements.txt`, 8 packages, all `==` |
 | `config.yaml` with paths, API address, ranges, retries, thresholds | PASS | `config.yaml` (`scope`, `scraper`, `api`, `worldbank`, `thresholds`, `cleaning`) |
 | `data/raw/` untouched + `MANIFEST.csv` with hashes | PASS | 40 manifest rows, one per path; `src.manifest.verify_manifest()` raises nothing |

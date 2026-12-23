@@ -10,9 +10,9 @@ Everything the pack asks for is in place and runs. The pipeline completes all ei
 in about seven seconds, passes all ten validation checks, writes `logs/pipeline.log`, and reproduces
 `data/final` byte for byte; the tests pass 202 of 202. The dataset verifies against `MANIFEST.csv` with zero
 hash mismatches, all six required figures and all six named reports exist, and the row counts reconcile.
-Two things are not fully met, and neither is a code defect: the git history is a single commit, and README
-section 8 lists the six roles with the files each owns but no personal names. The personal twist is now set:
-the owner chose the full span of the data, 1896 to 2024.
+Two things are not fully met, and neither is a code defect: the git history is a single commit, and the
+README ships seven of the pack's eight sections because the owner had the team-roles section removed
+(commit 0709b8a). The personal twist is now set: the owner chose the full span of the data, 1896 to 2024.
 
 ## Requirement by requirement
 
@@ -26,7 +26,7 @@ the owner chose the full span of the data, 1896 to 2024.
 | Ten validation checks with pass/fail | p.2 | **Present, 10/10 pass** | `reports/validation_report.md`, re-run independently on `data/final` for this audit |
 | Rejected rows kept with a reason | p.2 | **Present** | `data/rejected/` holds 17 files including `medals_clean_rejected.csv` and per-check failure outputs |
 | Row counts reconcile (raw = final + rejected) | p.2 | **Present** | README table: 1,431 final, 0 rejected for medals; World Bank 266 raw -> 218 final + 48 rejected |
-| README sections 1-8 in the pack's order | p.1 | **Present, section 8 partly** | all eight sections in order. Section 8 asks for "the 6 members and the files each one owns": the roles, stages and files are there, the members' names are not (removed on the owner's instruction) |
+| README sections 1-7 in the pack's order | p.1 | **7 of 8** | Question, Sources, How to run, Row counts, Key cleaning decisions, Figures and Limitations are all present and in the pack's order. Section 8 (the 6 members and the files each owns) is not in the shipped README: the owner had it removed in commit 0709b8a, so this file describes the README that actually ships |
 | Personal twist | p.2 | **Met** | `config.yaml` sets `twist.games_range` to 1896-2024, the full span of the data, on the owner's instruction. Every held edition already falls inside that window, so the run reproduces `data/final` byte for byte |
 | One-command offline run from a fresh copy | p.2 | **Met** | repaired: all 8 stages, 7.4 s, `passed=10 failed=0`, `data/final` byte-identical. See "The repair" below |
 | `logs/pipeline.log` written by the run | p.1 | **Met** | written on every run, UTC timestamps, one line per step |
@@ -90,11 +90,12 @@ and a README explaining each file.
 
 **Fixed**: 15 READMEs in `repo_fixes/folder-readmes/`, each listing what the folder holds and what writes it.
 
-### D7 - README section 8 carried name placeholders
+### D7 - README section 8 (team roles) was removed
 
-Six rows of `<<FILL name>>`, and the same dotted placeholder column in `Documents/Project7_Team_Split_Plan.md`.
-Both tables now list the roles, the stage each owns and the files behind it, with no names at all: the split
-is by pipeline stage, which is what the defense questions, not by who is who.
+Six rows of `<<FILL name>>` once stood in a team-roles section of `README.md`. Filling them would have meant
+inventing who did what, and the split that can be defended is by pipeline stage, not by name. The owner
+therefore had the whole section removed in commit 0709b8a: the shipped `README.md` has seven sections and
+no team-roles table, and no other file should describe it as having one.
 
 ### D8 - git history
 
@@ -139,7 +140,7 @@ data/final` empty; all four final files hash the same before and after; `pytest`
 | Open item | Status | Who |
 |---|---|---|
 | Git history: commits from all 6 members | Not met - one commit, one author | The team, forward only. Rewriting history to fake it would be worse than the honest single commit |
-| README section 8: the 6 members' names | Partly met - roles, stages and files, no names | The team, if the instructor wants people named |
+| README section 8: the 6 members' names | Not in the shipped README - the section was removed on the owner's instruction (commit 0709b8a) | The team, only if the instructor asks for it |
 | Full `--sample` run across all stages | Met | A sample run now writes every artefact below `sample/` subfolders and completes; figures with no rows in the slice are skipped and say so in the notes |
 
 ## Housekeeping done after the audit
