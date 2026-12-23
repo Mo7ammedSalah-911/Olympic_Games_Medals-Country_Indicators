@@ -11,23 +11,32 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 
-BG = "#0B1020"
-CARD = "#141B2D"
-TEXT = "#F4F6FB"
-MUTED = "#9AA4BF"
-ACCENT = "#4F8CFF"
-GOLD = "#F2C14E"
-SILVER = "#C0C7D1"
-BRONZE = "#CD7F4A"
+BG = "#080C18"
+CARD = "#121A2C"
+TEXT = "#F5F7FF"
+MUTED = "#9AA6C4"
+ACCENT = "#6C8CFF"
+ACCENT_2 = "#A78BFA"
+GOLD = "#F4C95D"
+MINT = "#5EEAD4"
+ROSE = "#FB7185"
+SILVER = "#C7CEDD"
+BRONZE = "#CF8A53"
 
-CATEGORICAL = [ACCENT, GOLD, "#7DE2C3", "#C79BFF", "#FF8FA3", "#F59E0B", "#8FB8FF", "#6EE7B7"]
+CATEGORICAL = [ACCENT, GOLD, MINT, ACCENT_2, ROSE, "#8FB8FF", "#F0A868", "#6EE7B7"]
 MEDAL_COLORS = {"gold": GOLD, "silver": SILVER, "bronze": BRONZE, "total_calc": ACCENT}
-GRID = "rgba(154,164,191,0.14)"
-AXIS_LINE = "rgba(154,164,191,0.30)"
+GRID = "rgba(154,166,196,0.15)"
+AXIS_LINE = "rgba(154,166,196,0.32)"
 
 FONT_FAMILY = (
     '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'
 )
+TITLE_FONT_FAMILY = (
+    '"Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif'
+)
+
+
+MEDAL_LOG_TICKS = [1, 2, 5, 10, 20, 50, 100, 200]
 
 
 def year_ticks(years, max_labels: int = 11) -> list[int]:
@@ -69,15 +78,15 @@ def _template() -> go.layout.Template:
                 font=dict(color=TEXT, size=12),
             ),
             hoverlabel=dict(bgcolor=CARD, bordercolor=ACCENT, font=dict(color=TEXT, size=12)),
-            margin=dict(l=8, r=16, t=74, b=8),
-            title=dict(font=dict(size=16, color=TEXT), x=0, xanchor="left"),
+            margin=dict(l=8, r=26, t=74, b=14),
+            title=dict(font=dict(size=17, color=TEXT, family=TITLE_FONT_FAMILY), x=0, xanchor="left"),
             geo=dict(
                 bgcolor="rgba(0,0,0,0)",
                 showframe=False,
                 showcoastlines=False,
                 showcountries=True,
                 countrycolor="rgba(154,164,191,0.25)",
-                landcolor="#1B2438",
+                landcolor="#18223a",
                 oceancolor="rgba(0,0,0,0)",
                 lakecolor=BG,
             ),
@@ -98,13 +107,22 @@ def finish(
 ) -> go.Figure:
     """Apply the shared template and the titles/units every chart needs."""
     figure.update_layout(template=_template(), title_text=title, height=height, hovermode=hovermode)
-    figure.update_layout(margin=dict(l=8, r=16, t=margin_top, b=8))
+    figure.update_layout(margin=dict(l=8, r=26, t=margin_top, b=14))
     if x_title:
         figure.update_xaxes(title_text=x_title)
     if y_title:
         figure.update_yaxes(title_text=y_title)
     figure.update_layout(showlegend=show_legend)
     return figure
+
+
+def pad_year_axis(figure: go.Figure, years) -> None:
+    """Leave room at both ends so the first and last year labels are never clipped."""
+    values = sorted(int(year) for year in years)
+    if not values:
+        return
+    span = max(values[-1] - values[0], 1)
+    figure.update_xaxes(range=[values[0] - span * 0.03, values[-1] + span * 0.05])
 
 
 def _animation_controls(years: list[int], frame_ms: int = 650, label: str = "Games year") -> dict:
@@ -190,7 +208,7 @@ def medals_over_time(totals: pd.DataFrame, measure: str, measure_label: str) -> 
             line=dict(color=ACCENT, width=2.4, shape="linear"),
             marker=dict(size=7, color=ACCENT, line=dict(color=BG, width=1)),
             fill="tozeroy",
-            fillcolor="rgba(79,140,255,0.16)",
+            fillcolor="rgba(108,140,255,0.18)",
             customdata=np.stack([totals["held_year"]], axis=-1),
             hovertemplate=(
                 "Games %{x}<br>Held %{customdata[0]}<br>"
@@ -200,6 +218,7 @@ def medals_over_time(totals: pd.DataFrame, measure: str, measure_label: str) -> 
         )
     )
     figure.update_xaxes(tickmode="array", tickvals=year_ticks(totals["games_year"]))
+    pad_year_axis(figure, totals["games_year"])
     return finish(
         figure,
         f"{measure_label} awarded at each Summer Games",
@@ -247,7 +266,7 @@ def world_map(frame: pd.DataFrame, measure: str, measure_label: str) -> go.Figur
             z=frame[measure],
             customdata=np.stack([frame["name_common"]], axis=-1),
             locationmode="ISO-3",
-            colorscale=[[0, "#182238"], [0.35, "#2A4A86"], [0.7, ACCENT], [1, GOLD]],
+            colorscale=[[0, "#141d33"], [0.35, "#2E4C9A"], [0.7, ACCENT], [1, GOLD]],
             marker_line_color=BG,
             marker_line_width=0.6,
             colorbar=dict(title=dict(text=f"{measure_label} (count)", font=dict(color=MUTED, size=11))),
@@ -298,6 +317,7 @@ def egypt_medals(egypt: pd.DataFrame, measure: str, measure_label: str) -> go.Fi
             borderwidth=1,
         )
     figure.update_xaxes(tickmode="array", tickvals=year_ticks(data["games_year"]))
+    pad_year_axis(figure, data["games_year"])
     return finish(
         figure,
         f"Egypt: {measure_label.lower()} at each Summer Games",
@@ -324,6 +344,7 @@ def egypt_breakdown(egypt: pd.DataFrame) -> go.Figure:
         )
     figure.update_layout(barmode="stack")
     figure.update_xaxes(tickmode="array", tickvals=year_ticks(data["games_year"]))
+    pad_year_axis(figure, data["games_year"])
     return finish(
         figure,
         "Egypt: medal type breakdown",
@@ -359,6 +380,7 @@ def egypt_timeline(egypt: pd.DataFrame) -> go.Figure:
     )
     figure.update_yaxes(visible=False, range=[0.6, 1.6])
     figure.update_xaxes(tickmode="array", tickvals=year_ticks(data["games_year"]))
+    pad_year_axis(figure, data["games_year"])
     figure.add_annotation(
         x=1960,
         y=1.28,
@@ -395,6 +417,7 @@ def egypt_context(egypt: pd.DataFrame, column: str, label: str, unit: str, color
         )
     )
     figure.update_xaxes(tickmode="array", tickvals=year_ticks(data["games_year"]))
+    pad_year_axis(figure, data["games_year"])
     return finish(figure, label, "Games year", unit, height=280, show_legend=False)
 
 
@@ -432,19 +455,25 @@ def medals_vs_gdp(frame: pd.DataFrame, measure: str, measure_label: str, year: i
             ),
         )
     )
-    top = data.nlargest(5, measure)
-    for row in top.itertuples():
+    top = data.nlargest(4, measure)
+    for position, row in enumerate(top.itertuples()):
+        # Annotations on log axes are positioned in log10 coordinates.
         figure.add_annotation(
-            x=row.gdp_usd,
-            y=getattr(row, measure),
+            x=float(np.log10(row.gdp_usd)),
+            y=float(np.log10(getattr(row, measure))),
             text=row.name_common,
             showarrow=False,
             xshift=8,
-            yshift=6,
+            yshift=10 if position % 2 == 0 else -14,
             font=dict(color=MUTED, size=10),
         )
     figure.update_xaxes(type="log", title_text="GDP (current US$, log scale)")
-    figure.update_yaxes(type="log", title_text=f"{measure_label} (count, log scale)")
+    figure.update_yaxes(
+        type="log",
+        title_text=f"{measure_label} (count, log scale)",
+        tickmode="array",
+        tickvals=MEDAL_LOG_TICKS,
+    )
     return finish(figure, f"{measure_label} and GDP at the {year} Games", None, None, height=430, show_legend=False)
 
 
@@ -458,7 +487,7 @@ def rate_bars(top: pd.DataFrame, measure_label: str, year: int) -> go.Figure:
             orientation="h",
             marker=dict(
                 color=data["per_million"],
-                colorscale=[[0, "#2A4A86"], [1, GOLD]],
+                colorscale=[[0, "#2E4C9A"], [1, GOLD]],
                 line=dict(width=0),
             ),
             text=[f"{value:,.2f}" for value in data["per_million"]],
@@ -492,7 +521,7 @@ def residuals_bar(
     worst = data.nsmallest(top_n, "residual_log")
     best = data.nlargest(top_n, "residual_log")
     subset = pd.concat([worst, best]).sort_values("residual_log")
-    colors = [ACCENT if value >= 0 else "#FF8FA3" for value in subset["residual_log"]]
+    colors = [ACCENT if value >= 0 else ROSE for value in subset["residual_log"]]
     figure = go.Figure(
         go.Bar(
             x=subset["residual_log"],
@@ -645,6 +674,8 @@ def animated_bubble(countries: pd.DataFrame, measure: str, measure_label: str) -
         type="log",
         range=[np.log10(max(data[measure].min() * 0.7, 0.6)), np.log10(data[measure].max() * 1.6)],
         title_text=f"{measure_label} (count, log scale)",
+        tickmode="array",
+        tickvals=MEDAL_LOG_TICKS,
     )
     return finish(
         figure, "Bubble chart: medals and GDP by Games", None, None, height=520, show_legend=False, margin_top=150
@@ -680,6 +711,7 @@ def compare_series(
         )
     years = sorted(int(year) for year in frame["games_year"].unique())
     figure.update_xaxes(tickmode="array", tickvals=year_ticks(years))
+    pad_year_axis(figure, years)
     return finish(figure, title, "Games year", y_title, height=360)
 
 
@@ -764,7 +796,7 @@ def population_box(values: pd.DataFrame, year: int) -> go.Figure:
                 marker=dict(color=color, size=4),
                 line=dict(color=color, width=1.6),
                 boxpoints="outliers",
-                fillcolor="rgba(79,140,255,0.18)" if color == ACCENT else "rgba(154,164,191,0.14)",
+                fillcolor="rgba(108,140,255,0.2)" if color == ACCENT else "rgba(154,166,196,0.14)",
                 hovertemplate="%{y:,}<extra></extra>",
             )
         )

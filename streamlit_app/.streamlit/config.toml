@@ -1,20 +1,20 @@
 [theme]
 base = "dark"
-primaryColor = "#4F8CFF"
-backgroundColor = "#0B1020"
-secondaryBackgroundColor = "#141B2D"
-textColor = "#F4F6FB"
+primaryColor = "#6C8CFF"
+backgroundColor = "#080C18"
+secondaryBackgroundColor = "#121A2C"
+textColor = "#F5F7FF"
 font = "sans serif"
 baseRadius = "12px"
-borderColor = "rgba(154, 164, 191, 0.18)"
+borderColor = "rgba(140, 160, 210, 0.16)"
 chartCategoricalColors = [
-    "#4F8CFF",
-    "#F2C14E",
-    "#7DE2C3",
-    "#C79BFF",
-    "#FF8FA3",
-    "#F59E0B",
+    "#6C8CFF",
+    "#F4C95D",
+    "#5EEAD4",
+    "#A78BFA",
+    "#FB7185",
     "#8FB8FF",
+    "#F0A868",
     "#6EE7B7",
 ]
 
