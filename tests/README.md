@@ -1,35 +1,40 @@
-# tests/
+<p align="center"><img src="../assets/readme/f-tests.gif" width="100%" alt="tests/ · Pipeline Tests"></p>
 
-Pytest tests for the mapping, crosswalk and validation logic, plus fixtures.
+<p align="center"><a href="../README.md">🏠 Project home</a></p>
 
-## What is here
+Pytest suite for the code in `src/`. All 254 tests passed when this README was written.
 
-| File | Size |
+<h2><img src="../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+### Ingestion and scraping
+
+| File or folder | What it holds |
 |---|---|
-| `__init__.py` | 21 bytes |
-| `test_analysis.py` | 1,982 bytes |
-| `test_clean.py` | 1,170 bytes |
-| `test_config.py` | 355 bytes |
-| `test_data_dictionary.py` | 955 bytes |
-| `test_fetch_restcountries.py` | 7,019 bytes |
-| `test_figures.py` | 5,004 bytes |
-| `test_figures_gallery.py` | 1,751 bytes |
-| `test_games_index.py` | 2,422 bytes |
-| `test_http_utils.py` | 2,693 bytes |
-| `test_ingest_worldbank.py` | 2,690 bytes |
-| `test_integrate.py` | 5,854 bytes |
-| `test_logging.py` | 381 bytes |
-| `test_manifest.py` | 754 bytes |
-| `test_noc_crosswalk.py` | 1,275 bytes |
-| `test_pipeline.py` | 823 bytes |
-| `test_profiling.py` | 1,200 bytes |
-| `test_reconcile.py` | 2,301 bytes |
-| `test_scraper.py` | 18,363 bytes |
-| `test_team_mapping.py` | 1,689 bytes |
-| `test_text_features.py` | 9,909 bytes |
-| `test_transform.py` | 5,807 bytes |
-| `test_validate.py` | 3,482 bytes |
+| `test_ingest_worldbank.py` · `test_fetch_restcountries.py` · `test_http_utils.py` · `test_manifest.py` | Downloads, retries and hashes. |
+| `test_scraper.py` · `test_games_index.py` | Parsers and the Games index. |
 
-Sub-folders: `__pycache__/`, `fixtures/`
+### Cleaning and integration
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+| File or folder | What it holds |
+|---|---|
+| `test_clean.py` · `test_text_features.py` · `test_noc_crosswalk.py` · `test_team_mapping.py` · `test_fuzzy_review.py` | Text rules and team mapping. |
+| `test_transform.py` · `test_integrate.py` · `test_reconcile.py` | Reshaping, merges and row balance. |
+
+### Analysis, checks and outputs
+
+| File or folder | What it holds |
+|---|---|
+| `test_analysis.py` · `test_validate.py` · `test_data_dictionary.py` · `test_profiling.py` | Ratios, checks and dictionary. |
+| `test_figures.py` · `test_figures_gallery.py` | Figures and gallery. |
+| `test_config.py` · `test_logging.py` · `test_pipeline.py` | Configuration, logging and CLI. |
+| `fixtures/` | Small HTML inputs. [Details](fixtures/README.md) |
+
+<h2><img src="../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Guards `src/`.
+
+<h2><img src="../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+```bash
+python -m pytest
+```

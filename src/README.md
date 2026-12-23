@@ -1,37 +1,78 @@
-# src/
+<p align="center"><img src="../assets/readme/f-src.gif" width="100%" alt="src/ · Pipeline Code"></p>
 
-The pipeline itself, one module per stage: ingestion and scraping, cleaning, team mapping, integration, analysis, validation, figures and logging. `python -m src.pipeline` runs every stage in order.
+<p align="center"><a href="../README.md">🏠 Project home</a></p>
 
-## What is here
+The pipeline itself. `pipeline.py` runs eight stages in this order: **ingest → scrape → clean → transform → integrate → analysis → validate → figures**.
 
-| File | Size |
+<h2><img src="../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+### Entry and shared helpers
+
+| File or folder | What it holds |
 |---|---|
-| `__init__.py` | 25 bytes |
-| `analysis.py` | 6,152 bytes |
-| `clean.py` | 10,521 bytes |
-| `cleaning_figures.py` | 4,416 bytes |
-| `cleaning_utils.py` | 4,219 bytes |
-| `config.py` | 1,130 bytes |
-| `countries_api.py` | 1,849 bytes |
-| `country_crosswalk.py` | 1,102 bytes |
-| `data_dictionary.py` | 5,999 bytes |
-| `fetch_restcountries.py` | 14,825 bytes |
-| `figures.py` | 10,977 bytes |
-| `games_index.py` | 5,131 bytes |
-| `http_utils.py` | 5,085 bytes |
-| `ingest_worldbank.py` | 6,866 bytes |
-| `integrate.py` | 14,352 bytes |
-| `integration_report.py` | 4,008 bytes |
-| `logging_setup.py` | 952 bytes |
-| `manifest.py` | 2,548 bytes |
-| `noc_crosswalk.py` | 2,965 bytes |
-| `pipeline.py` | 4,316 bytes |
-| `plot_utils.py` | 6,248 bytes |
-| `profiling.py` | 8,115 bytes |
-| `reconcile.py` | 8,174 bytes |
-| `scrape_medals.py` | 30,760 bytes |
-| … and 4 more | |
+| `pipeline.py` | Command line entry point. Flags: `--offline` (default), `--download`, `--stage`, `--sample N`. |
+| `config.py` | Loads `config.yaml` and exposes `get(section, key)`. |
+| `logging_setup.py` | Console and file logging with UTC timestamps (`logs/pipeline.log`). |
+| `__init__.py` | Marks the folder as a package. |
 
-Sub-folders: `__pycache__/`
+### Ingestion and scraping
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+| File or folder | What it holds |
+|---|---|
+| `ingest_worldbank.py` | Reads the World Bank bulk CSV archives (population, GDP) and writes country metadata. |
+| `fetch_restcountries.py` | REST Countries v5: flattening, code checks and the `cioc`/`cca3` crosswalk. |
+| `http_utils.py` | JSON GET with retries, exponential backoff and raw-file registration. |
+| `manifest.py` | SHA-256 registration and verification for raw files. |
+| `games_index.py` | Builds the index of Summer Games editions. |
+| `scrape_medals.py` | Wikipedia medal-table scraper: robots.txt check, delay, local cache, three table layouts. |
+| `games_dates.py` | Parses opening and closing dates from the cached pages. |
+
+### Cleaning and mapping
+
+| File or folder | What it holds |
+|---|---|
+| `clean.py` | Cleans World Bank tables and medal rows; logs rejects and reconciles counts. |
+| `cleaning_utils.py` | Change log, reject handling, text normalisation and quality helpers. |
+| `text_features.py` | Footnote, host-marker and team-name text rules. |
+| `noc_crosswalk.py` | Exact team-name and year lookup for IOC NOC codes. |
+| `team_mapping.py` | Maps teams to country codes; writes the fuzzy-match review queue. |
+| `profiling.py` | Quality profiles of ingested and parsed tables. |
+
+### Transform, integrate, analyse
+
+| File or folder | What it holds |
+|---|---|
+| `transform.py` | Reshapes World Bank data to long form, adds `held_year`, stacks medal rows. |
+| `integrate.py` | Cardinality-checked left merges; writes the final table and the Egypt case study. |
+| `integration_report.py` | Integration report and Figure 3, built from the merge log. |
+| `data_dictionary.py` | Builds the data dictionary from the final table. |
+| `analysis.py` | Medals per million people and per billion dollars, ranked per Games. |
+
+### Checks and figures
+
+| File or folder | What it holds |
+|---|---|
+| `validate.py` | Registry of 12 validation checks. |
+| `reconcile.py` | Proves `raw = final + rejected` for every source. |
+| `figures.py` | Draws the required figures and writes their findings. |
+| `cleaning_figures.py` | Missingness and aggregate-removal figures. |
+| `plot_utils.py` | Shared plotting helpers. |
+
+### Stand-alone exports (not imported by the pipeline)
+
+| File or folder | What it holds |
+|---|---|
+| `countries_api.py` | Colab export that downloads a public countries JSON from GitHub. It runs on import; the pipeline uses `fetch_restcountries.py` instead. |
+| `country_crosswalk.py` | Colab export kept from the same notebook. |
+
+<h2><img src="../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Reads `data/raw/` and `config.yaml`; writes `data/interim/`, `data/rejected/`, `data/final/`, `reports/` and `logs/`.
+
+<h2><img src="../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+```bash
+python -m src.pipeline                      # all stages, offline
+python -m src.pipeline --stage validate     # one stage
+python -m src.pipeline --download --sample 10
+```

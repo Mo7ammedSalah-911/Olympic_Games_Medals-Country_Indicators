@@ -1,32 +1,54 @@
-# data/interim/
+<p align="center"><img src="../../assets/readme/f-data-interim.gif" width="100%" alt="data/interim/ · Working Files"></p>
 
-Per-stage working files: scraped and parsed medal tables, the team mapping, the country crosswalk, the World Bank indicators reshaped to long form, and the merge log.
+[🏠 Project home](../../README.md) · [⬆ Up: data/](../README.md)
 
-## What is here
+Intermediate tables. All of them can be rebuilt from `raw/` by running the pipeline.
 
-| File | Size |
+<h2><img src="../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+### Games and scraping
+
+| File or folder | What it holds |
 |---|---|
-| `.gitkeep` | 0 bytes |
-| `countries_api.csv` | 23,876 bytes |
-| `country_crosswalk.csv` | 3,621 bytes |
-| `fuzzy_mapping_comparison.csv` | 19,866 bytes |
-| `fuzzy_review (1).csv` | 9,425 bytes |
-| `fuzzy_review.csv` | 177 bytes |
-| `games_index.csv` | 3,989 bytes |
-| `indicators_long.csv` | 467,997 bytes |
-| `medals_clean.csv` | 77,233 bytes |
-| `medals_stacked.csv` | 98,157 bytes |
-| `merge_log.json` | 584 bytes |
-| `team_inventory.csv` | 11,430 bytes |
-| `team_mapping (1).csv` | 21,470 bytes |
-| `team_mapping.csv` | 20,500 bytes |
-| `test_output.csv` | 99 bytes |
-| `wb_country_metadata.csv` | 62,253 bytes |
-| `wb_gdp_clean_wide.csv` | 207,318 bytes |
-| `wb_gdp_raw.csv` | 262,157 bytes |
-| `wb_population_clean_wide.csv` | 152,339 bytes |
-| `wb_population_raw.csv` | 194,111 bytes |
+| `games_index.csv` | 34 editions, including the 4 that are excluded. |
+| `games_dates.csv` | Opening and closing dates of the 30 held Games. |
+| `medals_parsed/` | Scraped rows per Games. [Details](medals_parsed/README.md) |
+| `medals_clean/` | Cleaned rows per Games. [Details](medals_clean/README.md) |
+| `medals_clean.csv` | All cleaned rows (1,431). |
+| `medals_stacked.csv` | Cleaned rows plus `held_year`, `total_calc`, `indicator_available`. |
+| `medals_text_features.csv` | Text flags and normalised team names. |
 
-Sub-folders: `medals_clean/`, `medals_cleaned/`, `medals_parsed/`
+### Countries and teams
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+| File or folder | What it holds |
+|---|---|
+| `countries_api.csv` | 250 countries from REST Countries. |
+| `country_crosswalk.csv` | IOC, alpha-3 and alpha-2 codes with status. |
+| `team_inventory.csv` | 166 distinct teams and the Games they appear in. |
+| `team_mapping.csv` | Team to country code, with mapping type and note. |
+| `fuzzy_review.csv` | Name-match candidates waiting for a human decision. |
+| `fuzzy_mapping_comparison.csv` | Best fuzzy match per team, for comparison. |
+
+### World Bank
+
+| File or folder | What it holds |
+|---|---|
+| `wb_population_raw.csv` · `wb_gdp_raw.csv` | 266 rows, one column per year. |
+| `wb_population_clean_wide.csv` · `wb_gdp_clean_wide.csv` | 218 rows after removing aggregates. |
+| `wb_country_metadata.csv` | Region and income group per code. |
+| `indicators_long.csv` | 14,388 country-year observations. |
+| `merge_log.json` | Row counts and match counts for both merges. |
+
+### Other
+
+| File or folder | What it holds |
+|---|---|
+| `_archive/` | Note about old duplicate files. [Details](_archive/README.md) |
+
+<h2><img src="../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Filled by the scrape, clean, transform and integrate stages.
+
+<h2><img src="../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Safe to delete the generated CSVs and rebuild with `python -m src.pipeline`.

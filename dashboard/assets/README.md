@@ -1,16 +1,21 @@
-# dashboard/assets/
+<p align="center"><img src="../../assets/readme/f-dashboard-assets.gif" width="100%" alt="dashboard/assets/"></p>
 
-| Folder | What is in it |
+[🏠 Project home](../../README.md) · [⬆ Up: dashboard/](../README.md)
+
+Hand-written front-end files with no framework and no CDN.
+
+<h2><img src="../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `css/app.css` | The design system: colour tokens, rail, top bar, KPI cards, panels, tables, legends, tooltips, animation keyframes, screenshot mode |
-| `js/charts.js` | The chart library: `hbar`, `stackedCol`, `multiLine`, `areaLine`, `scatterLog`, `shareBar`, `spark`, tooltips, counters. Pure SVG, no dependency |
-| `js/pages.js` | The six pages as data: every panel, card, table, insight strip and its copy |
-| `js/app.js` | Shell, routing, reveal observer, keyboard navigation, resize handling |
-| `fonts/` | Sora and Inter, local WOFF2 files |
+| `css/` | [Stylesheet](css/README.md) |
+| `js/` | [Scripts](js/README.md) |
+| `fonts/` | [Fonts](fonts/README.md) |
 
-## Why hand-written charts
+<h2><img src="../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
 
-The pack's rules for figures (no pie charts, sorted categories, units on axes, no numbers typed by hand)
-are easier to keep when the chart code is ours: every mark is a number from `data/dashboard_data.json`, and
-each chart function takes its data as an argument. There is no chart library to configure and no CDN to
-depend on, which is why the dashboard also works offline from a `file://` URL.
+Loaded by `../index.html`.
+
+<h2><img src="../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Edit and refresh; there is no build step.

@@ -1,10 +1,21 @@
-# landing/assets/
+<p align="center"><img src="../../assets/readme/f-landing-assets.gif" width="100%" alt="landing/assets/"></p>
 
-| Folder | What is in it |
+[🏠 Project home](../../README.md) · [⬆ Up: landing/](../README.md)
+
+Front-end files with no build step.
+
+<h2><img src="../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `css/landing.css` | The single stylesheet: palette, nav, hero, sections, cards, pipeline, band, footer, and every keyframe used by the page |
-| `js/landing.js` | Canvas dust, scroll reveals, counters, the six page cards built from the data file |
-| `fonts/` | Sora (400/600/700/800) and Inter (400/500/600/700) as WOFF2, loaded from the local filesystem so the page needs no internet |
+| `css/` | [Stylesheet](css/README.md) |
+| `js/` | [Script](js/README.md) |
+| `fonts/` | [Fonts](fonts/README.md) |
 
-No framework, no build step, no CDN. Editing the CSS is enough to restyle the page; the JavaScript only adds
-motion and fills in numbers from `../../dashboard/data/dashboard_data.js`.
+<h2><img src="../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Loaded by `../index.html`.
+
+<h2><img src="../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Edit and refresh.

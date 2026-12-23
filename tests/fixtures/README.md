@@ -1,15 +1,22 @@
-# tests/fixtures/
+<p align="center"><img src="../../assets/readme/f-tests-fixtures.gif" width="100%" alt="fixtures/ · Test Inputs"></p>
 
-Small input files used by the tests.
+[🏠 Project home](../../README.md) · [⬆ Up: tests/](../README.md)
 
-## What is here
+Small hand-sized HTML files that represent different table shapes.
 
-| File | Size |
+<h2><img src="../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `.gitkeep` | 34 bytes |
-| `1896_medal_table.html` | 1,249 bytes |
-| `1964_medal_table.html` | 1,776 bytes |
-| `2020_medal_table.html` | 1,674 bytes |
-| `2024_medal_table.html` | 2,111 bytes |
+| `1896_medal_table.html` | Early layout. |
+| `1964_medal_table.html` | Mid-century layout. |
+| `2020_medal_table.html` | Recent layout. |
+| `2024_medal_table.html` | Latest layout. |
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+<h2><img src="../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Read by the tests in the parent folder.
+
+<h2><img src="../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Keep them small and offline.

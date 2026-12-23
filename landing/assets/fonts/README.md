@@ -1,4 +1,20 @@
-# landing/assets/fonts/
+<p align="center"><img src="../../../assets/readme/f-landing-assets-fonts.gif" width="100%" alt="fonts/ · Local Fonts"></p>
 
-Sora and Inter as WOFF2, subset to Latin by Google Fonts. They are stored here rather than linked so the
-page renders identically with no internet connection. The CSS declares them with `font-display: swap`.
+[🏠 Project home](../../../README.md) · [⬆ Up: landing/assets/](../README.md)
+
+WOFF2 files stored locally.
+
+<h2><img src="../../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
+|---|---|
+| `Sora-*.woff2` | Headings. |
+| `Inter-*.woff2` | Body text. |
+
+<h2><img src="../../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Referenced by `landing.css`.
+
+<h2><img src="../../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+No internet connection needed.

@@ -1,11 +1,19 @@
-# data/reference/
+<p align="center"><img src="../../assets/readme/f-data-reference.gif" width="100%" alt="data/reference/ · Lookup Tables"></p>
 
-Reference tables that are not downloaded data: the IOC NOC code crosswalk used to attach country codes.
+[🏠 Project home](../../README.md) · [⬆ Up: data/](../README.md)
 
-## What is here
+Reference data that is maintained by the project rather than downloaded as a dataset.
 
-| File | Size |
+<h2><img src="../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `noc_code_crosswalk.csv` | 29,638 bytes |
+| `noc_code_crosswalk.csv` | 284 rows: team name, IOC NOC code, valid year range, priority and source. |
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+<h2><img src="../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Used by `src/noc_crosswalk.py`.
+
+<h2><img src="../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Add a row with its source when a team name has no code.

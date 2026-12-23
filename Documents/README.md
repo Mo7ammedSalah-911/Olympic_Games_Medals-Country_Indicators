@@ -1,15 +1,23 @@
-# Documents/
+<p align="center"><img src="../assets/readme/f-Documents.gif" width="100%" alt="Documents/ · Course Material"></p>
 
-The course pack and the team's work-split plan, kept as PDFs and Markdown for reference at the defense.
+<p align="center"><a href="../README.md">🏠 Project home</a></p>
 
-## What is here
+Course pack, work-split plan and original artwork.
 
-| File | Size |
+<h2><img src="../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `Background.jpg` | 192,418 bytes |
-| `Data_Wrangling_Projects.pdf` | 401,334 bytes |
-| `Project7_Team_Split_Plan.md` | 45,246 bytes |
-| `Project7_Team_Split_Plan.pdf` | 1,491,719 bytes |
-| `olympic_pipelineFV.gif` | 6,469,929 bytes |
+| `Data_Wrangling_Projects.pdf` | Course project pack (Project 7 is this one). |
+| `Project7_Team_Split_Plan.md` · `.pdf` | Six roles, tasks, hand-offs and file contracts. |
+| `Background.jpg` | Stadium photo behind the pipeline animation. |
+| `olympic_pipelineFV.gif` | Earlier version of the pipeline animation. |
+| `screenshots/` | Older captures. [Details](screenshots/README.md) |
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+<h2><img src="../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Reference only; the pipeline does not read it.
+
+<h2><img src="../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+The current animation is `../assets/readme/olympic_pipeline.gif`.

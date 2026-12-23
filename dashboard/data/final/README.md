@@ -1,15 +1,22 @@
-# dashboard/data/final/
+<p align="center"><img src="../../../assets/readme/f-dashboard-data-final.gif" width="100%" alt="dashboard/data/final/"></p>
 
-A byte-for-byte copy of `data/final` from the Olympic Games Medals & Country Indicators repository, made
-so this package runs on its own. Do not edit these files here; edit them in the repo and copy again.
+[🏠 Project home](../../../README.md) · [⬆ Up: dashboard/data/](../README.md)
 
-| File | Rows | Columns | What it holds |
-|---|---|---|---|
-| `medals_by_games_team.csv` | 1,431 | 20 | One row per team per Summer Games: medals, rank, host flag, held year, mapping type, country code, region, population, GDP |
-| `efficiency_ranking.csv` | 1,003 | 7 | Medals per million people and per billion dollars of GDP, ranked, for the 17 Games with indicators |
-| `egypt_case_study.csv` | 12 | 8 | Egypt's Games with medals, population and GDP |
-| `data_dictionary.csv` | 20 | 6 | Column name, type, description, source, example, allowed values |
+A snapshot of `data/final` used by the HTML dashboard. Three of the four files are behind the root copy.
 
-Checks that hold on these files, and are re-run inside the dashboard: gold + silver + bronze equals
-`total_calc` on every row, no negative medal counts, one row per Games and team, exactly one host per
-Games, positive population and GDP wherever they exist, and three-letter country codes.
+<h2><img src="../../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
+|---|---|
+| `medals_by_games_team.csv` | Medal table. |
+| `efficiency_ranking.csv` | 1,003 rows. |
+| `egypt_case_study.csv` | Matches the root copy. |
+| `data_dictionary.csv` | 20 rows. |
+
+<h2><img src="../../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Read by `../build_dashboard_data.py`.
+
+<h2><img src="../../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+To refresh: copy `data/final/*.csv` here and rebuild.

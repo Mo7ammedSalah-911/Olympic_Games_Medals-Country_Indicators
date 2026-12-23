@@ -1,6 +1,19 @@
-# landing/assets/css/
+<p align="center"><img src="../../../assets/readme/f-landing-assets-css.gif" width="100%" alt="css/ · Landing Styles"></p>
 
-`landing.css` is the whole stylesheet for the landing page, in one file and in this order: font faces,
-colour tokens, navigation, hero (including the ring draw and the float loop), the shared section grid,
-cards, the seven-stage pipeline, the page cards, the numbers band, the footer, reveal animations, and the
-`body.shot` rules that freeze everything for a screenshot.
+[🏠 Project home](../../../README.md) · [⬆ Up: landing/assets/](../README.md)
+
+Fonts, colours, hero, sections, cards and reveal animations.
+
+<h2><img src="../../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
+|---|---|
+| `landing.css` | All landing styles. |
+
+<h2><img src="../../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Loaded by `landing/index.html`.
+
+<h2><img src="../../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+`body.shot` rules freeze motion.

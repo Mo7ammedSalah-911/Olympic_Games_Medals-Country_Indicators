@@ -1,11 +1,19 @@
-# logs/
+<p align="center"><img src="../assets/readme/f-logs.gif" width="100%" alt="logs/ · Run Logs"></p>
 
-Pipeline run logs. `logging_setup.py` writes `logs/pipeline.log` with UTC timestamps on every run.
+<p align="center"><a href="../README.md">🏠 Project home</a></p>
 
-## What is here
+Logs written by `src/logging_setup.py`.
 
-| File | Size |
+<h2><img src="../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `.gitkeep` | 0 bytes |
+| `pipeline.log` | Appended on every run. Kept in Git because it is a course deliverable. |
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+<h2><img src="../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Written by every stage.
+
+<h2><img src="../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Read the last lines first when a run fails.

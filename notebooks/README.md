@@ -1,11 +1,19 @@
-# notebooks/
+<p align="center"><img src="../assets/readme/f-notebooks.gif" width="100%" alt="notebooks/ · Exploration"></p>
 
-Exploration only. The pipeline never imports anything from here; the pack requires that notebooks are not a dependency.
+<p align="center"><a href="../README.md">🏠 Project home</a></p>
 
-## What is here
+Exploration only. The pipeline never imports from here.
 
-| File | Size |
+<h2><img src="../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `03_scraping_and_text.ipynb` | 4,432 bytes |
+| `03_scraping_and_text.ipynb` | Walk-through of scraping and text processing (role 3). |
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+<h2><img src="../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Writes the same parsed tables as the scrape stage when run.
+
+<h2><img src="../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Open it from the repository root.

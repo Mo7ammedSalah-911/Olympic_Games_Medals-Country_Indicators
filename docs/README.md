@@ -1,11 +1,22 @@
-# docs/
+<p align="center"><img src="../assets/readme/f-docs.gif" width="100%" alt="docs/ · Project Documents"></p>
 
-Three documents, all written for the defense.
+<p align="center"><a href="../README.md">🏠 Project home</a></p>
 
-| File | What it is |
+Documents written around the defense. They record the state at the time of writing; test counts and dashboard names in them may be older than the code.
+
+<h2><img src="../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `AUDIT_vs_course_pack.md` | The project checked line by line against the course pack: every requirement, its status, the defects found and the repair |
-| `DEFENSE_PACK.md` | Two pages to read the night before: what the examiner will run, what to say on each page, and the answers to the questions the pack says they will ask |
-| `FIX_REPORT.md` | Every change made to the pipeline, with the run that proved it: eight stages, ten checks, `data/final` byte-identical, 202 tests |
+| `AUDIT_vs_course_pack.md` | Requirement by requirement audit. |
+| `FINAL_CHECKLIST.md` | Status of each requirement. |
+| `DEFENSE_PACK.md` | Short notes to read before the defense. |
+| `FIX_REPORT.md` | Pipeline repairs and their evidence. |
 
-`AUDIT_vs_course_pack.md` is the one to open if a question starts with "does your project...".
+<h2><img src="../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
+
+Reference for the team.
+
+<h2><img src="../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+For current results, see `../reports/`.

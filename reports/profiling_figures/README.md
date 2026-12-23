@@ -1,24 +1,21 @@
-# reports/profiling_figures/
+<p align="center"><img src="../../assets/readme/f-reports-profiling_figures.gif" width="100%" alt="profiling_figures/ · Distributions"></p>
 
-Profiling output produced during source evaluation (per-year World Bank distributions). Not part of the six required figures; kept as evidence for the profiling stage.
+[🏠 Project home](../../README.md) · [⬆ Up: reports/](../README.md)
 
-## What is here
+Histograms of World Bank values, 1960 to 1965. Not part of the six required figures.
 
-| File | Size |
+<h2><img src="../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `wb_gdp_1960_hist.png` | 12,732 bytes |
-| `wb_gdp_1961_hist.png` | 12,545 bytes |
-| `wb_gdp_1962_hist.png` | 13,314 bytes |
-| `wb_gdp_1963_hist.png` | 13,019 bytes |
-| `wb_gdp_1964_hist.png` | 12,973 bytes |
-| `wb_gdp_1965_hist.png` | 13,721 bytes |
-| `wb_population_1960_hist.png` | 12,084 bytes |
-| `wb_population_1961_hist.png` | 11,930 bytes |
-| `wb_population_1962_hist.png` | 12,051 bytes |
-| `wb_population_1963_hist.png` | 12,057 bytes |
-| `wb_population_1964_hist.png` | 12,024 bytes |
-| `wb_population_1965_hist.png` | 12,060 bytes |
+| `wb_population_<year>_hist.png` | Population, 1960 to 1965. |
+| `wb_gdp_<year>_hist.png` | GDP, 1960 to 1965. |
+| `from_legacy_figures/` | Older plots kept for reference. |
 
-Sub-folders: `from_legacy_figures/`
+<h2><img src="../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+Produced during source evaluation.
+
+<h2><img src="../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Reference only.

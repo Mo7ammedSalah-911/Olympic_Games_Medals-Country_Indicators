@@ -1,18 +1,24 @@
-# data/raw/
+<p align="center"><img src="../../assets/readme/f-data-raw.gif" width="100%" alt="data/raw/ · Source Files"></p>
 
-Untouched source downloads, exactly as they arrived, plus `MANIFEST.csv` with the URL, UTC retrieval time, SHA-256, byte size and row count for each one. The instructor re-hashes two of these files at the defense, so nothing here may be edited or re-saved.
+[🏠 Project home](../../README.md) · [⬆ Up: data/](../README.md)
 
-## What is here
+Original downloads. `MANIFEST.csv` records URL, UTC retrieval time, SHA-256, size and row count.
 
-| File | Size |
+<h2><img src="../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `.gitkeep` | 0 bytes |
-| `MANIFEST.csv` | 16,845 bytes |
-| `NY.GDP.MKTP.CD.zip` | 142,901 bytes |
-| `SP.POP.TOTL.zip` | 90,343 bytes |
-| `restcountries_all.json` | 313 bytes |
-| `restcountries_v5_all.json` | 99,584 bytes |
+| `MANIFEST.csv` | Provenance and hashes. |
+| `SP.POP.TOTL.zip` · `SP.POP.TOTL/` | World Bank population: archive and extracted CSVs. |
+| `NY.GDP.MKTP.CD.zip` · `NY.GDP.MKTP.CD/` | World Bank GDP (current US$): archive and extracted CSVs. |
+| `restcountries_v5_all.json` | Country snapshot the pipeline reads. |
+| `restcountries_all.json` | Old snapshot that holds a deprecation error, not country data. Not used. |
+| `wikipedia/` | 30 cached medal-table pages. [Details](wikipedia/README.md) |
 
-Sub-folders: `NY.GDP.MKTP.CD/`, `SP.POP.TOTL/`, `wikipedia/`
+<h2><img src="../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
 
-Kept in step with the pipeline: this folder is written by code, not by hand. If a file here disagrees with a report in `reports/`, the report is right and the file needs a re-run.
+Written by the ingest and scrape stages in download mode; read by every offline run.
+
+<h2><img src="../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
+
+Never open and re-save these files: that changes their hash. `.gitattributes` disables line-ending conversion here.

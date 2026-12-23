@@ -1,26 +1,22 @@
-# dashboard/data/
+<p align="center"><img src="../../assets/readme/f-dashboard-data.gif" width="100%" alt="dashboard/data/ · Generated Data"></p>
 
-Two generated files plus the generator, and a copy of the project's final dataset.
+[🏠 Project home](../../README.md) · [⬆ Up: dashboard/](../README.md)
 
-| Path | What it is |
+A builder script and the two files it writes.
+
+<h2><img src="../../assets/readme/h-inside.gif" width="100%" alt="What Is Inside"></h2>
+
+| File or folder | What it holds |
 |---|---|
-| `build_dashboard_data.py` | Reads the four CSVs in `final/` and writes the two data files below. Pure pandas, no other dependency |
-| `dashboard_data.json` | Every aggregate the dashboard draws: 196 KB, 30 Games, 166 teams, 1,431 rows worth of counts |
-| `dashboard_data.js` | The same JSON as `window.OLYMPIC_DATA = {...}` so the pages load from `file://` without a server |
-| `final/` | Unmodified copy of the project's `data/final` folder |
+| `build_dashboard_data.py` | Aggregates the CSVs in `final/`. |
+| `dashboard_data.json` | Aggregated numbers. |
+| `dashboard_data.js` | Same data for `file://` use. |
+| `final/` | Copy of the dataset. [Details](final/README.md) |
 
-## What the JSON contains
+<h2><img src="../../assets/readme/h-role.gif" width="100%" alt="How It Fits"></h2>
 
-`meta` (counts and coverage), `overview` (medals by Games, top nations, region split), `nations`
-(full leaderboard, six-team trend, medal mix), `efficiency` (per-Games scatter points and both top-fifteens
-for 17 Games), `egypt` (30 Games with medals, population, GDP, per-million and rank), `hosts` (30 host
-Games, best hosts, host uplift, summary), `quality` (missing values, coverage by Games, mapping types,
-unmapped teams, ten checks, the data dictionary).
+Read by the dashboard and the landing page.
 
-## Rules the generator follows
+<h2><img src="../../assets/readme/h-use.gif" width="100%" alt="How To Use It"></h2>
 
-- Reads only `final/*.csv`. Nothing is fetched, nothing is typed in.
-- Missing population or GDP stays `null`; it is never turned into zero.
-- Country-level aggregates use rows with a `country_code`; team-level aggregates use `team_clean`, so
-  historical teams stay separate.
-- Ratios are computed from the same denominators the pipeline used (the Games' held year).
+Copy the latest `data/final` here before rebuilding.
