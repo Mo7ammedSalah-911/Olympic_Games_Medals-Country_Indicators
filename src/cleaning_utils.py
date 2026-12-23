@@ -11,8 +11,9 @@ from .logging_setup import get_logger
 
 LOGGER = get_logger("cleaning")
 
+# Course pack schema: step, column, rule, rows_affected, before/after example.
 CHANGELOG_COLUMNS = [
-    "step", "column", "rule", "rows_affected", "before", "after", "timestamp_utc",
+    "step", "column", "rule", "rows_affected", "before_example", "after_example",
 ]
 REJECT_REASON = "reject_reason"
 
@@ -70,9 +71,17 @@ def reset_rejected(source: str, rejected_dir: Path | None = None) -> None:
         target.write_text("", encoding="utf-8")
 
 
+def example(value: Any, fallback: str = "<empty>") -> str:
+    """Render one real cell value for the change log so an example is never invented."""
+    if value is None or (not isinstance(value, str) and pd.isna(value)):
+        return fallback
+    text = str(value).strip()
+    return text if text else fallback
+
+
 def log_step(step: str, column: str, rule: str, rows_affected: int,
-             before: Any, after: Any, path: Path | None = None) -> None:
-    
+             before_example: Any, after_example: Any, path: Path | None = None) -> None:
+    """Record one cleaning rule with a real before/after example from the data."""
     target = Path(path) if path else changelog_path()
     if not target.exists():
         reset_changelog(target)
@@ -81,13 +90,12 @@ def log_step(step: str, column: str, rule: str, rows_affected: int,
         "column": column,
         "rule": rule,
         "rows_affected": int(rows_affected),
-        "before": before,
-        "after": after,
-        "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "before_example": example(before_example),
+        "after_example": example(after_example),
     }], columns=CHANGELOG_COLUMNS)
     # One row per (step, column, rule): a repeated run updates the evidence instead of
     # appending a duplicate line, so the changelog stays readable at the defense.
-    existing = pd.read_csv(target, dtype="object")
+    existing = pd.read_csv(target, dtype="object", keep_default_na=False)
     if not existing.empty:
         same = (existing["step"].astype("string").eq(step)
                 & existing["column"].astype("string").eq(column)
@@ -96,7 +104,8 @@ def log_step(step: str, column: str, rule: str, rows_affected: int,
     combined = pd.concat([existing, row], ignore_index=True)
     combined.to_csv(target, index=False, encoding="utf-8")
     LOGGER.info("changelog step=%s column=%s rule=%s rows=%d before=%s after=%s",
-                step, column, rule, rows_affected, before, after)
+                step, column, rule, rows_affected, row.loc[0, "before_example"],
+                row.loc[0, "after_example"])
 
 
 def reject_rows(df: pd.DataFrame, reason: str, source: str,

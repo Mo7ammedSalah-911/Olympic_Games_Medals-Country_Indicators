@@ -229,6 +229,34 @@ def add_text_features(df: pd.DataFrame, source_col: str = "team_original") -> pd
     return result
 
 
+TEXT_FEATURE_DESCRIPTIONS = {
+    "team_normalized": (
+        "Team label after unicode normalization, footnote, parenthetical and host-marker removal.",
+        "Derived from team_original",
+    ),
+    "noc_code_in_text": (
+        "Three-letter NOC code read from the team label itself; empty when the label carries none.",
+        "Derived from team_original",
+    ),
+    "team_has_footnote": (
+        "Whether the source label carried a footnote or superscript reference.",
+        "Wikipedia medal tables",
+    ),
+    "team_has_parenthetical_note": (
+        "Whether the source label carried a parenthetical note such as (host) or (NOC).",
+        "Wikipedia medal tables",
+    ),
+    "team_is_historical_candidate": (
+        "Whether the label matches a known historical or combined team pattern.",
+        "text_features.HISTORICAL_TEAM_PATTERNS",
+    ),
+    "team_contains_special_marker": (
+        "Whether the label carried a star, dagger or other presentational marker.",
+        "Wikipedia medal tables",
+    ),
+}
+
+
 def enrich_csv(input_path: str, output_path: str, source_col: str = "team_original") -> pd.DataFrame:
     """Read *input_path*, add text features, write to *output_path*, return result."""
     df = pd.read_csv(input_path, encoding="utf-8")

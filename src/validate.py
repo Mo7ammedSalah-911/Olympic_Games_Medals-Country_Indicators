@@ -125,6 +125,30 @@ def check_team_mapping(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
     return frame.loc[~(country_ok | no_country)]
 
 
+@register_check("games_dates_complete")
+def check_games_dates(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Require an opening and a closing date for every held Games in the parsed date table."""
+    if _missing(data, "games_dates") or _missing(data, "games_index"):
+        raise KeyError("games_dates or games_index")
+    dates = data["games_dates"]
+    index = data["games_index"]
+    if not {"games_year", "opening_date", "closing_date"}.issubset(dates.columns):
+        raise KeyError("games_dates missing games_year/opening_date/closing_date")
+    held = pd.to_numeric(index.loc[index["status"].eq("held"), "games_year"], errors="coerce").dropna()
+    have = pd.to_numeric(dates.loc[
+        dates["opening_date"].notna() & dates["closing_date"].notna(), "games_year"
+    ], errors="coerce").dropna()
+    missing = dates.loc[
+        pd.to_numeric(dates["games_year"], errors="coerce").isin(set(held))
+        & (dates["opening_date"].isna() | dates["closing_date"].isna())
+    ]
+    absent = held.loc[~held.isin(set(have))]
+    if len(absent):
+        extra = pd.DataFrame({"games_year": absent, "opening_date": pd.NA, "closing_date": pd.NA})
+        return pd.concat([missing, extra], ignore_index=True)
+    return missing
+
+
 @register_check("bahrain_2024_ranking")
 def check_bahrain_ranking(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
     """Require Bahrain, mapped from the BRN team label, to appear in the 2024 per-million ranking."""
@@ -286,6 +310,7 @@ def validate_stage(sample_n: int | None = None, **_: object) -> None:
         "final": final / "medals_by_games_team.csv",
         "wb_country_metadata": interim_root / "wb_country_metadata.csv",
         "efficiency_ranking": final / "efficiency_ranking.csv",
+        "games_dates": interim_root / "games_dates.csv",
     }
     for key, path in candidates.items():
         if path.exists():

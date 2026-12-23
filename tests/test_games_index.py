@@ -16,17 +16,23 @@ def test_games_index_contract(tmp_path, monkeypatch) -> None:
     assert tokyo["held_year"] == 2021
 
 
-def test_offline_preparation_reuses_saved_index_and_fails_if_missing(tmp_path, monkeypatch) -> None:
+def test_offline_preparation_rebuilds_the_index_without_the_saved_file(tmp_path, monkeypatch) -> None:
+    """Offline is the default: the index is rebuilt from config and cache, never from HTTP."""
     monkeypatch.setattr(games_index, "PROJECT_ROOT", tmp_path)
     index_path = tmp_path / "data" / "interim" / "games_index.csv"
-    index_path.parent.mkdir(parents=True)
-    expected = pd.DataFrame({"games_year": [2024], "include_in_scope": [True]})
-    expected.to_csv(index_path, index=False)
-    assert games_index.prepare_games_index(offline=True).equals(expected)
+    assert not index_path.exists()
 
-    index_path.unlink()
-    with pytest.raises(FileNotFoundError, match="requires an existing Games index"):
-        games_index.prepare_games_index(offline=True)
+    def _no_network(*args, **kwargs):
+        raise AssertionError("offline preparation must not touch the network")
+
+    monkeypatch.setattr(games_index, "_check_url_status", _no_network)
+
+    frame = games_index.prepare_games_index(offline=True)
+
+    assert index_path.exists()
+    assert len(frame) == 34
+    assert frame["status"].eq("held").sum() == 30
+    assert frame.loc[frame["status"].eq("held"), "include_in_scope"].all()
 
 
 def test_download_preparation_uses_sample_path_without_replacing_production(

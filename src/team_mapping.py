@@ -36,10 +36,14 @@ def build_team_inventory() -> pd.DataFrame:
     all_teams["team_text_clean"] = all_teams["team_text_clean"].astype("string").str.strip()
     invalid = (all_teams["noc_code"].isna() | all_teams["noc_code"].eq("") |
                all_teams["team_text_clean"].isna() | all_teams["team_text_clean"].eq(""))
+    invalid_team_example = (
+        all_teams.loc[invalid, "team_text_clean"].iloc[0] if invalid.any() else "no invalid row"
+    )
     if invalid.any():
         reject_rows(all_teams.loc[invalid], "Missing NOC code or cleaned team name", "team_inventory")
-        log_step("Team inventory", "noc_code/team_text_clean", "Reject rows without a usable team identity",
-                 int(invalid.sum()), before, before-int(invalid.sum()))
+        log_step("Team inventory", "noc_code/team_text_clean",
+                 "Reject rows without a usable team identity", int(invalid.sum()),
+                 invalid_team_example, "rejected: missing team identity")
     valid = all_teams.loc[~invalid].copy()
     inventory = (valid.groupby(["noc_code", "team_text_clean"], as_index=False)
                  .agg(games_count=("games_year", "nunique"),
@@ -264,8 +268,11 @@ def apply_team_mapping(df: pd.DataFrame, mapping: pd.DataFrame,
     work["mapping_type"] = work["mapping_type"].astype("object")
 
     matched = int((work["mapping_type"] != "no_current_country").sum())
+    mapped_example = work.loc[work["mapping_type"].ne("no_current_country")]
     log_step("Team mapping", "country_code", "MV-6 attach reviewed country_code and mapping_type",
-             matched, len(work), len(work))
+             matched,
+             mapped_example["_team_key"].iloc[0] if len(mapped_example) else "no mapped team",
+             mapped_example["country_code"].iloc[0] if len(mapped_example) else "no mapped team")
 
     work = work.sort_values("_row").drop(columns=["_team_key", "_noc_key", "_row"]).reset_index(drop=True)
     if len(work) != len(df):

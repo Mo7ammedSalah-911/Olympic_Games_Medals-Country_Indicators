@@ -19,3 +19,9 @@ region,object,REST Countries geographic region.,REST Countries v5,Americas,"Afri
 subregion,object,REST Countries geographic subregion.,REST Countries v5,North America,23 observed values
 population,float64,Population in the Games held year; missing values are not imputed.,World Bank SP.POP.TOTL,180671000.0,Observed range 34252.0 to 1450935791.0; missing values 383
 gdp_usd,float64,GDP in current US dollars for the Games held year.,World Bank NY.GDP.MKTP.CD,541988586206.897,Observed range 222100576.345483 to 29298013000000.0; missing values 428
+team_normalized,object,"Team label after unicode normalization, footnote, parenthetical and host-marker removal.",Derived from team_original,United States,166 observed values
+noc_code_in_text,float64,Three-letter NOC code read from the team label itself; empty when the label carries none.,Derived from team_original,,No non-missing values in current final dataset
+team_has_footnote,bool,Whether the source label carried a footnote or superscript reference.,Wikipedia medal tables,False,Observed range False to False; missing values 0
+team_has_parenthetical_note,bool,Whether the source label carried a parenthetical note such as (host) or (NOC).,Wikipedia medal tables,False,Observed range False to False; missing values 0
+team_is_historical_candidate,bool,Whether the label matches a known historical or combined team pattern.,text_features.HISTORICAL_TEAM_PATTERNS,False,Observed range False to True; missing values 0
+team_contains_special_marker,bool,"Whether the label carried a star, dagger or other presentational marker.",Wikipedia medal tables,False,Observed range False to False; missing values 0

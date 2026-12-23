@@ -1,0 +1,1432 @@
+games_year,team_original,country_code,team_normalized,noc_code_in_text,team_has_footnote,team_has_parenthetical_note,team_is_historical_candidate,team_contains_special_marker
+1896,United States,USA,United States,,False,False,False,False
+1896,Greece,GRC,Greece,,False,False,False,False
+1896,Germany,DEU,Germany,,False,False,False,False
+1896,France,FRA,France,,False,False,False,False
+1896,Great Britain,GBR,Great Britain,,False,False,False,False
+1896,Hungary,HUN,Hungary,,False,False,False,False
+1896,Austria,AUT,Austria,,False,False,False,False
+1896,Australia,AUS,Australia,,False,False,False,False
+1896,Denmark,DNK,Denmark,,False,False,False,False
+1896,Switzerland,CHE,Switzerland,,False,False,False,False
+1896,Mixed team,,Mixed team,,False,False,True,False
+1900,France,FRA,France,,False,False,False,False
+1900,United States,USA,United States,,False,False,False,False
+1900,Great Britain,GBR,Great Britain,,False,False,False,False
+1900,Belgium,BEL,Belgium,,False,False,False,False
+1900,Switzerland,CHE,Switzerland,,False,False,False,False
+1900,Germany,DEU,Germany,,False,False,False,False
+1900,Italy,ITA,Italy,,False,False,False,False
+1900,Denmark,DNK,Denmark,,False,False,False,False
+1900,Mixed team,,Mixed team,,False,False,True,False
+1900,Netherlands,NLD,Netherlands,,False,False,False,False
+1900,Hungary,HUN,Hungary,,False,False,False,False
+1900,Cuba,CUB,Cuba,,False,False,False,False
+1900,Spain,ESP,Spain,,False,False,False,False
+1900,Austria,AUT,Austria,,False,False,False,False
+1900,Norway,NOR,Norway,,False,False,False,False
+1900,India,IND,India,,False,False,False,False
+1900,Bohemia,,Bohemia,,False,False,True,False
+1900,Australia,AUS,Australia,,False,False,False,False
+1900,Sweden,SWE,Sweden,,False,False,False,False
+1904,United States,USA,United States,,False,False,False,False
+1904,Germany,DEU,Germany,,False,False,False,False
+1904,Canada,CAN,Canada,,False,False,False,False
+1904,Cuba,CUB,Cuba,,False,False,False,False
+1904,Hungary,HUN,Hungary,,False,False,False,False
+1904,Great Britain,GBR,Great Britain,,False,False,False,False
+1904,Greece,GRC,Greece,,False,False,False,False
+1904,Mixed team,,Mixed team,,False,False,True,False
+1908,Great Britain,GBR,Great Britain,,False,False,False,False
+1908,United States,USA,United States,,False,False,False,False
+1908,Sweden,SWE,Sweden,,False,False,False,False
+1908,France,FRA,France,,False,False,False,False
+1908,Germany,DEU,Germany,,False,False,False,False
+1908,Hungary,HUN,Hungary,,False,False,False,False
+1908,Canada,CAN,Canada,,False,False,False,False
+1908,Norway,NOR,Norway,,False,False,False,False
+1908,Italy,ITA,Italy,,False,False,False,False
+1908,Belgium,BEL,Belgium,,False,False,False,False
+1908,Australasia,,Australasia,,False,False,True,False
+1908,Russian Empire,,Russian Empire,,False,False,True,False
+1908,Finland,FIN,Finland,,False,False,False,False
+1908,South Africa,ZAF,South Africa,,False,False,False,False
+1908,Greece,GRC,Greece,,False,False,False,False
+1908,Denmark,DNK,Denmark,,False,False,False,False
+1908,Bohemia,,Bohemia,,False,False,True,False
+1908,Netherlands,NLD,Netherlands,,False,False,False,False
+1908,Austria,AUT,Austria,,False,False,False,False
+1912,United States,USA,United States,,False,False,False,False
+1912,Sweden,SWE,Sweden,,False,False,False,False
+1912,Great Britain,GBR,Great Britain,,False,False,False,False
+1912,Finland,FIN,Finland,,False,False,False,False
+1912,France,FRA,France,,False,False,False,False
+1912,Germany,DEU,Germany,,False,False,False,False
+1912,South Africa,ZAF,South Africa,,False,False,False,False
+1912,Norway,NOR,Norway,,False,False,False,False
+1912,Canada,CAN,Canada,,False,False,False,False
+1912,Hungary,HUN,Hungary,,False,False,False,False
+1912,Italy,ITA,Italy,,False,False,False,False
+1912,Australasia,,Australasia,,False,False,True,False
+1912,Belgium,BEL,Belgium,,False,False,False,False
+1912,Denmark,DNK,Denmark,,False,False,False,False
+1912,Greece,GRC,Greece,,False,False,False,False
+1912,Switzerland,CHE,Switzerland,,False,False,False,False
+1912,Russian Empire,,Russian Empire,,False,False,True,False
+1912,Austria,AUT,Austria,,False,False,False,False
+1912,Netherlands,NLD,Netherlands,,False,False,False,False
+1920,United States,USA,United States,,False,False,False,False
+1920,Sweden,SWE,Sweden,,False,False,False,False
+1920,Finland,FIN,Finland,,False,False,False,False
+1920,Great Britain,GBR,Great Britain,,False,False,False,False
+1920,Belgium,BEL,Belgium,,False,False,False,False
+1920,Norway,NOR,Norway,,False,False,False,False
+1920,Italy,ITA,Italy,,False,False,False,False
+1920,France,FRA,France,,False,False,False,False
+1920,Netherlands,NLD,Netherlands,,False,False,False,False
+1920,Denmark,DNK,Denmark,,False,False,False,False
+1920,South Africa,ZAF,South Africa,,False,False,False,False
+1920,Canada,CAN,Canada,,False,False,False,False
+1920,Switzerland,CHE,Switzerland,,False,False,False,False
+1920,Estonia,EST,Estonia,,False,False,False,False
+1920,Brazil,BRA,Brazil,,False,False,False,False
+1920,Australia,AUS,Australia,,False,False,False,False
+1920,Japan,JPN,Japan,,False,False,False,False
+1920,Spain,ESP,Spain,,False,False,False,False
+1920,Greece,GRC,Greece,,False,False,False,False
+1920,Luxembourg,LUX,Luxembourg,,False,False,False,False
+1920,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1920,New Zealand,NZL,New Zealand,,False,False,False,False
+1924,United States,USA,United States,,False,False,False,False
+1924,Finland,FIN,Finland,,False,False,False,False
+1924,France,FRA,France,,False,False,False,False
+1924,Great Britain,GBR,Great Britain,,False,False,False,False
+1924,Italy,ITA,Italy,,False,False,False,False
+1924,Switzerland,CHE,Switzerland,,False,False,False,False
+1924,Norway,NOR,Norway,,False,False,False,False
+1924,Sweden,SWE,Sweden,,False,False,False,False
+1924,Netherlands,NLD,Netherlands,,False,False,False,False
+1924,Belgium,BEL,Belgium,,False,False,False,False
+1924,Australia,AUS,Australia,,False,False,False,False
+1924,Denmark,DNK,Denmark,,False,False,False,False
+1924,Hungary,HUN,Hungary,,False,False,False,False
+1924,Yugoslavia,,Yugoslavia,,False,False,True,False
+1924,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1924,Argentina,ARG,Argentina,,False,False,False,False
+1924,Estonia,EST,Estonia,,False,False,False,False
+1924,South Africa,ZAF,South Africa,,False,False,False,False
+1924,Uruguay,URY,Uruguay,,False,False,False,False
+1924,Austria,AUT,Austria,,False,False,False,False
+1924,Canada,CAN,Canada,,False,False,False,False
+1924,Poland,POL,Poland,,False,False,False,False
+1924,Haiti,HTI,Haiti,,False,False,False,False
+1924,Japan,JPN,Japan,,False,False,False,False
+1924,New Zealand,NZL,New Zealand,,False,False,False,False
+1924,Portugal,PRT,Portugal,,False,False,False,False
+1924,Romania,ROU,Romania,,False,False,False,False
+1928,United States,USA,United States,,False,False,False,False
+1928,Germany,DEU,Germany,,False,False,False,False
+1928,Finland,FIN,Finland,,False,False,False,False
+1928,Sweden,SWE,Sweden,,False,False,False,False
+1928,Italy,ITA,Italy,,False,False,False,False
+1928,Switzerland,CHE,Switzerland,,False,False,False,False
+1928,France,FRA,France,,False,False,False,False
+1928,Netherlands,NLD,Netherlands,,False,False,False,False
+1928,Hungary,HUN,Hungary,,False,False,False,False
+1928,Canada,CAN,Canada,,False,False,False,False
+1928,Great Britain,GBR,Great Britain,,False,False,False,False
+1928,Argentina,ARG,Argentina,,False,False,False,False
+1928,Denmark,DNK,Denmark,,False,False,False,False
+1928,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1928,Japan,JPN,Japan,,False,False,False,False
+1928,Estonia,EST,Estonia,,False,False,False,False
+1928,Egypt,EGY,Egypt,,False,False,False,False
+1928,Austria,AUT,Austria,,False,False,False,False
+1928,Australia,AUS,Australia,,False,False,False,False
+1928,Norway,NOR,Norway,,False,False,False,False
+1928,Poland,POL,Poland,,False,False,False,False
+1928,Yugoslavia,,Yugoslavia,,False,False,True,False
+1928,South Africa,ZAF,South Africa,,False,False,False,False
+1928,India,IND,India,,False,False,False,False
+1928,Ireland,IRL,Ireland,,False,False,False,False
+1928,New Zealand,NZL,New Zealand,,False,False,False,False
+1928,Spain,ESP,Spain,,False,False,False,False
+1928,Uruguay,URY,Uruguay,,False,False,False,False
+1928,Belgium,BEL,Belgium,,False,False,False,False
+1928,Chile,CHL,Chile,,False,False,False,False
+1928,Haiti,HTI,Haiti,,False,False,False,False
+1928,Philippines,PHL,Philippines,,False,False,False,False
+1928,Portugal,PRT,Portugal,,False,False,False,False
+1932,United States,USA,United States,,False,False,False,False
+1932,Italy,ITA,Italy,,False,False,False,False
+1932,France,FRA,France,,False,False,False,False
+1932,Sweden,SWE,Sweden,,False,False,False,False
+1932,Japan,JPN,Japan,,False,False,False,False
+1932,Hungary,HUN,Hungary,,False,False,False,False
+1932,Germany,DEU,Germany,,False,False,False,False
+1932,Finland,FIN,Finland,,False,False,False,False
+1932,Great Britain,GBR,Great Britain,,False,False,False,False
+1932,Poland,POL,Poland,,False,False,False,False
+1932,Australia,AUS,Australia,,False,False,False,False
+1932,Argentina,ARG,Argentina,,False,False,False,False
+1932,Canada,CAN,Canada,,False,False,False,False
+1932,Netherlands,NLD,Netherlands,,False,False,False,False
+1932,South Africa,ZAF,South Africa,,False,False,False,False
+1932,Ireland,IRL,Ireland,,False,False,False,False
+1932,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1932,Austria,AUT,Austria,,False,False,False,False
+1932,India,IND,India,,False,False,False,False
+1932,Denmark,DNK,Denmark,,False,False,False,False
+1932,Mexico,MEX,Mexico,,False,False,False,False
+1932,Latvia,LVA,Latvia,,False,False,False,False
+1932,New Zealand,NZL,New Zealand,,False,False,False,False
+1932,Switzerland,CHE,Switzerland,,False,False,False,False
+1932,Philippines,PHL,Philippines,,False,False,False,False
+1932,Belgium,BEL,Belgium,,False,False,False,False
+1932,Spain,ESP,Spain,,False,False,False,False
+1932,Uruguay,URY,Uruguay,,False,False,False,False
+1936,Germany,DEU,Germany,,False,False,False,False
+1936,United States,USA,United States,,False,False,False,False
+1936,Hungary,HUN,Hungary,,False,False,False,False
+1936,Italy,ITA,Italy,,False,False,False,False
+1936,Finland,FIN,Finland,,False,False,False,False
+1936,France,FRA,France,,False,False,False,False
+1936,Sweden,SWE,Sweden,,False,False,False,False
+1936,Japan,JPN,Japan,,False,False,False,False
+1936,Netherlands,NLD,Netherlands,,False,False,False,False
+1936,Austria,AUT,Austria,,False,False,False,False
+1936,Switzerland,CHE,Switzerland,,False,False,False,False
+1936,Great Britain,GBR,Great Britain,,False,False,False,False
+1936,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1936,Argentina,ARG,Argentina,,False,False,False,False
+1936,Estonia,EST,Estonia,,False,False,False,False
+1936,Egypt,EGY,Egypt,,False,False,False,False
+1936,Canada,CAN,Canada,,False,False,False,False
+1936,Norway,NOR,Norway,,False,False,False,False
+1936,Turkey,TUR,Turkey,,False,False,False,False
+1936,India,IND,India,,False,False,False,False
+1936,New Zealand,NZL,New Zealand,,False,False,False,False
+1936,Poland,POL,Poland,,False,False,False,False
+1936,Denmark,DNK,Denmark,,False,False,False,False
+1936,Latvia,LVA,Latvia,,False,False,False,False
+1936,Romania,ROU,Romania,,False,False,False,False
+1936,South Africa,ZAF,South Africa,,False,False,False,False
+1936,Yugoslavia,,Yugoslavia,,False,False,True,False
+1936,Belgium,BEL,Belgium,,False,False,False,False
+1936,Mexico,MEX,Mexico,,False,False,False,False
+1936,Australia,AUS,Australia,,False,False,False,False
+1936,Philippines,PHL,Philippines,,False,False,False,False
+1936,Portugal,PRT,Portugal,,False,False,False,False
+1948,United States,USA,United States,,False,False,False,False
+1948,Sweden,SWE,Sweden,,False,False,False,False
+1948,France,FRA,France,,False,False,False,False
+1948,Finland,FIN,Finland,,False,False,False,False
+1948,Hungary,HUN,Hungary,,False,False,False,False
+1948,Italy,ITA,Italy,,False,False,False,False
+1948,Turkey,TUR,Turkey,,False,False,False,False
+1948,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1948,Switzerland,CHE,Switzerland,,False,False,False,False
+1948,Denmark,DNK,Denmark,,False,False,False,False
+1948,Netherlands,NLD,Netherlands,,False,False,False,False
+1948,Great Britain,GBR,Great Britain,,False,False,False,False
+1948,Argentina,ARG,Argentina,,False,False,False,False
+1948,Australia,AUS,Australia,,False,False,False,False
+1948,Belgium,BEL,Belgium,,False,False,False,False
+1948,South Africa,ZAF,South Africa,,False,False,False,False
+1948,Egypt,EGY,Egypt,,False,False,False,False
+1948,Mexico,MEX,Mexico,,False,False,False,False
+1948,Norway,NOR,Norway,,False,False,False,False
+1948,Jamaica,JAM,Jamaica,,False,False,False,False
+1948,Austria,AUT,Austria,,False,False,False,False
+1948,Poland,POL,Poland,,False,False,False,False
+1948,India,IND,India,,False,False,False,False
+1948,Peru,PER,Peru,,False,False,False,False
+1948,Canada,CAN,Canada,,False,False,False,False
+1948,Yugoslavia,,Yugoslavia,,False,False,True,False
+1948,Portugal,PRT,Portugal,,False,False,False,False
+1948,Uruguay,URY,Uruguay,,False,False,False,False
+1948,Ceylon,LKA,Ceylon,,False,False,False,False
+1948,Cuba,CUB,Cuba,,False,False,False,False
+1948,Spain,ESP,Spain,,False,False,False,False
+1948,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+1948,Panama,PAN,Panama,,False,False,False,False
+1948,South Korea,KOR,South Korea,,False,False,False,False
+1948,Brazil,BRA,Brazil,,False,False,False,False
+1948,Iran,IRN,Iran,,False,False,False,False
+1948,Ireland,IRL,Ireland,,False,False,False,False
+1948,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+1952,United States,USA,United States,,False,False,False,False
+1952,Soviet Union,,Soviet Union,,False,False,True,False
+1952,Hungary,HUN,Hungary,,False,False,False,False
+1952,Sweden,SWE,Sweden,,False,False,False,False
+1952,Italy,ITA,Italy,,False,False,False,False
+1952,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1952,France,FRA,France,,False,False,False,False
+1952,Finland,FIN,Finland,,False,False,False,False
+1952,Australia,AUS,Australia,,False,False,False,False
+1952,Norway,NOR,Norway,,False,False,False,False
+1952,Switzerland,CHE,Switzerland,,False,False,False,False
+1952,South Africa,ZAF,South Africa,,False,False,False,False
+1952,Jamaica,JAM,Jamaica,,False,False,False,False
+1952,Belgium,BEL,Belgium,,False,False,False,False
+1952,Denmark,DNK,Denmark,,False,False,False,False
+1952,Turkey,TUR,Turkey,,False,False,False,False
+1952,Japan,JPN,Japan,,False,False,False,False
+1952,Great Britain,GBR,Great Britain,,False,False,False,False
+1952,Argentina,ARG,Argentina,,False,False,False,False
+1952,Poland,POL,Poland,,False,False,False,False
+1952,Canada,CAN,Canada,,False,False,False,False
+1952,Yugoslavia,,Yugoslavia,,False,False,True,False
+1952,Romania,ROU,Romania,,False,False,False,False
+1952,Brazil,BRA,Brazil,,False,False,False,False
+1952,New Zealand,NZL,New Zealand,,False,False,False,False
+1952,India,IND,India,,False,False,False,False
+1952,Luxembourg,LUX,Luxembourg,,False,False,False,False
+1952,Germany,DEU,Germany,,False,False,False,False
+1952,Netherlands,NLD,Netherlands,,False,False,False,False
+1952,Iran,IRN,Iran,,False,False,False,False
+1952,Chile,CHL,Chile,,False,False,False,False
+1952,Austria,AUT,Austria,,False,False,False,False
+1952,Lebanon,LBN,Lebanon,,False,False,False,False
+1952,Ireland,IRL,Ireland,,False,False,False,False
+1952,Mexico,MEX,Mexico,,False,False,False,False
+1952,Spain,ESP,Spain,,False,False,False,False
+1952,South Korea,KOR,South Korea,,False,False,False,False
+1952,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+1952,Uruguay,URY,Uruguay,,False,False,False,False
+1952,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1952,Egypt,EGY,Egypt,,False,False,False,False
+1952,Portugal,PRT,Portugal,,False,False,False,False
+1952,Venezuela,VEN,Venezuela,,False,False,False,False
+1956,Soviet Union,,Soviet Union,,False,False,True,False
+1956,United States,USA,United States,,False,False,False,False
+1956,Australia,AUS,Australia,,False,False,False,False
+1956,Hungary,HUN,Hungary,,False,False,False,False
+1956,Italy,ITA,Italy,,False,False,False,False
+1956,Sweden,SWE,Sweden,,False,False,False,False
+1956,United Team of Germany,DEU,United Team of Germany,,False,False,True,False
+1956,Great Britain,GBR,Great Britain,,False,False,False,False
+1956,Romania,ROU,Romania,,False,False,False,False
+1956,Japan,JPN,Japan,,False,False,False,False
+1956,France,FRA,France,,False,False,False,False
+1956,Turkey,TUR,Turkey,,False,False,False,False
+1956,Finland,FIN,Finland,,False,False,False,False
+1956,Iran,IRN,Iran,,False,False,False,False
+1956,Canada,CAN,Canada,,False,False,False,False
+1956,New Zealand,NZL,New Zealand,,False,False,False,False
+1956,Poland,POL,Poland,,False,False,False,False
+1956,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1956,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1956,Denmark,DNK,Denmark,,False,False,False,False
+1956,Ireland,IRL,Ireland,,False,False,False,False
+1956,Norway,NOR,Norway,,False,False,False,False
+1956,Mexico,MEX,Mexico,,False,False,False,False
+1956,Brazil,BRA,Brazil,,False,False,False,False
+1956,India,IND,India,,False,False,False,False
+1956,Yugoslavia,,Yugoslavia,,False,False,True,False
+1956,Chile,CHL,Chile,,False,False,False,False
+1956,Belgium,BEL,Belgium,,False,False,False,False
+1956,Argentina,ARG,Argentina,,False,False,False,False
+1956,South Korea,KOR,South Korea,,False,False,False,False
+1956,Iceland,ISL,Iceland,,False,False,False,False
+1956,Pakistan,PAK,Pakistan,,False,False,False,False
+1956,South Africa,ZAF,South Africa,,False,False,False,False
+1956,Austria,AUT,Austria,,False,False,False,False
+1956,Bahamas,BHS,Bahamas,,False,False,False,False
+1956,Greece,GRC,Greece,,False,False,False,False
+1956,Switzerland,CHE,Switzerland,,False,False,False,False
+1956,Uruguay,URY,Uruguay,,False,False,False,False
+1960,Soviet Union,,Soviet Union,,False,False,True,False
+1960,United States,USA,United States,,False,False,False,False
+1960,Italy,ITA,Italy,,False,False,False,False
+1960,United Team of Germany,DEU,United Team of Germany,,False,False,True,False
+1960,Australia,AUS,Australia,,False,False,False,False
+1960,Turkey,TUR,Turkey,,False,False,False,False
+1960,Hungary,HUN,Hungary,,False,False,False,False
+1960,Japan,JPN,Japan,,False,False,False,False
+1960,Poland,POL,Poland,,False,False,False,False
+1960,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1960,Romania,ROU,Romania,,False,False,False,False
+1960,Great Britain,GBR,Great Britain,,False,False,False,False
+1960,Denmark,DNK,Denmark,,False,False,False,False
+1960,New Zealand,NZL,New Zealand,,False,False,False,False
+1960,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1960,Sweden,SWE,Sweden,,False,False,False,False
+1960,Finland,FIN,Finland,,False,False,False,False
+1960,Austria,AUT,Austria,,False,False,False,False
+1960,Yugoslavia,,Yugoslavia,,False,False,True,False
+1960,Pakistan,PAK,Pakistan,,False,False,False,False
+1960,Ethiopia,ETH,Ethiopia,,False,False,False,False
+1960,Greece,GRC,Greece,,False,False,False,False
+1960,Norway,NOR,Norway,,False,False,False,False
+1960,Switzerland,CHE,Switzerland,,False,False,False,False
+1960,France,FRA,France,,False,False,False,False
+1960,Belgium,BEL,Belgium,,False,False,False,False
+1960,Iran,IRN,Iran,,False,False,False,False
+1960,Netherlands,NLD,Netherlands,,False,False,False,False
+1960,South Africa,ZAF,South Africa,,False,False,False,False
+1960,Argentina,ARG,Argentina,,False,False,False,False
+1960,United Arab Republic,EGY,United Arab Republic,,False,False,True,False
+1960,Canada,CAN,Canada,,False,False,False,False
+1960,Formosa,TWN,Formosa,,False,False,False,False
+1960,Ghana,GHA,Ghana,,False,False,False,False
+1960,India,IND,India,,False,False,False,False
+1960,Morocco,MAR,Morocco,,False,False,False,False
+1960,Portugal,PRT,Portugal,,False,False,False,False
+1960,Singapore,SGP,Singapore,,False,False,False,False
+1960,Brazil,BRA,Brazil,,False,False,False,False
+1960,British West Indies,,British West Indies,,False,False,True,False
+1960,Iraq,IRQ,Iraq,,False,False,False,False
+1960,Mexico,MEX,Mexico,,False,False,False,False
+1960,Spain,ESP,Spain,,False,False,False,False
+1960,Venezuela,VEN,Venezuela,,False,False,False,False
+1964,United States,USA,United States,,False,False,False,False
+1964,Soviet Union,,Soviet Union,,False,False,True,False
+1964,Japan,JPN,Japan,,False,False,False,False
+1964,United Team of Germany,DEU,United Team of Germany,,False,False,True,False
+1964,Italy,ITA,Italy,,False,False,False,False
+1964,Hungary,HUN,Hungary,,False,False,False,False
+1964,Poland,POL,Poland,,False,False,False,False
+1964,Australia,AUS,Australia,,False,False,False,False
+1964,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1964,Great Britain,GBR,Great Britain,,False,False,False,False
+1964,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1964,Finland,FIN,Finland,,False,False,False,False
+1964,New Zealand,NZL,New Zealand,,False,False,False,False
+1964,Romania,ROU,Romania,,False,False,False,False
+1964,Netherlands,NLD,Netherlands,,False,False,False,False
+1964,Turkey,TUR,Turkey,,False,False,False,False
+1964,Sweden,SWE,Sweden,,False,False,False,False
+1964,Denmark,DNK,Denmark,,False,False,False,False
+1964,Yugoslavia,,Yugoslavia,,False,False,True,False
+1964,Belgium,BEL,Belgium,,False,False,False,False
+1964,France,FRA,France,,False,False,False,False
+1964,Canada,CAN,Canada,,False,False,False,False
+1964,Switzerland,CHE,Switzerland,,False,False,False,False
+1964,Bahamas,BHS,Bahamas,,False,False,False,False
+1964,Ethiopia,ETH,Ethiopia,,False,False,False,False
+1964,India,IND,India,,False,False,False,False
+1964,South Korea,KOR,South Korea,,False,False,False,False
+1964,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+1964,Tunisia,TUN,Tunisia,,False,False,False,False
+1964,Argentina,ARG,Argentina,,False,False,False,False
+1964,Cuba,CUB,Cuba,,False,False,False,False
+1964,Pakistan,PAK,Pakistan,,False,False,False,False
+1964,Philippines,PHL,Philippines,,False,False,False,False
+1964,Iran,IRN,Iran,,False,False,False,False
+1964,Brazil,BRA,Brazil,,False,False,False,False
+1964,Ghana,GHA,Ghana,,False,False,False,False
+1964,Ireland,IRL,Ireland,,False,False,False,False
+1964,Kenya,KEN,Kenya,,False,False,False,False
+1964,Mexico,MEX,Mexico,,False,False,False,False
+1964,Nigeria,NGA,Nigeria,,False,False,False,False
+1964,Uruguay,URY,Uruguay,,False,False,False,False
+1968,United States,USA,United States,,False,False,False,False
+1968,Soviet Union,,Soviet Union,,False,False,True,False
+1968,Japan,JPN,Japan,,False,False,False,False
+1968,Hungary,HUN,Hungary,,False,False,False,False
+1968,East Germany,DEU,East Germany,,False,False,True,False
+1968,France,FRA,France,,False,False,False,False
+1968,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1968,West Germany,DEU,West Germany,,False,False,True,False
+1968,Australia,AUS,Australia,,False,False,False,False
+1968,Great Britain,GBR,Great Britain,,False,False,False,False
+1968,Poland,POL,Poland,,False,False,False,False
+1968,Romania,ROU,Romania,,False,False,False,False
+1968,Italy,ITA,Italy,,False,False,False,False
+1968,Kenya,KEN,Kenya,,False,False,False,False
+1968,Mexico,MEX,Mexico,,False,False,False,False
+1968,Yugoslavia,,Yugoslavia,,False,False,True,False
+1968,Netherlands,NLD,Netherlands,,False,False,False,False
+1968,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1968,Iran,IRN,Iran,,False,False,False,False
+1968,Sweden,SWE,Sweden,,False,False,False,False
+1968,Turkey,TUR,Turkey,,False,False,False,False
+1968,Denmark,DNK,Denmark,,False,False,False,False
+1968,Canada,CAN,Canada,,False,False,False,False
+1968,Finland,FIN,Finland,,False,False,False,False
+1968,Ethiopia,ETH,Ethiopia,,False,False,False,False
+1968,Norway,NOR,Norway,,False,False,False,False
+1968,New Zealand,NZL,New Zealand,,False,False,False,False
+1968,Tunisia,TUN,Tunisia,,False,False,False,False
+1968,Pakistan,PAK,Pakistan,,False,False,False,False
+1968,Venezuela,VEN,Venezuela,,False,False,False,False
+1968,Cuba,CUB,Cuba,,False,False,False,False
+1968,Austria,AUT,Austria,,False,False,False,False
+1968,Switzerland,CHE,Switzerland,,False,False,False,False
+1968,Mongolia,MNG,Mongolia,,False,False,False,False
+1968,Brazil,BRA,Brazil,,False,False,False,False
+1968,Belgium,BEL,Belgium,,False,False,False,False
+1968,South Korea,KOR,South Korea,,False,False,False,False
+1968,Uganda,UGA,Uganda,,False,False,False,False
+1968,Cameroon,CMR,Cameroon,,False,False,False,False
+1968,Jamaica,JAM,Jamaica,,False,False,False,False
+1968,Argentina,ARG,Argentina,,False,False,False,False
+1968,Greece,GRC,Greece,,False,False,False,False
+1968,India,IND,India,,False,False,False,False
+1968,Taiwan,TWN,Taiwan,,False,False,False,False
+1972,Soviet Union,,Soviet Union,,False,False,True,False
+1972,United States,USA,United States,,False,False,False,False
+1972,East Germany,DEU,East Germany,,False,False,True,False
+1972,West Germany,DEU,West Germany,,False,False,True,False
+1972,Japan,JPN,Japan,,False,False,False,False
+1972,Australia,AUS,Australia,,False,False,False,False
+1972,Poland,POL,Poland,,False,False,False,False
+1972,Hungary,HUN,Hungary,,False,False,False,False
+1972,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1972,Italy,ITA,Italy,,False,False,False,False
+1972,Sweden,SWE,Sweden,,False,False,False,False
+1972,Great Britain,GBR,Great Britain,,False,False,False,False
+1972,Romania,ROU,Romania,,False,False,False,False
+1972,Cuba,CUB,Cuba,,False,False,False,False
+1972,Finland,FIN,Finland,,False,False,False,False
+1972,Netherlands,NLD,Netherlands,,False,False,False,False
+1972,France,FRA,France,,False,False,False,False
+1972,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1972,Kenya,KEN,Kenya,,False,False,False,False
+1972,Yugoslavia,,Yugoslavia,,False,False,True,False
+1972,Norway,NOR,Norway,,False,False,False,False
+1972,North Korea,PRK,North Korea,,False,False,False,False
+1972,New Zealand,NZL,New Zealand,,False,False,False,False
+1972,Uganda,UGA,Uganda,,False,False,False,False
+1972,Denmark,DNK,Denmark,,False,False,False,False
+1972,Switzerland,CHE,Switzerland,,False,False,False,False
+1972,Canada,CAN,Canada,,False,False,False,False
+1972,Iran,IRN,Iran,,False,False,False,False
+1972,Belgium,BEL,Belgium,,False,False,False,False
+1972,Greece,GRC,Greece,,False,False,False,False
+1972,Austria,AUT,Austria,,False,False,False,False
+1972,Colombia,COL,Colombia,,False,False,False,False
+1972,Argentina,ARG,Argentina,,False,False,False,False
+1972,Lebanon,LBN,Lebanon,,False,False,False,False
+1972,Mexico,MEX,Mexico,,False,False,False,False
+1972,Mongolia,MNG,Mongolia,,False,False,False,False
+1972,Pakistan,PAK,Pakistan,,False,False,False,False
+1972,South Korea,KOR,South Korea,,False,False,False,False
+1972,Tunisia,TUN,Tunisia,,False,False,False,False
+1972,Turkey,TUR,Turkey,,False,False,False,False
+1972,Brazil,BRA,Brazil,,False,False,False,False
+1972,Ethiopia,ETH,Ethiopia,,False,False,False,False
+1972,Ghana,GHA,Ghana,,False,False,False,False
+1972,India,IND,India,,False,False,False,False
+1972,Jamaica,JAM,Jamaica,,False,False,False,False
+1972,Niger,NER,Niger,,False,False,False,False
+1972,Nigeria,NGA,Nigeria,,False,False,False,False
+1972,Spain,ESP,Spain,,False,False,False,False
+1976,Soviet Union,,Soviet Union,,False,False,True,False
+1976,East Germany,DEU,East Germany,,False,False,True,False
+1976,United States,USA,United States,,False,False,False,False
+1976,West Germany,DEU,West Germany,,False,False,True,False
+1976,Japan,JPN,Japan,,False,False,False,False
+1976,Poland,POL,Poland,,False,False,False,False
+1976,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1976,Cuba,CUB,Cuba,,False,False,False,False
+1976,Romania,ROU,Romania,,False,False,False,False
+1976,Hungary,HUN,Hungary,,False,False,False,False
+1976,Finland,FIN,Finland,,False,False,False,False
+1976,Sweden,SWE,Sweden,,False,False,False,False
+1976,Great Britain,GBR,Great Britain,,False,False,False,False
+1976,Italy,ITA,Italy,,False,False,False,False
+1976,France,FRA,France,,False,False,False,False
+1976,Yugoslavia,,Yugoslavia,,False,False,True,False
+1976,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1976,New Zealand,NZL,New Zealand,,False,False,False,False
+1976,South Korea,KOR,South Korea,,False,False,False,False
+1976,Switzerland,CHE,Switzerland,,False,False,False,False
+1976,Jamaica,JAM,Jamaica,,False,False,False,False
+1976,North Korea,PRK,North Korea,,False,False,False,False
+1976,Norway,NOR,Norway,,False,False,False,False
+1976,Denmark,DNK,Denmark,,False,False,False,False
+1976,Mexico,MEX,Mexico,,False,False,False,False
+1976,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+1976,Canada,CAN,Canada,,False,False,False,False
+1976,Belgium,BEL,Belgium,,False,False,False,False
+1976,Netherlands,NLD,Netherlands,,False,False,False,False
+1976,Portugal,PRT,Portugal,,False,False,False,False
+1976,Spain,ESP,Spain,,False,False,False,False
+1976,Australia,AUS,Australia,,False,False,False,False
+1976,Iran,IRN,Iran,,False,False,False,False
+1976,Mongolia,MNG,Mongolia,,False,False,False,False
+1976,Venezuela,VEN,Venezuela,,False,False,False,False
+1976,Brazil,BRA,Brazil,,False,False,False,False
+1976,Austria,AUT,Austria,,False,False,False,False
+1976,Bermuda,BMU,Bermuda,,False,False,False,False
+1976,Pakistan,PAK,Pakistan,,False,False,False,False
+1976,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+1976,Thailand,THA,Thailand,,False,False,False,False
+1980,Soviet Union,,Soviet Union,,False,False,True,False
+1980,East Germany,DEU,East Germany,,False,False,True,False
+1980,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1980,Cuba,CUB,Cuba,,False,False,False,False
+1980,Italy,ITA,Italy,,False,False,False,False
+1980,Hungary,HUN,Hungary,,False,False,False,False
+1980,Romania,ROU,Romania,,False,False,False,False
+1980,France,FRA,France,,False,False,False,False
+1980,Great Britain,GBR,Great Britain,,False,False,False,False
+1980,Poland,POL,Poland,,False,False,False,False
+1980,Sweden,SWE,Sweden,,False,False,False,False
+1980,Finland,FIN,Finland,,False,False,False,False
+1980,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1980,Yugoslavia,,Yugoslavia,,False,False,True,False
+1980,Australia,AUS,Australia,,False,False,False,False
+1980,Denmark,DNK,Denmark,,False,False,False,False
+1980,Brazil,BRA,Brazil,,False,False,False,False
+1980,Ethiopia,ETH,Ethiopia,,False,False,False,False
+1980,Switzerland,CHE,Switzerland,,False,False,False,False
+1980,Spain,ESP,Spain,,False,False,False,False
+1980,Austria,AUT,Austria,,False,False,False,False
+1980,Greece,GRC,Greece,,False,False,False,False
+1980,Belgium,BEL,Belgium,,False,False,False,False
+1980,India,IND,India,,False,False,False,False
+1980,Zimbabwe,ZWE,Zimbabwe,,False,False,False,False
+1980,North Korea,PRK,North Korea,,False,False,False,False
+1980,Mongolia,MNG,Mongolia,,False,False,False,False
+1980,Tanzania,TZA,Tanzania,,False,False,False,False
+1980,Mexico,MEX,Mexico,,False,False,False,False
+1980,Netherlands,NLD,Netherlands,,False,False,False,False
+1980,Ireland,IRL,Ireland,,False,False,False,False
+1980,Uganda,UGA,Uganda,,False,False,False,False
+1980,Venezuela,VEN,Venezuela,,False,False,False,False
+1980,Jamaica,JAM,Jamaica,,False,False,False,False
+1980,Guyana,GUY,Guyana,,False,False,False,False
+1980,Lebanon,LBN,Lebanon,,False,False,False,False
+1984,United States,USA,United States,,False,False,False,False
+1984,Romania,ROU,Romania,,False,False,False,False
+1984,West Germany,DEU,West Germany,,False,False,True,False
+1984,China,CHN,China,,False,False,False,False
+1984,Italy,ITA,Italy,,False,False,False,False
+1984,Canada,CAN,Canada,,False,False,False,False
+1984,Japan,JPN,Japan,,False,False,False,False
+1984,New Zealand,NZL,New Zealand,,False,False,False,False
+1984,Yugoslavia,,Yugoslavia,,False,False,True,False
+1984,South Korea,KOR,South Korea,,False,False,False,False
+1984,Great Britain,GBR,Great Britain,,False,False,False,False
+1984,France,FRA,France,,False,False,False,False
+1984,Netherlands,NLD,Netherlands,,False,False,False,False
+1984,Australia,AUS,Australia,,False,False,False,False
+1984,Finland,FIN,Finland,,False,False,False,False
+1984,Sweden,SWE,Sweden,,False,False,False,False
+1984,Mexico,MEX,Mexico,,False,False,False,False
+1984,Morocco,MAR,Morocco,,False,False,False,False
+1984,Brazil,BRA,Brazil,,False,False,False,False
+1984,Spain,ESP,Spain,,False,False,False,False
+1984,Belgium,BEL,Belgium,,False,False,False,False
+1984,Austria,AUT,Austria,,False,False,False,False
+1984,Kenya,KEN,Kenya,,False,False,False,False
+1984,Portugal,PRT,Portugal,,False,False,False,False
+1984,Pakistan,PAK,Pakistan,,False,False,False,False
+1984,Switzerland,CHE,Switzerland,,False,False,False,False
+1984,Denmark,DNK,Denmark,,False,False,False,False
+1984,Jamaica,JAM,Jamaica,,False,False,False,False
+1984,Norway,NOR,Norway,,False,False,False,False
+1984,Greece,GRC,Greece,,False,False,False,False
+1984,Nigeria,NGA,Nigeria,,False,False,False,False
+1984,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+1984,Colombia,COL,Colombia,,False,False,False,False
+1984,Egypt,EGY,Egypt,,False,False,False,False
+1984,Ireland,IRL,Ireland,,False,False,False,False
+1984,Ivory Coast,CIV,Ivory Coast,,False,False,False,False
+1984,Peru,PER,Peru,,False,False,False,False
+1984,Syria,SYR,Syria,,False,False,False,False
+1984,Thailand,THA,Thailand,,False,False,False,False
+1984,Turkey,TUR,Turkey,,False,False,False,False
+1984,Venezuela,VEN,Venezuela,,False,False,False,False
+1984,Algeria,DZA,Algeria,,False,False,False,False
+1984,Cameroon,CMR,Cameroon,,False,False,False,False
+1984,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+1984,Dominican Republic,DOM,Dominican Republic,,False,False,False,False
+1984,Iceland,ISL,Iceland,,False,False,False,False
+1984,Zambia,ZMB,Zambia,,False,False,False,False
+1988,Soviet Union,,Soviet Union,,False,False,True,False
+1988,East Germany,DEU,East Germany,,False,False,True,False
+1988,United States,USA,United States,,False,False,False,False
+1988,South Korea,KOR,South Korea,,False,False,False,False
+1988,West Germany,DEU,West Germany,,False,False,True,False
+1988,Hungary,HUN,Hungary,,False,False,False,False
+1988,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1988,Romania,ROU,Romania,,False,False,False,False
+1988,France,FRA,France,,False,False,False,False
+1988,Italy,ITA,Italy,,False,False,False,False
+1988,China,CHN,China,,False,False,False,False
+1988,Great Britain,GBR,Great Britain,,False,False,False,False
+1988,Kenya,KEN,Kenya,,False,False,False,False
+1988,Japan,JPN,Japan,,False,False,False,False
+1988,Australia,AUS,Australia,,False,False,False,False
+1988,Yugoslavia,,Yugoslavia,,False,False,True,False
+1988,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1988,New Zealand,NZL,New Zealand,,False,False,False,False
+1988,Canada,CAN,Canada,,False,False,False,False
+1988,Poland,POL,Poland,,False,False,False,False
+1988,Norway,NOR,Norway,,False,False,False,False
+1988,Netherlands,NLD,Netherlands,,False,False,False,False
+1988,Denmark,DNK,Denmark,,False,False,False,False
+1988,Brazil,BRA,Brazil,,False,False,False,False
+1988,Finland,FIN,Finland,,False,False,False,False
+1988,Spain,ESP,Spain,,False,False,False,False
+1988,Turkey,TUR,Turkey,,False,False,False,False
+1988,Morocco,MAR,Morocco,,False,False,False,False
+1988,Austria,AUT,Austria,,False,False,False,False
+1988,Portugal,PRT,Portugal,,False,False,False,False
+1988,Suriname,SUR,Suriname,,False,False,False,False
+1988,Sweden,SWE,Sweden,,False,False,False,False
+1988,Switzerland,CHE,Switzerland,,False,False,False,False
+1988,Jamaica,JAM,Jamaica,,False,False,False,False
+1988,Argentina,ARG,Argentina,,False,False,False,False
+1988,Chile,CHL,Chile,,False,False,False,False
+1988,Costa Rica,CRI,Costa Rica,,False,False,False,False
+1988,Indonesia,IDN,Indonesia,,False,False,False,False
+1988,Iran,IRN,Iran,,False,False,False,False
+1988,Netherlands Antilles,,Netherlands Antilles,,False,False,False,False
+1988,Peru,PER,Peru,,False,False,False,False
+1988,Senegal,SEN,Senegal,,False,False,False,False
+1988,Virgin Islands,VIR,Virgin Islands,,False,False,False,False
+1988,Belgium,BEL,Belgium,,False,False,False,False
+1988,Mexico,MEX,Mexico,,False,False,False,False
+1988,Colombia,COL,Colombia,,False,False,False,False
+1988,Djibouti,DJI,Djibouti,,False,False,False,False
+1988,Greece,GRC,Greece,,False,False,False,False
+1988,Mongolia,MNG,Mongolia,,False,False,False,False
+1988,Pakistan,PAK,Pakistan,,False,False,False,False
+1988,Philippines,PHL,Philippines,,False,False,False,False
+1988,Thailand,THA,Thailand,,False,False,False,False
+1992,Unified Team,,Unified Team,,False,False,True,False
+1992,United States,USA,United States,,False,False,False,False
+1992,Germany,DEU,Germany,,False,False,False,False
+1992,China,CHN,China,,False,False,False,False
+1992,Cuba,CUB,Cuba,,False,False,False,False
+1992,Spain,ESP,Spain,,False,False,False,False
+1992,South Korea,KOR,South Korea,,False,False,False,False
+1992,Hungary,HUN,Hungary,,False,False,False,False
+1992,France,FRA,France,,False,False,False,False
+1992,Australia,AUS,Australia,,False,False,False,False
+1992,Canada,CAN,Canada,,False,False,False,False
+1992,Italy,ITA,Italy,,False,False,False,False
+1992,Great Britain,GBR,Great Britain,,False,False,False,False
+1992,Romania,ROU,Romania,,False,False,False,False
+1992,Czechoslovakia,,Czechoslovakia,,False,False,True,False
+1992,North Korea,PRK,North Korea,,False,False,False,False
+1992,Japan,JPN,Japan,,False,False,False,False
+1992,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1992,Poland,POL,Poland,,False,False,False,False
+1992,Netherlands,NLD,Netherlands,,False,False,False,False
+1992,Kenya,KEN,Kenya,,False,False,False,False
+1992,Norway,NOR,Norway,,False,False,False,False
+1992,Turkey,TUR,Turkey,,False,False,False,False
+1992,Indonesia,IDN,Indonesia,,False,False,False,False
+1992,Brazil,BRA,Brazil,,False,False,False,False
+1992,Greece,GRC,Greece,,False,False,False,False
+1992,Sweden,SWE,Sweden,,False,False,False,False
+1992,New Zealand,NZL,New Zealand,,False,False,False,False
+1992,Finland,FIN,Finland,,False,False,False,False
+1992,Denmark,DNK,Denmark,,False,False,False,False
+1992,Morocco,MAR,Morocco,,False,False,False,False
+1992,Ireland,IRL,Ireland,,False,False,False,False
+1992,Ethiopia,ETH,Ethiopia,,False,False,False,False
+1992,Algeria,DZA,Algeria,,False,False,False,False
+1992,Estonia,EST,Estonia,,False,False,False,False
+1992,Lithuania,LTU,Lithuania,,False,False,False,False
+1992,Switzerland,CHE,Switzerland,,False,False,False,False
+1992,Jamaica,JAM,Jamaica,,False,False,False,False
+1992,Nigeria,NGA,Nigeria,,False,False,False,False
+1992,Latvia,LVA,Latvia,,False,False,False,False
+1992,Austria,AUT,Austria,,False,False,False,False
+1992,Namibia,NAM,Namibia,,False,False,False,False
+1992,South Africa,ZAF,South Africa,,False,False,False,False
+1992,Belgium,BEL,Belgium,,False,False,False,False
+1992,Croatia,HRV,Croatia,,False,False,False,False
+1992,Independent Olympic Participants,,Independent Olympic Participants,,False,False,True,False
+1992,Iran,IRN,Iran,,False,False,False,False
+1992,Israel,ISR,Israel,,False,False,False,False
+1992,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+1992,Mexico,MEX,Mexico,,False,False,False,False
+1992,Peru,PER,Peru,,False,False,False,False
+1992,Mongolia,MNG,Mongolia,,False,False,False,False
+1992,Slovenia,SVN,Slovenia,,False,False,False,False
+1992,Argentina,ARG,Argentina,,False,False,False,False
+1992,Bahamas,BHS,Bahamas,,False,False,False,False
+1992,Colombia,COL,Colombia,,False,False,False,False
+1992,Ghana,GHA,Ghana,,False,False,False,False
+1992,Malaysia,MYS,Malaysia,,False,False,False,False
+1992,Pakistan,PAK,Pakistan,,False,False,False,False
+1992,Philippines,PHL,Philippines,,False,False,False,False
+1992,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+1992,Qatar,QAT,Qatar,,False,False,False,False
+1992,Suriname,SUR,Suriname,,False,False,False,False
+1992,Thailand,THA,Thailand,,False,False,False,False
+1996,United States,USA,United States,,False,False,False,False
+1996,Russia,RUS,Russia,,False,False,False,False
+1996,Germany,DEU,Germany,,False,False,False,False
+1996,China,CHN,China,,False,False,False,False
+1996,France,FRA,France,,False,False,False,False
+1996,Italy,ITA,Italy,,False,False,False,False
+1996,Australia,AUS,Australia,,False,False,False,False
+1996,Cuba,CUB,Cuba,,False,False,False,False
+1996,Ukraine,UKR,Ukraine,,False,False,False,False
+1996,South Korea,KOR,South Korea,,False,False,False,False
+1996,Poland,POL,Poland,,False,False,False,False
+1996,Hungary,HUN,Hungary,,False,False,False,False
+1996,Spain,ESP,Spain,,False,False,False,False
+1996,Romania,ROU,Romania,,False,False,False,False
+1996,Netherlands,NLD,Netherlands,,False,False,False,False
+1996,Greece,GRC,Greece,,False,False,False,False
+1996,Czech Republic,CZE,Czech Republic,,False,False,False,False
+1996,Switzerland,CHE,Switzerland,,False,False,False,False
+1996,Denmark,DNK,Denmark,,False,False,False,False
+1996,Turkey,TUR,Turkey,,False,False,False,False
+1996,Canada,CAN,Canada,,False,False,False,False
+1996,Bulgaria,BGR,Bulgaria,,False,False,False,False
+1996,Japan,JPN,Japan,,False,False,False,False
+1996,Kazakhstan,KAZ,Kazakhstan,,False,False,False,False
+1996,Brazil,BRA,Brazil,,False,False,False,False
+1996,New Zealand,NZL,New Zealand,,False,False,False,False
+1996,South Africa,ZAF,South Africa,,False,False,False,False
+1996,Ireland,IRL,Ireland,,False,False,False,False
+1996,Sweden,SWE,Sweden,,False,False,False,False
+1996,Norway,NOR,Norway,,False,False,False,False
+1996,Belgium,BEL,Belgium,,False,False,False,False
+1996,Nigeria,NGA,Nigeria,,False,False,False,False
+1996,North Korea,PRK,North Korea,,False,False,False,False
+1996,Algeria,DZA,Algeria,,False,False,False,False
+1996,Ethiopia,ETH,Ethiopia,,False,False,False,False
+1996,Great Britain,GBR,Great Britain,,False,False,False,False
+1996,Belarus,BLR,Belarus,,False,False,False,False
+1996,Kenya,KEN,Kenya,,False,False,False,False
+1996,Jamaica,JAM,Jamaica,,False,False,False,False
+1996,Finland,FIN,Finland,,False,False,False,False
+1996,FR Yugoslavia,,FR Yugoslavia,,False,False,True,False
+1996,Indonesia,IDN,Indonesia,,False,False,False,False
+1996,Iran,IRN,Iran,,False,False,False,False
+1996,Slovakia,SVK,Slovakia,,False,False,False,False
+1996,Armenia,ARM,Armenia,,False,False,False,False
+1996,Croatia,HRV,Croatia,,False,False,False,False
+1996,Portugal,PRT,Portugal,,False,False,False,False
+1996,Thailand,THA,Thailand,,False,False,False,False
+1996,Burundi,BDI,Burundi,,False,False,False,False
+1996,Costa Rica,CRI,Costa Rica,,False,False,False,False
+1996,Ecuador,ECU,Ecuador,,False,False,False,False
+1996,Hong Kong,HKG,Hong Kong,,False,False,False,False
+1996,Syria,SYR,Syria,,False,False,False,False
+1996,Argentina,ARG,Argentina,,False,False,False,False
+1996,Namibia,NAM,Namibia,,False,False,False,False
+1996,Slovenia,SVN,Slovenia,,False,False,False,False
+1996,Austria,AUT,Austria,,False,False,False,False
+1996,Malaysia,MYS,Malaysia,,False,False,False,False
+1996,Moldova,MDA,Moldova,,False,False,False,False
+1996,Uzbekistan,UZB,Uzbekistan,,False,False,False,False
+1996,Azerbaijan,AZE,Azerbaijan,,False,False,False,False
+1996,Bahamas,BHS,Bahamas,,False,False,False,False
+1996,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+1996,Latvia,LVA,Latvia,,False,False,False,False
+1996,Philippines,PHL,Philippines,,False,False,False,False
+1996,Tonga,TON,Tonga,,False,False,False,False
+1996,Zambia,ZMB,Zambia,,False,False,False,False
+1996,Georgia,GEO,Georgia,,False,False,False,False
+1996,Morocco,MAR,Morocco,,False,False,False,False
+1996,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+1996,India,IND,India,,False,False,False,False
+1996,Israel,ISR,Israel,,False,False,False,False
+1996,Lithuania,LTU,Lithuania,,False,False,False,False
+1996,Mexico,MEX,Mexico,,False,False,False,False
+1996,Mongolia,MNG,Mongolia,,False,False,False,False
+1996,Mozambique,MOZ,Mozambique,,False,False,False,False
+1996,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+1996,Tunisia,TUN,Tunisia,,False,False,False,False
+1996,Uganda,UGA,Uganda,,False,False,False,False
+2000,United States,USA,United States,,False,False,False,False
+2000,Russia,RUS,Russia,,False,False,False,False
+2000,China,CHN,China,,False,False,False,False
+2000,Australia,AUS,Australia,,False,False,False,False
+2000,Germany,DEU,Germany,,False,False,False,False
+2000,France,FRA,France,,False,False,False,False
+2000,Italy,ITA,Italy,,False,False,False,False
+2000,Netherlands,NLD,Netherlands,,False,False,False,False
+2000,Cuba,CUB,Cuba,,False,False,False,False
+2000,Great Britain,GBR,Great Britain,,False,False,False,False
+2000,Romania,ROU,Romania,,False,False,False,False
+2000,South Korea,KOR,South Korea,,False,False,False,False
+2000,Hungary,HUN,Hungary,,False,False,False,False
+2000,Poland,POL,Poland,,False,False,False,False
+2000,Japan,JPN,Japan,,False,False,False,False
+2000,Bulgaria,BGR,Bulgaria,,False,False,False,False
+2000,Greece,GRC,Greece,,False,False,False,False
+2000,Sweden,SWE,Sweden,,False,False,False,False
+2000,Norway,NOR,Norway,,False,False,False,False
+2000,Ethiopia,ETH,Ethiopia,,False,False,False,False
+2000,Ukraine,UKR,Ukraine,,False,False,False,False
+2000,Kazakhstan,KAZ,Kazakhstan,,False,False,False,False
+2000,Belarus,BLR,Belarus,,False,False,False,False
+2000,Canada,CAN,Canada,,False,False,False,False
+2000,Spain,ESP,Spain,,False,False,False,False
+2000,Turkey,TUR,Turkey,,False,False,False,False
+2000,Iran,IRN,Iran,,False,False,False,False
+2000,Czech Republic,CZE,Czech Republic,,False,False,False,False
+2000,Kenya,KEN,Kenya,,False,False,False,False
+2000,Denmark,DNK,Denmark,,False,False,False,False
+2000,Finland,FIN,Finland,,False,False,False,False
+2000,Austria,AUT,Austria,,False,False,False,False
+2000,Lithuania,LTU,Lithuania,,False,False,False,False
+2000,Azerbaijan,AZE,Azerbaijan,,False,False,False,False
+2000,Bahamas,BHS,Bahamas,,False,False,False,False
+2000,Slovenia,SVN,Slovenia,,False,False,False,False
+2000,Switzerland,CHE,Switzerland,,False,False,False,False
+2000,Indonesia,IDN,Indonesia,,False,False,False,False
+2000,Slovakia,SVK,Slovakia,,False,False,False,False
+2000,Mexico,MEX,Mexico,,False,False,False,False
+2000,Nigeria,NGA,Nigeria,,False,False,False,False
+2000,Algeria,DZA,Algeria,,False,False,False,False
+2000,Uzbekistan,UZB,Uzbekistan,,False,False,False,False
+2000,FR Yugoslavia,,FR Yugoslavia,,False,False,True,False
+2000,Latvia,LVA,Latvia,,False,False,False,False
+2000,New Zealand,NZL,New Zealand,,False,False,False,False
+2000,Estonia,EST,Estonia,,False,False,False,False
+2000,Thailand,THA,Thailand,,False,False,False,False
+2000,Croatia,HRV,Croatia,,False,False,False,False
+2000,Cameroon,CMR,Cameroon,,False,False,False,False
+2000,Colombia,COL,Colombia,,False,False,False,False
+2000,Mozambique,MOZ,Mozambique,,False,False,False,False
+2000,Brazil,BRA,Brazil,,False,False,False,False
+2000,Jamaica,JAM,Jamaica,,False,False,False,False
+2000,Belgium,BEL,Belgium,,False,False,False,False
+2000,South Africa,ZAF,South Africa,,False,False,False,False
+2000,Argentina,ARG,Argentina,,False,False,False,False
+2000,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+2000,Morocco,MAR,Morocco,,False,False,False,False
+2000,North Korea,PRK,North Korea,,False,False,False,False
+2000,Moldova,MDA,Moldova,,False,False,False,False
+2000,Saudi Arabia,SAU,Saudi Arabia,,False,False,False,False
+2000,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+2000,Ireland,IRL,Ireland,,False,False,False,False
+2000,Sri Lanka,LKA,Sri Lanka,,False,False,False,False
+2000,Uruguay,URY,Uruguay,,False,False,False,False
+2000,Vietnam,VNM,Vietnam,,False,False,False,False
+2000,Georgia,GEO,Georgia,,False,False,False,False
+2000,Costa Rica,CRI,Costa Rica,,False,False,False,False
+2000,Portugal,PRT,Portugal,,False,False,False,False
+2000,Armenia,ARM,Armenia,,False,False,False,False
+2000,Barbados,BRB,Barbados,,False,False,False,False
+2000,Chile,CHL,Chile,,False,False,False,False
+2000,Iceland,ISL,Iceland,,False,False,False,False
+2000,India,IND,India,,False,False,False,False
+2000,Israel,ISR,Israel,,False,False,False,False
+2000,Kuwait,KWT,Kuwait,,False,False,False,False
+2000,Kyrgyzstan,KGZ,Kyrgyzstan,,False,False,False,False
+2000,Macedonia,MKD,Macedonia,,False,False,False,False
+2000,Qatar,QAT,Qatar,,False,False,False,False
+2004,United States,USA,United States,,False,False,False,False
+2004,China,CHN,China,,False,False,False,False
+2004,Russia,RUS,Russia,,False,False,False,False
+2004,Australia,AUS,Australia,,False,False,False,False
+2004,Japan,JPN,Japan,,False,False,False,False
+2004,Germany,DEU,Germany,,False,False,False,False
+2004,France,FRA,France,,False,False,False,False
+2004,Italy,ITA,Italy,,False,False,False,False
+2004,South Korea,KOR,South Korea,,False,False,False,False
+2004,Great Britain,GBR,Great Britain,,False,False,False,False
+2004,Cuba,CUB,Cuba,,False,False,False,False
+2004,Hungary,HUN,Hungary,,False,False,False,False
+2004,Ukraine,UKR,Ukraine,,False,False,False,False
+2004,Romania,ROU,Romania,,False,False,False,False
+2004,Greece,GRC,Greece,,False,False,False,False
+2004,Brazil,BRA,Brazil,,False,False,False,False
+2004,Norway,NOR,Norway,,False,False,False,False
+2004,Netherlands,NLD,Netherlands,,False,False,False,False
+2004,Sweden,SWE,Sweden,,False,False,False,False
+2004,Spain,ESP,Spain,,False,False,False,False
+2004,Canada,CAN,Canada,,False,False,False,False
+2004,Turkey,TUR,Turkey,,False,False,False,False
+2004,Poland,POL,Poland,,False,False,False,False
+2004,New Zealand,NZL,New Zealand,,False,False,False,False
+2004,Thailand,THA,Thailand,,False,False,False,False
+2004,Belarus,BLR,Belarus,,False,False,False,False
+2004,Austria,AUT,Austria,,False,False,False,False
+2004,Ethiopia,ETH,Ethiopia,,False,False,False,False
+2004,Iran,IRN,Iran,,False,False,False,False
+2004,Slovakia,SVK,Slovakia,,False,False,False,False
+2004,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+2004,Georgia,GEO,Georgia,,False,False,False,False
+2004,Bulgaria,BGR,Bulgaria,,False,False,False,False
+2004,Denmark,DNK,Denmark,,False,False,False,False
+2004,Jamaica,JAM,Jamaica,,False,False,False,False
+2004,Uzbekistan,UZB,Uzbekistan,,False,False,False,False
+2004,Morocco,MAR,Morocco,,False,False,False,False
+2004,Argentina,ARG,Argentina,,False,False,False,False
+2004,Chile,CHL,Chile,,False,False,False,False
+2004,Kazakhstan,KAZ,Kazakhstan,,False,False,False,False
+2004,Kenya,KEN,Kenya,,False,False,False,False
+2004,Czech Republic,CZE,Czech Republic,,False,False,False,False
+2004,South Africa,ZAF,South Africa,,False,False,False,False
+2004,Croatia,HRV,Croatia,,False,False,False,False
+2004,Lithuania,LTU,Lithuania,,False,False,False,False
+2004,Egypt,EGY,Egypt,,False,False,False,False
+2004,Switzerland,CHE,Switzerland,,False,False,False,False
+2004,Indonesia,IDN,Indonesia,,False,False,False,False
+2004,Zimbabwe,ZWE,Zimbabwe,,False,False,False,False
+2004,Azerbaijan,AZE,Azerbaijan,,False,False,False,False
+2004,Belgium,BEL,Belgium,,False,False,False,False
+2004,Bahamas,BHS,Bahamas,,False,False,False,False
+2004,Israel,ISR,Israel,,False,False,False,False
+2004,Cameroon,CMR,Cameroon,,False,False,False,False
+2004,Dominican Republic,DOM,Dominican Republic,,False,False,False,False
+2004,United Arab Emirates,ARE,United Arab Emirates,,False,False,False,False
+2004,North Korea,PRK,North Korea,,False,False,False,False
+2004,Latvia,LVA,Latvia,,False,False,False,False
+2004,Mexico,MEX,Mexico,,False,False,False,False
+2004,Portugal,PRT,Portugal,,False,False,False,False
+2004,Finland,FIN,Finland,,False,False,False,False
+2004,Serbia and Montenegro,,Serbia and Montenegro,,False,False,True,False
+2004,Slovenia,SVN,Slovenia,,False,False,False,False
+2004,Estonia,EST,Estonia,,False,False,False,False
+2004,Hong Kong,HKG,Hong Kong,,False,False,False,False
+2004,India,IND,India,,False,False,False,False
+2004,Paraguay,PRY,Paraguay,,False,False,False,False
+2004,Colombia,COL,Colombia,,False,False,False,False
+2004,Nigeria,NGA,Nigeria,,False,False,False,False
+2004,Venezuela,VEN,Venezuela,,False,False,False,False
+2004,Eritrea,ERI,Eritrea,,False,False,False,False
+2004,Mongolia,MNG,Mongolia,,False,False,False,False
+2004,Syria,SYR,Syria,,False,False,False,False
+2004,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+2008,China,CHN,China,,False,False,False,False
+2008,United States,USA,United States,,False,False,False,False
+2008,Russia,RUS,Russia,,False,False,False,False
+2008,Great Britain,GBR,Great Britain,,False,False,False,False
+2008,Germany,DEU,Germany,,False,False,False,False
+2008,Australia,AUS,Australia,,False,False,False,False
+2008,South Korea,KOR,South Korea,,False,False,False,False
+2008,Japan,JPN,Japan,,False,False,False,False
+2008,Italy,ITA,Italy,,False,False,False,False
+2008,France,FRA,France,,False,False,False,False
+2008,Netherlands,NLD,Netherlands,,False,False,False,False
+2008,Ukraine,UKR,Ukraine,,False,False,False,False
+2008,Kenya,KEN,Kenya,,False,False,False,False
+2008,Spain,ESP,Spain,,False,False,False,False
+2008,Jamaica,JAM,Jamaica,,False,False,False,False
+2008,Poland,POL,Poland,,False,False,False,False
+2008,Ethiopia,ETH,Ethiopia,,False,False,False,False
+2008,Romania,ROU,Romania,,False,False,False,False
+2008,Cuba,CUB,Cuba,,False,False,False,False
+2008,Canada,CAN,Canada,,False,False,False,False
+2008,Hungary,HUN,Hungary,,False,False,False,False
+2008,Norway,NOR,Norway,,False,False,False,False
+2008,Brazil,BRA,Brazil,,False,False,False,False
+2008,Belarus,BLR,Belarus,,False,False,False,False
+2008,Czech Republic,CZE,Czech Republic,,False,False,False,False
+2008,Slovakia,SVK,Slovakia,,False,False,False,False
+2008,New Zealand,NZL,New Zealand,,False,False,False,False
+2008,Georgia,GEO,Georgia,,False,False,False,False
+2008,Kazakhstan,KAZ,Kazakhstan,,False,False,False,False
+2008,Denmark,DNK,Denmark,,False,False,False,False
+2008,North Korea,PRK,North Korea,,False,False,False,False
+2008,Thailand,THA,Thailand,,False,False,False,False
+2008,Mongolia,MNG,Mongolia,,False,False,False,False
+2008,Switzerland,CHE,Switzerland,,False,False,False,False
+2008,Argentina,ARG,Argentina,,False,False,False,False
+2008,Mexico,MEX,Mexico,,False,False,False,False
+2008,Belgium,BEL,Belgium,,False,False,False,False
+2008,Zimbabwe,ZWE,Zimbabwe,,False,False,False,False
+2008,Slovenia,SVN,Slovenia,,False,False,False,False
+2008,Azerbaijan,AZE,Azerbaijan,,False,False,False,False
+2008,Indonesia,IDN,Indonesia,,False,False,False,False
+2008,Bulgaria,BGR,Bulgaria,,False,False,False,False
+2008,Turkey,TUR,Turkey,,False,False,False,False
+2008,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+2008,Finland,FIN,Finland,,False,False,False,False
+2008,Latvia,LVA,Latvia,,False,False,False,False
+2008,Dominican Republic,DOM,Dominican Republic,,False,False,False,False
+2008,Estonia,EST,Estonia,,False,False,False,False
+2008,Portugal,PRT,Portugal,,False,False,False,False
+2008,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+2008,India,IND,India,,False,False,False,False
+2008,Iran,IRN,Iran,,False,False,False,False
+2008,Cameroon,CMR,Cameroon,,False,False,False,False
+2008,Panama,PAN,Panama,,False,False,False,False
+2008,Tunisia,TUN,Tunisia,,False,False,False,False
+2008,Sweden,SWE,Sweden,,False,False,False,False
+2008,Lithuania,LTU,Lithuania,,False,False,False,False
+2008,Nigeria,NGA,Nigeria,,False,False,False,False
+2008,Croatia,HRV,Croatia,,False,False,False,False
+2008,Colombia,COL,Colombia,,False,False,False,False
+2008,Greece,GRC,Greece,,False,False,False,False
+2008,Armenia,ARM,Armenia,,False,False,False,False
+2008,Uzbekistan,UZB,Uzbekistan,,False,False,False,False
+2008,Austria,AUT,Austria,,False,False,False,False
+2008,Ireland,IRL,Ireland,,False,False,False,False
+2008,Kyrgyzstan,KGZ,Kyrgyzstan,,False,False,False,False
+2008,Serbia,SRB,Serbia,,False,False,False,False
+2008,Algeria,DZA,Algeria,,False,False,False,False
+2008,Bahamas,BHS,Bahamas,,False,False,False,False
+2008,Morocco,MAR,Morocco,,False,False,False,False
+2008,Tajikistan,TJK,Tajikistan,,False,False,False,False
+2008,Chile,CHL,Chile,,False,False,False,False
+2008,Ecuador,ECU,Ecuador,,False,False,False,False
+2008,Iceland,ISL,Iceland,,False,False,False,False
+2008,Malaysia,MYS,Malaysia,,False,False,False,False
+2008,Samoa,WSM,Samoa,,False,False,False,False
+2008,Singapore,SGP,Singapore,,False,False,False,False
+2008,South Africa,ZAF,South Africa,,False,False,False,False
+2008,Sudan,SDN,Sudan,,False,False,False,False
+2008,Vietnam,VNM,Vietnam,,False,False,False,False
+2008,Egypt,EGY,Egypt,,False,False,False,False
+2008,Afghanistan,AFG,Afghanistan,,False,False,False,False
+2008,Israel,ISR,Israel,,False,False,False,False
+2008,Mauritius,MUS,Mauritius,,False,False,False,False
+2008,Moldova,MDA,Moldova,,False,False,False,False
+2008,Togo,TGO,Togo,,False,False,False,False
+2008,Venezuela,VEN,Venezuela,,False,False,False,False
+2012,United States,USA,United States,,False,False,False,False
+2012,China,CHN,China,,False,False,False,False
+2012,Great Britain,GBR,Great Britain,,False,False,False,False
+2012,Russia,RUS,Russia,,False,False,False,False
+2012,South Korea,KOR,South Korea,,False,False,False,False
+2012,Germany,DEU,Germany,,False,False,False,False
+2012,France,FRA,France,,False,False,False,False
+2012,Australia,AUS,Australia,,False,False,False,False
+2012,Italy,ITA,Italy,,False,False,False,False
+2012,Hungary,HUN,Hungary,,False,False,False,False
+2012,Japan,JPN,Japan,,False,False,False,False
+2012,Iran,IRN,Iran,,False,False,False,False
+2012,Netherlands,NLD,Netherlands,,False,False,False,False
+2012,New Zealand,NZL,New Zealand,,False,False,False,False
+2012,Ukraine,UKR,Ukraine,,False,False,False,False
+2012,Cuba,CUB,Cuba,,False,False,False,False
+2012,Spain,ESP,Spain,,False,False,False,False
+2012,Jamaica,JAM,Jamaica,,False,False,False,False
+2012,Czech Republic,CZE,Czech Republic,,False,False,False,False
+2012,South Africa,ZAF,South Africa,,False,False,False,False
+2012,North Korea,PRK,North Korea,,False,False,False,False
+2012,Brazil,BRA,Brazil,,False,False,False,False
+2012,Ethiopia,ETH,Ethiopia,,False,False,False,False
+2012,Kazakhstan,KAZ,Kazakhstan,,False,False,False,False
+2012,Poland,POL,Poland,,False,False,False,False
+2012,Croatia,HRV,Croatia,,False,False,False,False
+2012,Canada,CAN,Canada,,False,False,False,False
+2012,Kenya,KEN,Kenya,,False,False,False,False
+2012,Belarus,BLR,Belarus,,False,False,False,False
+2012,Denmark,DNK,Denmark,,False,False,False,False
+2012,Romania,ROU,Romania,,False,False,False,False
+2012,Azerbaijan,AZE,Azerbaijan,,False,False,False,False
+2012,Switzerland,CHE,Switzerland,,False,False,False,False
+2012,Norway,NOR,Norway,,False,False,False,False
+2012,Lithuania,LTU,Lithuania,,False,False,False,False
+2012,Tunisia,TUN,Tunisia,,False,False,False,False
+2012,Sweden,SWE,Sweden,,False,False,False,False
+2012,Colombia,COL,Colombia,,False,False,False,False
+2012,Mexico,MEX,Mexico,,False,False,False,False
+2012,Georgia,GEO,Georgia,,False,False,False,False
+2012,Ireland,IRL,Ireland,,False,False,False,False
+2012,Argentina,ARG,Argentina,,False,False,False,False
+2012,Serbia,SRB,Serbia,,False,False,False,False
+2012,Slovenia,SVN,Slovenia,,False,False,False,False
+2012,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+2012,Turkey,TUR,Turkey,,False,False,False,False
+2012,Dominican Republic,DOM,Dominican Republic,,False,False,False,False
+2012,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+2012,Latvia,LVA,Latvia,,False,False,False,False
+2012,Algeria,DZA,Algeria,,False,False,False,False
+2012,Bahamas,BHS,Bahamas,,False,False,False,False
+2012,Bahrain,BHR,Bahrain,,False,False,False,False
+2012,Grenada,GRD,Grenada,,False,False,False,False
+2012,Uganda,UGA,Uganda,,False,False,False,False
+2012,Venezuela,VEN,Venezuela,,False,False,False,False
+2012,Egypt,EGY,Egypt,,False,False,False,False
+2012,India,IND,India,,False,False,False,False
+2012,Mongolia,MNG,Mongolia,,False,False,False,False
+2012,Thailand,THA,Thailand,,False,False,False,False
+2012,Bulgaria,BGR,Bulgaria,,False,False,False,False
+2012,Finland,FIN,Finland,,False,False,False,False
+2012,Indonesia,IDN,Indonesia,,False,False,False,False
+2012,Slovakia,SVK,Slovakia,,False,False,False,False
+2012,Belgium,BEL,Belgium,,False,False,False,False
+2012,Armenia,ARM,Armenia,,False,False,False,False
+2012,Estonia,EST,Estonia,,False,False,False,False
+2012,Malaysia,MYS,Malaysia,,False,False,False,False
+2012,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+2012,Qatar,QAT,Qatar,,False,False,False,False
+2012,Botswana,BWA,Botswana,,False,False,False,False
+2012,Cyprus,CYP,Cyprus,,False,False,False,False
+2012,Gabon,GAB,Gabon,,False,False,False,False
+2012,Guatemala,GTM,Guatemala,,False,False,False,False
+2012,Montenegro,MNE,Montenegro,,False,False,False,False
+2012,Portugal,PRT,Portugal,,False,False,False,False
+2012,Uzbekistan,UZB,Uzbekistan,,False,False,False,False
+2012,Greece,GRC,Greece,,False,False,False,False
+2012,Singapore,SGP,Singapore,,False,False,False,False
+2012,Afghanistan,AFG,Afghanistan,,False,False,False,False
+2012,Cameroon,CMR,Cameroon,,False,False,False,False
+2012,Hong Kong,HKG,Hong Kong,,False,False,False,False
+2012,Kuwait,KWT,Kuwait,,False,False,False,False
+2012,Morocco,MAR,Morocco,,False,False,False,False
+2012,Saudi Arabia,SAU,Saudi Arabia,,False,False,False,False
+2012,Tajikistan,TJK,Tajikistan,,False,False,False,False
+2012,Vietnam,VNM,Vietnam,,False,False,False,False
+2016,United States,USA,United States,,False,False,False,False
+2016,Great Britain,GBR,Great Britain,,False,False,False,False
+2016,China,CHN,China,,False,False,False,False
+2016,Russia,RUS,Russia,,False,False,False,False
+2016,Germany,DEU,Germany,,False,False,False,False
+2016,Japan,JPN,Japan,,False,False,False,False
+2016,France,FRA,France,,False,False,False,False
+2016,South Korea,KOR,South Korea,,False,False,False,False
+2016,Italy,ITA,Italy,,False,False,False,False
+2016,Australia,AUS,Australia,,False,False,False,False
+2016,Netherlands,NLD,Netherlands,,False,False,False,False
+2016,Hungary,HUN,Hungary,,False,False,False,False
+2016,Brazil,BRA,Brazil,,False,False,False,False
+2016,Spain,ESP,Spain,,False,False,False,False
+2016,Kenya,KEN,Kenya,,False,False,False,False
+2016,Jamaica,JAM,Jamaica,,False,False,False,False
+2016,Croatia,HRV,Croatia,,False,False,False,False
+2016,Cuba,CUB,Cuba,,False,False,False,False
+2016,New Zealand,NZL,New Zealand,,False,False,False,False
+2016,Canada,CAN,Canada,,False,False,False,False
+2016,Uzbekistan,UZB,Uzbekistan,,False,False,False,False
+2016,Colombia,COL,Colombia,,False,False,False,False
+2016,Switzerland,CHE,Switzerland,,False,False,False,False
+2016,Iran,IRN,Iran,,False,False,False,False
+2016,Greece,GRC,Greece,,False,False,False,False
+2016,Argentina,ARG,Argentina,,False,False,False,False
+2016,Denmark,DNK,Denmark,,False,False,False,False
+2016,Sweden,SWE,Sweden,,False,False,False,False
+2016,South Africa,ZAF,South Africa,,False,False,False,False
+2016,Kazakhstan,KAZ,Kazakhstan,,False,False,False,False
+2016,Ukraine,UKR,Ukraine,,False,False,False,False
+2016,Serbia,SRB,Serbia,,False,False,False,False
+2016,Poland,POL,Poland,,False,False,False,False
+2016,North Korea,PRK,North Korea,,False,False,False,False
+2016,Belgium,BEL,Belgium,,False,False,False,False
+2016,Thailand,THA,Thailand,,False,False,False,False
+2016,Slovakia,SVK,Slovakia,,False,False,False,False
+2016,Georgia,GEO,Georgia,,False,False,False,False
+2016,Azerbaijan,AZE,Azerbaijan,,False,False,False,False
+2016,Belarus,BLR,Belarus,,False,False,False,False
+2016,Turkey,TUR,Turkey,,False,False,False,False
+2016,Armenia,ARM,Armenia,,False,False,False,False
+2016,Czech Republic,CZE,Czech Republic,,False,False,False,False
+2016,Ethiopia,ETH,Ethiopia,,False,False,False,False
+2016,Slovenia,SVN,Slovenia,,False,False,False,False
+2016,Indonesia,IDN,Indonesia,,False,False,False,False
+2016,Romania,ROU,Romania,,False,False,False,False
+2016,Bahrain,BHR,Bahrain,,False,False,False,False
+2016,Vietnam,VNM,Vietnam,,False,False,False,False
+2016,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+2016,Bahamas,BHS,Bahamas,,False,False,False,False
+2016,Independent Olympic Athletes,,Independent Olympic Athletes,,False,False,True,False
+2016,Ivory Coast,CIV,Ivory Coast,,False,False,False,False
+2016,Fiji,FJI,Fiji,,False,False,False,False
+2016,Jordan,JOR,Jordan,,False,False,False,False
+2016,Kosovo,UNK,Kosovo,,False,False,False,False
+2016,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+2016,Singapore,SGP,Singapore,,False,False,False,False
+2016,Tajikistan,TJK,Tajikistan,,False,False,False,False
+2016,Malaysia,MYS,Malaysia,,False,False,False,False
+2016,Mexico,MEX,Mexico,,False,False,False,False
+2016,Venezuela,VEN,Venezuela,,False,False,False,False
+2016,Algeria,DZA,Algeria,,False,False,False,False
+2016,Ireland,IRL,Ireland,,False,False,False,False
+2016,Lithuania,LTU,Lithuania,,False,False,False,False
+2016,Bulgaria,BGR,Bulgaria,,False,False,False,False
+2016,India,IND,India,,False,False,False,False
+2016,Mongolia,MNG,Mongolia,,False,False,False,False
+2016,Burundi,BDI,Burundi,,False,False,False,False
+2016,Grenada,GRD,Grenada,,False,False,False,False
+2016,Niger,NER,Niger,,False,False,False,False
+2016,Philippines,PHL,Philippines,,False,False,False,False
+2016,Qatar,QAT,Qatar,,False,False,False,False
+2016,Norway,NOR,Norway,,False,False,False,False
+2016,Egypt,EGY,Egypt,,False,False,False,False
+2016,Tunisia,TUN,Tunisia,,False,False,False,False
+2016,Israel,ISR,Israel,,False,False,False,False
+2016,Austria,AUT,Austria,,False,False,False,False
+2016,Dominican Republic,DOM,Dominican Republic,,False,False,False,False
+2016,Estonia,EST,Estonia,,False,False,False,False
+2016,Finland,FIN,Finland,,False,False,False,False
+2016,Morocco,MAR,Morocco,,False,False,False,False
+2016,Nigeria,NGA,Nigeria,,False,False,False,False
+2016,Portugal,PRT,Portugal,,False,False,False,False
+2016,Trinidad and Tobago,TTO,Trinidad and Tobago,,False,False,False,False
+2016,United Arab Emirates,ARE,United Arab Emirates,,False,False,False,False
+2020,United States,USA,United States,,False,False,False,False
+2020,China,CHN,China,,False,False,False,False
+2020,Japan,JPN,Japan,,False,False,False,False
+2020,Great Britain,GBR,Great Britain,,False,False,False,False
+2020,ROC,,ROC,,False,False,True,False
+2020,Australia,AUS,Australia,,False,False,False,False
+2020,Netherlands,NLD,Netherlands,,False,False,False,False
+2020,France,FRA,France,,False,False,False,False
+2020,Germany,DEU,Germany,,False,False,False,False
+2020,Italy,ITA,Italy,,False,False,False,False
+2020,Canada,CAN,Canada,,False,False,False,False
+2020,Brazil,BRA,Brazil,,False,False,False,False
+2020,New Zealand,NZL,New Zealand,,False,False,False,False
+2020,Cuba,CUB,Cuba,,False,False,False,False
+2020,Hungary,HUN,Hungary,,False,False,False,False
+2020,South Korea,KOR,South Korea,,False,False,False,False
+2020,Poland,POL,Poland,,False,False,False,False
+2020,Czech Republic,CZE,Czech Republic,,False,False,False,False
+2020,Kenya,KEN,Kenya,,False,False,False,False
+2020,Norway,NOR,Norway,,False,False,False,False
+2020,Jamaica,JAM,Jamaica,,False,False,False,False
+2020,Spain,ESP,Spain,,False,False,False,False
+2020,Sweden,SWE,Sweden,,False,False,False,False
+2020,Switzerland,CHE,Switzerland,,False,False,False,False
+2020,Denmark,DNK,Denmark,,False,False,False,False
+2020,Croatia,HRV,Croatia,,False,False,False,False
+2020,Iran,IRN,Iran,,False,False,False,False
+2020,Serbia,SRB,Serbia,,False,False,False,False
+2020,Belgium,BEL,Belgium,,False,False,False,False
+2020,Bulgaria,BGR,Bulgaria,,False,False,False,False
+2020,Slovenia,SVN,Slovenia,,False,False,False,False
+2020,Uzbekistan,UZB,Uzbekistan,,False,False,False,False
+2020,Georgia,GEO,Georgia,,False,False,False,False
+2020,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+2020,Turkey,TUR,Turkey,,False,False,False,False
+2020,Greece,GRC,Greece,,False,False,False,False
+2020,Uganda,UGA,Uganda,,False,False,False,False
+2020,Ecuador,ECU,Ecuador,,False,False,False,False
+2020,Ireland,IRL,Ireland,,False,False,False,False
+2020,Israel,ISR,Israel,,False,False,False,False
+2020,Qatar,QAT,Qatar,,False,False,False,False
+2020,Bahamas,BHS,Bahamas,,False,False,False,False
+2020,Kosovo,UNK,Kosovo,,False,False,False,False
+2020,Ukraine,UKR,Ukraine,,False,False,False,False
+2020,Belarus,BLR,Belarus,,False,False,False,False
+2020,Romania,ROU,Romania,,False,False,False,False
+2020,Venezuela,VEN,Venezuela,,False,False,False,False
+2020,India,IND,India,,False,False,False,False
+2020,Hong Kong,HKG,Hong Kong,,False,False,False,False
+2020,Philippines,PHL,Philippines,,False,False,False,False
+2020,Slovakia,SVK,Slovakia,,False,False,False,False
+2020,South Africa,ZAF,South Africa,,False,False,False,False
+2020,Austria,AUT,Austria,,False,False,False,False
+2020,Egypt,EGY,Egypt,,False,False,False,False
+2020,Indonesia,IDN,Indonesia,,False,False,False,False
+2020,Ethiopia,ETH,Ethiopia,,False,False,False,False
+2020,Portugal,PRT,Portugal,,False,False,False,False
+2020,Tunisia,TUN,Tunisia,,False,False,False,False
+2020,Estonia,EST,Estonia,,False,False,False,False
+2020,Fiji,FJI,Fiji,,False,False,False,False
+2020,Latvia,LVA,Latvia,,False,False,False,False
+2020,Thailand,THA,Thailand,,False,False,False,False
+2020,Bermuda,BMU,Bermuda,,False,False,False,False
+2020,Morocco,MAR,Morocco,,False,False,False,False
+2020,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+2020,Colombia,COL,Colombia,,False,False,False,False
+2020,Azerbaijan,AZE,Azerbaijan,,False,False,False,False
+2020,Dominican Republic,DOM,Dominican Republic,,False,False,False,False
+2020,Armenia,ARM,Armenia,,False,False,False,False
+2020,Kyrgyzstan,KGZ,Kyrgyzstan,,False,False,False,False
+2020,Mongolia,MNG,Mongolia,,False,False,False,False
+2020,Argentina,ARG,Argentina,,False,False,False,False
+2020,San Marino,SMR,San Marino,,False,False,False,False
+2020,Jordan,JOR,Jordan,,False,False,False,False
+2020,Malaysia,MYS,Malaysia,,False,False,False,False
+2020,Nigeria,NGA,Nigeria,,False,False,False,False
+2020,Bahrain,BHR,Bahrain,,False,False,False,False
+2020,Lithuania,LTU,Lithuania,,False,False,False,False
+2020,Namibia,NAM,Namibia,,False,False,False,False
+2020,North Macedonia,MKD,North Macedonia,,False,False,False,False
+2020,Saudi Arabia,SAU,Saudi Arabia,,False,False,False,False
+2020,Turkmenistan,TKM,Turkmenistan,,False,False,False,False
+2020,Kazakhstan,KAZ,Kazakhstan,,False,False,False,False
+2020,Mexico,MEX,Mexico,,False,False,False,False
+2020,Finland,FIN,Finland,,False,False,False,False
+2020,Botswana,BWA,Botswana,,False,False,False,False
+2020,Burkina Faso,BFA,Burkina Faso,,False,False,False,False
+2020,Ghana,GHA,Ghana,,False,False,False,False
+2020,Grenada,GRD,Grenada,,False,False,False,False
+2020,Ivory Coast,CIV,Ivory Coast,,False,False,False,False
+2020,Kuwait,KWT,Kuwait,,False,False,False,False
+2020,Moldova,MDA,Moldova,,False,False,False,False
+2020,Syria,SYR,Syria,,False,False,False,False
+2024,United States,USA,United States,,False,False,False,False
+2024,China,CHN,China,,False,False,False,False
+2024,Japan,JPN,Japan,,False,False,False,False
+2024,Australia,AUS,Australia,,False,False,False,False
+2024,France,FRA,France,,False,False,False,False
+2024,Netherlands,NLD,Netherlands,,False,False,False,False
+2024,Great Britain,GBR,Great Britain,,False,False,False,False
+2024,South Korea,KOR,South Korea,,False,False,False,False
+2024,Italy,ITA,Italy,,False,False,False,False
+2024,Germany,DEU,Germany,,False,False,False,False
+2024,New Zealand,NZL,New Zealand,,False,False,False,False
+2024,Canada,CAN,Canada,,False,False,False,False
+2024,Uzbekistan,UZB,Uzbekistan,,False,False,False,False
+2024,Hungary,HUN,Hungary,,False,False,False,False
+2024,Spain,ESP,Spain,,False,False,False,False
+2024,Sweden,SWE,Sweden,,False,False,False,False
+2024,Kenya,KEN,Kenya,,False,False,False,False
+2024,Norway,NOR,Norway,,False,False,False,False
+2024,Ireland,IRL,Ireland,,False,False,False,False
+2024,Brazil,BRA,Brazil,,False,False,False,False
+2024,Iran,IRN,Iran,,False,False,False,False
+2024,Ukraine,UKR,Ukraine,,False,False,False,False
+2024,Romania,ROU,Romania,,False,False,False,False
+2024,Georgia,GEO,Georgia,,False,False,False,False
+2024,Belgium,BEL,Belgium,,False,False,False,False
+2024,Bulgaria,BGR,Bulgaria,,False,False,False,False
+2024,Serbia,SRB,Serbia,,False,False,False,False
+2024,Czech Republic,CZE,Czech Republic,,False,False,False,False
+2024,Denmark,DNK,Denmark,,False,False,False,False
+2024,Azerbaijan,AZE,Azerbaijan,,False,False,False,False
+2024,Croatia,HRV,Croatia,,False,False,False,False
+2024,Cuba,CUB,Cuba,,False,False,False,False
+2024,Bahrain,BHR,Bahrain,,False,False,False,False
+2024,Slovenia,SVN,Slovenia,,False,False,False,False
+2024,Chinese Taipei,TWN,Chinese Taipei,,False,False,False,False
+2024,Austria,AUT,Austria,,False,False,False,False
+2024,Hong Kong,HKG,Hong Kong,,False,False,False,False
+2024,Philippines,PHL,Philippines,,False,False,False,False
+2024,Algeria,DZA,Algeria,,False,False,False,False
+2024,Indonesia,IDN,Indonesia,,False,False,False,False
+2024,Israel,ISR,Israel,,False,False,False,False
+2024,Poland,POL,Poland,,False,False,False,False
+2024,Kazakhstan,KAZ,Kazakhstan,,False,False,False,False
+2024,Jamaica,JAM,Jamaica,,False,False,False,False
+2024,South Africa,ZAF,South Africa,,False,False,False,False
+2024,Thailand,THA,Thailand,,False,False,False,False
+2024,Individual Neutral Athletes,,Individual Neutral Athletes,,False,False,True,False
+2024,Ethiopia,ETH,Ethiopia,,False,False,False,False
+2024,Switzerland,CHE,Switzerland,,False,False,False,False
+2024,Ecuador,ECU,Ecuador,,False,False,False,False
+2024,Portugal,PRT,Portugal,,False,False,False,False
+2024,Greece,GRC,Greece,,False,False,False,False
+2024,Argentina,ARG,Argentina,,False,False,False,False
+2024,Egypt,EGY,Egypt,,False,False,False,False
+2024,Tunisia,TUN,Tunisia,,False,False,False,False
+2024,Botswana,BWA,Botswana,,False,False,False,False
+2024,Chile,CHL,Chile,,False,False,False,False
+2024,Saint Lucia,LCA,Saint Lucia,,False,False,False,False
+2024,Uganda,UGA,Uganda,,False,False,False,False
+2024,Dominican Republic,DOM,Dominican Republic,,False,False,False,False
+2024,Guatemala,GTM,Guatemala,,False,False,False,False
+2024,Morocco,MAR,Morocco,,False,False,False,False
+2024,Dominica,DMA,Dominica,,False,False,False,False
+2024,Pakistan,PAK,Pakistan,,False,False,False,False
+2024,Turkey,TUR,Turkey,,False,False,False,False
+2024,Mexico,MEX,Mexico,,False,False,False,False
+2024,Armenia,ARM,Armenia,,False,False,False,False
+2024,Colombia,COL,Colombia,,False,False,False,False
+2024,Kyrgyzstan,KGZ,Kyrgyzstan,,False,False,False,False
+2024,North Korea,PRK,North Korea,,False,False,False,False
+2024,Lithuania,LTU,Lithuania,,False,False,False,False
+2024,India,IND,India,,False,False,False,False
+2024,Moldova,MDA,Moldova,,False,False,False,False
+2024,Kosovo,UNK,Kosovo,,False,False,False,False
+2024,Cyprus,CYP,Cyprus,,False,False,False,False
+2024,Fiji,FJI,Fiji,,False,False,False,False
+2024,Jordan,JOR,Jordan,,False,False,False,False
+2024,Mongolia,MNG,Mongolia,,False,False,False,False
+2024,Panama,PAN,Panama,,False,False,False,False
+2024,Tajikistan,TJK,Tajikistan,,False,False,False,False
+2024,Albania,ALB,Albania,,False,False,False,False
+2024,Grenada,GRD,Grenada,,False,False,False,False
+2024,Malaysia,MYS,Malaysia,,False,False,False,False
+2024,Puerto Rico,PRI,Puerto Rico,,False,False,False,False
+2024,Cape Verde,CPV,Cape Verde,,False,False,False,False
+2024,Ivory Coast,CIV,Ivory Coast,,False,False,False,False
+2024,Peru,PER,Peru,,False,False,False,False
+2024,Qatar,QAT,Qatar,,False,False,False,False
+2024,Refugee Olympic Team,,Refugee Olympic Team,,False,False,True,False
+2024,Singapore,SGP,Singapore,,False,False,False,False
+2024,Slovakia,SVK,Slovakia,,False,False,False,False
+2024,Zambia,ZMB,Zambia,,False,False,False,False

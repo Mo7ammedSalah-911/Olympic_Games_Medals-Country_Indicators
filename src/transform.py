@@ -6,6 +6,7 @@ from typing import Any
 import pandas as pd
 
 from .config import PROJECT_ROOT, get
+from .games_dates import parse_games_dates, write_games_dates
 from .integrate import MissingDependencyError
 from .logging_setup import get_logger
 
@@ -292,6 +293,15 @@ def transform_stage(sample_n: int | None = None, **_: Any) -> None:
         raise MissingDependencyError(f"Games index is missing: {games_path}")
 
     invalid_rows: list[dict[str, Any]] = []
+    games_index = pd.read_csv(games_path)
+    dates, date_invalid = parse_games_dates(games_index)
+    interim = _data_path("interim", "")
+    if sample_n is not None:
+        interim = interim / "sample"
+    write_games_dates(dates, interim / "games_dates.csv")
+    invalid_rows.extend(date_invalid)
+    LOGGER.info("Games dates: %d of %d editions parsed, %d written to invalid_dates",
+                int(dates["opening_date"].notna().sum()), len(dates), len(date_invalid))
     indicators = build_indicators_long(invalid_rows, sample_n)
     stacked, raw_rows = build_medals_stacked(indicators, invalid_rows, sample_n)
     rejected_path = _data_path("rejected", "invalid_dates.csv")

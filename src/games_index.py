@@ -25,11 +25,24 @@ def _check_url_status(url: str, user_agent: str, delay: float) -> int:
     return 200
 
 
+def _cache_note(year: int) -> str:
+    """Describe the cached page for one Games so an offline rebuild still records its evidence."""
+    from .games_dates import cache_file_for
+
+    path = cache_file_for(year)
+    return "cached page present" if path.exists() else "cached page missing"
+
+
 def build_games_index(
     download_status: bool = True,
     output_path: Path | None = None,
 ) -> pd.DataFrame:
-    """Build one row per Summer Games event through 2024."""
+    """Build one row per Summer Games event through 2024.
+
+    ``download_status`` makes live HTTP checks. Without it the index is rebuilt from
+    ``config.yaml`` and the cached pages only, so the pipeline runs with ``data/interim`` deleted
+    and never touches the network.
+    """
     held = list(range(1896, 1917, 4)) + list(range(1920, 1940, 4))
     held += [1948, 1952, 1956, 1960, 1964, 1968, 1972, 1976, 1980, 1984,
              1988, 1992, 1996, 2000, 2004, 2008, 2012, 2016, 2020, 2024]
@@ -72,6 +85,10 @@ def build_games_index(
             else:
                 note = f"{note}; " if note else ""
                 note += f"HTTP {primary_status}"
+        else:
+            cache_note = _cache_note(year)
+            note = f"{note}; " if note else ""
+            note += cache_note
         games_name = f"{held_year if held_year != year else year} Summer Olympics"
         start = get("scope", "games_range").get("start")
         end = get("scope", "games_range").get("end")
@@ -102,23 +119,14 @@ def prepare_games_index(
 ) -> pd.DataFrame:
     """Reuse the saved index offline or rebuild it after shared live URL checks."""
     production_path = PROJECT_ROOT / str(get("paths", "interim")) / "games_index.csv"
-    if offline:
-        if not production_path.exists():
-            raise FileNotFoundError(
-                f"Offline mode requires an existing Games index: {production_path}"
-            )
-        return pd.read_csv(production_path, encoding="utf-8")
+    output_path = production_path
+    if sample_n is not None:
+        output_path = production_path.parent / "sample" / production_path.name
     if download:
-        output_path = production_path
-        if sample_n is not None:
-            output_path = production_path.parent / "sample" / production_path.name
         return build_games_index(download_status=True, output_path=output_path)
-    if production_path.exists():
-        return pd.read_csv(production_path, encoding="utf-8")
-    raise FileNotFoundError(
-        f"Games index is missing: {production_path}. Use --offline with a saved index "
-        "or --download to rebuild it."
-    )
+    # Offline is the default: rebuild the index from config.yaml and the cached pages so a run
+    # after deleting data/interim produces the same table without any HTTP request.
+    return build_games_index(download_status=False, output_path=output_path)
 
 
 if __name__ == "__main__":
