@@ -237,7 +237,12 @@ def fetch_restcountries(offline: bool = False, download: bool = False,
                 f"REST Countries v5 requires an API key. Set {key_name} in the environment, "
                 "then rerun `python -m src.pipeline --download --stage ingest`."
             )
-        if RAW_V5_PATH.exists():
+        # A sample download writes its own raw file so the production snapshot is never
+        # replaced and the sample can be re-run at the defense.
+        raw_path = RAW_V5_PATH if sample_n is None else RAW_V5_PATH.with_name(
+            f"{RAW_V5_PATH.stem}_sample{sample_n}{RAW_V5_PATH.suffix}"
+        )
+        if sample_n is None and RAW_V5_PATH.exists():
             raise MissingRawDataError(
                 f"Refusing to overwrite saved raw data: {RAW_V5_PATH}. Preserve it and choose a new raw filename first."
             )
@@ -272,13 +277,13 @@ def fetch_restcountries(offline: bool = False, download: bool = False,
                 f"REST Countries pagination was incomplete: received {len(records)} of {total} records"
             )
         payload = {"data": {"objects": records, "meta": {"total": total, "count": total}}}
-        RAW_V5_PATH.parent.mkdir(parents=True, exist_ok=True)
-        RAW_V5_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        raw_path.parent.mkdir(parents=True, exist_ok=True)
+        raw_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
         from .http_utils import utc_now
         from .manifest import register_file
 
         register_file(
-            RAW_V5_PATH,
+            raw_path,
             url,
             utc_now(),
             total,

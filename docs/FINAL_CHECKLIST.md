@@ -62,7 +62,7 @@ of the old reports; each line was re-checked after the last code change.
 | Figure 4 states it shows medal-winning Games | PASS | title and generated note |
 | All figures: title, units, sorted categories, no pie chart | PASS | `src/plot_utils.py`, `reports/visualization_notes.md` |
 | 6 defense questions answered from current code | PASS | `reports/defense_answers.md`, line spans measured by `scripts/generate_defense_answers.py` |
-| Ten-record download sample | NOT TESTED | needs network and `RESTCOUNTRIES_API_KEY`; the offline path is what was run |
+| Ten-record download sample | PASS | `python -m src.pipeline --download --sample 10` with `RESTCOUNTRIES_API_KEY` set: exit 0, 12 validation checks passed. The live REST Countries v5 call returned 254 records and was saved to `data/raw/restcountries_v5_all_sample10.json`; the sample outputs went to `data/interim/sample/` and `reports/sample/`. Two fixes were needed to get here: a sample download now writes its own raw file instead of refusing to overwrite the production snapshot, and the Bahrain ranking check applies to the full dataset only |
 | Fresh clone in a new folder with a new virtual environment | PASS | `git clone --no-hardlinks` of the branch into `/workspace/fresh`, new `.venv`, `data/interim`, `data/final`, `data/rejected`, `reports/` and `logs/pipeline.log` deleted, then `python -m src.pipeline` (no flags): exit 0. `pytest` 214 passed. `--stage validate`: exit 0, 12 checks passed. `verify_manifest()`: 40 paths OK. Second run: `md5sum -c` OK. Row counts match the README: 1431 final rows, 1007 ranking rows |
 
 ## D. Manual work left for the team

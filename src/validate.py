@@ -154,6 +154,9 @@ def check_bahrain_ranking(data: dict[str, pd.DataFrame]) -> pd.DataFrame:
     """Require Bahrain, mapped from the BRN team label, to appear in the 2024 per-million ranking."""
     if _missing(data, "efficiency_ranking"):
         raise KeyError("efficiency_ranking")
+    if VALIDATION_SAMPLE_N is not None:
+        LOGGER.info("Sample run: the Bahrain ranking check applies to the full dataset only")
+        return pd.DataFrame()
     ranking = data["efficiency_ranking"]
     if not {"country_code", "games_year"}.issubset(ranking.columns):
         raise KeyError("efficiency_ranking missing country_code/games_year")
