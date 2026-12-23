@@ -135,3 +135,22 @@ def test_a_fuzzy_candidate_is_never_applied_to_the_mapping(tmp_path, inventory, 
 
     assert mapped.loc[0, "mapping_type"] == "no_current_country"
     assert pd.isna(mapped.loc[0, "country_code"])
+
+
+def test_the_committed_review_file_carries_a_human_decision():
+    """The review file in the repo is signed off, not left pending.
+
+    Guards the committed evidence: a rerun keeps a human decision, so a pending row
+    in data/interim/fuzzy_review.csv means the sign-off was lost or never made.
+    """
+    from src.config import PROJECT_ROOT
+
+    path = PROJECT_ROOT / "data" / "interim" / "fuzzy_review.csv"
+    review = pd.read_csv(path, dtype="string", keep_default_na=False)
+
+    assert not review.empty
+    assert not review["decision"].eq("pending").any()
+    assert set(review["decision"]).issubset({"accept", "reject"})
+    assert review["reason"].str.len().gt(0).all()
+    assert review["reviewer"].ne("unassigned").all()
+    assert set(review["reviewer"]) == {"محمد صلاح محمد احمد"}

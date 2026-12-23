@@ -46,7 +46,7 @@ of the old reports; each line was re-checked after the last code change.
 |---|---|---|
 | One function per table layout returning the same columns | PASS | `type1_columns` / `type2_columns` / `type3_columns` + `extract_layout_type1..3`; parsed output byte-identical (md5 `8399685d24963adf3813efc99827fe39`) |
 | Host markers and footnotes removed; historical names mapped with a reviewed table | PASS | change log `Text-1` 5 rows, `Text-2` 30 rows, `Text-3` 135 rows; `data/interim/team_mapping.csv` 166 rows |
-| Reviewed fuzzy matches | TODO(team) | `data/interim/fuzzy_review.csv` holds 2 candidates with a suggested decision; `decision` and `reviewer` need a person |
+| Reviewed fuzzy matches | PASS | `data/interim/fuzzy_review.csv` holds 2 candidates, both reviewed and rejected: Australasia/ANZ and Australia/AUS are different teams. `decision`, `reason` and `reviewer` are filled and survive a pipeline rerun |
 | Stack all Games and compute total medals | PASS | `medals_stacked.csv` 1431 rows; `total_calc` added next to `total_raw` |
 | Reshape the World Bank file into country-year rows | PASS | `indicators_long.csv` 14388 rows |
 | Assign each Games its year and the indicators of that year | PASS | `held_year`; Tokyo 2020 uses 2021 |
@@ -65,9 +65,7 @@ of the old reports; each line was re-checked after the last code change.
 
 ## D. Manual work left for the team
 
-1. **Fuzzy review sign-off**: two rows in `data/interim/fuzzy_review.csv` need `decision` and
-   `reviewer` from a team member. Nothing else in this checklist is waiting on the team.
-2. Real commits from every member across the semester, in their own names.
+1. Real commits from every member across the semester, in their own names.
 
 Re-run `python scripts/trace_rows.py` before the defense if the data changes; the drill and the
 fresh-clone run both pass as of this commit.
