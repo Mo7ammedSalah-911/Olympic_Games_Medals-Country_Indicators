@@ -1,0 +1,279 @@
+/* Olympic medals dashboard: dark theme layer on top of .streamlit/config.toml */
+
+:root {
+  --bg: #0b1020;
+  --card: #141b2d;
+  --text: #f4f6fb;
+  --muted: #9aa4bf;
+  --accent: #4f8cff;
+  --gold: #f2c14e;
+  --silver: #c0c7d1;
+  --bronze: #cd7f4a;
+  --border: rgba(154, 164, 191, 0.18);
+}
+
+.stApp {
+  background:
+    radial-gradient(1100px 520px at 12% -8%, rgba(79, 140, 255, 0.16), transparent 62%),
+    radial-gradient(900px 460px at 92% 0%, rgba(242, 193, 78, 0.09), transparent 58%),
+    var(--bg);
+}
+
+.block-container {
+  padding-top: 2.1rem;
+  padding-bottom: 3rem;
+  max-width: 1320px;
+}
+
+/* ---------- page fade-in ---------- */
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- panels: chart frames and bordered containers ---------- */
+[data-testid="stVerticalBlockBorderWrapper"] {
+  background: var(--card);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(4, 8, 20, 0.45);
+}
+
+[data-testid="stPlotlyChart"] {
+  background: var(--card);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 28px rgba(4, 8, 20, 0.42), 0 0 0 1px rgba(79, 140, 255, 0.05);
+  padding: 0.35rem 0.6rem 0.15rem 0.6rem;
+  overflow: hidden;
+}
+
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+/* ---------- sidebar ---------- */
+[data-testid="stSidebar"] {
+  background: #0e1424;
+  border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+  color: var(--text);
+  font-size: 1.02rem;
+  letter-spacing: 0.01em;
+}
+
+[data-testid="stSidebar"] .stMultiSelect,
+[data-testid="stSidebar"] .stSelectSlider,
+[data-testid="stSidebar"] .stNumberInput {
+  margin-bottom: 0.15rem;
+}
+
+/* ---------- typography ---------- */
+h1,
+h2,
+h3,
+h4 {
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+p,
+li,
+label,
+[data-testid="stMarkdownContainer"] {
+  color: var(--text);
+}
+
+[data-testid="stCaptionContainer"],
+.stCaption,
+small {
+  color: var(--muted) !important;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* ---------- app-specific pieces ---------- */
+.page-header {
+  margin: 0 0 1.1rem 0;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-header .eyebrow {
+  color: var(--accent);
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.page-header h1 {
+  font-size: 1.85rem;
+  margin: 0.25rem 0 0.3rem 0;
+  line-height: 1.2;
+}
+
+.page-header p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 0.94rem;
+  max-width: 78ch;
+}
+
+.finding {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  background: linear-gradient(90deg, rgba(79, 140, 255, 0.13), rgba(79, 140, 255, 0.02));
+  border-left: 3px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  padding: 0.62rem 0.85rem;
+  margin: 0.15rem 0 1.15rem 0;
+  color: var(--text);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.finding .finding-label {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  margin: -0.2rem 0 1rem 0;
+}
+
+.filter-chip {
+  display: inline-block;
+  background: rgba(79, 140, 255, 0.14);
+  border: 1px solid rgba(79, 140, 255, 0.35);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  margin: 0.12rem 0.22rem 0.12rem 0;
+  font-size: 0.74rem;
+}
+
+.filter-chip.muted {
+  background: rgba(154, 164, 191, 0.1);
+  border-color: rgba(154, 164, 191, 0.28);
+  color: var(--muted);
+}
+
+.empty-state {
+  background: var(--card);
+  border: 1px dashed rgba(154, 164, 191, 0.35);
+  border-radius: 14px;
+  padding: 1.4rem 1.2rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.section-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 1.5rem 0 0.35rem 0;
+}
+
+/* ---------- controls ---------- */
+.stButton > button,
+.stDownloadButton > button {
+  border-radius: 10px;
+  border: 1px solid rgba(79, 140, 255, 0.45);
+  background: rgba(79, 140, 255, 0.12);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+  border-color: var(--accent);
+  background: rgba(79, 140, 255, 0.22);
+  color: var(--text);
+}
+
+[data-baseweb="select"] > div,
+[data-baseweb="input"] > div,
+.stNumberInput input {
+  background: #101728 !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+/* ---------- motion (opt-in only) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .block-container {
+    animation: page-fade-in 0.45s ease-out both;
+  }
+
+  [data-testid="stPlotlyChart"] {
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  [data-testid="stPlotlyChart"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(4, 8, 20, 0.55), 0 0 0 1px rgba(79, 140, 255, 0.22);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ---------- narrow screens: laptop -> projector -> phone ---------- */
+@media (max-width: 900px) {
+  .block-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  [data-testid="stPlotlyChart"] {
+    padding: 0.2rem 0.2rem 0 0.2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .block-container {
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+    padding-top: 1.4rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.3rem;
+  }
+
+  .page-header p {
+    font-size: 0.88rem;
+  }
+
+  .finding {
+    font-size: 0.85rem;
+  }
+}

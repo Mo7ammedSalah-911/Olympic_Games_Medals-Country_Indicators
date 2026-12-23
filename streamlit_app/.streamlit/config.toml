@@ -1,0 +1,25 @@
+[theme]
+base = "dark"
+primaryColor = "#4F8CFF"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#141B2D"
+textColor = "#F4F6FB"
+font = "sans serif"
+baseRadius = "12px"
+borderColor = "rgba(154, 164, 191, 0.18)"
+chartCategoricalColors = [
+    "#4F8CFF",
+    "#F2C14E",
+    "#7DE2C3",
+    "#C79BFF",
+    "#FF8FA3",
+    "#F59E0B",
+    "#8FB8FF",
+    "#6EE7B7",
+]
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
