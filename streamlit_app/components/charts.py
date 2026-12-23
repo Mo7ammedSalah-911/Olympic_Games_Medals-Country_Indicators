@@ -94,9 +94,11 @@ def finish(
     height: int = 380,
     show_legend: bool = True,
     hovermode: str = "closest",
+    margin_top: int = 74,
 ) -> go.Figure:
     """Apply the shared template and the titles/units every chart needs."""
     figure.update_layout(template=_template(), title_text=title, height=height, hovermode=hovermode)
+    figure.update_layout(margin=dict(l=8, r=16, t=margin_top, b=8))
     if x_title:
         figure.update_xaxes(title_text=x_title)
     if y_title:
@@ -144,7 +146,7 @@ def _animation_controls(years: list[int], frame_ms: int = 650, label: str = "Gam
                 direction="left",
                 showactive=False,
                 x=0,
-                y=1.16,
+                y=1.30,
                 xanchor="left",
                 yanchor="top",
                 pad=dict(r=6, t=2),
@@ -157,9 +159,9 @@ def _animation_controls(years: list[int], frame_ms: int = 650, label: str = "Gam
         sliders=[
             dict(
                 active=0,
-                x=0.22,
-                len=0.78,
-                y=1.12,
+                x=0.0,
+                len=1.0,
+                y=1.06,
                 xanchor="left",
                 yanchor="top",
                 currentvalue=dict(prefix=f"{label}: ", font=dict(color=TEXT, size=12)),
@@ -559,23 +561,14 @@ def bar_race(countries: pd.DataFrame, measure: str, measure_label: str, top_n: i
     figure.update_layout(**_animation_controls(years))
     figure.update_yaxes(showticklabels=False, showgrid=False, range=[-0.6, top_n - 0.4])
     figure.update_xaxes(range=[0, max_value * 1.28])
-    figure.add_annotation(
-        x=1,
-        y=1.06,
-        xref="paper",
-        yref="paper",
-        xanchor="right",
-        text=f"{measure_label} · {years[0]}",
-        showarrow=False,
-        font=dict(color=MUTED, size=13),
-    )
     return finish(
         figure,
         f"Bar race: top {top_n} countries per Games",
         f"{measure_label} (count)",
         None,
-        height=470,
+        height=520,
         show_legend=False,
+        margin_top=150,
     )
 
 
@@ -653,17 +646,9 @@ def animated_bubble(countries: pd.DataFrame, measure: str, measure_label: str) -
         range=[np.log10(max(data[measure].min() * 0.7, 0.6)), np.log10(data[measure].max() * 1.6)],
         title_text=f"{measure_label} (count, log scale)",
     )
-    figure.add_annotation(
-        x=1,
-        y=1.06,
-        xref="paper",
-        yref="paper",
-        xanchor="right",
-        text=f"{measure_label} · {years[0]}",
-        showarrow=False,
-        font=dict(color=MUTED, size=13),
+    return finish(
+        figure, "Bubble chart: medals and GDP by Games", None, None, height=520, show_legend=False, margin_top=150
     )
-    return finish(figure, "Bubble chart: medals and GDP by Games", None, None, height=470, show_legend=False)
 
 
 # --------------------------------------------------------------------------- #
