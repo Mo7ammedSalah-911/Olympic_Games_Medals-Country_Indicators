@@ -205,18 +205,31 @@ def integrate(medals: pd.DataFrame, countries: pd.DataFrame, indicators: pd.Data
     return step2[output_columns]
 
 
-def teams_without_country(final: pd.DataFrame) -> pd.DataFrame:
-    """Teams with mapping_type == no_current_country and the Games years they competed in."""
+def teams_without_country(final: pd.DataFrame,
+                          mapping: pd.DataFrame | None = None) -> pd.DataFrame:
+    """Teams with mapping_type == no_current_country, the Games they played and why they are unmapped."""
     _require_columns(final, ["team_original", "mapping_type", "games_year"], "integrated medals")
     part = final.loc[final["mapping_type"] == "no_current_country"]
     grouped = part.groupby("team_original")["games_year"].agg(
         lambda years: ", ".join(str(int(y)) for y in sorted(set(years)))
     )
     counts = part.groupby("team_original")["games_year"].nunique()
-    return pd.DataFrame({
-        "team_original": grouped.index, "years_competed": grouped.to_numpy(),
+    table = pd.DataFrame({
+        "team_original": grouped.index,
+        "noc_code": part.groupby("team_original")["mapping_type"].size().index.map(lambda _: pd.NA),
+        "years_competed": grouped.to_numpy(),
         "games_count": counts.reindex(grouped.index).to_numpy(),
+        "reason": pd.NA,
     }).reset_index(drop=True)
+    if mapping is None or mapping.empty or "note" not in mapping.columns:
+        return table
+    unmapped = mapping.loc[mapping["mapping_type"].eq("no_current_country"),
+                           ["team_original", "noc_code", "note"]]
+    unmapped = unmapped.dropna(subset=["team_original"]).drop_duplicates(subset=["team_original"])
+    merged = table.drop(columns=["noc_code", "reason"]).merge(
+        unmapped.rename(columns={"note": "reason"}), on="team_original", how="left", validate="one_to_one"
+    )
+    return merged[["team_original", "noc_code", "years_competed", "games_count", "reason"]]
 
 
 def egypt_case_study(final: pd.DataFrame, country_code: str = "EGY") -> pd.DataFrame:
@@ -273,7 +286,9 @@ def integrate_stage(offline: bool = False, download: bool = False,
     final.to_csv(out["final"] / "medals_by_games_team.csv", index=False, encoding="utf-8")
 
     if "mapping_type" in final.columns:
-        teams_without_country(final).to_csv(
+        mapping_path = PROJECT_ROOT / str(get("paths", "interim")) / "team_mapping.csv"
+        mapping = pd.read_csv(mapping_path, dtype="string") if mapping_path.exists() else None
+        teams_without_country(final, mapping).to_csv(
             out["reports"] / "teams_without_country.csv", index=False, encoding="utf-8"
         )
     else:

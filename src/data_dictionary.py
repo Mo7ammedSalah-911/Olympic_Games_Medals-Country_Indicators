@@ -78,6 +78,29 @@ def build_data_dictionary(final: pd.DataFrame) -> pd.DataFrame:
     return dictionary
 
 
+def build_text_feature_rows(features: pd.DataFrame) -> pd.DataFrame:
+    """Describe the text-feature columns from the saved feature table itself."""
+    from .text_features import TEXT_FEATURE_DESCRIPTIONS
+
+    rows = []
+    for column in features.columns:
+        if column in {"games_year", "team_original", "country_code"}:
+            continue
+        description, source = TEXT_FEATURE_DESCRIPTIONS.get(
+            column, ("Text feature computed from the team label.", "medals_text_features.csv")
+        )
+        example = next((value for value in features[column] if pd.notna(value)), "")
+        rows.append({
+            "column": column,
+            "type": str(features[column].dtype),
+            "description": description,
+            "source": source,
+            "example": _format_example(example),
+            "allowed_values": _allowed_values(features[column]),
+        })
+    return pd.DataFrame(rows, columns=DICTIONARY_COLUMNS)
+
+
 def validate_dictionary_columns(
     final_columns: pd.Index | list[str],
     dictionary: pd.DataFrame,
@@ -110,7 +133,21 @@ def data_dictionary_stage(sample_n: int | None = None, **_: object) -> None:
     final_path = final_dir / "medals_by_games_team.csv"
     if not final_path.exists():
         raise MissingDependencyError(f"Integrated final table is missing: {final_path}")
-    write_data_dictionary(pd.read_csv(final_path), final_dir / "data_dictionary.csv")
+    path = write_data_dictionary(pd.read_csv(final_path), final_dir / "data_dictionary.csv")
+    interim = PROJECT_ROOT / str(get("paths", "interim"))
+    if sample_n is not None:
+        interim = interim / "sample"
+    features_path = interim / "medals_text_features.csv"
+    if not features_path.exists():
+        LOGGER.warning("Text feature table is missing; the dictionary documents final columns only")
+        return
+    dictionary = pd.read_csv(path, keep_default_na=False)
+    extra = build_text_feature_rows(pd.read_csv(features_path))
+    combined = pd.concat([dictionary, extra], ignore_index=True)
+    combined = combined.drop_duplicates(subset=["column"], keep="first")
+    combined.to_csv(path, index=False, encoding="utf-8")
+    LOGGER.info("Data dictionary now documents %d columns (%d text features)",
+                len(combined), len(combined) - len(dictionary))
 
 
 def main() -> None:

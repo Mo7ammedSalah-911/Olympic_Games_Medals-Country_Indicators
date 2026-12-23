@@ -2,7 +2,7 @@ column,type,description,source,example,allowed_values
 games_year,int64,Olympic Games year shown in the source medal table.,Wikipedia medal tables,1896,Observed range 1896 to 2024; missing values 0
 team_original,object,Original cleaned team label used in the medal table.,Wikipedia medal tables,United States,166 observed values
 team_clean,object,Normalized team label used for matching.,Wikipedia medal tables,United States,166 observed values
-country_code,object,ISO alpha-3 country code assigned by the reviewed team mapping.,team_mapping.csv,USA,140 observed values
+country_code,object,ISO alpha-3 country code assigned by the reviewed team mapping.,team_mapping.csv,USA,141 observed values
 mapping_type,object,Mapping decision category; no-current-country rows are excluded from country rankings.,team_mapping.csv,same,"historical_to_current, no_current_country, same, successor"
 rank_raw,object,Rank label as published in the medal table.,Wikipedia medal tables,1,148 observed values
 rank_clean,float64,Numeric rank; an empty source rank inherits the previous rank as a tie.,Derived from rank_raw,1.0,Observed range 1.0 to 86.0; missing values 1
@@ -14,8 +14,14 @@ host_flag,bool,Whether the source marks the team as the host.,Wikipedia medal ta
 held_year,int64,Calendar year the Games were actually held.,games_index.csv,1896,Observed range 1896 to 2024; missing values 0
 total_calc,int64,Computed total: gold plus silver plus bronze.,Derived from medal counts,20,Observed range 1 to 248; missing values 0
 indicator_available,bool,Whether held-year population or GDP is available for this country.,World Bank indicators,False,Observed range False to True; missing values 0
-name_common,object,Common country name from REST Countries.,REST Countries v5,United States,140 observed values
+name_common,object,Common country name from REST Countries.,REST Countries v5,United States,141 observed values
 region,object,REST Countries geographic region.,REST Countries v5,Americas,"Africa, Americas, Asia, Europe, Oceania"
 subregion,object,REST Countries geographic subregion.,REST Countries v5,North America,23 observed values
-population,float64,Population in the Games held year; missing values are not imputed.,World Bank SP.POP.TOTL,180671000.0,Observed range 34252.0 to 1450935791.0; missing values 387
-gdp_usd,float64,GDP in current US dollars for the Games held year.,World Bank NY.GDP.MKTP.CD,541988586206.897,Observed range 222100576.345483 to 29298013000000.0; missing values 432
+population,float64,Population in the Games held year; missing values are not imputed.,World Bank SP.POP.TOTL,180671000.0,Observed range 34252.0 to 1450935791.0; missing values 383
+gdp_usd,float64,GDP in current US dollars for the Games held year.,World Bank NY.GDP.MKTP.CD,541988586206.897,Observed range 222100576.345483 to 29298013000000.0; missing values 428
+team_normalized,object,"Team label after unicode normalization, footnote, parenthetical and host-marker removal.",Derived from team_original,United States,166 observed values
+noc_code_in_text,float64,Three-letter NOC code read from the team label itself; empty when the label carries none.,Derived from team_original,,No non-missing values in current final dataset
+team_has_footnote,bool,Whether the source label carried a footnote or superscript reference.,Wikipedia medal tables,False,Observed range False to False; missing values 0
+team_has_parenthetical_note,bool,Whether the source label carried a parenthetical note such as (host) or (NOC).,Wikipedia medal tables,False,Observed range False to False; missing values 0
+team_is_historical_candidate,bool,Whether the label matches a known historical or combined team pattern.,text_features.HISTORICAL_TEAM_PATTERNS,False,Observed range False to True; missing values 0
+team_contains_special_marker,bool,"Whether the label carried a star, dagger or other presentational marker.",Wikipedia medal tables,False,Observed range False to False; missing values 0

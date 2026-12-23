@@ -486,22 +486,8 @@ def _sum_count_text(values: list[str]) -> int | None:
         return None
 
 
-def _extract_rows_generic(
-    table: Tag,
-    meta: dict[str, Any],
-    source_layout: str,
-) -> list[dict[str, Any]]:
-    """Extract text-preserving records using named headers and explicit fallbacks."""
-    header_index, columns, _ = _header_and_columns(table)
-    if header_index < 0:
-        return []
-
-    if "team" not in columns:
-        columns["team"] = 1 if "rank" in columns else 0
-        LOGGER.warning(
-            "games_year=%s: team header missing; using positional column fallback %d",
-            meta.get("games_year"), columns["team"],
-        )
+def _medal_fallbacks(columns: dict[str, int], meta: dict[str, Any]) -> dict[str, int]:
+    """Fill a missing medal column from its position next to the team column."""
     for offset, medal in enumerate(("gold", "silver", "bronze"), start=1):
         if medal not in columns:
             columns[medal] = columns["team"] + offset
@@ -509,7 +495,54 @@ def _extract_rows_generic(
                 "games_year=%s: %s header missing; using positional column fallback %d",
                 meta.get("games_year"), medal, columns[medal],
             )
+    return columns
 
+
+def type1_columns(table: Tag, meta: dict[str, Any]) -> tuple[int, dict[str, int]]:
+    """Column map for layout 1: a Team/NOC header next to a Rank column."""
+    header_index, columns, _ = _header_and_columns(table)
+    if header_index < 0:
+        return -1, {}
+    if "team" not in columns:
+        columns["team"] = 1
+        LOGGER.warning(
+            "games_year=%s: team header missing; using positional column fallback %d",
+            meta.get("games_year"), columns["team"],
+        )
+    return header_index, _medal_fallbacks(columns, meta)
+
+
+def type2_columns(table: Tag, meta: dict[str, Any]) -> tuple[int, dict[str, int]]:
+    """Column map for layout 2: a Nation header next to a Rank column."""
+    header_index, columns, _ = _header_and_columns(table)
+    if header_index < 0:
+        return -1, {}
+    if "team" not in columns:
+        columns["team"] = 1
+        LOGGER.warning(
+            "games_year=%s: nation header missing; using positional column fallback %d",
+            meta.get("games_year"), columns["team"],
+        )
+    return header_index, _medal_fallbacks(columns, meta)
+
+
+def type3_columns(table: Tag, meta: dict[str, Any]) -> tuple[int, dict[str, int]]:
+    """Column map for layout 3: no rank column, so the team name leads the row."""
+    header_index, columns, _ = _header_and_columns(table)
+    if header_index < 0:
+        return -1, {}
+    if "team" not in columns:
+        columns["team"] = 0
+        LOGGER.warning(
+            "games_year=%s: team header missing; using positional column fallback %d",
+            meta.get("games_year"), columns["team"],
+        )
+    return header_index, _medal_fallbacks(columns, meta)
+
+
+def _records_from_columns(table: Tag, meta: dict[str, Any], header_index: int,
+                          columns: dict[str, int], source_layout: str) -> list[dict[str, Any]]:
+    """Read rows with a resolved column map and return the shared PARSED_COLUMNS records."""
     grid = _layout_grid(table)
     records: list[dict[str, Any]] = []
     totals_row: dict[int, Tag] | None = None
@@ -583,18 +616,26 @@ def _extract_rows_generic(
 
 def extract_layout_type1(table: Tag, meta: dict[str, Any]) -> list[dict[str, Any]]:
     """Parse tables with a Team/NOC and Rank header."""
-    return _extract_rows_generic(table, meta, "type1")
+    header_index, columns = type1_columns(table, meta)
+    if header_index < 0:
+        return []
+    return _records_from_columns(table, meta, header_index, columns, "type1")
 
 
 def extract_layout_type2(table: Tag, meta: dict[str, Any]) -> list[dict[str, Any]]:
     """Parse tables with a Nation and Rank header."""
-    return _extract_rows_generic(table, meta, "type2")
+    header_index, columns = type2_columns(table, meta)
+    if header_index < 0:
+        return []
+    return _records_from_columns(table, meta, header_index, columns, "type2")
 
 
 def extract_layout_type3(table: Tag, meta: dict[str, Any]) -> list[dict[str, Any]]:
     """Parse tables without a Rank column."""
-    return _extract_rows_generic(table, meta, "type3")
-
+    header_index, columns = type3_columns(table, meta)
+    if header_index < 0:
+        return []
+    return _records_from_columns(table, meta, header_index, columns, "type3")
 
 
 def parse_page(html: bytes | str, meta: dict[str, Any] | pd.Series) -> pd.DataFrame:

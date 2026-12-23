@@ -1,4 +1,3 @@
-team,candidate,score,decision,reviewer
-Australasia,Australia,90.0,pending,unassigned
-Australia,Australasia,90.0,pending,unassigned
-Australia,Australasia,90.0,pending,unassigned
+team,noc_code,candidate,score,decision,reason,reviewer,suggested_decision,suggested_reason
+Australasia,ANZ,Australia,90.0,pending,,unassigned,review,Name similarity 90.00% clears the configured threshold 90% but is below the 95% band; check the team history before deciding; reference NOC for the candidate is AUS
+Australia,AUS,Australasia,90.0,pending,,unassigned,review,Name similarity 90.00% clears the configured threshold 90% but is below the 95% band; check the team history before deciding; reference NOC for the candidate is ANZ

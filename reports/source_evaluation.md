@@ -22,17 +22,34 @@
 
 **Why chosen.** The reference covers legacy designations absent from a current-country API, including URS, GDR, EUN, AIN, and ZZX. A separate snapshot makes the exact code assignment repeatable offline and leaves downstream country integration to Role 4.
 
-## REST Countries v3.1
+## REST Countries v5
 
-**Reliability.** The configured `/all` endpoint returns current country records and is requested with an explicit field list. The code validates that `cca3` exists and is unique, and preserves a raw JSON response when one is downloaded. The current workspace has no `data/raw/restcountries_all.json` or `data/interim/countries_api.csv`, so API availability and a production crosswalk could not be observed in this offline run.
+**Reliability.** The pipeline reads the v5 snapshot saved at `data/raw/restcountries_v5_all.json`
+(250 country objects) and, in download mode, calls `https://api.restcountries.com/countries/v5`
+with the configured field list, a bearer key from `RESTCOUNTRIES_API_KEY`, five retries and a
+timeout. A live request without a key fails cleanly and the run stops instead of continuing with a
+partial crosswalk. The older `data/raw/restcountries_all.json` snapshot is kept as evidence only:
+it holds a `countries.version_deprecated` error response, not country data, and no stage reads it.
 
-**Readability.** The response is nested JSON. Ingestion flattens it into `cca3`, `cca2`, `cioc`, common and official names, region, and subregion, while the crosswalk report separates missing and duplicate IOC codes.
+**Readability.** v5 nests the fields the project needs: `names.common`, `names.official`,
+`codes.alpha_2`, `codes.alpha_3`, `codes.cioc`, `region` and `subregion`. Ingestion flattens that
+into `data/interim/countries_api.csv`, and `country_crosswalk.csv` carries `cioc`, `cca3`, `cca2`
+and both names.
 
-**Cleanliness and observed defects.** There is no local API dataset from which to compute a real missing-`cioc` count or report current NOC-to-`cioc` mismatches. The transformation keeps absent `cioc` values missing rather than deriving them from ISO codes; unit fixtures exercise this behavior, but those fixtures are not a production count. When parsed medal files and API data are available, the crosswalk report lists scraped `noc_code` values absent from `cioc` with their observed Games years.
+**Cleanliness and observed defects.** Of the 254 rows read, 4 are rejected because they carry no
+usable alpha-3 code, leaving 250. The IOC code is empty for several entries and is never derived
+from the ISO code, so those teams stay unmapped until `config.yaml` states a decision. Observed
+mismatches that the crosswalk cannot resolve are listed in `reports/country_crosswalk_report.md`;
+Bahrain is the clearest case, because its IOC code in this API is `BHR` while the medal tables print
+`BRN`.
 
-**Longevity.** Endpoint and requested fields are configured, and the complete raw response is retained for repeatability. The API remains an external dependency whose availability and schema may change; offline processing requires a saved response.
+**Longevity.** The versioned endpoint is stable while v5 lives, but v3 was already retired, so the
+raw snapshot is retained and the whole pipeline runs offline from it. A future v6 would need one
+adapter in `src/fetch_restcountries.py`.
 
-**Why chosen.** It supplies current country identifiers and regional metadata, including `cioc` when the service provides one. The explicit crosswalk exposes code gaps for reviewed mapping without silently assigning historical teams to modern countries.
+**Why chosen.** It is the only source here that gives region, subregion and the IOC code, which the
+integration and the per-capita analysis both need. The explicit crosswalk exposes its gaps instead
+of silently assigning historical teams to modern countries.
 
 ## World Bank population and GDP
 

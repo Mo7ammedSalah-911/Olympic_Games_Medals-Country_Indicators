@@ -9,13 +9,13 @@ We keep every Olympic name in `team_original` and map only a unique, reviewable 
 Historical teams can cross modern borders or combine several countries. Guessing a successor would make the medal ranking politically and statistically misleading.
 
 ### Show in code
-- `src/team_mapping.py`: `build_team_mapping` at lines 57-105.
-- `src/team_mapping.py`: `team_mapping_stage` at lines 148-159.
-- `src/team_mapping.py`: `write_fuzzy_review` at lines 161-188.
+- `src/team_mapping.py`: `build_team_mapping` at lines 56-110.
+- `src/team_mapping.py`: `team_mapping_stage` at lines 195-217.
+- `src/team_mapping.py`: `write_fuzzy_review` at lines 358-419.
 - `config.yaml`: `cleaning.manual_team_mappings` and `cleaning.no_current_country_nocs`.
 
 ### What we found
-166 team mapping rows exist. 163 are explicitly `no_current_country`. These teams are written to `reports/teams_without_country.csv` when integration runs; they are excluded from the efficiency ranking and counted before exclusion.
+166 team mapping rows exist. 17 are explicitly `no_current_country`. These teams are written to `reports/teams_without_country.csv` when integration runs; they are excluded from the efficiency ranking and counted before exclusion.
 
 ### Live demo
 `python -m src.pipeline --stage clean`
@@ -32,11 +32,11 @@ Then open `data/interim/team_mapping.csv`, `data/interim/fuzzy_review.csv` and `
 Wikipedia layouts changed over time, so fixed column positions are unsafe.
 
 ### Show in code
-- `src/scrape_medals.py`: `_header_and_columns` at lines 410-447.
-- `src/scrape_medals.py`: `detect_layout` at lines 449-463.
-- `src/scrape_medals.py`: `extract_layout_type1` at 584-587.
-- `src/scrape_medals.py`: `extract_layout_type2` at 589-592.
-- `src/scrape_medals.py`: `extract_layout_type3` at 594-598.
+- `src/scrape_medals.py`: `_header_and_columns` at lines 410-442.
+- `src/scrape_medals.py`: `detect_layout` at lines 449-465.
+- `src/scrape_medals.py`: `extract_layout_type1` at lines 617-624.
+- `src/scrape_medals.py`: `extract_layout_type2` at lines 625-632.
+- `src/scrape_medals.py`: `extract_layout_type3` at lines 633-640.
 
 ### What we found
 Parsed-layout row counts: {'type2': 221, 'type1': 1210}. All extractors return `PARSED_COLUMNS`, and the scraper tests prove that contract.
@@ -56,9 +56,9 @@ Indicators must use the held year, not the Games label. Tokyo 2020 uses 2021. Ga
 Using 2024 population for 1900 or 2020 population for Tokyo would compare medal counts with the wrong economic era.
 
 ### Show in code
-- `src/transform.py`: `assign_years` at lines 101-164.
-- `src/transform.py`: `wide_to_long` at lines 47-78.
-- `src/transform.py`: `stack_medals` at lines 167-203.
+- `src/transform.py`: `assign_years` at lines 102-167.
+- `src/transform.py`: `wide_to_long` at lines 48-85.
+- `src/transform.py`: `stack_medals` at lines 168-200.
 
 ### What we found
 337 stacked medal rows belong to pre-1960 Games and are unavailable. The stacked table contains 1431 rows; Tokyo held year is stored in `held_year`.
@@ -76,12 +76,12 @@ Using 2024 population for 1900 or 2020 population for Tokyo would compare medal 
 Wikipedia footnotes or totals rows can differ from simple medal-cell sums, so validation exposes those discrepancies.
 
 ### Show in code
-- `src/validate.py`: `check_total_raw` at lines 48-62.
+- `src/validate.py`: `check_total_raw` at lines 51-63.
 - `src/validate.py`: `run_all` writes `data/rejected/validation_<name>.csv`.
 
 ### What we found
 The real stacked table has 0 failing rows.
-Falling rows are saved to `F:/Faculty/Level4/Data wrangling/Olympic_Games_Medals-Country_Indicators_HNU/Olympic_Games_Medals-Country_Indicators/data/rejected/validation_total_raw.csv` when validation runs.
+Falling rows are saved to `/workspace/oly/data/rejected/validation_total_raw.csv` when validation runs.
 
 ### Live demo
 `python -m src.pipeline --stage validate`
@@ -96,9 +96,9 @@ The API can require `fields`, and the project requests only name, cca2, cca3, ci
 It reduces memory and response size and prevents unused fields from becoming an accidental dependency.
 
 ### Show in code
-- `src/fetch_restcountries.py`: `countries_url` at lines 27-32.
-- `src/fetch_restcountries.py`: `flatten_countries` at lines 48-67.
-- `src/http_utils.py`: `get_json` at lines 35-98.
+- `src/fetch_restcountries.py`: `countries_url` at lines 29-41.
+- `src/fetch_restcountries.py`: `flatten_countries` at lines 75-104.
+- `src/http_utils.py`: `get_json` at lines 35-103.
 - `config.yaml`: `api.fields`, `api.timeout`, `api.retries`, `api.backoff_factor`.
 
 ### What we found
@@ -117,9 +117,9 @@ GDP and medal totals span very different magnitudes. Log scales keep the many sm
 The chart uses positive GDP and medal values only. Zero or missing values are excluded and counted in the visualization notes.
 
 ### Show in code
-- `src/plot_utils.py`: `save_scatter_plot` at lines 96-139.
+- `src/plot_utils.py`: `save_scatter_plot` at lines 102-160.
 - `src/figures.py`: `_make_gdp_figure`.
-- `src/figures.py`: `make_all_figures` at lines 197-222.
+- `src/figures.py`: `make_all_figures` at lines 251-286.
 
 ### What we found
 The live GDP scatter is pending the missing REST Countries integration gate. The plot helper is already tested to drop zero and missing log-incompatible values.

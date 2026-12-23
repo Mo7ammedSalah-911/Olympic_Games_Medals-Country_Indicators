@@ -1,24 +1,28 @@
-step,column,rule,rows_affected,before,after,timestamp_utc
-wb_population,Country Code,MV-5 regional aggregates removed (reason: aggregate),48,266,218,2026-12-14T20:37:59Z
-wb_population,Country Code,standardise to ISO alpha-3 used by REST Countries XKX->UNK,1,WB code,API cca3,2026-12-14T20:37:59Z
-wb_population,year columns,MV-4 non-positive value set to NaN,0,0,0,2026-12-14T20:37:59Z
-wb_population,year columns,MV-3 missing values kept as NaN (no filling),0,96,96,2026-12-14T20:37:59Z
-wb_gdp,Country Code,MV-5 regional aggregates removed (reason: aggregate),48,266,218,2026-12-14T20:37:59Z
-wb_gdp,Country Code,standardise to ISO alpha-3 used by REST Countries XKX->UNK,1,WB code,API cca3,2026-12-14T20:37:59Z
-wb_gdp,year columns,MV-4 non-positive value set to NaN,0,0,0,2026-12-14T20:37:59Z
-wb_gdp,year columns,MV-3 missing values kept as NaN (no filling),0,2624,2624,2026-12-14T20:37:59Z
-medals all Games,games_year,reject non-numeric games_year,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,team_text_clean,reject empty team name,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,noc_code,reject team without NOC code,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,gold,MV-1 missing or non-numeric gold rejected,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,gold,MV-1 negative or fractional gold rejected,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,silver,MV-1 missing or non-numeric silver rejected,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,silver,MV-1 negative or fractional silver rejected,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,bronze,MV-1 missing or non-numeric bronze rejected,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,bronze,MV-1 negative or fractional bronze rejected,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,total_raw,MV-1 missing or non-numeric total_raw rejected,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,total_raw,MV-1 negative or fractional total_raw rejected,0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,games_year+team,"drop repeated identical (Games, team) row",0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,games_year+team,"reject every row of a (Games, team) with different counts",0,1431,1431,2026-12-14T20:38:00Z
-medals all Games,country_code,MV-6 no_current_country rows kept with empty country_code,66,1431,1431,2026-12-14T20:38:00Z
-Team mapping,country_code,MV-6 attach reviewed country_code and mapping_type,1,2,2,2026-12-14T20:38:40Z
+step,column,rule,rows_affected,before_example,after_example
+wb_population,Country Code,MV-5 regional aggregates removed (reason: aggregate),48,Africa Eastern and Southern,rejected: aggregate
+wb_population,Country Code,standardise to ISO alpha-3 used by REST Countries XKX->UNK,1,XKX,UNK
+wb_population,year columns,MV-4 non-positive value set to NaN,0,no non-positive value,no non-positive value
+wb_population,year columns,MV-3 missing values kept as NaN (no filling),96,empty cell,"NaN (kept, not filled)"
+wb_gdp,Country Code,MV-5 regional aggregates removed (reason: aggregate),48,Africa Eastern and Southern,rejected: aggregate
+wb_gdp,Country Code,standardise to ISO alpha-3 used by REST Countries XKX->UNK,1,XKX,UNK
+wb_gdp,year columns,MV-4 non-positive value set to NaN,0,no non-positive value,no non-positive value
+wb_gdp,year columns,MV-3 missing values kept as NaN (no filling),2624,empty cell,"NaN (kept, not filled)"
+medals all Games,team_text_clean,Text-1 footnote markers removed from the team label,5,Greece [a],Greece
+medals all Games,team_text_clean,Text-2 host marker removed from the team label,30,Greece *,Greece
+medals all Games,team_text_clean,Text-3 parenthetical note or dagger marker removed from the team label,135,Great Britain ‡,Great Britain
+medals all Games,team_clean,"Text-4 name normalisation (unicode NFC, NBSP, whitespace)",0,United States,United States
+medals all Games,games_year,reject non-numeric games_year,0,no matching row,no matching row
+medals all Games,team_text_clean,reject empty team name,0,no matching row,no matching row
+medals all Games,noc_code,reject team without NOC code,0,no matching row,no matching row
+medals all Games,gold,MV-1 missing or non-numeric gold rejected,0,no matching row,no matching row
+medals all Games,gold,MV-1 negative or fractional gold rejected,0,no matching row,no matching row
+medals all Games,silver,MV-1 missing or non-numeric silver rejected,0,no matching row,no matching row
+medals all Games,silver,MV-1 negative or fractional silver rejected,0,no matching row,no matching row
+medals all Games,bronze,MV-1 missing or non-numeric bronze rejected,0,no matching row,no matching row
+medals all Games,bronze,MV-1 negative or fractional bronze rejected,0,no matching row,no matching row
+medals all Games,total_raw,MV-1 missing or non-numeric total_raw rejected,0,no matching row,no matching row
+medals all Games,total_raw,MV-1 negative or fractional total_raw rejected,0,no matching row,no matching row
+medals all Games,games_year+team,"drop repeated identical (Games, team) row",0,no matching row,no matching row
+medals all Games,games_year+team,"reject every row of a (Games, team) with different counts",0,no matching row,no matching row
+medals all Games,country_code,MV-6 no_current_country rows kept with empty country_code,59,Mixed team,empty country_code (row kept)
+Team mapping,country_code,MV-6 attach reviewed country_code and mapping_type,1,Egypt,EGY

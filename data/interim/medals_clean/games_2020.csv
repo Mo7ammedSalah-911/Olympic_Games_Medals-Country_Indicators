@@ -75,7 +75,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 2020,Jordan,Jordan,JOR,same,74.0,74.0,0,1,1,2,False
 2020,Malaysia,Malaysia,MYS,same,,74.0,0,1,1,2,False
 2020,Nigeria,Nigeria,NGA,same,,74.0,0,1,1,2,False
-2020,Bahrain,Bahrain,,no_current_country,77.0,77.0,0,1,0,1,False
+2020,Bahrain,Bahrain,BHR,same,77.0,77.0,0,1,0,1,False
 2020,Lithuania,Lithuania,LTU,same,,77.0,0,1,0,1,False
 2020,Namibia,Namibia,NAM,same,,77.0,0,1,0,1,False
 2020,North Macedonia,North Macedonia,MKD,same,,77.0,0,1,0,1,False

@@ -27,5 +27,5 @@
 
 - Rankings are per Games year and sum all teams with the same country code before calculating rates.
 - Countries with population below 1,000,000 are omitted so very small populations do not dominate the per-million ranking.
-- 66 medal rows without a country code are excluded and logged; missing and non-positive denominators produce NaN ratios.
+- 59 medal rows without a country code are excluded and logged; missing and non-positive denominators produce NaN ratios.
 - Rates use `total_calc`; historical Games use the `held_year` indicator match.

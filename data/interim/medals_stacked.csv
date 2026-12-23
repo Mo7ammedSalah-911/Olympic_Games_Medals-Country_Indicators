@@ -245,7 +245,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 1948,Yugoslavia,Yugoslavia,,no_current_country,26.0,26.0,0,2,0,2,False,1948,2,False
 1948,Portugal,Portugal,PRT,same,27.0,27.0,0,1,1,2,False,1948,2,False
 1948,Uruguay,Uruguay,URY,same,,27.0,0,1,1,2,False,1948,2,False
-1948,Ceylon,Ceylon,,no_current_country,29.0,29.0,0,1,0,1,False,1948,1,False
+1948,Ceylon,Ceylon,LKA,historical_to_current,29.0,29.0,0,1,0,1,False,1948,1,False
 1948,Cuba,Cuba,CUB,same,,29.0,0,1,0,1,False,1948,1,False
 1948,Spain,Spain,ESP,same,,29.0,0,1,0,1,False,1948,1,False
 1948,Trinidad and Tobago,Trinidad and Tobago,TTO,same,,29.0,0,1,0,1,False,1948,1,False
@@ -368,7 +368,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 1960,Argentina,Argentina,ARG,same,30.0,30.0,0,1,1,2,False,1960,2,True
 1960,United Arab Republic,United Arab Republic,EGY,historical_to_current,,30.0,0,1,1,2,False,1960,2,True
 1960,Canada,Canada,CAN,same,32.0,32.0,0,1,0,1,False,1960,1,True
-1960,Formosa,Formosa,,no_current_country,,32.0,0,1,0,1,False,1960,1,False
+1960,Formosa,Formosa,TWN,historical_to_current,,32.0,0,1,0,1,False,1960,1,False
 1960,Ghana,Ghana,GHA,same,,32.0,0,1,0,1,False,1960,1,True
 1960,India,India,IND,same,,32.0,0,1,0,1,False,1960,1,True
 1960,Morocco,Morocco,MAR,same,,32.0,0,1,0,1,False,1960,1,True
@@ -464,7 +464,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 1968,Argentina,Argentina,ARG,same,41.0,41.0,0,0,2,2,False,1968,2,True
 1968,Greece,Greece,GRC,same,42.0,42.0,0,0,1,1,False,1968,1,True
 1968,India,India,IND,same,,42.0,0,0,1,1,False,1968,1,True
-1968,Taiwan,Taiwan,,no_current_country,,42.0,0,0,1,1,False,1968,1,False
+1968,Taiwan,Taiwan,TWN,same,,42.0,0,0,1,1,False,1968,1,False
 1972,Soviet Union,Soviet Union,,no_current_country,1.0,1.0,50,27,22,99,False,1972,99,False
 1972,United States,United States,USA,same,2.0,2.0,33,31,30,94,False,1972,94,True
 1972,East Germany,East Germany,DEU,successor,3.0,3.0,20,23,23,66,False,1972,66,True
@@ -1124,7 +1124,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 2012,Latvia,Latvia,LVA,same,,48.0,1,0,1,2,False,2012,2,True
 2012,Algeria,Algeria,DZA,same,50.0,50.0,1,0,0,1,False,2012,1,True
 2012,Bahamas,Bahamas,BHS,same,,50.0,1,0,0,1,False,2012,1,True
-2012,Bahrain,Bahrain,,no_current_country,,50.0,1,0,0,1,False,2012,1,False
+2012,Bahrain,Bahrain,BHR,same,,50.0,1,0,0,1,False,2012,1,True
 2012,Grenada,Grenada,GRD,same,,50.0,1,0,0,1,False,2012,1,True
 2012,Uganda,Uganda,UGA,same,,50.0,1,0,0,1,False,2012,1,True
 2012,Venezuela,Venezuela,VEN,same,,50.0,1,0,0,1,False,2012,1,True
@@ -1206,7 +1206,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 2016,Slovenia,Slovenia,SVN,same,45.0,45.0,1,2,1,4,False,2016,4,True
 2016,Indonesia,Indonesia,IDN,same,46.0,46.0,1,2,0,3,False,2016,3,True
 2016,Romania,Romania,ROU,same,47.0,47.0,1,1,2,4,False,2016,4,True
-2016,Bahrain,Bahrain,,no_current_country,48.0,48.0,1,1,0,2,False,2016,2,False
+2016,Bahrain,Bahrain,BHR,same,48.0,48.0,1,1,0,2,False,2016,2,True
 2016,Vietnam,Vietnam,VNM,same,,48.0,1,1,0,2,False,2016,2,True
 2016,Chinese Taipei,Chinese Taipei,TWN,same,50.0,50.0,1,0,2,3,False,2016,3,False
 2016,Bahamas,Bahamas,BHS,same,51.0,51.0,1,0,1,2,False,2016,2,True
@@ -1321,7 +1321,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 2020,Jordan,Jordan,JOR,same,74.0,74.0,0,1,1,2,False,2021,2,True
 2020,Malaysia,Malaysia,MYS,same,,74.0,0,1,1,2,False,2021,2,True
 2020,Nigeria,Nigeria,NGA,same,,74.0,0,1,1,2,False,2021,2,True
-2020,Bahrain,Bahrain,,no_current_country,77.0,77.0,0,1,0,1,False,2021,1,False
+2020,Bahrain,Bahrain,BHR,same,77.0,77.0,0,1,0,1,False,2021,1,True
 2020,Lithuania,Lithuania,LTU,same,,77.0,0,1,0,1,False,2021,1,True
 2020,Namibia,Namibia,NAM,same,,77.0,0,1,0,1,False,2021,1,True
 2020,North Macedonia,North Macedonia,MKD,same,,77.0,0,1,0,1,False,2021,1,True
@@ -1370,7 +1370,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 2024,Azerbaijan,Azerbaijan,AZE,same,30,30.0,2,2,3,7,False,2024,7,True
 2024,Croatia,Croatia,HRV,same,,30.0,2,2,3,7,False,2024,7,True
 2024,Cuba,Cuba,CUB,same,32,32.0,2,1,6,9,False,2024,9,True
-2024,Bahrain,Bahrain,,no_current_country,33,33.0,2,1,1,4,False,2024,4,False
+2024,Bahrain,Bahrain,BHR,same,33,33.0,2,1,1,4,False,2024,4,True
 2024,Slovenia,Slovenia,SVN,same,34,34.0,2,1,0,3,False,2024,3,True
 2024,Chinese Taipei,Chinese Taipei,TWN,same,35,35.0,2,0,5,7,False,2024,7,False
 2024,Austria,Austria,AUT,same,36,36.0,2,0,3,5,False,2024,5,True

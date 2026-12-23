@@ -39,7 +39,6 @@ def register_file(path: str | Path, source_url: str, retrieved_at_utc: str,
     if not file_path.exists():
         raise FileNotFoundError(f"Cannot register missing file: {file_path}")
     MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
-    write_header = not MANIFEST_PATH.exists()
     row = {
         "path": _display_path(file_path),
         "source_url": source_url,
@@ -50,7 +49,15 @@ def register_file(path: str | Path, source_url: str, retrieved_at_utc: str,
         "notes": notes,
     }
     frame = pd.DataFrame([row], columns=COLUMNS)
-    frame.to_csv(MANIFEST_PATH, mode="a", index=False, header=write_header, encoding="utf-8")
+    # One row per path: a re-run refreshes the hash and the retrieval time instead of appending
+    # a duplicate line, which is what filled MANIFEST.csv with repeats.
+    if MANIFEST_PATH.exists():
+        existing = pd.read_csv(MANIFEST_PATH, dtype="string")
+        if "path" in existing.columns:
+            existing = existing.loc[existing["path"].astype("string").ne(row["path"])]
+            existing = existing.reindex(columns=COLUMNS)
+            frame = pd.concat([existing, frame], ignore_index=True)
+    frame.to_csv(MANIFEST_PATH, index=False, encoding="utf-8")
     return row
 
 

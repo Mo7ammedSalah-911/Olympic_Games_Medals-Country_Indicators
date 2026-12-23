@@ -71,6 +71,13 @@ def test_make_all_figures_creates_six_nonempty_pngs(
     pd.DataFrame({"2024": [100, 200]}).to_csv(
         sample_interim / "wb_population_clean_wide.csv", index=False
     )
+    pd.DataFrame({"2024": [10, 20, None]}).to_csv(
+        interim / ("wb_gdp_raw_sample.csv" if sample_n is not None else "wb_gdp_raw.csv"),
+        index=False,
+    )
+    pd.DataFrame({"2024": [10, 20]}).to_csv(
+        sample_interim / "wb_gdp_clean_wide.csv", index=False
+    )
 
     country_codes = [f"C{i:02d}" for i in range(15)]
     pd.DataFrame({

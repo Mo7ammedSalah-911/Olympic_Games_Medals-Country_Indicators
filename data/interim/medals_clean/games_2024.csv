@@ -31,7 +31,7 @@ games_year,team_original,team_clean,country_code,mapping_type,rank_raw,rank_clea
 2024,Azerbaijan,Azerbaijan,AZE,same,30,30.0,2,2,3,7,False
 2024,Croatia,Croatia,HRV,same,,30.0,2,2,3,7,False
 2024,Cuba,Cuba,CUB,same,32,32.0,2,1,6,9,False
-2024,Bahrain,Bahrain,,no_current_country,33,33.0,2,1,1,4,False
+2024,Bahrain,Bahrain,BHR,same,33,33.0,2,1,1,4,False
 2024,Slovenia,Slovenia,SVN,same,34,34.0,2,1,0,3,False
 2024,Chinese Taipei,Chinese Taipei,TWN,same,35,35.0,2,0,5,7,False
 2024,Austria,Austria,AUT,same,36,36.0,2,0,3,5,False

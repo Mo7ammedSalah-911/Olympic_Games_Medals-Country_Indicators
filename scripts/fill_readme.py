@@ -64,16 +64,16 @@ def _scope_fact() -> str:
         selected = include.astype(str).str.lower().eq("true")
         years = pd.to_numeric(games.loc[games["status"].eq("held")].loc[selected, "games_year"], errors="coerce").dropna()
     if years.empty:
-        return "The configured Games scope is empty; enter the instructor's range in `config.yaml`."
-    twist = get("twist", "games_range")
-    if twist.get("start") is None and twist.get("end") is None:
-        return (
-            f"Until the instructor supplies the personal twist, all {len(years)} held Summer Games "
-            f"from {int(years.min())} through {int(years.max())} are in scope."
-        )
+        return "The configured Games scope is empty; set `scope.games_range` in `config.yaml`."
+    scope = get("scope", "games_range")
+    excluded = get("scope", "excluded_editions", default={}) or {}
+    span = f"{len(years)} held Summer Games from {int(years.min())} through {int(years.max())}"
+    if scope.get("start") is None and scope.get("end") is None:
+        return f"All {span} are in scope; no year filter is applied."
     return (
-        f"The configured scope contains {len(years)} held Summer Games "
-        f"from {int(years.min())} through {int(years.max())}."
+        f"The scope set in `config.yaml` is {span}. "
+        f"{len(excluded)} editions stay out of the medal data: the 1906 Intercalated Games and "
+        f"the cancelled 1916, 1940 and 1944 Games."
     )
 
 

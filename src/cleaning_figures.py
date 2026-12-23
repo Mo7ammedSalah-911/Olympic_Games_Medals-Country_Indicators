@@ -35,21 +35,40 @@ def make_cleaning_figures(sample_n: int | None = None) -> dict[str, Any]:
     clean_path = interim / "medals_clean.csv"
     if not parsed_files or not clean_path.exists():
         raise MissingDependencyError("Figure 1 needs parsed and cleaned medal tables")
-    parsed = pd.concat([pd.read_csv(path) for path in parsed_files], ignore_index=True)
-    cleaned = pd.read_csv(clean_path)
-    shared = [
-        column for column in ["games_year", "rank_raw", "gold", "silver", "bronze", "total_raw", "host_flag"]
-        if column in parsed.columns and column in cleaned.columns
-    ]
-    missingness = pd.DataFrame({
-        "column": shared,
-        "before": [float(parsed[column].isna().mean() * 100) for column in shared],
-        "after": [float(cleaned[column].isna().mean() * 100) for column in shared],
-    }).sort_values(["before", "after"], ascending=False, kind="stable")
+    # Figure 1 compares missing shares only where cleaning actually changes the data. The medal
+    # tables keep every parsed row, so their missing shares do not move; the World Bank tables
+    # lose their regional aggregates and gain NaN where a value was non-positive. Showing the
+    # medal columns here would draw a flat, manufactured "no difference" chart.
+    figure_year = int(get("figure_games_year"))
+    raw_dir = PROJECT_ROOT / str(get("paths", "interim"))
+    rows = []
+    for label, stem, clean_name in [
+        ("Population", "wb_population", "wb_population_clean_wide.csv"),
+        ("GDP", "wb_gdp", "wb_gdp_clean_wide.csv"),
+    ]:
+        raw_name = f"{stem}_raw_sample.csv" if sample_n is not None else f"{stem}_raw.csv"
+        raw = _read_required(raw_dir / raw_name)
+        clean = _read_required(interim / clean_name)
+        id_columns = [column for column in ["Country Name", "Country Code", "Indicator Name",
+                                            "Indicator Code"] if column in raw.columns]
+        raw_years = [column for column in raw.columns if column not in id_columns]
+        clean_years = [column for column in clean.columns if column not in id_columns]
+        rows.append({
+            "column": f"{label}: all year cells",
+            "before": float(raw[raw_years].isna().to_numpy().mean() * 100),
+            "after": float(clean[clean_years].isna().to_numpy().mean() * 100),
+        })
+        if str(figure_year) in raw_years and str(figure_year) in clean_years:
+            rows.append({
+                "column": f"{label}: {figure_year} cells",
+                "before": float(raw[str(figure_year)].isna().mean() * 100),
+                "after": float(clean[str(figure_year)].isna().mean() * 100),
+            })
+    missingness = pd.DataFrame(rows).sort_values("before", ascending=False, kind="stable")
     missing_path, _ = save_grouped_bar_plot(
         missingness, "column", "figure_1_missingness_before_after.png",
-        "Missing values before and after cleaning",
-        "Share of missing values (%)", "Medal-table column",
+        "Missing values before and after cleaning (World Bank indicators)",
+        "Share of missing values (%)", "Indicator and cell group",
         sort_by="before",
         ascending=True,
         output_dir=output_dir,
