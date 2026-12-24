@@ -20,6 +20,8 @@ chartCategoricalColors = [
 
 [server]
 headless = true
+# Serve streamlit_app/static/ at /app/static/ so the local photo and audio load.
+enableStaticServing = true
 
 [browser]
 gatherUsageStats = false

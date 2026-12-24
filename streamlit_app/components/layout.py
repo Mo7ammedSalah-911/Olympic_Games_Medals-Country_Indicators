@@ -16,7 +16,7 @@ def inject_css() -> None:
 
 def page_header(eyebrow: str, title: str, subtitle: str, hero: bool = False) -> None:
     """Consistent page header; hero=True puts it on the stadium band."""
-    style = ' style="background-image:url(app/static/panathenaic-stadium.webp)"' if hero else ""
+    style = ' style="background-image:url(/app/static/panathenaic-stadium.webp)"' if hero else ""
     st.markdown(
         f'<div class="page-header{" hero" if hero else ""}"{style}>'
         f'<div class="hero-copy"><div class="eyebrow">{html.escape(eyebrow)}</div>'
