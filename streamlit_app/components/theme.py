@@ -47,7 +47,7 @@ FONT_DISPLAY = '"Playfair Display", "Iowan Old Style", Georgia, serif'
 # --- Series -----------------------------------------------------------------
 # A restrained ramp: accent, its light tint, silver, bronze, gold. Enough for
 # five compared countries without turning the page into a paint chart.
-CATEGORICAL = [ACCENT, ACCENT_LIGHT, SECONDARY, BRONZE, GOLD]
+CATEGORICAL = [ACCENT, "#37C2B2", "#9B8CFF", GOLD, "#E8735A"]
 MEDAL_COLORS = {"gold": GOLD, "silver": SECONDARY, "bronze": BRONZE, "total_calc": ACCENT}
 
 # The custom properties written in assets/style.css, as (name, value). The test

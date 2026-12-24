@@ -543,6 +543,17 @@ code {
   padding: var(--s3) 16px var(--s4) 16px;
 }
 
+[data-testid="stSidebarContent"] {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* the chip row owns the full column width, so four chips can share one line */
+[data-testid="stSidebar"] [data-testid="stElementContainer"]:has([data-testid="stButtonGroup"]),
+[data-testid="stSidebar"] [data-testid="stButtonGroup"] {
+  width: 100%;
+}
+
 [data-testid="stSidebarHeader"] {
   padding: 10px 12px 0 12px;
   min-height: 44px;
@@ -781,9 +792,9 @@ code {
   background: transparent !important;
   color: var(--muted) !important;
   font-family: "Inter", sans-serif !important;
-  font-size: 0.78125rem !important;
+  font-size: 0.75rem !important;
   font-weight: 500 !important;
-  padding: 4px 6px !important;
+  padding: 4px 5px !important;
   white-space: nowrap;
   transition: background 0.15s ease, color 0.15s ease;
 }
