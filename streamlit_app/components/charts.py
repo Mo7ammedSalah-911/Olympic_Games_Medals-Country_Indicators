@@ -52,14 +52,36 @@ def year_ticks(years, max_labels: int = 11) -> list[int]:
     return ticks
 
 
+def decade_ticks(values, spread: float = 1.0) -> list[float]:
+    """Powers of ten covering the data, for a log axis.
+
+    Plotly labels the 2 and 5 marks inside every decade as well, in a font too
+    small to read. Naming the decade ticks explicitly keeps one readable label
+    per tenfold step and nothing else.
+    """
+    numbers = np.asarray([value for value in values if value and value > 0], dtype=float)
+    if numbers.size == 0:
+        return []
+    low = int(np.floor(np.log10(numbers.min()))) - (1 if spread > 1 else 0)
+    high = int(np.ceil(np.log10(numbers.max())))
+    return [float(10 ** power) for power in range(low, high + 1)]
+
+
 def _template() -> go.layout.Template:
-    """One template for every chart in the app."""
+    """One template for every chart in the app.
+
+    Gridlines are drawn by :func:`_style_axes` on the value axis only; here the
+    frame is silenced (no plot border, no axis lines, no ticks), the type is set
+    once, and the hover box is styled the same way everywhere.
+    """
     axis = dict(
-        gridcolor=GRID,
-        zerolinecolor=AXIS_LINE,
-        linecolor=AXIS_LINE,
+        showgrid=False,
+        zeroline=False,
+        showline=False,
+        ticks="",
+        ticklen=0,
         tickfont=dict(color=MUTED, size=12),
-        title=dict(font=dict(color=MUTED, size=12)),
+        title=dict(font=dict(color=MUTED, size=12.5), standoff=12),
         automargin=True,
     )
     return go.layout.Template(
@@ -77,23 +99,84 @@ def _template() -> go.layout.Template:
                 x=0,
                 bgcolor="rgba(0,0,0,0)",
                 font=dict(color=TEXT, size=12),
+                itemsizing="constant",
             ),
-            hoverlabel=dict(bgcolor=CARD, bordercolor=ACCENT, font=dict(color=TEXT, size=12)),
-            margin=dict(l=8, r=26, t=74, b=14),
-            title=dict(font=dict(size=17, color=TEXT, family=TITLE_FONT_FAMILY), x=0, xanchor="left"),
+            hoverlabel=dict(
+                bgcolor=CARD_2,
+                bordercolor="rgba(255,255,255,0.16)",
+                font=dict(color=TEXT, size=12.5, family=FONT_FAMILY),
+                align="left",
+                namelength=-1,
+            ),
+            margin=dict(l=10, r=18, t=70, b=10),
+            title=dict(
+                font=dict(size=16, color=TEXT, family=FONT_FAMILY),
+                x=0,
+                xanchor="left",
+                pad=dict(t=4, b=12),
+            ),
             geo=dict(
                 bgcolor="rgba(0,0,0,0)",
                 showframe=False,
                 showcoastlines=False,
                 showcountries=True,
-                countrycolor="rgba(154,164,191,0.25)",
+                countrycolor="rgba(255,255,255,0.16)",
                 landcolor=CARD_2,
                 oceancolor="rgba(0,0,0,0)",
                 lakecolor=BG,
             ),
-            coloraxis=dict(colorbar=dict(outlinewidth=0, tickfont=dict(color=MUTED, size=11))),
+            coloraxis=dict(colorbar=dict(outlinewidth=0, tickfont=dict(color=MUTED, size=12))),
         )
     )
+
+
+def _bar_orientation(figure: go.Figure) -> str | None:
+    """'h', 'v' or None: which way the bars in this figure run."""
+    bars = [trace for trace in figure.data if trace.type == "bar"]
+    if not bars:
+        return None
+    horizontal = [trace for trace in bars if getattr(trace, "orientation", "v") == "h"]
+    if horizontal and len(horizontal) == len(bars):
+        return "h"
+    if not horizontal:
+        return "v"
+    return None
+
+
+def _style_axes(figure: go.Figure, value_axis: str | None = None) -> None:
+    """Faint gridlines on the value axis, nothing on the category axis.
+
+    A dashboard reads from the axis that carries the number, so that is the only
+    axis that gets a grid. Both axes lose their line, ticks and zero line: the
+    plot has no border, and the type sits at one readable size everywhere.
+    """
+    kind = _bar_orientation(figure)
+    if value_axis is None:
+        value_axis = "x" if kind == "h" else "y"
+    for name in ("xaxis", "yaxis"):
+        if not getattr(figure.layout, name, None):
+            continue
+        is_value = name[0] == value_axis
+        figure.update_layout(
+            **{
+                name: dict(
+                    showgrid=is_value,
+                    gridcolor=GRID,
+                    gridwidth=1,
+                    griddash="solid",
+                    zeroline=False,
+                    showline=False,
+                    ticks="",
+                    ticklen=0,
+                    tickfont=dict(color=MUTED, size=12),
+                    title=dict(font=dict(color=MUTED, size=12.5), standoff=12),
+                    automargin=True,
+                    # log axes draw a crowd of small minor labels; the decades are
+                    # enough to read a value, so the minors stay unlabelled
+                    minor=dict(ticks="", showgrid=False, ticklen=0),
+                )
+            }
+        )
 
 
 def finish(
@@ -104,16 +187,37 @@ def finish(
     height: int = 380,
     show_legend: bool = True,
     hovermode: str = "closest",
-    margin_top: int = 74,
+    margin_top: int = 70,
+    value_axis: str | None = None,
 ) -> go.Figure:
     """Apply the shared template and the titles/units every chart needs."""
     figure.update_layout(template=_template(), title_text=title, height=height, hovermode=hovermode)
-    figure.update_layout(margin=dict(l=8, r=26, t=margin_top, b=14))
+    figure.update_layout(margin=dict(l=10, r=18, t=margin_top, b=10))
     if x_title:
         figure.update_xaxes(title_text=x_title)
     if y_title:
         figure.update_yaxes(title_text=y_title)
     figure.update_layout(showlegend=show_legend)
+    # Rounded bar ends, and one label size everywhere.
+    figure.update_traces(marker=dict(cornerradius=4), selector=dict(type="bar"))
+    figure.update_traces(cliponaxis=False, selector=dict(type="bar"))
+    _style_axes(figure, value_axis=value_axis)
+    # A bar that carries its value outside the tip needs room for that label, or
+    # the longest one is cut by the edge of the plot.
+    labelled = [
+        trace
+        for trace in figure.data
+        if trace.type == "bar"
+        and getattr(trace, "textposition", None) == "outside"
+        and getattr(trace, "text", None) is not None
+    ]
+    if labelled:
+        values = [float(value) for trace in labelled for value in (trace.x or []) if value is not None]
+        if values:
+            low, high = min(0.0, min(values)), max(0.0, max(values))
+            span = (high - low) or 1.0
+            figure.update_layout(margin=dict(r=64))
+            figure.update_xaxes(range=[low - span * 0.02, high + span * 0.32])
     return figure
 
 
@@ -220,7 +324,10 @@ def medals_over_time(totals: pd.DataFrame, measure: str, measure_label: str) -> 
 
 def top_countries_bar(frame: pd.DataFrame, measure: str, measure_label: str, top_n: int = 15) -> go.Figure:
     """Top countries by medals over the filtered range, biggest at the top."""
-    top = frame.nlargest(top_n, measure).sort_values(measure)
+    # frame is one row per country and Games year: total the years first, or a
+    # country with several strong Games would be drawn several times over
+    grouped = frame.groupby(["name_common", "country_code"], as_index=False)[measure].sum()
+    top = grouped.nlargest(top_n, measure).sort_values(measure)
     colors = [ACCENT] * len(top)
     if len(colors):
         colors[-1] = GOLD
@@ -232,7 +339,7 @@ def top_countries_bar(frame: pd.DataFrame, measure: str, measure_label: str, top
             marker=dict(color=colors, line=dict(width=0)),
             text=[f"{int(value):,}" for value in top[measure]],
             textposition="outside",
-            textfont=dict(color=MUTED, size=11),
+            textfont=dict(color=MUTED, size=12),
             customdata=np.stack([top["country_code"]], axis=-1),
             hovertemplate="%{y} (%{customdata[0]})<br>" + measure_label + ": %{x:,}<extra></extra>",
         )
@@ -259,7 +366,7 @@ def world_map(frame: pd.DataFrame, measure: str, measure_label: str) -> go.Figur
             colorscale=[[0, CARD_2], [0.35, ACCENT_DEEP], [0.7, ACCENT], [1, GOLD]],
             marker_line_color=BG,
             marker_line_width=0.6,
-            colorbar=dict(title=dict(text=f"{measure_label} (count)", font=dict(color=MUTED, size=11))),
+            colorbar=dict(title=dict(text=f"{measure_label} (count)", font=dict(color=MUTED, size=12))),
             hovertemplate="%{customdata[0]} (%{location})<br>" + measure_label + ": %{z:,}<extra></extra>",
         )
     )
@@ -283,7 +390,7 @@ def egypt_medals(egypt: pd.DataFrame, measure: str, measure_label: str) -> go.Fi
             marker=dict(color=colors, line=dict(width=0)),
             text=[f"{int(value):,}" for value in data[measure]],
             textposition="outside",
-            textfont=dict(color=MUTED, size=11),
+            textfont=dict(color=MUTED, size=12),
             customdata=np.stack([data["team_original"].astype(str)], axis=-1),
             hovertemplate="Games %{x}<br>Team: %{customdata[0]}<br>"
             + measure_label
@@ -301,7 +408,7 @@ def egypt_medals(egypt: pd.DataFrame, measure: str, measure_label: str) -> go.Fi
             arrowcolor=GOLD,
             ax=42,
             ay=-42,
-            font=dict(color=GOLD, size=11),
+            font=dict(color=GOLD, size=12),
             bgcolor="rgba(20,27,45,0.92)",
             bordercolor=GOLD,
             borderwidth=1,
@@ -363,7 +470,7 @@ def egypt_timeline(egypt: pd.DataFrame) -> go.Figure:
             ),
             text=[str(year) for year in data["games_year"]],
             textposition="top center",
-            textfont=dict(color=MUTED, size=10),
+            textfont=dict(color=MUTED, size=12),
             customdata=np.stack([labels, data["total_calc"]], axis=-1),
             hovertemplate="Games %{x}<br>Team: %{customdata[0]}<br>Total medals: %{customdata[1]:,}<extra></extra>",
         )
@@ -380,7 +487,7 @@ def egypt_timeline(egypt: pd.DataFrame) -> go.Figure:
         arrowcolor=GOLD,
         ax=0,
         ay=-34,
-        font=dict(color=GOLD, size=11),
+        font=dict(color=GOLD, size=12),
     )
     return finish(
         figure,
@@ -455,9 +562,15 @@ def medals_vs_gdp(frame: pd.DataFrame, measure: str, measure_label: str, year: i
             showarrow=False,
             xshift=8,
             yshift=10 if position % 2 == 0 else -14,
-            font=dict(color=MUTED, size=10),
+            font=dict(color=MUTED, size=12),
         )
-    figure.update_xaxes(type="log", title_text="GDP (current US$, log scale)")
+    figure.update_xaxes(
+        type="log",
+        title_text="GDP (current US$, log scale)",
+        tickmode="array",
+        tickvals=decade_ticks(data["gdp_usd"]),
+        tickformat="~s",
+    )
     figure.update_yaxes(
         type="log",
         title_text=f"{measure_label} (count, log scale)",
@@ -482,7 +595,7 @@ def rate_bars(top: pd.DataFrame, measure_label: str, year: int) -> go.Figure:
             ),
             text=[f"{value:,.2f}" for value in data["per_million"]],
             textposition="outside",
-            textfont=dict(color=MUTED, size=11),
+            textfont=dict(color=MUTED, size=12),
             customdata=np.stack([data["total_calc"], data["population"]], axis=-1),
             hovertemplate=(
                 "%{y}<br>Medals per million: %{x:,.2f}<br>"
@@ -583,7 +696,7 @@ def bar_race(countries: pd.DataFrame, measure: str, measure_label: str, top_n: i
                 marker=dict(color=rank_colours(len(group)), line=dict(width=0)),
                 text=list(group["name_common"]),
                 textposition="outside",
-                textfont=dict(color=TEXT, size=11),
+                textfont=dict(color=TEXT, size=12),
                 customdata=np.stack([group["country_code"]], axis=-1),
                 hovertemplate="%{text} (%{customdata[0]})<br>"
                 + measure_label
@@ -658,6 +771,9 @@ def animated_bubble(countries: pd.DataFrame, measure: str, measure_label: str) -
         type="log",
         range=[np.log10(data["gdp_usd"].min() * 0.7), np.log10(data["gdp_usd"].max() * 1.6)],
         title_text="GDP (current US$, log scale)",
+        tickmode="array",
+        tickvals=decade_ticks(data["gdp_usd"], spread=2),
+        tickformat="~s",
     )
     figure.update_yaxes(
         type="log",
@@ -789,7 +905,13 @@ def population_box(values: pd.DataFrame, year: int) -> go.Figure:
                 hovertemplate="%{y:,}<extra></extra>",
             )
         )
-    figure.update_yaxes(type="log", title_text="Population (people, log scale)")
+    figure.update_yaxes(
+        type="log",
+        title_text="Population (people, log scale)",
+        tickmode="array",
+        tickvals=decade_ticks(pd.concat([values[column].dropna() for column in values.columns])),
+        tickformat="~s",
+    )
     return finish(
         figure,
         f"Population before and after aggregate removal ({year})",
@@ -813,7 +935,7 @@ def merge_chart(counts: pd.DataFrame) -> go.Figure:
                 marker=dict(color=palette[outcome], line=dict(width=0)),
                 text=[f"{int(value):,}" for value in subset["rows"]],
                 textposition="outside",
-                textfont=dict(color=MUTED, size=11),
+                textfont=dict(color=MUTED, size=12),
                 hovertemplate=f"{outcome}<br>%{{x}}<br>Rows: %{{y:,}}<extra></extra>",
             )
         )

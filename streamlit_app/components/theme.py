@@ -14,31 +14,31 @@ residuals. Nothing decorative uses gold.
 from __future__ import annotations
 
 # --- Surfaces ---------------------------------------------------------------
-BG = "#0B1020"
-BG_DEEP = "#070B17"
-CARD = "#151E33"
-CARD_2 = "#1D2A4A"
+BG = "#0A0E17"
+BG_DEEP = "#060911"
+CARD = "#121722"
+CARD_2 = "#1A2130"
 
 # --- Type -------------------------------------------------------------------
-TEXT = "#F4F6FB"
-MUTED = "#9AA4BF"
+TEXT = "#F2F5FA"
+MUTED = "#9BA5B8"
 
 # --- Meaning ----------------------------------------------------------------
-ACCENT = "#3D7BFF"
-ACCENT_LIGHT = "#9CC0FF"
-ACCENT_DEEP = "#1F3E7A"  # the low end of the blue ramps
-ACCENT_STRONG = "#4A8CFF"
-ACCENT_STRONG_2 = "#2E63D6"
+ACCENT = "#4C8DFF"
+ACCENT_LIGHT = "#A9C6FF"
+ACCENT_DEEP = "#1D3F7C"  # the low end of the blue ramps
+ACCENT_STRONG = "#5C99FF"
+ACCENT_STRONG_2 = "#2F63D6"
 ON_ACCENT = "#FFFFFF"
-SECONDARY = "#C0C7D1"
-GOLD = "#FFC93C"
-BRONZE = "#D97A45"
+SECONDARY = "#C2C9D4"
+GOLD = "#F3C24B"
+BRONZE = "#C77A45"
 
 # --- Lines ------------------------------------------------------------------
-BORDER = "rgba(154, 164, 191, 0.16)"
-BORDER_STRONG = "rgba(154, 164, 191, 0.30)"
-GRID = "rgba(154, 164, 191, 0.14)"
-AXIS_LINE = "rgba(154, 164, 191, 0.30)"
+BORDER = "rgba(255, 255, 255, 0.09)"
+BORDER_STRONG = "rgba(255, 255, 255, 0.17)"
+GRID = "rgba(255, 255, 255, 0.06)"
+AXIS_LINE = "rgba(255, 255, 255, 0.14)"
 
 # --- Families ---------------------------------------------------------------
 FONT_UI = '"Inter", "Noto Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
@@ -68,6 +68,10 @@ CSS_TOKENS = {
     "--secondary": SECONDARY,
     "--gold": GOLD,
     "--bronze": BRONZE,
+    "--hairline": "rgba(255, 255, 255, 0.09)",
+    "--hairline-strong": "rgba(255, 255, 255, 0.17)",
+    "--r-card": "12px",
+    "--r-control": "8px",
 }
 
 # Local webfonts, served from /app/static/fonts/ (server.enableStaticServing).

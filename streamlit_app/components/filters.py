@@ -82,6 +82,24 @@ def _subregion_options(regions: list[str], medals: pd.DataFrame) -> list[str]:
     return sorted(frame["subregion"].unique())
 
 
+def _side_head(title: str, intro: str) -> None:
+    """The column's own heading: uppercase, small, with one line of explanation."""
+    st.markdown(
+        f'<div class="side-head">{title}</div><div class="side-intro">{intro}</div>',
+        unsafe_allow_html=True,
+    )
+
+
+def _side_group(title: str) -> None:
+    """A small uppercase heading for one group of controls."""
+    st.markdown(f'<div class="side-group">{title}</div>', unsafe_allow_html=True)
+
+
+def _side_rule() -> None:
+    """A hairline divider between two groups in the sidebar."""
+    st.markdown('<div class="side-rule"></div>', unsafe_allow_html=True)
+
+
 def sidebar(medals: pd.DataFrame) -> dict:
     """Draw the filters in the sidebar and return the filter dictionary."""
     st.session_state["_medals_for_reset"] = medals
@@ -89,12 +107,13 @@ def sidebar(medals: pd.DataFrame) -> dict:
     years = game_years(medals)
 
     with st.sidebar:
-        st.markdown("### Filters")
-        st.caption("These filters apply to every page and stay set when you switch pages.")
+        _side_head("Filters", "These filters apply to every page and stay set when you switch pages.")
 
         if values["years"][0] not in years or values["years"][1] not in years:
             values["years"] = (years[0], years[-1])
 
+        _side_rule()
+        _side_group("Years")
         st.select_slider(
             "Games year range",
             options=years,
@@ -104,6 +123,8 @@ def sidebar(medals: pd.DataFrame) -> dict:
             help="Every Games edition between the two years, inclusive.",
         )
 
+        _side_rule()
+        _side_group("Geography")
         regions = sorted(medals.loc[medals["region"] != "", "region"].unique())
         values["regions"] = [region for region in values["regions"] if region in regions]
         st.multiselect(
@@ -146,6 +167,8 @@ def sidebar(medals: pd.DataFrame) -> dict:
             ),
         )
 
+        _side_rule()
+        _side_group("Measure")
         st.segmented_control(
             "Medal type",
             options=list(MEASURES),
@@ -156,14 +179,16 @@ def sidebar(medals: pd.DataFrame) -> dict:
             help="Totals use the project's total_calc column.",
         )
 
+        _side_rule()
+        _side_group("Options")
         st.toggle(
-            "Include teams without a current country",
+            "Include historical teams",
             value=values["include_historical"],
             key=WIDGET.format(field="historical"),
             on_change=_sync("historical"),
             help=(
-                "Soviet Union, Czechoslovakia, Unified Team and similar teams have no current "
-                "country or indicator row."
+                "Teams with no current country (Soviet Union, Czechoslovakia, Unified Team and "
+                "similar) have no indicator row. Off removes them from every chart and total."
             ),
         )
 
@@ -182,6 +207,7 @@ def sidebar(medals: pd.DataFrame) -> dict:
             ),
         )
 
+        _side_rule()
         st.button("Reset filters", on_click=reset_filters, width="stretch")
 
         active = current(medals)

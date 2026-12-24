@@ -107,8 +107,11 @@ with left:
         config={"displayModeBar": False, "responsive": True},
         key="overview_top",
     )
-    leader = countries.nlargest(1, measure).iloc[0]
-    share = float(leader[measure]) / float(countries[measure].sum()) * 100 if countries[measure].sum() else 0
+    # one row per country and Games year: total the years before naming a leader
+    by_country = countries.groupby("name_common", as_index=False)[measure].sum()
+    leader = by_country.nlargest(1, measure).iloc[0]
+    leader_total = float(by_country[measure].sum())
+    share = float(leader[measure]) / leader_total * 100 if leader_total else 0
     finding(
         f"{leader['name_common']} leads with {int(leader[measure]):,} {measure_label.lower()}, "
         f"{share:.1f}% of all medals won by countries with a code in view."

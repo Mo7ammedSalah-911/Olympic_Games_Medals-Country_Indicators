@@ -22,6 +22,6 @@ NAV: list[tuple[str, str]] = [
 
 def render() -> None:
     """Draw the page links as one horizontal row."""
-    with st.container(horizontal=True, vertical_alignment="center", gap="small"):
+    with st.container(horizontal=True, vertical_alignment="center", gap="small", key="topnav"):
         for path, label in NAV:
             st.page_link(path, label=label)

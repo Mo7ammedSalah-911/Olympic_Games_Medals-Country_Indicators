@@ -1,24 +1,27 @@
 <!-- KPI cards: markup comes from components/cards.py, styling and count-up live here.
      Colours come from the tokens in assets/style.css, so the cards can never
-     drift from the charts. -->
+     drift from the charts.
+
+     Shape: one flat panel per figure, hairline border, radius 12, no shadow and
+     no glow, so the row reads as one grid of four aligned panels. -->
 <style>
   .kpi-grid[data-token="__TOKEN__"] {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 0.9rem;
-    margin: 0.15rem 0 0.6rem 0;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin: 0 0 8px 0;
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-card {
     position: relative;
-    background:
-      radial-gradient(120% 90% at 100% 0%, rgba(79, 140, 255, 0.16), transparent 58%),
-      linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 45%),
-      var(--card);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 1.05rem 1.1rem 0.95rem 1.1rem;
-    box-shadow: 0 18px 40px rgba(3, 6, 16, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-card);
+    padding: 18px 20px 16px 20px;
+    box-shadow: none;
     overflow: hidden;
   }
 
@@ -26,70 +29,70 @@
     content: "";
     position: absolute;
     inset: 0 0 auto 0;
-    height: 2px;
-    background: linear-gradient(90deg, var(--accent), rgba(79, 140, 255, 0));
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.55;
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-card.gold::before {
-    background: linear-gradient(90deg, var(--gold), rgba(242, 193, 78, 0));
+    background: var(--gold);
+    opacity: 0.75;
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-label {
     color: var(--muted);
     font-family: var(--ui);
-    font-size: 0.7rem;
-    letter-spacing: 0.2em;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
-    font-weight: 650;
+    font-weight: 600;
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-value {
     color: var(--text);
-    font-family: var(--display);
-    font-size: 2.2rem;
+    font-family: var(--ui);
+    font-size: clamp(2.125rem, 2.9vw, 2.75rem);
     font-weight: 600;
-    line-height: 1.16;
-    margin: 0.34rem 0 0.18rem 0;
+    line-height: 1.1;
+    margin: 10px 0 6px 0;
     font-variant-numeric: tabular-nums lining-nums;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.02em;
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-card.gold .kpi-value {
     color: var(--gold);
-    text-shadow: 0 0 26px rgba(242, 193, 78, 0.22);
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-note {
     color: var(--muted);
     font-family: var(--ui);
-    font-size: 0.78rem;
-    line-height: 1.42;
+    font-size: 0.8125rem;
+    line-height: 1.5;
   }
 
   @media (prefers-reduced-motion: no-preference) {
     .kpi-grid[data-token="__TOKEN__"] .kpi-card {
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      transition: border-color 0.18s ease;
     }
 
     .kpi-grid[data-token="__TOKEN__"] .kpi-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(79, 140, 255, 0.5);
-      box-shadow: 0 26px 56px rgba(3, 6, 16, 0.62), 0 0 30px rgba(79, 140, 255, 0.24);
+      border-color: var(--hairline-strong);
     }
   }
 
   @media (max-width: 640px) {
     .kpi-grid[data-token="__TOKEN__"] {
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-      gap: 0.62rem;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
     }
 
     .kpi-grid[data-token="__TOKEN__"] .kpi-value {
-      font-size: 1.65rem;
+      font-size: 1.875rem;
     }
 
     .kpi-grid[data-token="__TOKEN__"] .kpi-card {
-      padding: 0.85rem 0.85rem 0.75rem 0.85rem;
+      padding: 14px 14px 12px 14px;
     }
   }
 </style>
