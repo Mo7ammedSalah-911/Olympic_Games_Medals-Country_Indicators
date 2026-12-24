@@ -15,7 +15,15 @@ import data as datalib  # noqa: E402
 from components import charts  # noqa: E402
 from components import filters as filter_bar  # noqa: E402
 from components.cards import kpi_cards  # noqa: E402
-from components.layout import empty_state, finding, note, page_header  # noqa: E402
+from components.layout import (  # noqa: E402
+    empty_state,
+    finding,
+    inject_css,
+    note,
+    page_header,
+)
+
+inject_css()
 
 medals = datalib.load_medals()
 filters = filter_bar.sidebar(medals)

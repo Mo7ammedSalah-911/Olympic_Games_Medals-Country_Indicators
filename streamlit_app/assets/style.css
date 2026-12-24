@@ -27,8 +27,16 @@
 
 @font-face {
   font-family: "Playfair Display";
-  src: url("/app/static/fonts/playfair-display-latin-var.woff2") format("woff2");
-  font-weight: 400 900;
+  src: url("/app/static/fonts/playfair-display-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/app/static/fonts/playfair-display-700.woff2") format("woff2");
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -92,7 +100,7 @@ body {
 .stApp {
   background-color: var(--bg);
   background-image:
-    linear-gradient(180deg, rgba(11, 16, 32, 0.58) 0%, rgba(11, 16, 32, 0.66) 45%, rgba(7, 11, 23, 0.8) 100%),
+    linear-gradient(180deg, rgba(11, 16, 32, 0.2) 0%, rgba(11, 16, 32, 0.3) 45%, rgba(7, 11, 23, 0.52) 100%),
     radial-gradient(1200px 620px at 6% -12%, rgba(79, 140, 255, 0.18), transparent 62%),
     radial-gradient(980px 520px at 102% -4%, rgba(242, 193, 78, 0.08), transparent 58%),
     url("/app/static/panathenaic-bg.webp");
@@ -191,8 +199,10 @@ h6,
 
 h1,
 .page-header h1,
-[data-testid="stMarkdownContainer"] h1 {
-  font-family: var(--display) !important;
+.page-header.hero h1,
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] .page-header h1 {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif !important;
   font-weight: 600;
   font-size: 2.3rem;
   line-height: 1.12;
@@ -343,7 +353,7 @@ code {
  * ------------------------------------------------------------------ */
 .finding {
   display: block;
-  background: linear-gradient(90deg, rgba(79, 140, 255, 0.15), rgba(79, 140, 255, 0.015));
+  background: linear-gradient(90deg, rgba(17, 24, 42, 0.94), rgba(13, 19, 34, 0.9));
   border: 1px solid rgba(79, 140, 255, 0.22);
   border-left: 3px solid var(--accent);
   border-radius: 0 14px 14px 0;
@@ -367,15 +377,30 @@ code {
 }
 
 .note {
+  display: block;
   color: var(--muted);
   font-size: 0.83rem;
   line-height: 1.55;
   margin: -0.15rem 0 1.05rem 0;
   max-width: 92ch;
+  background: rgba(11, 16, 32, 0.74);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.42rem 0.66rem;
+}
+
+/* Page-level prose sits on a plate too, so the photograph behind the page
+   never eats into the contrast of a paragraph. */
+[data-testid="stMarkdownContainer"] > p {
+  background: rgba(11, 16, 32, 0.66);
+  border-radius: 10px;
+  padding: 0.3rem 0.55rem;
+  width: fit-content;
+  max-width: 100%;
 }
 
 .section-title {
-  font-family: var(--display) !important;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif !important;
   font-size: 1.3rem;
   font-weight: 600;
   color: var(--text);

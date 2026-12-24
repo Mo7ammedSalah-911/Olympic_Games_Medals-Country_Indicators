@@ -66,6 +66,6 @@ CSS_TOKENS = {
 # Local webfonts, served from /app/static/fonts/ (server.enableStaticServing).
 FONT_FILES = {
     "Inter": "inter-latin-var.woff2",
-    "Playfair Display": "playfair-display-latin-var.woff2",
+    "Playfair Display": "playfair-display-600.woff2",
     "Noto Sans Arabic": "noto-sans-arabic-arabic-var.woff2",
 }

@@ -10,8 +10,14 @@ from data import ASSETS_DIR
 
 
 def inject_css() -> None:
-    """Load assets/style.css into the app (Streamlit wraps a CSS path in <style>)."""
-    st.html(ASSETS_DIR / "style.css")
+    """Load assets/style.css into the page as one <style> block.
+
+    Read and inject the text rather than handing st.html a path: with the path
+    form the rules did not reach the page's cascade (measured: the page fell
+    back to the default UI font and none of these rules applied).
+    """
+    css = (ASSETS_DIR / "style.css").read_text(encoding="utf-8")
+    st.html(f"<style>{css}</style>")
 
 
 def page_header(eyebrow: str, title: str, subtitle: str, hero: bool = False) -> None:

@@ -6862,3 +6862,535 @@ Run with --download first.
 2026-12-23 22:20:41,296Z INFO transform Year alignment kept=1 rejected=0 available=1
 2026-12-23 22:20:41,297Z INFO transform Stacked medal shape after totals=(1, 15)
 2026-12-23 22:20:41,364Z INFO validate Validation finished: passed=0 failed=0 skipped=12
+2026-12-24 00:35:22,516Z INFO analysis Excluding 1 medal rows without country_code from ranking
+2026-12-24 00:35:22,543Z INFO cleaning changelog step=remove_aggregates column=Country Code rule=metadata region rows=4 before=Arab World after=rejected: aggregate
+2026-12-24 00:35:22,546Z INFO cleaning changelog step=remove_aggregates column=Country Code rule=metadata region rows=5 before=World after=rejected: aggregate
+2026-12-24 00:35:22,555Z WARNING fetch_restcountries Excluded 1 REST Countries records without a real cca3 code: Abkhazia
+2026-12-24 00:35:22,571Z INFO fetch_restcountries Scraped NOC cross-check skipped: /tmp/pytest-of-sandbox/pytest-14/test_crosswalk_report_skips_no0/data/interim/medals_parsed is absent
+2026-12-24 00:35:22,573Z INFO fetch_restcountries Using saved raw REST Countries v5 response /workspace/repo/data/raw/restcountries_v5_all.json
+2026-12-24 00:35:22,575Z WARNING fetch_restcountries Excluded 4 REST Countries records without a real cca3 code: Abkhazia, Northern Cyprus, Somaliland, South Ossetia
+2026-12-24 00:35:22,576Z INFO fetch_restcountries Flattened 250 countries; 44 without cioc
+2026-12-24 00:35:22,581Z INFO fetch_restcountries Wrote /tmp/pytest-of-sandbox/pytest-14/test_sample_mode_does_not_touc0/countries_api_sample.csv (2 rows); crosswalk has 0 unresolved rows
+2026-12-24 00:35:22,584Z INFO fetch_restcountries Flattened 2 countries; 0 without cioc
+2026-12-24 00:35:22,646Z INFO fetch_restcountries Wrote /tmp/pytest-of-sandbox/pytest-14/test_v5_download_paginates_and0/interim/countries_api.csv (2 rows); crosswalk has 0 unresolved rows
+2026-12-24 00:35:24,056Z INFO plot_utils Saved scatter /tmp/pytest-of-sandbox/pytest-14/test_log_scatter_drops_zero_an0/scatter.png: plotted=1 dropped=3
+2026-12-24 00:35:24,156Z INFO plot_utils Saved grouped figure /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_0/reports/figures/figure_1_missingness_before_after.png with 4 categories
+2026-12-24 00:35:24,217Z INFO plot_utils Saved box plot /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_0/reports/figures/figure_2_population_before_after.png with 2 numeric groups
+2026-12-24 00:35:24,218Z INFO cleaning_figures Generated cleaning figures: missingness columns=4; population before=2 after=2
+2026-12-24 00:35:24,292Z INFO integration_report Wrote /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_0/reports/figures/figure_3_merge_counts.png
+2026-12-24 00:35:24,354Z INFO plot_utils Saved figure /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_0/reports/figures/figure_4_egypt_medals.png with 3 plotted categories
+2026-12-24 00:35:24,510Z INFO plot_utils Saved scatter /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_0/reports/figures/figure_5_medals_vs_gdp.png: plotted=15 dropped=0
+2026-12-24 00:35:24,590Z INFO plot_utils Saved figure /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_0/reports/figures/figure_6_top15_medals_per_million.png with 15 plotted categories
+2026-12-24 00:35:24,591Z INFO figures Generated all six project figures and notes at /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_0/reports/visualization_notes.md
+2026-12-24 00:35:24,664Z INFO plot_utils Saved grouped figure /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_1/reports/sample/figures/figure_1_missingness_before_after.png with 4 categories
+2026-12-24 00:35:24,724Z INFO plot_utils Saved box plot /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_1/reports/sample/figures/figure_2_population_before_after.png with 2 numeric groups
+2026-12-24 00:35:24,725Z INFO cleaning_figures Generated cleaning figures: missingness columns=4; population before=2 after=2
+2026-12-24 00:35:24,774Z INFO integration_report Wrote /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_1/reports/sample/figures/figure_3_merge_counts.png
+2026-12-24 00:35:24,831Z INFO plot_utils Saved figure /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_1/reports/sample/figures/figure_4_egypt_medals.png with 3 plotted categories
+2026-12-24 00:35:24,968Z INFO plot_utils Saved scatter /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_1/reports/sample/figures/figure_5_medals_vs_gdp.png: plotted=15 dropped=0
+2026-12-24 00:35:25,047Z INFO plot_utils Saved figure /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_1/reports/sample/figures/figure_6_top15_medals_per_million.png with 15 plotted categories
+2026-12-24 00:35:25,048Z INFO figures Generated all six project figures and notes at /tmp/pytest-of-sandbox/pytest-14/test_make_all_figures_creates_1/reports/sample/visualization_notes.md
+2026-12-24 00:35:25,058Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-14/test_fuzzy_review_has_the_revi0/fuzzy_review.csv
+2026-12-24 00:35:25,065Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-14/test_fuzzy_candidates_never_ca0/f.csv
+2026-12-24 00:35:25,072Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-14/test_scores_respect_the_config0/f.csv
+2026-12-24 00:35:25,078Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-14/test_rerun_keeps_a_decision_wr0/fuzzy_review.csv
+2026-12-24 00:35:25,086Z INFO team_mapping Kept 1 human fuzzy-review decisions from /tmp/pytest-of-sandbox/pytest-14/test_rerun_keeps_a_decision_wr0/fuzzy_review.csv
+2026-12-24 00:35:25,087Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-14/test_rerun_keeps_a_decision_wr0/fuzzy_review.csv
+2026-12-24 00:35:25,092Z INFO team_mapping Wrote 0 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-14/test_fuzzy_review_runs_from_an0/data/interim/fuzzy_review.csv
+2026-12-24 00:35:25,095Z INFO team_mapping Wrote 0 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-14/test_missing_reference_file_do0/f.csv
+2026-12-24 00:35:25,101Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-14/test_a_fuzzy_candidate_is_neve0/fuzzy_review.csv
+2026-12-24 00:35:25,109Z INFO cleaning changelog step=Team mapping column=country_code rule=MV-6 attach reviewed country_code and mapping_type rows=0 before=no mapped team after=no mapped team
+2026-12-24 00:35:25,116Z INFO games_index Wrote games index: 34 rows
+2026-12-24 00:35:25,119Z INFO games_index Wrote games index: 34 rows
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1896_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1900_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1904_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1906_Summer_Olympics: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1908_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1916_Summer_Olympics: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1920_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1924_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1932_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1936_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1940_Summer_Olympics: HTTP 200
+2026-12-24 00:35:25,121Z INFO games_index Checked https://en.wikipedia.org/wiki/1944_Summer_Olympics: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1948_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1952_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1960_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1964_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1968_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1972_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1980_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1992_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/2000_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/2004_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,122Z INFO games_index Checked https://en.wikipedia.org/wiki/2020_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,123Z INFO games_index Checked https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:35:25,123Z INFO games_index Wrote games index: 34 rows
+2026-12-24 00:35:25,125Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=7.0s)
+2026-12-24 00:35:25,125Z WARNING http_utils Attempt 1/5 failed for https://example.test/x: timeout after 7.0s: slow
+2026-12-24 00:35:25,125Z INFO http_utils Backing off 2.00s before attempt 2/5 for https://example.test/x
+2026-12-24 00:35:25,126Z INFO http_utils GET https://example.test/x params=None attempt 2/5 (timeout=7.0s)
+2026-12-24 00:35:25,126Z WARNING http_utils Attempt 2/5 failed for https://example.test/x: HTTP 503
+2026-12-24 00:35:25,126Z INFO http_utils Backing off 4.00s before attempt 3/5 for https://example.test/x
+2026-12-24 00:35:25,126Z INFO http_utils GET https://example.test/x params=None attempt 3/5 (timeout=7.0s)
+2026-12-24 00:35:25,126Z WARNING http_utils Attempt 3/5 failed for https://example.test/x: invalid JSON: Expecting value: line 1 column 1 (char 0)
+2026-12-24 00:35:25,126Z INFO http_utils Backing off 8.00s before attempt 4/5 for https://example.test/x
+2026-12-24 00:35:25,126Z INFO http_utils GET https://example.test/x params=None attempt 4/5 (timeout=7.0s)
+2026-12-24 00:35:25,126Z INFO http_utils GET https://example.test/x succeeded on attempt 4/5 (HTTP 200, 20 bytes)
+2026-12-24 00:35:25,127Z INFO http_utils Saved and registered raw response: /tmp/pytest-of-sandbox/pytest-14/test_success_after_retries_use0/raw.json (2 records)
+2026-12-24 00:35:25,128Z INFO http_utils GET https://example.test/x params=None attempt 1/3 (timeout=30.0s)
+2026-12-24 00:35:25,128Z WARNING http_utils Attempt 1/3 failed for https://example.test/x: connection error: down
+2026-12-24 00:35:25,128Z INFO http_utils Backing off 1.00s before attempt 2/3 for https://example.test/x
+2026-12-24 00:35:25,128Z INFO http_utils GET https://example.test/x params=None attempt 2/3 (timeout=30.0s)
+2026-12-24 00:35:25,128Z WARNING http_utils Attempt 2/3 failed for https://example.test/x: connection error: down
+2026-12-24 00:35:25,128Z INFO http_utils Backing off 2.00s before attempt 3/3 for https://example.test/x
+2026-12-24 00:35:25,128Z INFO http_utils GET https://example.test/x params=None attempt 3/3 (timeout=30.0s)
+2026-12-24 00:35:25,129Z WARNING http_utils Attempt 3/3 failed for https://example.test/x: connection error: down
+2026-12-24 00:35:25,129Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=30.0s)
+2026-12-24 00:35:25,130Z WARNING http_utils Attempt 1/5 failed for https://example.test/x: HTTP 404
+2026-12-24 00:35:25,130Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=30.0s)
+2026-12-24 00:35:25,130Z INFO http_utils GET https://example.test/x succeeded on attempt 1/5 (HTTP 200, 2 bytes)
+2026-12-24 00:35:25,131Z INFO ingest_worldbank Reading /tmp/pytest-of-sandbox/pytest-14/test_skiprows_and_numeric_year0/worldbank.csv shape before parsing: unknown
+2026-12-24 00:35:25,132Z INFO ingest_worldbank Shape after read_csv: (1, 7)
+2026-12-24 00:35:25,132Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 6']
+2026-12-24 00:35:25,133Z INFO ingest_worldbank Year column 1960: 1/1 populated; completely empty=False (retained)
+2026-12-24 00:35:25,133Z INFO ingest_worldbank Year column 2024: 1/1 populated; completely empty=False (retained)
+2026-12-24 00:35:25,134Z INFO ingest_worldbank Shape after cleaning: (1, 6)
+2026-12-24 00:35:25,135Z INFO ingest_worldbank Reading /tmp/pytest-of-sandbox/pytest-14/test_sample_output_does_not_re0/source.csv shape before parsing: unknown
+2026-12-24 00:35:25,136Z INFO ingest_worldbank Shape after read_csv: (2, 3)
+2026-12-24 00:35:25,136Z INFO ingest_worldbank Year column 1960: 2/2 populated; completely empty=False (retained)
+2026-12-24 00:35:25,136Z INFO ingest_worldbank Shape after cleaning: (1, 3)
+2026-12-24 00:35:25,139Z INFO ingest_worldbank Wrote full World Bank country metadata: /tmp/pytest-of-sandbox/pytest-14/test_country_metadata_is_full_0/data/interim/wb_country_metadata.csv (2 rows)
+2026-12-24 00:35:25,143Z INFO games_index Wrote games index: 34 rows
+2026-12-24 00:35:25,143Z INFO ingest_worldbank Offline mode: using saved raw ZIP /workspace/repo/data/raw/SP.POP.TOTL.zip
+2026-12-24 00:35:25,328Z INFO ingest_worldbank Wrote full World Bank country metadata: /workspace/repo/data/interim/wb_country_metadata.csv (265 rows)
+2026-12-24 00:35:25,328Z INFO ingest_worldbank Reading /workspace/repo/data/raw/SP.POP.TOTL/API_SP.POP.TOTL_DS2_EN_csv_v2_174149.csv shape before parsing: unknown
+2026-12-24 00:35:25,334Z INFO ingest_worldbank Shape after read_csv: (266, 71)
+2026-12-24 00:35:25,334Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 70']
+2026-12-24 00:35:25,339Z INFO ingest_worldbank Year column 2023: 265/266 populated; completely empty=False (retained)
+2026-12-24 00:35:25,339Z INFO ingest_worldbank Year column 2024: 265/266 populated; completely empty=False (retained)
+2026-12-24 00:35:25,340Z INFO ingest_worldbank Year column 2025: 265/266 populated; completely empty=False (retained)
+2026-12-24 00:35:25,358Z INFO ingest_worldbank Shape after cleaning: (266, 70)
+2026-12-24 00:35:25,358Z INFO ingest_worldbank Offline mode: using saved raw ZIP /workspace/repo/data/raw/NY.GDP.MKTP.CD.zip
+2026-12-24 00:35:25,396Z INFO ingest_worldbank Reading /workspace/repo/data/raw/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_78382.csv shape before parsing: unknown
+2026-12-24 00:35:25,428Z INFO ingest_worldbank Shape after read_csv: (266, 71)
+2026-12-24 00:35:25,437Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 70']
+2026-12-24 00:35:25,447Z INFO ingest_worldbank Year column 2023: 252/266 populated; completely empty=False (retained)
+2026-12-24 00:35:25,469Z INFO ingest_worldbank Year column 2024: 248/266 populated; completely empty=False (retained)
+2026-12-24 00:35:25,471Z INFO ingest_worldbank Year column 2025: 234/266 populated; completely empty=False (retained)
+2026-12-24 00:35:25,497Z INFO ingest_worldbank Shape after cleaning: (266, 70)
+2026-12-24 00:35:25,926Z INFO profiling Profiled wb_population: 266 rows, 70 columns
+2026-12-24 00:35:26,345Z INFO profiling Profiled wb_gdp: 266 rows, 70 columns
+2026-12-24 00:35:26,351Z INFO profiling Profiled countries_api: 250 rows, 7 columns
+2026-12-24 00:35:26,353Z INFO profiling Profiled medals_parsed: 1431 rows, 11 columns
+2026-12-24 00:35:26,358Z INFO profiling Wrote data quality report: /workspace/repo/reports/data_quality_report.md
+2026-12-24 00:35:26,359Z INFO fetch_restcountries Using saved raw REST Countries v5 response /workspace/repo/data/raw/restcountries_v5_all.json
+2026-12-24 00:35:26,362Z WARNING fetch_restcountries Excluded 4 REST Countries records without a real cca3 code: Abkhazia, Northern Cyprus, Somaliland, South Ossetia
+2026-12-24 00:35:26,363Z INFO fetch_restcountries Flattened 250 countries; 44 without cioc
+2026-12-24 00:35:26,423Z INFO fetch_restcountries Wrote /workspace/repo/data/interim/countries_api.csv (250 rows); crosswalk has 44 unresolved rows
+2026-12-24 00:35:26,433Z INFO integrate merge demo keys=['code'] expected=many_to_one left=5 right=4 matched=3 left_only=2 right_only=2 after=5
+2026-12-24 00:35:26,441Z INFO integrate merge o2o keys=['k'] expected=one_to_one left=2 right=2 matched=2 left_only=0 right_only=0 after=2
+2026-12-24 00:35:26,455Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-24 00:35:26,462Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-24 00:35:26,471Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-24 00:35:26,478Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-24 00:35:26,494Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-24 00:35:26,501Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-24 00:35:26,502Z INFO integration_report Wrote /tmp/pytest-of-sandbox/pytest-14/test_report_and_figure_from_lo0/r.md
+2026-12-24 00:35:26,561Z INFO integration_report Wrote /tmp/pytest-of-sandbox/pytest-14/test_report_and_figure_from_lo0/f.png
+2026-12-24 00:35:26,563Z INFO utc_test UTC timestamp test
+2026-12-24 00:35:26,604Z ERROR pipeline stage integrate cannot run:
+countries_api.csv is missing
+2026-12-24 00:35:26,608Z INFO profiling Profiled countries_api: 2 rows, 2 columns
+2026-12-24 00:35:26,610Z INFO profiling Profiled medals_parsed: 2 rows, 7 columns
+2026-12-24 00:35:26,612Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-14/test_run_profiling_reports_noc0/reports/data_quality_report.md
+2026-12-24 00:35:26,616Z INFO reconcile Wrote row-count reconciliation: /tmp/pytest-of-sandbox/pytest-14/test_build_row_counts_includes0/reports/row_counts.csv (1 sources)
+2026-12-24 00:35:26,639Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:35:26,650Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-24 00:35:26,655Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:35:26,660Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:35:26,666Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:35:26,673Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:35:26,681Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-24 00:35:26,687Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:35:26,695Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:35:26,705Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-24 00:35:26,709Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:35:26,721Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:35:26,727Z ERROR scrape_medals games_year=2024: unknown medal-table layout; no positional fallback
+2026-12-24 00:35:26,728Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-24 00:35:26,729Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-24 00:35:26,731Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-24 00:35:26,732Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_offline_reads_cache_witho0/2024_medal_table.html
+2026-12-24 00:35:26,737Z INFO scrape_medals Games index: 34 total rows, 30 in scope.
+2026-12-24 00:35:26,740Z INFO scrape_medals Games index: 34 total rows, 30 in scope.
+2026-12-24 00:35:26,746Z INFO scrape_medals Games index: 4 total rows, 4 in scope.
+2026-12-24 00:35:26,747Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_writes_one_parsed_file_pe0/data/raw/wikipedia/1896_medal_table.html
+2026-12-24 00:35:26,752Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:35:26,753Z INFO scrape_medals games_year=1896: parsed 5 rows (source=cache, layout=type3)
+2026-12-24 00:35:26,753Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_writes_one_parsed_file_pe0/data/raw/wikipedia/1964_medal_table.html
+2026-12-24 00:35:26,761Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-24 00:35:26,763Z INFO scrape_medals games_year=1964: parsed 8 rows (source=cache, layout=type2)
+2026-12-24 00:35:26,763Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_writes_one_parsed_file_pe0/data/raw/wikipedia/2020_medal_table.html
+2026-12-24 00:35:26,765Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:35:26,766Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-24 00:35:26,766Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_writes_one_parsed_file_pe0/data/raw/wikipedia/2024_medal_table.html
+2026-12-24 00:35:26,768Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:35:26,769Z INFO scrape_medals games_year=2024: parsed 7 rows (source=cache, layout=type1)
+2026-12-24 00:35:26,770Z INFO scrape_medals Scrape coverage invariant: 4 Games = 4 parsed files + 0 failures
+2026-12-24 00:35:26,770Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:35:26,772Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-14/test_writes_one_parsed_file_pe0/reports/scraping_report.md
+2026-12-24 00:35:26,776Z INFO profiling Profiled medals_parsed: 25 rows, 11 columns
+2026-12-24 00:35:26,778Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-14/test_writes_one_parsed_file_pe0/reports/data_quality_report.md
+2026-12-24 00:35:26,778Z INFO scrape_medals scrape_stage complete: 25 medal rows parsed.
+2026-12-24 00:35:26,787Z INFO scrape_medals Games index: 2 total rows, 2 in scope.
+2026-12-24 00:35:26,787Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_missing_page_is_rejected_0/data/raw/wikipedia/2020_medal_table.html
+2026-12-24 00:35:26,789Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:35:26,790Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-24 00:35:26,790Z ERROR scrape_medals games_year=2024: fetch failed: Offline mode: cached HTML missing for 2024. Expected: /tmp/pytest-of-sandbox/pytest-14/test_missing_page_is_rejected_0/data/raw/wikipedia/2024_medal_table.html
+Run with --download first.
+2026-12-24 00:35:26,791Z INFO scrape_medals Scrape coverage invariant: 2 Games = 1 parsed files + 1 failures
+2026-12-24 00:35:26,791Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:35:26,793Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-14/test_missing_page_is_rejected_0/reports/scraping_report.md
+2026-12-24 00:35:26,794Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-24 00:35:26,796Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-14/test_missing_page_is_rejected_0/reports/data_quality_report.md
+2026-12-24 00:35:26,796Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-24 00:35:26,802Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-24 00:35:26,803Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_second_offline_run_makes_0/data/raw/wikipedia/2020_medal_table.html
+2026-12-24 00:35:26,805Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:35:26,806Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-24 00:35:26,807Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-24 00:35:26,807Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:35:26,809Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-14/test_second_offline_run_makes_0/reports/scraping_report.md
+2026-12-24 00:35:26,810Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-24 00:35:26,812Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-14/test_second_offline_run_makes_0/reports/data_quality_report.md
+2026-12-24 00:35:26,812Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-24 00:35:26,814Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-24 00:35:26,814Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_second_offline_run_makes_0/data/raw/wikipedia/2020_medal_table.html
+2026-12-24 00:35:26,816Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:35:26,817Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-24 00:35:26,818Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-24 00:35:26,818Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:35:26,820Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-14/test_second_offline_run_makes_0/reports/scraping_report.md
+2026-12-24 00:35:26,821Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-24 00:35:26,823Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-14/test_second_offline_run_makes_0/reports/data_quality_report.md
+2026-12-24 00:35:26,823Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-24 00:35:26,828Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-24 00:35:26,829Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-14/test_sample_writes_only_to_sam0/data/raw/wikipedia/2024_medal_table.html
+2026-12-24 00:35:26,831Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:35:26,832Z INFO scrape_medals games_year=2024: parsed 7 rows (source=cache, layout=type1)
+2026-12-24 00:35:26,833Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-24 00:35:26,833Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:35:26,834Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-14/test_sample_writes_only_to_sam0/reports/sample/scraping_report.md
+2026-12-24 00:35:26,836Z INFO profiling Profiled medals_parsed: 7 rows, 11 columns
+2026-12-24 00:35:26,838Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-14/test_sample_writes_only_to_sam0/reports/sample/data_quality_report.md
+2026-12-24 00:35:26,838Z INFO scrape_medals scrape_stage complete: 7 medal rows parsed.
+2026-12-24 00:35:26,840Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-24 00:35:26,840Z INFO scrape_medals robots.txt cached for domain https://en.wikipedia.org
+2026-12-24 00:35:26,840Z INFO scrape_medals robots.txt ALLOWS https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-24 00:35:26,841Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-24 00:35:26,841Z INFO scrape_medals robots.txt cached for domain https://en.wikipedia.org
+2026-12-24 00:35:26,842Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-24 00:35:26,843Z INFO scrape_medals Downloading: https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-24 00:35:26,843Z INFO scrape_medals Downloaded 7 bytes from https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-24 00:35:26,853Z INFO cleaning changelog step=Team mapping column=country_code rule=MV-6 attach reviewed country_code and mapping_type rows=1 before=Egypt after=EGY
+2026-12-24 00:35:26,901Z INFO transform worldbank shape before melt=(2, 6)
+2026-12-24 00:35:26,903Z INFO transform worldbank shape after melt before year conversion=(4, 6)
+2026-12-24 00:35:26,904Z INFO transform worldbank shape after year conversion=(4, 3)
+2026-12-24 00:35:26,908Z INFO transform Year alignment kept=1 rejected=0 available=0
+2026-12-24 00:35:26,912Z INFO transform Year alignment kept=1 rejected=0 available=1
+2026-12-24 00:35:26,917Z INFO transform Year alignment kept=1 rejected=0 available=0
+2026-12-24 00:35:26,920Z INFO transform Read games_2020.csv shape=(2, 11)
+2026-12-24 00:35:26,920Z INFO transform Stacked medal shape before year alignment=(2, 11)
+2026-12-24 00:35:26,923Z INFO transform Year alignment kept=2 rejected=0 available=1
+2026-12-24 00:35:26,925Z INFO transform Stacked medal shape after totals=(2, 14)
+2026-12-24 00:35:26,928Z INFO transform wb_population shape before melt=(1, 5)
+2026-12-24 00:35:26,930Z INFO transform wb_population shape after melt before year conversion=(1, 6)
+2026-12-24 00:35:26,931Z INFO transform wb_population shape after year conversion=(1, 3)
+2026-12-24 00:35:26,932Z INFO transform wb_gdp shape before melt=(1, 5)
+2026-12-24 00:35:26,933Z INFO transform wb_gdp shape after melt before year conversion=(1, 6)
+2026-12-24 00:35:26,934Z INFO transform wb_gdp shape after year conversion=(1, 3)
+2026-12-24 00:35:26,934Z INFO transform Indicator shapes before merge: population=(1, 3) gdp=(1, 3)
+2026-12-24 00:35:26,936Z INFO transform Indicator shape after outer merge=(1, 4)
+2026-12-24 00:35:26,938Z INFO transform Read medals_clean.csv shape=(1, 12)
+2026-12-24 00:35:26,939Z INFO transform Stacked medal shape before year alignment=(1, 12)
+2026-12-24 00:35:26,943Z INFO transform Year alignment kept=1 rejected=0 available=1
+2026-12-24 00:35:26,944Z INFO transform Stacked medal shape after totals=(1, 15)
+2026-12-24 00:35:26,967Z INFO validate Validation finished: passed=0 failed=0 skipped=12
+2026-12-24 00:46:54,552Z INFO analysis Excluding 1 medal rows without country_code from ranking
+2026-12-24 00:46:54,587Z INFO cleaning changelog step=remove_aggregates column=Country Code rule=metadata region rows=4 before=Arab World after=rejected: aggregate
+2026-12-24 00:46:54,589Z INFO cleaning changelog step=remove_aggregates column=Country Code rule=metadata region rows=5 before=World after=rejected: aggregate
+2026-12-24 00:46:54,598Z WARNING fetch_restcountries Excluded 1 REST Countries records without a real cca3 code: Abkhazia
+2026-12-24 00:46:54,612Z INFO fetch_restcountries Scraped NOC cross-check skipped: /tmp/pytest-of-sandbox/pytest-15/test_crosswalk_report_skips_no0/data/interim/medals_parsed is absent
+2026-12-24 00:46:54,643Z INFO fetch_restcountries Using saved raw REST Countries v5 response /workspace/repo/data/raw/restcountries_v5_all.json
+2026-12-24 00:46:54,645Z WARNING fetch_restcountries Excluded 4 REST Countries records without a real cca3 code: Abkhazia, Northern Cyprus, Somaliland, South Ossetia
+2026-12-24 00:46:54,646Z INFO fetch_restcountries Flattened 250 countries; 44 without cioc
+2026-12-24 00:46:54,651Z INFO fetch_restcountries Wrote /tmp/pytest-of-sandbox/pytest-15/test_sample_mode_does_not_touc0/countries_api_sample.csv (2 rows); crosswalk has 0 unresolved rows
+2026-12-24 00:46:54,654Z INFO fetch_restcountries Flattened 2 countries; 0 without cioc
+2026-12-24 00:46:54,737Z INFO fetch_restcountries Wrote /tmp/pytest-of-sandbox/pytest-15/test_v5_download_paginates_and0/interim/countries_api.csv (2 rows); crosswalk has 0 unresolved rows
+2026-12-24 00:46:55,889Z INFO plot_utils Saved scatter /tmp/pytest-of-sandbox/pytest-15/test_log_scatter_drops_zero_an0/scatter.png: plotted=1 dropped=3
+2026-12-24 00:46:55,988Z INFO plot_utils Saved grouped figure /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_0/reports/figures/figure_1_missingness_before_after.png with 4 categories
+2026-12-24 00:46:56,042Z INFO plot_utils Saved box plot /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_0/reports/figures/figure_2_population_before_after.png with 2 numeric groups
+2026-12-24 00:46:56,043Z INFO cleaning_figures Generated cleaning figures: missingness columns=4; population before=2 after=2
+2026-12-24 00:46:56,113Z INFO integration_report Wrote /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_0/reports/figures/figure_3_merge_counts.png
+2026-12-24 00:46:56,166Z INFO plot_utils Saved figure /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_0/reports/figures/figure_4_egypt_medals.png with 3 plotted categories
+2026-12-24 00:46:56,308Z INFO plot_utils Saved scatter /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_0/reports/figures/figure_5_medals_vs_gdp.png: plotted=15 dropped=0
+2026-12-24 00:46:56,383Z INFO plot_utils Saved figure /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_0/reports/figures/figure_6_top15_medals_per_million.png with 15 plotted categories
+2026-12-24 00:46:56,383Z INFO figures Generated all six project figures and notes at /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_0/reports/visualization_notes.md
+2026-12-24 00:46:56,452Z INFO plot_utils Saved grouped figure /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_1/reports/sample/figures/figure_1_missingness_before_after.png with 4 categories
+2026-12-24 00:46:56,509Z INFO plot_utils Saved box plot /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_1/reports/sample/figures/figure_2_population_before_after.png with 2 numeric groups
+2026-12-24 00:46:56,509Z INFO cleaning_figures Generated cleaning figures: missingness columns=4; population before=2 after=2
+2026-12-24 00:46:56,557Z INFO integration_report Wrote /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_1/reports/sample/figures/figure_3_merge_counts.png
+2026-12-24 00:46:56,611Z INFO plot_utils Saved figure /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_1/reports/sample/figures/figure_4_egypt_medals.png with 3 plotted categories
+2026-12-24 00:46:56,743Z INFO plot_utils Saved scatter /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_1/reports/sample/figures/figure_5_medals_vs_gdp.png: plotted=15 dropped=0
+2026-12-24 00:46:56,820Z INFO plot_utils Saved figure /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_1/reports/sample/figures/figure_6_top15_medals_per_million.png with 15 plotted categories
+2026-12-24 00:46:56,820Z INFO figures Generated all six project figures and notes at /tmp/pytest-of-sandbox/pytest-15/test_make_all_figures_creates_1/reports/sample/visualization_notes.md
+2026-12-24 00:46:56,833Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-15/test_fuzzy_review_has_the_revi0/fuzzy_review.csv
+2026-12-24 00:46:56,840Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-15/test_fuzzy_candidates_never_ca0/f.csv
+2026-12-24 00:46:56,847Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-15/test_scores_respect_the_config0/f.csv
+2026-12-24 00:46:56,853Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-15/test_rerun_keeps_a_decision_wr0/fuzzy_review.csv
+2026-12-24 00:46:56,862Z INFO team_mapping Kept 1 human fuzzy-review decisions from /tmp/pytest-of-sandbox/pytest-15/test_rerun_keeps_a_decision_wr0/fuzzy_review.csv
+2026-12-24 00:46:56,863Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-15/test_rerun_keeps_a_decision_wr0/fuzzy_review.csv
+2026-12-24 00:46:56,893Z INFO team_mapping Wrote 0 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-15/test_fuzzy_review_runs_from_an0/data/interim/fuzzy_review.csv
+2026-12-24 00:46:56,896Z INFO team_mapping Wrote 0 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-15/test_missing_reference_file_do0/f.csv
+2026-12-24 00:46:56,901Z INFO team_mapping Wrote 2 fuzzy review candidates at threshold 90 to /tmp/pytest-of-sandbox/pytest-15/test_a_fuzzy_candidate_is_neve0/fuzzy_review.csv
+2026-12-24 00:46:56,909Z INFO cleaning changelog step=Team mapping column=country_code rule=MV-6 attach reviewed country_code and mapping_type rows=0 before=no mapped team after=no mapped team
+2026-12-24 00:46:57,221Z INFO games_index Wrote games index: 34 rows
+2026-12-24 00:46:57,224Z INFO games_index Wrote games index: 34 rows
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1896_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1900_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1904_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1906_Summer_Olympics: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1908_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1912_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1916_Summer_Olympics: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1920_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1924_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,226Z INFO games_index Checked https://en.wikipedia.org/wiki/1928_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1932_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1936_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1940_Summer_Olympics: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1944_Summer_Olympics: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1948_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1952_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1956_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1960_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1964_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1968_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1972_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1980_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1984_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1988_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1992_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/1996_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/2000_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,227Z INFO games_index Checked https://en.wikipedia.org/wiki/2004_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,228Z INFO games_index Checked https://en.wikipedia.org/wiki/2008_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,228Z INFO games_index Checked https://en.wikipedia.org/wiki/2012_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,228Z INFO games_index Checked https://en.wikipedia.org/wiki/2016_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,228Z INFO games_index Checked https://en.wikipedia.org/wiki/2020_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,228Z INFO games_index Checked https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table: HTTP 200
+2026-12-24 00:46:57,229Z INFO games_index Wrote games index: 34 rows
+2026-12-24 00:46:57,230Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=7.0s)
+2026-12-24 00:46:57,230Z WARNING http_utils Attempt 1/5 failed for https://example.test/x: timeout after 7.0s: slow
+2026-12-24 00:46:57,230Z INFO http_utils Backing off 2.00s before attempt 2/5 for https://example.test/x
+2026-12-24 00:46:57,230Z INFO http_utils GET https://example.test/x params=None attempt 2/5 (timeout=7.0s)
+2026-12-24 00:46:57,231Z WARNING http_utils Attempt 2/5 failed for https://example.test/x: HTTP 503
+2026-12-24 00:46:57,231Z INFO http_utils Backing off 4.00s before attempt 3/5 for https://example.test/x
+2026-12-24 00:46:57,231Z INFO http_utils GET https://example.test/x params=None attempt 3/5 (timeout=7.0s)
+2026-12-24 00:46:57,231Z WARNING http_utils Attempt 3/5 failed for https://example.test/x: invalid JSON: Expecting value: line 1 column 1 (char 0)
+2026-12-24 00:46:57,231Z INFO http_utils Backing off 8.00s before attempt 4/5 for https://example.test/x
+2026-12-24 00:46:57,231Z INFO http_utils GET https://example.test/x params=None attempt 4/5 (timeout=7.0s)
+2026-12-24 00:46:57,231Z INFO http_utils GET https://example.test/x succeeded on attempt 4/5 (HTTP 200, 20 bytes)
+2026-12-24 00:46:57,232Z INFO http_utils Saved and registered raw response: /tmp/pytest-of-sandbox/pytest-15/test_success_after_retries_use0/raw.json (2 records)
+2026-12-24 00:46:57,233Z INFO http_utils GET https://example.test/x params=None attempt 1/3 (timeout=30.0s)
+2026-12-24 00:46:57,233Z WARNING http_utils Attempt 1/3 failed for https://example.test/x: connection error: down
+2026-12-24 00:46:57,233Z INFO http_utils Backing off 1.00s before attempt 2/3 for https://example.test/x
+2026-12-24 00:46:57,233Z INFO http_utils GET https://example.test/x params=None attempt 2/3 (timeout=30.0s)
+2026-12-24 00:46:57,233Z WARNING http_utils Attempt 2/3 failed for https://example.test/x: connection error: down
+2026-12-24 00:46:57,233Z INFO http_utils Backing off 2.00s before attempt 3/3 for https://example.test/x
+2026-12-24 00:46:57,233Z INFO http_utils GET https://example.test/x params=None attempt 3/3 (timeout=30.0s)
+2026-12-24 00:46:57,233Z WARNING http_utils Attempt 3/3 failed for https://example.test/x: connection error: down
+2026-12-24 00:46:57,234Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=30.0s)
+2026-12-24 00:46:57,234Z WARNING http_utils Attempt 1/5 failed for https://example.test/x: HTTP 404
+2026-12-24 00:46:57,235Z INFO http_utils GET https://example.test/x params=None attempt 1/5 (timeout=30.0s)
+2026-12-24 00:46:57,235Z INFO http_utils GET https://example.test/x succeeded on attempt 1/5 (HTTP 200, 2 bytes)
+2026-12-24 00:46:57,236Z INFO ingest_worldbank Reading /tmp/pytest-of-sandbox/pytest-15/test_skiprows_and_numeric_year0/worldbank.csv shape before parsing: unknown
+2026-12-24 00:46:57,237Z INFO ingest_worldbank Shape after read_csv: (1, 7)
+2026-12-24 00:46:57,237Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 6']
+2026-12-24 00:46:57,238Z INFO ingest_worldbank Year column 1960: 1/1 populated; completely empty=False (retained)
+2026-12-24 00:46:57,238Z INFO ingest_worldbank Year column 2024: 1/1 populated; completely empty=False (retained)
+2026-12-24 00:46:57,239Z INFO ingest_worldbank Shape after cleaning: (1, 6)
+2026-12-24 00:46:57,240Z INFO ingest_worldbank Reading /tmp/pytest-of-sandbox/pytest-15/test_sample_output_does_not_re0/source.csv shape before parsing: unknown
+2026-12-24 00:46:57,241Z INFO ingest_worldbank Shape after read_csv: (2, 3)
+2026-12-24 00:46:57,241Z INFO ingest_worldbank Year column 1960: 2/2 populated; completely empty=False (retained)
+2026-12-24 00:46:57,241Z INFO ingest_worldbank Shape after cleaning: (1, 3)
+2026-12-24 00:46:57,245Z INFO ingest_worldbank Wrote full World Bank country metadata: /tmp/pytest-of-sandbox/pytest-15/test_country_metadata_is_full_0/data/interim/wb_country_metadata.csv (2 rows)
+2026-12-24 00:46:57,277Z INFO games_index Wrote games index: 34 rows
+2026-12-24 00:46:57,277Z INFO ingest_worldbank Offline mode: using saved raw ZIP /workspace/repo/data/raw/SP.POP.TOTL.zip
+2026-12-24 00:46:57,501Z INFO ingest_worldbank Wrote full World Bank country metadata: /workspace/repo/data/interim/wb_country_metadata.csv (265 rows)
+2026-12-24 00:46:57,502Z INFO ingest_worldbank Reading /workspace/repo/data/raw/SP.POP.TOTL/API_SP.POP.TOTL_DS2_EN_csv_v2_174149.csv shape before parsing: unknown
+2026-12-24 00:46:57,507Z INFO ingest_worldbank Shape after read_csv: (266, 71)
+2026-12-24 00:46:57,507Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 70']
+2026-12-24 00:46:57,512Z INFO ingest_worldbank Year column 2023: 265/266 populated; completely empty=False (retained)
+2026-12-24 00:46:57,512Z INFO ingest_worldbank Year column 2024: 265/266 populated; completely empty=False (retained)
+2026-12-24 00:46:57,512Z INFO ingest_worldbank Year column 2025: 265/266 populated; completely empty=False (retained)
+2026-12-24 00:46:57,530Z INFO ingest_worldbank Shape after cleaning: (266, 70)
+2026-12-24 00:46:57,531Z INFO ingest_worldbank Offline mode: using saved raw ZIP /workspace/repo/data/raw/NY.GDP.MKTP.CD.zip
+2026-12-24 00:46:57,595Z INFO ingest_worldbank Reading /workspace/repo/data/raw/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_78382.csv shape before parsing: unknown
+2026-12-24 00:46:57,604Z INFO ingest_worldbank Shape after read_csv: (266, 71)
+2026-12-24 00:46:57,604Z INFO ingest_worldbank Dropping trailing empty columns: ['Unnamed: 70']
+2026-12-24 00:46:57,609Z INFO ingest_worldbank Year column 2023: 252/266 populated; completely empty=False (retained)
+2026-12-24 00:46:57,613Z INFO ingest_worldbank Year column 2024: 248/266 populated; completely empty=False (retained)
+2026-12-24 00:46:57,613Z INFO ingest_worldbank Year column 2025: 234/266 populated; completely empty=False (retained)
+2026-12-24 00:46:57,645Z INFO ingest_worldbank Shape after cleaning: (266, 70)
+2026-12-24 00:46:58,170Z INFO profiling Profiled wb_population: 266 rows, 70 columns
+2026-12-24 00:46:58,625Z INFO profiling Profiled wb_gdp: 266 rows, 70 columns
+2026-12-24 00:46:58,631Z INFO profiling Profiled countries_api: 250 rows, 7 columns
+2026-12-24 00:46:58,633Z INFO profiling Profiled medals_parsed: 1431 rows, 11 columns
+2026-12-24 00:46:58,649Z INFO profiling Wrote data quality report: /workspace/repo/reports/data_quality_report.md
+2026-12-24 00:46:58,650Z INFO fetch_restcountries Using saved raw REST Countries v5 response /workspace/repo/data/raw/restcountries_v5_all.json
+2026-12-24 00:46:58,687Z WARNING fetch_restcountries Excluded 4 REST Countries records without a real cca3 code: Abkhazia, Northern Cyprus, Somaliland, South Ossetia
+2026-12-24 00:46:58,688Z INFO fetch_restcountries Flattened 250 countries; 44 without cioc
+2026-12-24 00:46:58,756Z INFO fetch_restcountries Wrote /workspace/repo/data/interim/countries_api.csv (250 rows); crosswalk has 44 unresolved rows
+2026-12-24 00:46:58,767Z INFO integrate merge demo keys=['code'] expected=many_to_one left=5 right=4 matched=3 left_only=2 right_only=2 after=5
+2026-12-24 00:46:58,774Z INFO integrate merge o2o keys=['k'] expected=one_to_one left=2 right=2 matched=2 left_only=0 right_only=0 after=2
+2026-12-24 00:46:58,788Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-24 00:46:58,794Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-24 00:46:58,803Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-24 00:46:58,809Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-24 00:46:58,825Z INFO integrate merge medals_stacked_x_countries_api keys=['country_code'] expected=many_to_one left=4 right=2 matched=4 left_only=0 right_only=0 after=4
+2026-12-24 00:46:58,831Z INFO integrate merge medals_countries_x_indicators_long keys=['country_code', 'held_year'] expected=many_to_one left=4 right=3 matched=3 left_only=1 right_only=0 after=4
+2026-12-24 00:46:58,832Z INFO integration_report Wrote /tmp/pytest-of-sandbox/pytest-15/test_report_and_figure_from_lo0/r.md
+2026-12-24 00:46:58,888Z INFO integration_report Wrote /tmp/pytest-of-sandbox/pytest-15/test_report_and_figure_from_lo0/f.png
+2026-12-24 00:46:58,890Z INFO utc_test UTC timestamp test
+2026-12-24 00:46:58,928Z ERROR pipeline stage integrate cannot run:
+countries_api.csv is missing
+2026-12-24 00:46:58,932Z INFO profiling Profiled countries_api: 2 rows, 2 columns
+2026-12-24 00:46:58,933Z INFO profiling Profiled medals_parsed: 2 rows, 7 columns
+2026-12-24 00:46:58,934Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-15/test_run_profiling_reports_noc0/reports/data_quality_report.md
+2026-12-24 00:46:58,939Z INFO reconcile Wrote row-count reconciliation: /tmp/pytest-of-sandbox/pytest-15/test_build_row_counts_includes0/reports/row_counts.csv (1 sources)
+2026-12-24 00:46:58,960Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:46:58,970Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-24 00:46:58,976Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:46:58,980Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:46:58,986Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:46:58,993Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:46:59,001Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-24 00:46:59,007Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:46:59,014Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:46:59,024Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-24 00:46:59,027Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:46:59,040Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:46:59,045Z ERROR scrape_medals games_year=2024: unknown medal-table layout; no positional fallback
+2026-12-24 00:46:59,046Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-24 00:46:59,047Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-24 00:46:59,048Z WARNING scrape_medals games_year=2024: no medal table rows parsed
+2026-12-24 00:46:59,050Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_offline_reads_cache_witho0/2024_medal_table.html
+2026-12-24 00:46:59,055Z INFO scrape_medals Games index: 34 total rows, 30 in scope.
+2026-12-24 00:46:59,058Z INFO scrape_medals Games index: 34 total rows, 30 in scope.
+2026-12-24 00:46:59,064Z INFO scrape_medals Games index: 4 total rows, 4 in scope.
+2026-12-24 00:46:59,065Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_writes_one_parsed_file_pe0/data/raw/wikipedia/1896_medal_table.html
+2026-12-24 00:46:59,071Z WARNING scrape_medals games_year=1896 totals-row mismatch: parsed 5 rows but Totals row says 14 NOCs; gold sum 34; Totals row says 43; silver sum 36; Totals row says 43; bronze sum 27; Totals row says 43
+2026-12-24 00:46:59,072Z INFO scrape_medals games_year=1896: parsed 5 rows (source=cache, layout=type3)
+2026-12-24 00:46:59,072Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_writes_one_parsed_file_pe0/data/raw/wikipedia/1964_medal_table.html
+2026-12-24 00:46:59,080Z WARNING scrape_medals games_year=1964 totals-row mismatch: parsed 8 rows but Totals row says 93 NOCs; gold sum 106; Totals row says 163; silver sum 99; Totals row says 164; bronze sum 101; Totals row says 168
+2026-12-24 00:46:59,082Z INFO scrape_medals games_year=1964: parsed 8 rows (source=cache, layout=type2)
+2026-12-24 00:46:59,082Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_writes_one_parsed_file_pe0/data/raw/wikipedia/2020_medal_table.html
+2026-12-24 00:46:59,084Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:46:59,085Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-24 00:46:59,085Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_writes_one_parsed_file_pe0/data/raw/wikipedia/2024_medal_table.html
+2026-12-24 00:46:59,087Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:46:59,088Z INFO scrape_medals games_year=2024: parsed 7 rows (source=cache, layout=type1)
+2026-12-24 00:46:59,089Z INFO scrape_medals Scrape coverage invariant: 4 Games = 4 parsed files + 0 failures
+2026-12-24 00:46:59,089Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:46:59,091Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-15/test_writes_one_parsed_file_pe0/reports/scraping_report.md
+2026-12-24 00:46:59,096Z INFO profiling Profiled medals_parsed: 25 rows, 11 columns
+2026-12-24 00:46:59,098Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-15/test_writes_one_parsed_file_pe0/reports/data_quality_report.md
+2026-12-24 00:46:59,098Z INFO scrape_medals scrape_stage complete: 25 medal rows parsed.
+2026-12-24 00:46:59,108Z INFO scrape_medals Games index: 2 total rows, 2 in scope.
+2026-12-24 00:46:59,109Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_missing_page_is_rejected_0/data/raw/wikipedia/2020_medal_table.html
+2026-12-24 00:46:59,110Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:46:59,111Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-24 00:46:59,112Z ERROR scrape_medals games_year=2024: fetch failed: Offline mode: cached HTML missing for 2024. Expected: /tmp/pytest-of-sandbox/pytest-15/test_missing_page_is_rejected_0/data/raw/wikipedia/2024_medal_table.html
+Run with --download first.
+2026-12-24 00:46:59,112Z INFO scrape_medals Scrape coverage invariant: 2 Games = 1 parsed files + 1 failures
+2026-12-24 00:46:59,113Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:46:59,114Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-15/test_missing_page_is_rejected_0/reports/scraping_report.md
+2026-12-24 00:46:59,116Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-24 00:46:59,118Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-15/test_missing_page_is_rejected_0/reports/data_quality_report.md
+2026-12-24 00:46:59,118Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-24 00:46:59,124Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-24 00:46:59,125Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_second_offline_run_makes_0/data/raw/wikipedia/2020_medal_table.html
+2026-12-24 00:46:59,127Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:46:59,128Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-24 00:46:59,129Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-24 00:46:59,129Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:46:59,131Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-15/test_second_offline_run_makes_0/reports/scraping_report.md
+2026-12-24 00:46:59,133Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-24 00:46:59,135Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-15/test_second_offline_run_makes_0/reports/data_quality_report.md
+2026-12-24 00:46:59,135Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-24 00:46:59,136Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-24 00:46:59,137Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_second_offline_run_makes_0/data/raw/wikipedia/2020_medal_table.html
+2026-12-24 00:46:59,138Z WARNING scrape_medals games_year=2020 totals-row mismatch: parsed 5 rows but Totals row says 93 NOCs; gold sum 120; Totals row says 340; silver sum 123; Totals row says 338; bronze sum 100; Totals row says 341
+2026-12-24 00:46:59,139Z INFO scrape_medals games_year=2020: parsed 5 rows (source=cache, layout=type1)
+2026-12-24 00:46:59,140Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-24 00:46:59,140Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:46:59,142Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-15/test_second_offline_run_makes_0/reports/scraping_report.md
+2026-12-24 00:46:59,144Z INFO profiling Profiled medals_parsed: 5 rows, 11 columns
+2026-12-24 00:46:59,146Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-15/test_second_offline_run_makes_0/reports/data_quality_report.md
+2026-12-24 00:46:59,146Z INFO scrape_medals scrape_stage complete: 5 medal rows parsed.
+2026-12-24 00:46:59,151Z INFO scrape_medals Games index: 1 total rows, 1 in scope.
+2026-12-24 00:46:59,152Z INFO scrape_medals Reading from cache: /tmp/pytest-of-sandbox/pytest-15/test_sample_writes_only_to_sam0/data/raw/wikipedia/2024_medal_table.html
+2026-12-24 00:46:59,154Z WARNING scrape_medals games_year=2024 totals-row mismatch: parsed 7 rows but Totals row says 87 NOCs; gold sum 139; Totals row says 329; silver sum 131; Totals row says 329; bronze sum 123; Totals row says 347
+2026-12-24 00:46:59,155Z INFO scrape_medals games_year=2024: parsed 7 rows (source=cache, layout=type1)
+2026-12-24 00:46:59,156Z INFO scrape_medals Scrape coverage invariant: 1 Games = 1 parsed files + 0 failures
+2026-12-24 00:46:59,156Z INFO scrape_medals live requests this run: 0
+2026-12-24 00:46:59,157Z INFO scrape_medals Wrote scraping report: /tmp/pytest-of-sandbox/pytest-15/test_sample_writes_only_to_sam0/reports/sample/scraping_report.md
+2026-12-24 00:46:59,159Z INFO profiling Profiled medals_parsed: 7 rows, 11 columns
+2026-12-24 00:46:59,161Z INFO profiling Wrote data quality report: /tmp/pytest-of-sandbox/pytest-15/test_sample_writes_only_to_sam0/reports/sample/data_quality_report.md
+2026-12-24 00:46:59,161Z INFO scrape_medals scrape_stage complete: 7 medal rows parsed.
+2026-12-24 00:46:59,162Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-24 00:46:59,163Z INFO scrape_medals robots.txt cached for domain https://en.wikipedia.org
+2026-12-24 00:46:59,163Z INFO scrape_medals robots.txt ALLOWS https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-24 00:46:59,163Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-24 00:46:59,163Z INFO scrape_medals robots.txt cached for domain https://en.wikipedia.org
+2026-12-24 00:46:59,164Z INFO scrape_medals Fetching robots.txt: https://en.wikipedia.org/robots.txt
+2026-12-24 00:46:59,166Z INFO scrape_medals Downloading: https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-24 00:46:59,166Z INFO scrape_medals Downloaded 7 bytes from https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table
+2026-12-24 00:46:59,176Z INFO cleaning changelog step=Team mapping column=country_code rule=MV-6 attach reviewed country_code and mapping_type rows=1 before=Egypt after=EGY
+2026-12-24 00:46:59,225Z INFO transform worldbank shape before melt=(2, 6)
+2026-12-24 00:46:59,227Z INFO transform worldbank shape after melt before year conversion=(4, 6)
+2026-12-24 00:46:59,228Z INFO transform worldbank shape after year conversion=(4, 3)
+2026-12-24 00:46:59,233Z INFO transform Year alignment kept=1 rejected=0 available=0
+2026-12-24 00:46:59,237Z INFO transform Year alignment kept=1 rejected=0 available=1
+2026-12-24 00:46:59,241Z INFO transform Year alignment kept=1 rejected=0 available=0
+2026-12-24 00:46:59,244Z INFO transform Read games_2020.csv shape=(2, 11)
+2026-12-24 00:46:59,244Z INFO transform Stacked medal shape before year alignment=(2, 11)
+2026-12-24 00:46:59,248Z INFO transform Year alignment kept=2 rejected=0 available=1
+2026-12-24 00:46:59,250Z INFO transform Stacked medal shape after totals=(2, 14)
+2026-12-24 00:46:59,253Z INFO transform wb_population shape before melt=(1, 5)
+2026-12-24 00:46:59,255Z INFO transform wb_population shape after melt before year conversion=(1, 6)
+2026-12-24 00:46:59,256Z INFO transform wb_population shape after year conversion=(1, 3)
+2026-12-24 00:46:59,257Z INFO transform wb_gdp shape before melt=(1, 5)
+2026-12-24 00:46:59,258Z INFO transform wb_gdp shape after melt before year conversion=(1, 6)
+2026-12-24 00:46:59,260Z INFO transform wb_gdp shape after year conversion=(1, 3)
+2026-12-24 00:46:59,260Z INFO transform Indicator shapes before merge: population=(1, 3) gdp=(1, 3)
+2026-12-24 00:46:59,262Z INFO transform Indicator shape after outer merge=(1, 4)
+2026-12-24 00:46:59,264Z INFO transform Read medals_clean.csv shape=(1, 12)
+2026-12-24 00:46:59,264Z INFO transform Stacked medal shape before year alignment=(1, 12)
+2026-12-24 00:46:59,268Z INFO transform Year alignment kept=1 rejected=0 available=1
+2026-12-24 00:46:59,269Z INFO transform Stacked medal shape after totals=(1, 15)
+2026-12-24 00:46:59,293Z INFO validate Validation finished: passed=0 failed=0 skipped=12

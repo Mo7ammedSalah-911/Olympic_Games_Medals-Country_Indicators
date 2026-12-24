@@ -14,6 +14,7 @@ from __future__ import annotations
 import pandas as pd
 import streamlit as st
 
+
 from components.layout import chip
 from data import MEASURES, default_min_population
 

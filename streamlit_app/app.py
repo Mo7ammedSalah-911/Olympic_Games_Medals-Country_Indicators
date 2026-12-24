@@ -34,20 +34,18 @@ st.set_page_config(
 
 inject_css()
 
-with st.sidebar:
-    st.markdown("## 🏅 Olympic medals")
-    st.caption("Summer Games 1896-2024 · medals, population and GDP")
-
 pages = [
-    st.Page("pages/1_overview.py", title="Overview", icon="🏅", url_path="overview", default=True),
-    st.Page("pages/2_egypt.py", title="Egypt case study", icon="🇪🇬", url_path="egypt"),
-    st.Page("pages/3_wealth.py", title="Wealth and population", icon="💹", url_path="wealth"),
-    st.Page("pages/4_compare.py", title="Country comparison", icon="⚖️", url_path="compare"),
-    st.Page("pages/5_explore.py", title="Explore the Games", icon="🎞️", url_path="explore"),
-    st.Page("pages/6_quality.py", title="Data quality", icon="🧪", url_path="quality"),
-    st.Page("pages/7_explorer.py", title="Data explorer", icon="🔎", url_path="explorer"),
+    st.Page("pages/Overview.py", title="Overview", icon="🏅", url_path="overview", default=True),
+    st.Page("pages/Egypt case study.py", title="Egypt case study", icon="🇪🇬", url_path="egypt"),
+    st.Page("pages/Wealth and population.py", title="Wealth and population", icon="💹", url_path="wealth"),
+    st.Page("pages/Country comparison.py", title="Country comparison", icon="⚖️", url_path="compare"),
+    st.Page("pages/Explore the Games.py", title="Explore the Games", icon="🎞️", url_path="explore"),
+    st.Page("pages/Data quality.py", title="Data quality", icon="🧪", url_path="quality"),
+    st.Page("pages/Data explorer.py", title="Data explorer", icon="🔎", url_path="explorer"),
 ]
 
+# st.navigation draws the sidebar list itself; each page is titled explicitly
+# above, so the labels come from these titles rather than from file names.
 st.navigation(pages).run()
 
 with st.sidebar:

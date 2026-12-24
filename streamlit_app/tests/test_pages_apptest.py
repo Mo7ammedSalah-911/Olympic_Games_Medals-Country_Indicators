@@ -10,13 +10,13 @@ from streamlit.testing.v1 import AppTest
 APP = Path(__file__).resolve().parents[1] / "app.py"
 
 PAGES = [
-    "pages/1_overview.py",
-    "pages/2_egypt.py",
-    "pages/3_wealth.py",
-    "pages/4_compare.py",
-    "pages/5_explore.py",
-    "pages/6_quality.py",
-    "pages/7_explorer.py",
+    "pages/Overview.py",
+    "pages/Egypt case study.py",
+    "pages/Wealth and population.py",
+    "pages/Country comparison.py",
+    "pages/Explore the Games.py",
+    "pages/Data quality.py",
+    "pages/Data explorer.py",
 ]
 
 SCENARIOS = {
@@ -78,7 +78,7 @@ def test_empty_result_shows_a_message_instead_of_charts():
 def test_egypt_page_explains_the_1960_entry():
     """The Egypt page always renders the United Arab Republic note."""
     app = build_app("default")
-    app.switch_page("pages/2_egypt.py")
+    app.switch_page("pages/Egypt case study.py")
     app.run()
     assert not app.exception
     texts = " ".join(item.value for item in app.markdown)
@@ -88,7 +88,7 @@ def test_egypt_page_explains_the_1960_entry():
 def test_data_quality_page_says_filters_do_not_apply():
     """The quality page states that the sidebar filters are not used there."""
     app = build_app("default")
-    app.switch_page("pages/6_quality.py")
+    app.switch_page("pages/Data quality.py")
     app.run()
     assert not app.exception
     texts = " ".join(item.value for item in app.markdown)
