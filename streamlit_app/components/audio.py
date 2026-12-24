@@ -1,4 +1,4 @@
-"""The ambience control: a local CC0 crowd loop that never starts on its own.
+"""The music control: a local CC0 march that never starts on its own.
 
 The audio file and its licence are recorded in the README. Nothing here autoplays:
 the reader has to press the button, and the track is muted until they do.

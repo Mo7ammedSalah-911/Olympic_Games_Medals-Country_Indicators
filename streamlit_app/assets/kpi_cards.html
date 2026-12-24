@@ -1,4 +1,6 @@
-<!-- KPI cards: markup comes from components/cards.py, styling and count-up live here. -->
+<!-- KPI cards: markup comes from components/cards.py, styling and count-up live here.
+     Colours come from the tokens in assets/style.css, so the cards can never
+     drift from the charts. -->
 <style>
   .kpi-grid[data-token="__TOKEN__"] {
     display: grid;
@@ -10,10 +12,10 @@
   .kpi-grid[data-token="__TOKEN__"] .kpi-card {
     position: relative;
     background:
-      radial-gradient(120% 90% at 100% 0%, rgba(108, 140, 255, 0.14), transparent 58%),
+      radial-gradient(120% 90% at 100% 0%, rgba(79, 140, 255, 0.16), transparent 58%),
       linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 45%),
-      #121a2c;
-    border: 1px solid rgba(140, 160, 210, 0.18);
+      var(--card);
+    border: 1px solid var(--border);
     border-radius: 18px;
     padding: 1.05rem 1.1rem 0.95rem 1.1rem;
     box-shadow: 0 18px 40px rgba(3, 6, 16, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.05);
@@ -25,15 +27,16 @@
     position: absolute;
     inset: 0 0 auto 0;
     height: 2px;
-    background: linear-gradient(90deg, #6c8cff, #a78bfa 55%, rgba(167, 139, 250, 0));
+    background: linear-gradient(90deg, var(--accent), rgba(79, 140, 255, 0));
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-card.gold::before {
-    background: linear-gradient(90deg, #f4c95d, #f0a868 55%, rgba(240, 168, 104, 0));
+    background: linear-gradient(90deg, var(--gold), rgba(242, 193, 78, 0));
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-label {
-    color: #9aa6c4;
+    color: var(--muted);
+    font-family: var(--ui);
     font-size: 0.7rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
@@ -41,35 +44,37 @@
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-value {
-    color: #f5f7ff;
-    font-size: 2.15rem;
-    font-weight: 720;
-    line-height: 1.18;
+    color: var(--text);
+    font-family: var(--display);
+    font-size: 2.2rem;
+    font-weight: 600;
+    line-height: 1.16;
     margin: 0.34rem 0 0.18rem 0;
-    font-variant-numeric: tabular-nums;
-    letter-spacing: -0.025em;
+    font-variant-numeric: tabular-nums lining-nums;
+    letter-spacing: -0.01em;
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-card.gold .kpi-value {
-    color: #f4c95d;
-    text-shadow: 0 0 26px rgba(244, 201, 93, 0.22);
+    color: var(--gold);
+    text-shadow: 0 0 26px rgba(242, 193, 78, 0.22);
   }
 
   .kpi-grid[data-token="__TOKEN__"] .kpi-note {
-    color: #9aa6c4;
+    color: var(--muted);
+    font-family: var(--ui);
     font-size: 0.78rem;
-    line-height: 1.4;
+    line-height: 1.42;
   }
 
   @media (prefers-reduced-motion: no-preference) {
     .kpi-grid[data-token="__TOKEN__"] .kpi-card {
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
     }
 
     .kpi-grid[data-token="__TOKEN__"] .kpi-card:hover {
       transform: translateY(-4px);
-      border-color: rgba(108, 140, 255, 0.5);
-      box-shadow: 0 26px 56px rgba(3, 6, 16, 0.62), 0 0 30px rgba(108, 140, 255, 0.24);
+      border-color: rgba(79, 140, 255, 0.5);
+      box-shadow: 0 26px 56px rgba(3, 6, 16, 0.62), 0 0 30px rgba(79, 140, 255, 0.24);
     }
   }
 
@@ -80,7 +85,7 @@
     }
 
     .kpi-grid[data-token="__TOKEN__"] .kpi-value {
-      font-size: 1.6rem;
+      font-size: 1.65rem;
     }
 
     .kpi-grid[data-token="__TOKEN__"] .kpi-card {

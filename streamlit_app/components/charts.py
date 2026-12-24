@@ -11,29 +11,30 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 
-BG = "#080C18"
-CARD = "#121A2C"
-TEXT = "#F5F7FF"
-MUTED = "#9AA6C4"
-ACCENT = "#6C8CFF"
-ACCENT_2 = "#A78BFA"
-GOLD = "#F4C95D"
-MINT = "#5EEAD4"
-ROSE = "#FB7185"
-SILVER = "#C7CEDD"
-BRONZE = "#CF8A53"
-
-CATEGORICAL = [ACCENT, GOLD, MINT, ACCENT_2, ROSE, "#8FB8FF", "#F0A868", "#6EE7B7"]
-MEDAL_COLORS = {"gold": GOLD, "silver": SILVER, "bronze": BRONZE, "total_calc": ACCENT}
-GRID = "rgba(154,166,196,0.15)"
-AXIS_LINE = "rgba(154,166,196,0.32)"
-
-FONT_FAMILY = (
-    '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'
+from components.theme import (
+    ACCENT,
+    ACCENT_DEEP,
+    ACCENT_LIGHT,
+    AXIS_LINE,
+    BG,
+    BRONZE,
+    CARD,
+    CARD_2,
+    CATEGORICAL,
+    FONT_DISPLAY,
+    FONT_UI,
+    GOLD,
+    GRID,
+    MEDAL_COLORS,
+    MUTED,
+    SECONDARY,
+    TEXT,
 )
-TITLE_FONT_FAMILY = (
-    '"Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif'
-)
+
+# Old names kept so the pages and tests that use them keep working.
+SILVER = SECONDARY
+FONT_FAMILY = FONT_UI
+TITLE_FONT_FAMILY = FONT_DISPLAY
 
 
 MEDAL_LOG_TICKS = [1, 2, 5, 10, 20, 50, 100, 200]
@@ -86,7 +87,7 @@ def _template() -> go.layout.Template:
                 showcoastlines=False,
                 showcountries=True,
                 countrycolor="rgba(154,164,191,0.25)",
-                landcolor="#18223a",
+                landcolor=CARD_2,
                 oceancolor="rgba(0,0,0,0)",
                 lakecolor=BG,
             ),
@@ -255,7 +256,7 @@ def world_map(frame: pd.DataFrame, measure: str, measure_label: str) -> go.Figur
             z=frame[measure],
             customdata=np.stack([frame["name_common"]], axis=-1),
             locationmode="ISO-3",
-            colorscale=[[0, "#141d33"], [0.35, "#2E4C9A"], [0.7, ACCENT], [1, GOLD]],
+            colorscale=[[0, CARD_2], [0.35, ACCENT_DEEP], [0.7, ACCENT], [1, GOLD]],
             marker_line_color=BG,
             marker_line_width=0.6,
             colorbar=dict(title=dict(text=f"{measure_label} (count)", font=dict(color=MUTED, size=11))),
@@ -476,7 +477,7 @@ def rate_bars(top: pd.DataFrame, measure_label: str, year: int) -> go.Figure:
             orientation="h",
             marker=dict(
                 color=data["per_million"],
-                colorscale=[[0, "#2E4C9A"], [1, GOLD]],
+                colorscale=[[0, ACCENT_DEEP], [1, GOLD]],
                 line=dict(width=0),
             ),
             text=[f"{value:,.2f}" for value in data["per_million"]],
@@ -510,7 +511,7 @@ def residuals_bar(
     worst = data.nsmallest(top_n, "residual_log")
     best = data.nlargest(top_n, "residual_log")
     subset = pd.concat([worst, best]).sort_values("residual_log")
-    colors = [ACCENT if value >= 0 else ROSE for value in subset["residual_log"]]
+    colors = [ACCENT if value >= 0 else BRONZE for value in subset["residual_log"]]
     figure = go.Figure(
         go.Bar(
             x=subset["residual_log"],

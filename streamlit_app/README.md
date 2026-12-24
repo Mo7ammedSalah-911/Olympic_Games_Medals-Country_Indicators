@@ -65,16 +65,32 @@ is how a host launches it. Keep the two copies identical.
 
 <h2><img src="../assets/readme/h-use.gif" width="100%" alt="Credits"></h2>
 
-The look uses two local files, so the app still needs no network:
+The look uses these local files, so the app still needs no network:
 
 | File | What it is | Author | Licence | Source |
 |---|---|---|---|---|
-| `static/panathenaic-stadium.webp` | The Panathenaic Stadium in Athens at dusk, with the Olympic rings. Cropped, slightly darkened and compressed to 57 KB (WebP). Used as the band behind the Overview header only, with a dark gradient over it so the text and the charts stay readable. | Supplied by the project owner | Used with the owner's permission; the photo is not redistributed under an open licence | Provided as a JPEG with the request |
-| `static/crowd-applause.mp3` | Crowd applause, 6.3 s, mono 44.1 kHz, 76 KB, loopable, no vocals. Muted until the reader presses "Ambience" in the sidebar; nothing plays on load. | Sandermotions | CC0 1.0 Universal (public domain dedication), verified on the file page | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:277021_sandermotions_applause-2.wav) (original: [Freesound 277021](https://freesound.org/people/Sandermotions/sounds/277021/)) |
+| `static/panathenaic-stadium.webp` | The Panathenaic Stadium in Athens at dusk, with the Olympic rings. Cropped, slightly darkened and compressed to 57 KB (WebP). Used crisp as the band behind the Overview header, with a dark gradient over it so the title and the charts stay readable. | Supplied by the project owner | Used with the owner's permission; the photo is not redistributed under an open licence | Provided as a JPEG with the request |
+| `static/panathenaic-bg.webp` | The same photograph, resized to 1920 px, softened (Gaussian blur) and darkened to 34% brightness, then compressed to 12 KB. It is the fixed background of every page, under a dark wash, so muted notes keep a contrast ratio above 4.5:1 over it. | Supplied by the project owner | Same photo, same permission; the processed copy is not redistributed under an open licence | Derived from the file above |
+| `static/music.mp3` | **Generic Trailer Music** by Emma_MA: the full track, 2:44, mono 44.1 kHz at 96 kbps, 1.88 MB (1,971,891 bytes), loops, no vocals, no autoplay. Off until the reader presses "Music" in the sidebar; once started it keeps playing across page changes. | Emma_MA | CC0 1.0 Universal (public domain): the page says "This track has been released into the public domain as of January 2017" | [OpenGameArt](https://opengameart.org/content/generic-trailer-music) (file: [Generic Trailer Music.mp3](https://opengameart.org/sites/default/files/Generic%20Trailer%20Music.mp3)) |
+| `static/fonts/*.woff2` | Three local webfonts, no CDN: Inter (UI text), Playfair Display (titles) and Noto Sans Arabic (Arabic glyphs only, via `unicode-range`). 48 KB + 38 KB + 166 KB. | Rasmus Andersson, Claus Eggers Sorensen, Google | SIL Open Font License 1.1 | [Inter](https://rsms.me/inter/), [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Noto Sans Arabic](https://fonts.google.com/noto/specimen/Noto+Sans+Arabic) |
 
 Both files are served by Streamlit's static file serving: `server.enableStaticServing = true` is set in both
 theme config files, and every reference uses the absolute `/app/static/...` path so it also resolves from a
 page route. If the flag is off or the path is relative, the band renders without the photo and the audio
 control is silent - the browser still reports the element as paused, so check the HTTP status instead.
 
-No copyrighted recording is bundled. The World Cup anthem he asked about first cannot be redistributed in a course repository, so the app ships this CC0 crowd loop instead.
+No copyrighted recording is bundled. The World Cup anthem he asked about first cannot be redistributed in a course repository, so the app ships this CC0 trailer track instead: it is public domain, and it has the same big-occasion feel.
+
+### The music: no autoplay, by design
+
+Browsers block sound before the reader interacts with the page, so the app does not try to autoplay: nothing
+plays on load and there is no attempt at a muted autoplay that would silently fail. The track starts when the
+reader presses **▶ Music** in the sidebar, and that same control pauses it.
+
+The audio element is created on `document.body` with a fixed id (`#app-music`), not inside a Streamlit
+component, so a page change does not recreate it: once started, the music keeps playing while the reader moves
+between pages.
+
+### Using your own music
+
+The player reads one file: `streamlit_app/static/music.mp3`. To use a different track, drop it in at that path with that name (MP3, mono, 96 kbps keeps it near 1-2 MB per minute) and restart the app; nothing else needs to change. The button, the loop, the volume and the "off by default" behaviour all come from `assets/audio_player.html`, which points at `/app/static/music.mp3`.

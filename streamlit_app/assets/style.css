@@ -1,51 +1,117 @@
-/* Olympic medals dashboard: the dark theme layer on top of .streamlit/config.toml.
-   Background motif, colour system and typography live here so every page shares them. */
+/* ===================================================================== *
+ * Olympic medals dashboard: the one theme layer for every page.
+ *
+ * Palette and typefaces are declared once here. components/theme.py holds
+ * the same values for the Plotly template, and tests/test_theme.py fails
+ * if the two drift apart, so a chart can never be drawn in a colour the
+ * page does not use.
+ *
+ * Palette (from the project brief):
+ *   background #0B1020  cards #141B2D  text #F4F6FB  muted #9AA4BF
+ *   accent #4F8CFF  gold #F2C14E  silver #C0C7D1  bronze #CD7F4A
+ * Gold is reserved for meaning (gold medals, the page eyebrow, the one
+ * highlighted number). Nothing decorative is gold.
+ * ===================================================================== */
 
-:root {
-  --bg: #080c18;
-  --bg-deep: #060913;
-  --card: #121a2c;
-  --card-2: #16203a;
-  --text: #f5f7ff;
-  --muted: #9aa6c4;
-  --accent: #6c8cff;
-  --accent-2: #a78bfa;
-  --gold: #f4c95d;
-  --mint: #5eead4;
-  --rose: #fb7185;
-  --silver: #c7cedd;
-  --bronze: #cf8a53;
-  --border: rgba(140, 160, 210, 0.16);
-  --border-strong: rgba(140, 160, 210, 0.3);
-  --display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia,
-    "Times New Roman", serif;
-  --ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+/* ------------------------------------------------------------------ *
+ * Typefaces, shipped with the app: no CDN, no remote fonts, works
+ * offline. One variable file per family keeps the download small.
+ * ------------------------------------------------------------------ */
+@font-face {
+  font-family: "Inter";
+  src: url("/app/static/fonts/inter-latin-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/app/static/fonts/playfair-display-latin-var.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Arabic only: the unicode-range keeps Latin text on Inter. */
+@font-face {
+  font-family: "Noto Sans Arabic";
+  src: url("/app/static/fonts/noto-sans-arabic-arabic-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF,
+    U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC,
+    U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF,
+    U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32,
+    U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B,
+    U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D,
+    U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77,
+    U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3,
+    U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
 }
 
 /* ------------------------------------------------------------------ *
- * Background: deep night sky, three soft colour fields, a faint ring
- * field and one large five-ring motif. Fixed, so it never scrolls away
- * and never sits inside a chart card.
+ * Tokens
  * ------------------------------------------------------------------ */
+:root {
+  --bg: #0B1020;
+  --bg-deep: #070B17;
+  --card: #141B2D;
+  --card-2: #1A2440;
+  --text: #F4F6FB;
+  --muted: #9AA4BF;
+  --accent: #4F8CFF;
+  --accent-light: #8FB4FF;
+  --secondary: #C0C7D1;
+  --gold: #F2C14E;
+  --bronze: #CD7F4A;
+  --border: rgba(154, 164, 191, 0.16);
+  --border-strong: rgba(154, 164, 191, 0.3);
+  --display: "Playfair Display", "Iowan Old Style", Georgia, serif;
+  --ui: "Inter", "Noto Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  --radius: 18px;
+  --shadow: 0 18px 44px rgba(3, 6, 16, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* ------------------------------------------------------------------ *
+ * Background: his stadium photograph, fixed behind the whole app.
+ *
+ * The file is baked dark and soft (blurred, 34% brightness) and then
+ * covered by a dark wash, so muted body text keeps its contrast over
+ * every part of the photo. It is fixed to the viewport: it never tiles,
+ * never scrolls, never adds a scrollbar and never shifts when the
+ * sidebar opens or closes. No parallax.
+ * ------------------------------------------------------------------ */
+html,
+body {
+  background: var(--bg-deep);
+}
+
 .stApp {
   background-color: var(--bg);
   background-image:
-    radial-gradient(1200px 620px at 6% -12%, rgba(108, 140, 255, 0.26), transparent 62%),
-    radial-gradient(980px 520px at 102% -4%, rgba(244, 201, 93, 0.13), transparent 58%),
-    radial-gradient(900px 900px at 46% 118%, rgba(167, 139, 250, 0.16), transparent 62%),
-    linear-gradient(180deg, #0a1022 0%, var(--bg) 42%, var(--bg-deep) 100%);
+    linear-gradient(180deg, rgba(11, 16, 32, 0.58) 0%, rgba(11, 16, 32, 0.66) 45%, rgba(7, 11, 23, 0.8) 100%),
+    radial-gradient(1200px 620px at 6% -12%, rgba(79, 140, 255, 0.18), transparent 62%),
+    radial-gradient(980px 520px at 102% -4%, rgba(242, 193, 78, 0.08), transparent 58%),
+    url("/app/static/panathenaic-bg.webp");
+  background-repeat: no-repeat;
+  background-position: center top, center top, center top, center center;
+  background-size: cover;
   background-attachment: fixed;
 }
 
+/* A faint ring field over the photo: texture, not decoration that reads as data. */
 .stApp::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='680' height='680' viewBox='0 0 680 680'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.045' stroke-width='1'%3E%3Ccircle cx='340' cy='340' r='110'/%3E%3Ccircle cx='340' cy='340' r='170'/%3E%3Ccircle cx='340' cy='340' r='230'/%3E%3Ccircle cx='340' cy='340' r='290'/%3E%3Ccircle cx='340' cy='340' r='350'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='680' height='680' viewBox='0 0 680 680'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.04' stroke-width='1'%3E%3Ccircle cx='340' cy='340' r='110'/%3E%3Ccircle cx='340' cy='340' r='170'/%3E%3Ccircle cx='340' cy='340' r='230'/%3E%3Ccircle cx='340' cy='340' r='290'/%3E%3Ccircle cx='340' cy='340' r='350'/%3E%3C/g%3E%3C/svg%3E");
   background-size: 680px 680px;
-  opacity: 0.75;
+  opacity: 0.8;
 }
 
 .stApp::after {
@@ -54,11 +120,16 @@
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='760' height='760' viewBox='0 0 760 760'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.07' stroke-width='2'%3E%3Ccircle cx='250' cy='250' r='86'/%3E%3Ccircle cx='420' cy='250' r='86'/%3E%3Ccircle cx='335' cy='378' r='86'/%3E%3Ccircle cx='505' cy='378' r='86'/%3E%3Ccircle cx='590' cy='250' r='86'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='760' height='760' viewBox='0 0 760 760'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.05' stroke-width='2'%3E%3Ccircle cx='250' cy='250' r='86'/%3E%3Ccircle cx='420' cy='250' r='86'/%3E%3Ccircle cx='335' cy='378' r='86'/%3E%3Ccircle cx='505' cy='378' r='86'/%3E%3Ccircle cx='590' cy='250' r='86'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right -140px top -60px;
   background-size: 1200px 1200px;
-  opacity: 0.5;
+  opacity: 0.45;
+}
+
+/* Let the photo through the Streamlit shell. */
+[data-testid="stAppViewContainer"] {
+  background: transparent;
 }
 
 [data-testid="stAppViewContainer"],
@@ -72,49 +143,72 @@
 }
 
 .block-container {
-  padding-top: 2.4rem;
+  padding-top: 3.2rem;
   padding-bottom: 3.4rem;
   max-width: 1340px;
 }
 
 /* ------------------------------------------------------------------ *
- * Typography: an editorial serif for page titles, a clean UI sans for
- * everything else, tabular numerals for every number.
+ * Typography
  * ------------------------------------------------------------------ */
+/* Streamlit ships its own h1/h2/body rules, so these need !important to win:
+   without it the page renders in the default UI font and the webfonts load
+   but are never used. Verified in the browser, not assumed. */
+html,
 body,
-[data-testid="stAppViewContainer"] {
-  font-family: var(--ui);
-  color: var(--text);
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stSidebar"],
+[data-testid="stMarkdownContainer"],
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li,
+[data-testid="stWidgetLabel"],
+[data-testid="stCaptionContainer"],
+.stButton > button,
+.stDownloadButton > button {
+  font-family: var(--ui) !important;
   font-feature-settings: "kern" 1, "liga" 1;
+}
+
+body,
+[data-testid="stAppViewContainer"],
+[data-testid="stSidebar"] {
+  color: var(--text);
 }
 
 h1,
 h2,
 h3,
 h4,
-h5 {
-  font-family: var(--ui);
+h5,
+h6,
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3 {
+  font-family: var(--ui) !important;
   color: var(--text);
 }
 
-h1 {
-  font-family: var(--display);
+h1,
+.page-header h1,
+[data-testid="stMarkdownContainer"] h1 {
+  font-family: var(--display) !important;
   font-weight: 600;
-  font-size: 2.35rem;
-  line-height: 1.1;
-  letter-spacing: -0.012em;
+  font-size: 2.3rem;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
 }
 
 h2 {
   font-weight: 650;
-  font-size: 1.28rem;
+  font-size: 1.26rem;
   letter-spacing: -0.012em;
 }
 
 h3 {
   font-weight: 600;
-  font-size: 1.05rem;
-  letter-spacing: 0.01em;
+  font-size: 1.04rem;
+  letter-spacing: 0.005em;
 }
 
 p,
@@ -122,7 +216,7 @@ li,
 label,
 [data-testid="stMarkdownContainer"] {
   color: var(--text);
-  line-height: 1.6;
+  line-height: 1.62;
 }
 
 [data-testid="stCaptionContainer"],
@@ -134,109 +228,82 @@ small {
 
 a {
   color: var(--accent);
+  text-decoration-color: rgba(79, 140, 255, 0.45);
+  text-underline-offset: 2px;
 }
 
-/* ------------------------------------------------------------------ *
- * Panels: charts and bordered containers sit on solid cards so the
- * background never interferes with the data.
- * ------------------------------------------------------------------ */
-[data-testid="stVerticalBlockBorderWrapper"] {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), transparent 42%), var(--card);
-  border-radius: 18px;
-  border: 1px solid var(--border);
-  box-shadow: 0 18px 44px rgba(3, 6, 16, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+a:hover {
+  color: var(--accent-light);
 }
 
-[data-testid="stPlotlyChart"] {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 38%), var(--card);
-  border-radius: 18px;
-  border: 1px solid var(--border);
-  box-shadow: 0 18px 40px rgba(3, 6, 16, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.045);
-  padding: 0.45rem 0.7rem 0.25rem 0.7rem;
-  overflow: hidden;
-}
-
-[data-testid="stDataFrame"],
-[data-testid="stTable"] {
-  border-radius: 14px;
-  border: 1px solid var(--border);
-  overflow: hidden;
-  background: var(--card);
-}
-
-/* ------------------------------------------------------------------ *
- * Sidebar
- * ------------------------------------------------------------------ */
-[data-testid="stSidebar"] {
-  background: linear-gradient(180deg, rgba(108, 140, 255, 0.08), transparent 22%), #0a1020;
-  border-right: 1px solid var(--border);
-}
-
-[data-testid="stSidebar"] h2,
-[data-testid="stSidebar"] h3 {
+strong {
   color: var(--text);
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
   font-weight: 650;
-  color: var(--muted);
 }
 
-[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"] {
-  border-radius: 10px;
+code {
+  font-family: "SFMono-Regular", ui-monospace, "Cascadia Mono", Menlo, monospace;
+  background: rgba(79, 140, 255, 0.12);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.05rem 0.32rem;
+  color: var(--text);
+  font-size: 0.86em;
 }
 
 /* ------------------------------------------------------------------ *
- * Page header, findings, notes
+ * Page header: a glass panel, so the title and its subtitle always sit
+ * on a surface dark enough to read, whatever the photo is doing.
  * ------------------------------------------------------------------ */
 .page-header {
-  margin: 0 0 1.35rem 0;
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid var(--border);
   position: relative;
+  margin: 0 0 1.35rem 0;
+  padding: 1.1rem 1.35rem 1.05rem 1.35rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: linear-gradient(135deg, rgba(20, 27, 45, 0.94), rgba(20, 27, 45, 0.66));
+  box-shadow: var(--shadow);
+  overflow: hidden;
 }
 
 .page-header::after {
   content: "";
   position: absolute;
   left: 0;
-  bottom: -1px;
-  width: 96px;
+  bottom: 0;
+  width: 128px;
   height: 2px;
-  background: linear-gradient(90deg, var(--gold), rgba(244, 201, 93, 0));
+  background: linear-gradient(90deg, var(--gold), rgba(242, 193, 78, 0));
 }
 
 .page-header .eyebrow {
   color: var(--gold);
-  font-size: 0.7rem;
-  letter-spacing: 0.26em;
+  font-size: 0.69rem;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   font-weight: 650;
 }
 
 .page-header h1 {
-  font-size: 2.35rem;
-  margin: 0.35rem 0 0.45rem 0;
+  font-size: 2.3rem;
+  margin: 0.32rem 0 0.4rem 0;
   color: var(--text);
 }
 
 .page-header p {
   color: var(--muted);
   margin: 0;
-  font-size: 0.96rem;
-  max-width: 76ch;
+  font-size: 0.95rem;
+  max-width: 78ch;
   line-height: 1.6;
 }
 
+/* Overview hero: his photograph, crisp, behind the title. */
 .page-header.hero {
-  position: relative;
-  min-height: 232px;
+  min-height: 236px;
   padding: 1.5rem 1.7rem 1.35rem 1.7rem;
-  border-radius: 20px;
-  border: 1px solid var(--border);
   background-size: cover;
   background-position: center 38%;
-  overflow: hidden;
   box-shadow: 0 22px 52px rgba(3, 6, 16, 0.6);
   isolation: isolate;
 }
@@ -247,8 +314,8 @@ a {
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(100deg, rgba(6, 9, 20, 0.94) 0%, rgba(6, 9, 20, 0.78) 46%, rgba(6, 9, 20, 0.32) 100%),
-    linear-gradient(180deg, rgba(6, 9, 20, 0.35), rgba(6, 9, 20, 0.7));
+    linear-gradient(100deg, rgba(6, 9, 20, 0.95) 0%, rgba(6, 9, 20, 0.8) 46%, rgba(6, 9, 20, 0.3) 100%),
+    linear-gradient(180deg, rgba(6, 9, 20, 0.35), rgba(6, 9, 20, 0.72));
 }
 
 .page-header.hero::after {
@@ -260,48 +327,25 @@ a {
 }
 
 .page-header.hero h1 {
-  font-size: 2.5rem;
+  font-size: 2.45rem;
   margin: 0.4rem 0 0.5rem 0;
   text-shadow: 0 2px 18px rgba(3, 6, 16, 0.6);
 }
 
 .page-header.hero p {
-  color: #cfd7ea;
-  text-shadow: 0 1px 12px rgba(3, 6, 16, 0.7);
+  color: #D5DCEC;
+  text-shadow: 0 1px 12px rgba(3, 6, 16, 0.75);
 }
 
-@media (max-width: 900px) {
-  .page-header.hero {
-    min-height: 200px;
-    padding: 1.2rem 1.2rem 1.1rem 1.2rem;
-  }
-
-  .page-header.hero h1 {
-    font-size: 1.9rem;
-  }
-}
-
-@media (max-width: 640px) {
-  .page-header.hero {
-    min-height: 176px;
-    padding: 1rem 0.95rem 0.9rem 0.95rem;
-    background-position: center 30%;
-  }
-
-  .page-header.hero h1 {
-    font-size: 1.5rem;
-  }
-
-  .page-header.hero p {
-    font-size: 0.86rem;
-  }
-}
-
+/* ------------------------------------------------------------------ *
+ * Findings, notes, chips, empty states
+ * ------------------------------------------------------------------ */
 .finding {
   display: flex;
   gap: 0.65rem;
   align-items: flex-start;
-  background: linear-gradient(90deg, rgba(108, 140, 255, 0.16), rgba(108, 140, 255, 0.015));
+  background: linear-gradient(90deg, rgba(79, 140, 255, 0.15), rgba(79, 140, 255, 0.015));
+  border: 1px solid rgba(79, 140, 255, 0.22);
   border-left: 3px solid var(--accent);
   border-radius: 0 14px 14px 0;
   padding: 0.66rem 0.9rem;
@@ -312,13 +356,13 @@ a {
 }
 
 .finding .finding-label {
-  color: var(--accent);
+  color: var(--accent-light);
   font-weight: 650;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   white-space: nowrap;
-  padding-top: 0.12rem;
+  padding-top: 0.14rem;
 }
 
 .note {
@@ -330,18 +374,18 @@ a {
 }
 
 .section-title {
-  font-family: var(--display);
-  font-size: 1.32rem;
+  font-family: var(--display) !important;
+  font-size: 1.3rem;
   font-weight: 600;
   color: var(--text);
   margin: 1.7rem 0 0.45rem 0;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.008em;
 }
 
 .filter-chip {
   display: inline-block;
-  background: rgba(108, 140, 255, 0.14);
-  border: 1px solid rgba(108, 140, 255, 0.34);
+  background: rgba(79, 140, 255, 0.14);
+  border: 1px solid rgba(79, 140, 255, 0.34);
   color: var(--text);
   border-radius: 999px;
   padding: 0.1rem 0.58rem;
@@ -351,8 +395,8 @@ a {
 }
 
 .filter-chip.muted {
-  background: rgba(154, 166, 196, 0.1);
-  border-color: rgba(154, 166, 196, 0.26);
+  background: rgba(154, 164, 191, 0.1);
+  border-color: rgba(154, 164, 191, 0.26);
   color: var(--muted);
 }
 
@@ -367,14 +411,82 @@ a {
 }
 
 /* ------------------------------------------------------------------ *
+ * Panels: charts, bordered containers and tables sit on solid cards so
+ * the data never competes with the photograph behind the page.
+ * ------------------------------------------------------------------ */
+[data-testid="stVerticalBlockBorderWrapper"] {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), transparent 42%), var(--card);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+[data-testid="stPlotlyChart"] {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 38%), var(--card);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 40px rgba(3, 6, 16, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.045);
+  padding: 0.45rem 0.7rem 0.25rem 0.7rem;
+  overflow: hidden;
+}
+
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background: var(--card);
+}
+
+[data-testid="stAlert"] {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+/* ------------------------------------------------------------------ *
+ * Sidebar: near-solid, so filters and captions stay readable while the
+ * photo shows through the page behind them.
+ * ------------------------------------------------------------------ */
+[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, rgba(20, 27, 45, 0.97), rgba(11, 16, 32, 0.98));
+  border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+  color: var(--muted);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-weight: 650;
+}
+
+[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"] {
+  border-radius: 10px;
+  color: var(--text);
+}
+
+[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"]:hover {
+  background: rgba(79, 140, 255, 0.12);
+}
+
+[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"][aria-current="page"] {
+  background: rgba(79, 140, 255, 0.18);
+  border-left: 2px solid var(--accent);
+}
+
+/* ------------------------------------------------------------------ *
  * Controls
  * ------------------------------------------------------------------ */
 .stButton > button,
 .stDownloadButton > button {
   border-radius: 11px;
-  border: 1px solid rgba(108, 140, 255, 0.42);
-  background: linear-gradient(180deg, rgba(108, 140, 255, 0.2), rgba(108, 140, 255, 0.1));
+  border: 1px solid rgba(79, 140, 255, 0.42);
+  background: linear-gradient(180deg, rgba(79, 140, 255, 0.2), rgba(79, 140, 255, 0.1));
   color: var(--text);
+  font-family: var(--ui);
   font-weight: 550;
   letter-spacing: 0.01em;
 }
@@ -382,25 +494,43 @@ a {
 .stButton > button:hover,
 .stDownloadButton > button:hover {
   border-color: var(--accent);
-  background: linear-gradient(180deg, rgba(108, 140, 255, 0.32), rgba(108, 140, 255, 0.16));
+  background: linear-gradient(180deg, rgba(79, 140, 255, 0.32), rgba(79, 140, 255, 0.16));
   color: var(--text);
 }
 
 [data-baseweb="select"] > div,
 [data-baseweb="input"] > div,
-.stNumberInput input {
-  background: #0d1526 !important;
+.stNumberInput input,
+[data-testid="stTextInput"] input {
+  background: #0E1526 !important;
   border-color: var(--border) !important;
   color: var(--text) !important;
+  font-family: var(--ui);
 }
 
 [data-baseweb="tag"] {
-  background: rgba(108, 140, 255, 0.2) !important;
-  border: 1px solid rgba(108, 140, 255, 0.35) !important;
+  background: rgba(79, 140, 255, 0.2) !important;
+  border: 1px solid rgba(79, 140, 255, 0.35) !important;
+  color: var(--text) !important;
+}
+
+[data-testid="stSlider"] [role="slider"] {
+  background: var(--accent);
+}
+
+[data-testid="stSlider"] [data-baseweb="slider"] div[data-testid="stSliderThumbValue"] {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 2px;
 }
 
 /* ------------------------------------------------------------------ *
- * Motion, only when the reader allows it
+ * Motion. Everything below is opt-in: with prefers-reduced-motion the
+ * page renders final values immediately and nothing moves.
  * ------------------------------------------------------------------ */
 @keyframes page-fade-in {
   from {
@@ -418,39 +548,90 @@ a {
     animation: page-fade-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   }
 
-  [data-testid="stPlotlyChart"] {
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  [data-testid="stPlotlyChart"],
+  [data-testid="stVerticalBlockBorderWrapper"] {
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
   }
 
-  [data-testid="stPlotlyChart"]:hover {
+  [data-testid="stPlotlyChart"]:hover,
+  [data-testid="stVerticalBlockBorderWrapper"]:hover {
     transform: translateY(-3px);
-    border-color: rgba(108, 140, 255, 0.35);
-    box-shadow: 0 24px 52px rgba(3, 6, 16, 0.62), 0 0 26px rgba(108, 140, 255, 0.16);
+    border-color: rgba(79, 140, 255, 0.35);
+    box-shadow: 0 24px 52px rgba(3, 6, 16, 0.62), 0 0 26px rgba(79, 140, 255, 0.16);
+  }
+
+  .stButton > button,
+  .stDownloadButton > button {
+    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+  }
+
+  .stButton > button:hover,
+  .stDownloadButton > button:hover {
+    transform: translateY(-1px);
+  }
+
+  .stButton > button:active,
+  .stDownloadButton > button:active {
+    transform: translateY(1px);
+  }
+
+  .finding,
+  .filter-chip,
+  a {
+    transition: color 0.18s ease, background 0.18s ease, border-color 0.18s ease;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * {
+  *,
+  *::before,
+  *::after {
     animation: none !important;
     transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .block-container {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 
 /* ------------------------------------------------------------------ *
  * Laptop -> projector -> phone
  * ------------------------------------------------------------------ */
+@media (max-width: 1100px) {
+  .page-header h1 {
+    font-size: 2rem;
+  }
+}
+
 @media (max-width: 900px) {
   .block-container {
     padding-left: 1rem;
     padding-right: 1rem;
+    padding-top: 2.9rem;
+  }
+
+  .page-header {
+    padding: 1rem 1.05rem 0.95rem 1.05rem;
   }
 
   .page-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .page-header.hero {
+    min-height: 205px;
+    padding: 1.2rem 1.2rem 1.1rem 1.2rem;
+  }
+
+  .page-header.hero h1 {
     font-size: 1.85rem;
   }
 
   .section-title {
-    font-size: 1.15rem;
+    font-size: 1.14rem;
   }
 
   [data-testid="stPlotlyChart"] {
@@ -462,15 +643,33 @@ a {
   .block-container {
     padding-left: 0.7rem;
     padding-right: 0.7rem;
-    padding-top: 1.5rem;
+    padding-top: 2.7rem;
+  }
+
+  .page-header {
+    padding: 0.9rem 0.95rem 0.85rem 0.95rem;
   }
 
   .page-header h1 {
-    font-size: 1.55rem;
+    font-size: 1.5rem;
   }
 
   .page-header p {
     font-size: 0.9rem;
+  }
+
+  .page-header.hero {
+    min-height: 178px;
+    padding: 1rem 0.95rem 0.9rem 0.95rem;
+    background-position: center 30%;
+  }
+
+  .page-header.hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .page-header.hero p {
+    font-size: 0.86rem;
   }
 
   .finding {
@@ -479,6 +678,6 @@ a {
 
   .stApp::after {
     background-size: 900px 900px;
-    opacity: 0.35;
+    opacity: 0.3;
   }
 }

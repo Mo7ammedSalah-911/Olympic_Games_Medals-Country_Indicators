@@ -59,5 +59,5 @@ with st.sidebar:
     )
     ambience_control.ambience()
     st.caption(
-        "Ambience: applause by Sandermotions, CC0 1.0 (Wikimedia Commons). Silent until you press it."
+        "Music: Generic Trailer Music by Emma_MA, CC0 1.0. Off until you press it."
     )
