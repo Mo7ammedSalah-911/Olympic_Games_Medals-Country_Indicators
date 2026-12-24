@@ -18,9 +18,16 @@ APP_DIR = Path(__file__).resolve().parent
 if str(APP_DIR) not in sys.path:
     sys.path.insert(0, str(APP_DIR))
 
+# A hot reload can leave a half-initialised package behind: the watcher clears
+# ``components.layout`` from sys.modules while ``components`` itself stays cached,
+# and the next rerun dies with KeyError: 'components.layout'. Dropping the whole
+# package at the start of every run makes the imports below always build it
+# completely, whatever the watcher did in between.
+for _stale in [name for name in sys.modules if name == "components" or name.startswith("components.")]:
+    del sys.modules[_stale]
+
 import streamlit as st  # noqa: E402  (import after the path fix on purpose)
 
-from components import audio as ambience_control  # noqa: E402
 from components import filters as filter_bar  # noqa: E402
 from components.layout import inject_css  # noqa: E402
 from data import load_medals  # noqa: E402
@@ -35,13 +42,13 @@ st.set_page_config(
 inject_css()
 
 pages = [
-    st.Page("pages/Overview.py", title="Overview", icon="🏅", url_path="overview", default=True),
-    st.Page("pages/Egypt case study.py", title="Egypt case study", icon="🇪🇬", url_path="egypt"),
-    st.Page("pages/Wealth and population.py", title="Wealth and population", icon="💹", url_path="wealth"),
-    st.Page("pages/Country comparison.py", title="Country comparison", icon="⚖️", url_path="compare"),
-    st.Page("pages/Explore the Games.py", title="Explore the Games", icon="🎞️", url_path="explore"),
-    st.Page("pages/Data quality.py", title="Data quality", icon="🧪", url_path="quality"),
-    st.Page("pages/Data explorer.py", title="Data explorer", icon="🔎", url_path="explorer"),
+    st.Page("pages/Overview.py", title="Overview", url_path="overview", default=True),
+    st.Page("pages/Egypt case study.py", title="Egypt case study", url_path="egypt"),
+    st.Page("pages/Wealth and population.py", title="Wealth and population", url_path="wealth"),
+    st.Page("pages/Country comparison.py", title="Country comparison", url_path="compare"),
+    st.Page("pages/Explore the Games.py", title="Explore the Games", url_path="explore"),
+    st.Page("pages/Data quality.py", title="Data quality", url_path="quality"),
+    st.Page("pages/Data explorer.py", title="Data explorer", url_path="explorer"),
 ]
 
 # st.navigation draws the sidebar list itself; each page is titled explicitly
@@ -55,7 +62,6 @@ with st.sidebar:
         "all rebuilt by this project's pipeline. Figures are read from data/final "
         "and reports, never typed in."
     )
-    ambience_control.ambience()
     st.caption(
         "Music: Generic Trailer Music by Emma_MA, CC0 1.0. Off until you press it."
     )

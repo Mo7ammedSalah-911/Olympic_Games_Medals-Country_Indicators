@@ -71,6 +71,9 @@
   --muted: #9AA4BF;
   --accent: #4F8CFF;
   --accent-light: #8FB4FF;
+  --accent-strong: #5B96FF;
+  --accent-strong-2: #3E76E8;
+  --on-accent: #FFFFFF;
   --secondary: #C0C7D1;
   --gold: #F2C14E;
   --bronze: #CD7F4A;
@@ -713,4 +716,85 @@ code {
 .finding .finding-label {
   display: inline-block !important;
   margin-right: 0.6rem !important;
+}
+
+
+/* ------------------------------------------------------------------ *
+ * Sidebar navigation and controls, sized so nothing is truncated
+ * ------------------------------------------------------------------ */
+[data-testid="stSidebar"] {
+  width: 320px !important;
+  min-width: 320px !important;
+}
+
+[data-testid="stSidebarNav"] a,
+[data-testid="stSidebarNav"] a span {
+  white-space: nowrap;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+[data-testid="stSidebarNav"] a[data-testid="stSidebarNavLink"] {
+  padding: 0.42rem 0.6rem;
+  border-radius: 10px;
+  color: var(--text);
+}
+
+[data-testid="stSidebarNav"] a[data-testid="stSidebarNavLink"]:hover {
+  background: rgba(79, 140, 255, 0.14);
+}
+
+[data-testid="stSidebarNav"] a[data-testid="stSidebarNavLink"][aria-current="page"] {
+  background: linear-gradient(90deg, rgba(79, 140, 255, 0.26), rgba(79, 140, 255, 0.08));
+  box-shadow: inset 3px 0 0 var(--accent);
+  font-weight: 600;
+}
+
+/* Play / pause and every other button: one shape, one accent. */
+.stButton > button,
+.stDownloadButton > button {
+  padding: 0.44rem 1rem;
+  border-radius: 11px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  min-height: 2.4rem;
+  border: 1px solid rgba(79, 140, 255, 0.5);
+  background: linear-gradient(180deg, rgba(79, 140, 255, 0.26), rgba(79, 140, 255, 0.12));
+  color: var(--text);
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+  border-color: var(--accent-light);
+  background: linear-gradient(180deg, rgba(79, 140, 255, 0.4), rgba(79, 140, 255, 0.2));
+}
+
+.stButton > button:active,
+.stDownloadButton > button:active {
+  background: rgba(79, 140, 255, 0.55);
+}
+
+.stButton > button[kind="primary"],
+.stDownloadButton > button[kind="primary"] {
+  background: linear-gradient(180deg, var(--accent-strong), var(--accent-strong-2));
+  border-color: rgba(79, 140, 255, 0.9);
+  color: var(--on-accent);
+}
+
+/* Segmented control (medal type) and the toggle group. */
+[data-testid="stSegmentedControl"] button,
+[data-baseweb="button-group"] button,
+[data-testid="stButtonGroup"] button {
+  border-radius: 10px !important;
+  font-weight: 600;
+  border-color: rgba(79, 140, 255, 0.35) !important;
+  color: var(--text) !important;
+}
+
+[data-testid="stSegmentedControl"] button[aria-checked="true"],
+[data-testid="stSegmentedControl"] button[kind="segmented_controlActive"],
+[data-baseweb="button-group"] button[aria-pressed="true"] {
+  background: rgba(79, 140, 255, 0.32) !important;
+  border-color: var(--accent) !important;
+  color: #FFFFFF !important;
 }

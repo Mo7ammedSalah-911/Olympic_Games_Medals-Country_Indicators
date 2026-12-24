@@ -27,6 +27,9 @@ MUTED = "#9AA4BF"
 ACCENT = "#4F8CFF"
 ACCENT_LIGHT = "#8FB4FF"
 ACCENT_DEEP = "#2B4C8C"  # the low end of the blue ramps
+ACCENT_STRONG = "#5B96FF"
+ACCENT_STRONG_2 = "#3E76E8"
+ON_ACCENT = "#FFFFFF"
 SECONDARY = "#C0C7D1"
 GOLD = "#F2C14E"
 BRONZE = "#CD7F4A"
@@ -58,6 +61,9 @@ CSS_TOKENS = {
     "--muted": MUTED,
     "--accent": ACCENT,
     "--accent-light": ACCENT_LIGHT,
+    "--accent-strong": ACCENT_STRONG,
+    "--accent-strong-2": ACCENT_STRONG_2,
+    "--on-accent": ON_ACCENT,
     "--secondary": SECONDARY,
     "--gold": GOLD,
     "--bronze": BRONZE,

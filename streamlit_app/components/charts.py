@@ -541,6 +541,23 @@ def residuals_bar(
 # --------------------------------------------------------------------------- #
 # Animated charts
 # --------------------------------------------------------------------------- #
+def rank_colours(count: int) -> list[str]:
+    """A ranked ramp for horizontal bars: accent-deep at the bottom, accent-light at
+    the top, with the leader in gold. Reads as one system with the page palette."""
+    def mix(start: str, end: str, t: float) -> str:
+        a = [int(start[i:i + 2], 16) for i in (1, 3, 5)]
+        b = [int(end[i:i + 2], 16) for i in (1, 3, 5)]
+        return "#%02X%02X%02X" % tuple(round(x + (y - x) * t) for x, y in zip(a, b))
+
+    colours = []
+    for index in range(count):
+        t = index / max(count - 1, 1)
+        colours.append(mix(ACCENT_DEEP, ACCENT_LIGHT, t))
+    if colours:
+        colours[-1] = GOLD
+    return colours
+
+
 def bar_race(countries: pd.DataFrame, measure: str, measure_label: str, top_n: int = 12) -> go.Figure:
     """Animated bar race of the leading countries, with Play and Pause above the plot."""
     years = sorted(int(year) for year in countries["games_year"].unique())
@@ -563,10 +580,7 @@ def bar_race(countries: pd.DataFrame, measure: str, measure_label: str, top_n: i
                 x=list(group[measure]),
                 y=list(range(len(group))),
                 orientation="h",
-                marker=dict(
-                    color=[GOLD if index == len(group) - 1 else ACCENT for index in range(len(group))],
-                    line=dict(width=0),
-                ),
+                marker=dict(color=rank_colours(len(group)), line=dict(width=0)),
                 text=list(group["name_common"]),
                 textposition="outside",
                 textfont=dict(color=TEXT, size=11),
@@ -826,3 +840,4 @@ def row_count_chart(counts: pd.DataFrame) -> go.Figure:
         )
     figure.update_layout(barmode="group")
     return finish(figure, "Row counts per source", None, "Rows (count)", height=340)
+

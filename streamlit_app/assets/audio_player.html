@@ -8,9 +8,23 @@
 <style>
   .ambience[data-token="__TOKEN__"] {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 0.55rem;
-    margin: 0.15rem 0 0.35rem 0;
+    gap: 0.5rem;
+    margin: 0.1rem 0 0.5rem 0;
+    padding: 0.6rem 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(79, 140, 255, 0.12), rgba(20, 27, 45, 0.6));
+  }
+
+  .ambience[data-token="__TOKEN__"] .ambience-title {
+    flex: 0 0 100%;
+    color: var(--muted);
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 650;
   }
 
   .ambience[data-token="__TOKEN__"] button {
@@ -19,12 +33,19 @@
     background: rgba(79, 140, 255, 0.1);
     color: var(--text);
     border-radius: 999px;
-    padding: 0.24rem 0.72rem;
-    font-size: 0.78rem;
+    padding: 0.42rem 0.95rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--on-accent);
     font-family: var(--ui);
     letter-spacing: 0.01em;
     cursor: pointer;
     line-height: 1.5;
+  }
+
+  .ambience[data-token="__TOKEN__"] button.playing {
+    background: linear-gradient(180deg, var(--accent-strong), var(--accent-strong-2));
+    border-color: rgba(79, 140, 255, 0.9);
   }
 
   .ambience[data-token="__TOKEN__"] button:hover {
@@ -40,7 +61,8 @@
 </style>
 
 <div class="ambience" data-token="__TOKEN__">
-  <button type="button" aria-label="Play or pause the music">▶ Music</button>
+  <span class="ambience-title">Stadium music</span>
+  <button type="button" aria-label="Play or pause the music">▶ Play music</button>
   <span class="ambience-label">off</span>
 </div>
 
@@ -66,7 +88,8 @@
     }
 
     function paint() {
-      button.textContent = music.paused ? "▶ Music" : "❙❙ Music";
+      button.textContent = music.paused ? "▶ Play music" : "❙❙ Pause music";
+      button.classList.toggle("playing", !music.paused);
       label.textContent = music.paused ? "off" : "playing";
     }
 

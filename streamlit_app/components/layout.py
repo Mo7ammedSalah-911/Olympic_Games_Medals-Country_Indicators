@@ -59,3 +59,4 @@ def chip(text: str, muted: bool = False) -> str:
     """One small pill describing an active filter."""
     tone = " muted" if muted else ""
     return f'<span class="filter-chip{tone}">{html.escape(text)}</span>'
+
