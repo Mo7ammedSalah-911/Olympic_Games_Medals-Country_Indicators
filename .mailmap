@@ -1,0 +1,9 @@
+# Canonical identity for Mohammed Salah on this repo.
+# Format: Proper Name <proper@email> Commit Name <commit@email>
+# Display-only: .mailmap changes what git log/blame/shortlog show locally.
+# It does not change the commit objects, their hashes, or how GitHub renders them.
+
+Mohammed Salah <Mo7ammedSalah-911@users.noreply.github.com> <mohammed@example.com>
+Mohammed Salah <Mo7ammedSalah-911@users.noreply.github.com> <instinct@users.noreply.github.com>
+Mohammed Salah <Mo7ammedSalah-911@users.noreply.github.com> MohammedAhmed-01 <204222187+MohammedAhmed-01@users.noreply.github.com>
+Mohammed Salah <Mo7ammedSalah-911@users.noreply.github.com> محمد صلاح محمد احمد <Mo7ammedSalah-911@users.noreply.github.com>
