@@ -333,6 +333,7 @@ code {
 }
 
 .page-header.hero p {
+  max-width: 54ch;
   color: #D5DCEC;
   text-shadow: 0 1px 12px rgba(3, 6, 16, 0.75);
 }
@@ -341,9 +342,7 @@ code {
  * Findings, notes, chips, empty states
  * ------------------------------------------------------------------ */
 .finding {
-  display: flex;
-  gap: 0.65rem;
-  align-items: flex-start;
+  display: block;
   background: linear-gradient(90deg, rgba(79, 140, 255, 0.15), rgba(79, 140, 255, 0.015));
   border: 1px solid rgba(79, 140, 255, 0.22);
   border-left: 3px solid var(--accent);
@@ -356,6 +355,8 @@ code {
 }
 
 .finding .finding-label {
+  display: inline-block;
+  margin-right: 0.55rem;
   color: var(--accent-light);
   font-weight: 650;
   font-size: 0.7rem;
@@ -680,4 +681,11 @@ code {
     background-size: 900px 900px;
     opacity: 0.3;
   }
+}
+
+/* The finding label and its sentence must never touch: an explicit gap keeps
+   them apart whatever the markdown wrapper does with the flex context. */
+.finding .finding-label {
+  display: inline-block !important;
+  margin-right: 0.6rem !important;
 }

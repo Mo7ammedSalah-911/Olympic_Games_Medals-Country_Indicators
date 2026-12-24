@@ -29,7 +29,7 @@ def finding(text: str) -> None:
     """The one-or-two sentence finding shown under a required chart."""
     st.markdown(
         f'<div class="finding"><span class="finding-label">Finding</span>'
-        f"<span>{html.escape(text)}</span></div>",
+        f"&#32;<span>{html.escape(text)}</span></div>",
         unsafe_allow_html=True,
     )
 
