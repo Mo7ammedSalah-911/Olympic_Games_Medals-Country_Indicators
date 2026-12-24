@@ -14,7 +14,7 @@
 
 @font-face {
   font-family: "Cairo";
-  src: url("/app/static/fonts/cairo-latin-var.woff2") format("woff2-variations");
+  src: url("./app/static/fonts/cairo-latin-var.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -22,7 +22,7 @@
 
 @font-face {
   font-family: "Marcellus";
-  src: url("/app/static/fonts/marcellus-400.woff2") format("woff2");
+  src: url("./app/static/fonts/marcellus-400.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -30,7 +30,7 @@
 
 @font-face {
   font-family: "Noto Sans Arabic";
-  src: url("/app/static/fonts/noto-sans-arabic-arabic-var.woff2") format("woff2-variations");
+  src: url("./app/static/fonts/noto-sans-arabic-arabic-var.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -107,7 +107,7 @@ body,
   background:
     radial-gradient(120% 80% at 8% -10%, rgba(91, 63, 214, 0.10), transparent 60%),
     linear-gradient(180deg, rgba(246, 244, 253, 0.90) 0%, rgba(246, 244, 253, 0.97) 42%, var(--bg) 78%),
-    url("/app/static/panathenaic-bg.webp") center 30% / cover no-repeat;
+    url("./app/static/panathenaic-bg.webp") center 30% / cover no-repeat;
 }
 
 [data-testid="stAppViewContainer"] {

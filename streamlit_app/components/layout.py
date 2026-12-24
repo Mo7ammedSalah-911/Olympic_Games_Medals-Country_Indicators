@@ -28,7 +28,7 @@ def page_header(eyebrow: str, title: str, subtitle: str, hero: bool = True) -> N
     builds the scrim on top of it: the gradient fades into the page ground, so
     the band has no bottom edge and never reads as a plate behind the text.
     """
-    style = ' style="--hero-image:url(/app/static/panathenaic-stadium.webp)"' if hero else ""
+    style = ' style="--hero-image:url(./app/static/panathenaic-stadium.webp)"' if hero else ""
     st.markdown(
         f'<div class="page-header{" hero" if hero else ""}"{style}>'
         f'<div class="hero-copy"><div class="eyebrow">{html.escape(eyebrow)}</div>'
