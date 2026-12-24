@@ -212,7 +212,16 @@ def finish(
         and getattr(trace, "text", None) is not None
     ]
     if labelled:
-        values = [float(value) for trace in labelled for value in (trace.x or []) if value is not None]
+        try:
+            values = [
+                float(value)
+                for trace in labelled
+                for value in (list(trace.x) if trace.x is not None else [])
+                if value is not None
+            ]
+        except (TypeError, ValueError):
+            # a categorical value axis (merge keys, stages) needs no headroom
+            values = []
         if values:
             low, high = min(0.0, min(values)), max(0.0, max(values))
             span = (high - low) or 1.0
