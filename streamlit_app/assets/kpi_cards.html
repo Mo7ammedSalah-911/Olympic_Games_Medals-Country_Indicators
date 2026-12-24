@@ -95,6 +95,24 @@
       padding: 14px 14px 12px 14px;
     }
   }
+
+  .kpi-grid[data-token="__TOKEN__"] .kpi-card { --tone: var(--accent); border-radius: 18px; padding: 22px 22px 18px;
+    background: radial-gradient(120% 100% at 100% 0%, color-mix(in srgb, var(--tone) 26%, transparent), transparent 62%), var(--card);
+    border: 1px solid color-mix(in srgb, var(--tone) 38%, transparent); border-left: 5px solid var(--tone); }
+  .kpi-grid[data-token="__TOKEN__"] .kpi-card.gold { --tone: var(--gold); }
+  .kpi-grid[data-token="__TOKEN__"] .kpi-card:nth-child(3):not(.gold) { --tone: var(--bronze); }
+  .kpi-grid[data-token="__TOKEN__"] .kpi-card::after { content: ""; position: absolute; right: -22px; bottom: -22px;
+    width: 82px; height: 82px; border-radius: 50%; border: 8px solid var(--tone); opacity: .14; }
+  .kpi-grid[data-token="__TOKEN__"] .kpi-value { font-family: "Marcellus", Georgia, serif; font-weight: 400; }
+  @media (prefers-reduced-motion: no-preference) {
+    .kpi-grid[data-token="__TOKEN__"] .kpi-card { animation: kpi-in .6s ease both; transition: translate .2s ease, box-shadow .2s ease; }
+    .kpi-grid[data-token="__TOKEN__"] .kpi-card:nth-child(2) { animation-delay: .1s; }
+    .kpi-grid[data-token="__TOKEN__"] .kpi-card:nth-child(3) { animation-delay: .2s; }
+    .kpi-grid[data-token="__TOKEN__"] .kpi-card:nth-child(4) { animation-delay: .3s; }
+    .kpi-grid[data-token="__TOKEN__"] .kpi-card:hover { translate: 0 -5px;
+      box-shadow: 0 14px 34px color-mix(in srgb, var(--tone) 30%, transparent); }
+  }
+  @keyframes kpi-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 </style>
 
 <div class="kpi-grid" data-token="__TOKEN__">

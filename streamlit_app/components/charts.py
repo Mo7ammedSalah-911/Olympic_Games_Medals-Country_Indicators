@@ -179,6 +179,23 @@ def _style_axes(figure: go.Figure, value_axis: str | None = None) -> None:
         )
 
 
+def _polish(figure: go.Figure) -> None:
+    """Rounded bars, gradient ranking bars, ringed markers, soft transitions."""
+    figure.update_layout(
+        barcornerradius=8,
+        bargap=0.28,
+        transition=dict(duration=450, easing="cubic-in-out"),
+        title_font=dict(family='"Marcellus", Georgia, serif', size=19),
+        hoverlabel=dict(bordercolor=GOLD),
+    )
+    figure.update_traces(line=dict(width=3.2), selector=dict(type="scatter", mode="lines+markers"))
+    figure.update_traces(marker_line=dict(width=1.5, color=CARD), selector=dict(type="scatter"))
+    bars = [trace for trace in figure.data if trace.type == "bar"]
+    if len(bars) == 1 and bars[0].orientation == "h" and bars[0].marker.color == ACCENT:
+        bars[0].marker.color = list(bars[0].x)
+        bars[0].marker.colorscale = [[0, ACCENT_DEEP], [0.55, ACCENT], [1, ACCENT_LIGHT]]
+
+
 def finish(
     figure: go.Figure,
     title: str,
@@ -198,6 +215,7 @@ def finish(
     if y_title:
         figure.update_yaxes(title_text=y_title)
     figure.update_layout(showlegend=show_legend)
+    _polish(figure)
     # Rounded bar ends, and one label size everywhere.
     figure.update_traces(marker=dict(cornerradius=4), selector=dict(type="bar"))
     figure.update_traces(cliponaxis=False, selector=dict(type="bar"))
@@ -316,7 +334,7 @@ def medals_over_time(totals: pd.DataFrame, measure: str, measure_label: str, ani
             line=dict(color=ACCENT, width=2.4, shape="linear"),
             marker=dict(size=7, color=ACCENT, line=dict(color=BG, width=1)),
             fill="tozeroy",
-            fillcolor="rgba(108,140,255,0.18)",
+            fillcolor="rgba(47,191,138,0.18)",
             customdata=np.stack([totals["held_year"]], axis=-1),
             hovertemplate=(
                 "Games %{x}<br>Held %{customdata[0]}<br>"
@@ -447,7 +465,7 @@ def egypt_medals(egypt: pd.DataFrame, measure: str, measure_label: str) -> go.Fi
             ax=42,
             ay=-42,
             font=dict(color=GOLD, size=12),
-            bgcolor="rgba(20,27,45,0.92)",
+            bgcolor="rgba(18,37,31,0.92)",
             bordercolor=GOLD,
             borderwidth=1,
         )
@@ -964,7 +982,7 @@ def population_box(values: pd.DataFrame, year: int) -> go.Figure:
                 marker=dict(color=color, size=4),
                 line=dict(color=color, width=1.6),
                 boxpoints="outliers",
-                fillcolor="rgba(108,140,255,0.2)" if color == ACCENT else "rgba(154,166,196,0.14)",
+                fillcolor="rgba(47,191,138,0.2)" if color == ACCENT else "rgba(157,181,170,0.14)",
                 hovertemplate="%{y:,}<extra></extra>",
             )
         )

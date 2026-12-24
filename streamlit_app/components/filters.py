@@ -112,113 +112,110 @@ def sidebar(medals: pd.DataFrame) -> dict:
     years = game_years(medals)
 
     with st.sidebar:
-        _side_head("Filters", "These filters apply to every page and stay set when you switch pages.")
+        st.markdown('<div class="brand"><b>Olympic Atlas</b><span>Medals and country indicators</span></div>', unsafe_allow_html=True)
+        summary = st.container()
 
         if values["years"][0] not in years or values["years"][1] not in years:
             values["years"] = (years[0], years[-1])
 
-        _side_rule()
-        _side_group("Years")
-        st.select_slider(
-            "Games year range",
-            options=years,
-            value=values["years"],
-            key=WIDGET.format(field="years"),
-            on_change=_sync("years"),
-            help="Every Games edition between the two years, inclusive.",
-        )
+        with st.expander("Years", icon=":material/calendar_month:", expanded=True):
+            st.select_slider(
+                "Games year range",
+                options=years,
+                value=values["years"],
+                key=WIDGET.format(field="years"),
+                on_change=_sync("years"),
+                help="Every Games edition between the two years, inclusive.",
+            )
 
-        _side_rule()
-        _side_group("Geography")
-        regions = sorted(medals.loc[medals["region"] != "", "region"].unique())
-        values["regions"] = [region for region in values["regions"] if region in regions]
-        st.multiselect(
-            "Region",
-            options=regions,
-            default=values["regions"],
-            key=WIDGET.format(field="regions"),
-            on_change=_sync_regions,
-            placeholder="All regions",
-            help=(
-                "Leave empty for every region. Teams without a current country have no region, "
-                "so they drop out of a region filter."
-            ),
-        )
+        with st.expander("Geography", icon=":material/public:", expanded=True):
+            regions = sorted(medals.loc[medals["region"] != "", "region"].unique())
+            values["regions"] = [region for region in values["regions"] if region in regions]
+            st.multiselect(
+                "Region",
+                options=regions,
+                default=values["regions"],
+                key=WIDGET.format(field="regions"),
+                on_change=_sync_regions,
+                placeholder="All regions",
+                help=(
+                    "Leave empty for every region. Teams without a current country have no region, "
+                    "so they drop out of a region filter."
+                ),
+            )
 
-        subregions = _subregion_options(values["regions"], medals)
-        values["subregions"] = [value for value in values["subregions"] if value in subregions]
-        st.multiselect(
-            "Subregion",
-            options=subregions,
-            default=values["subregions"],
-            key=WIDGET.format(field="subregions"),
-            on_change=_sync("subregions"),
-            placeholder="All subregions",
-            help="Options follow the regions you picked.",
-        )
+            subregions = _subregion_options(values["regions"], medals)
+            values["subregions"] = [value for value in values["subregions"] if value in subregions]
+            st.multiselect(
+                "Subregion",
+                options=subregions,
+                default=values["subregions"],
+                key=WIDGET.format(field="subregions"),
+                on_change=_sync("subregions"),
+                placeholder="All subregions",
+                help="Options follow the regions you picked.",
+            )
 
-        countries = sorted(medals.loc[medals["name_common"] != "", "name_common"].unique())
-        values["countries"] = [country for country in values["countries"] if country in countries]
-        st.multiselect(
-            "Country",
-            options=countries,
-            default=values["countries"],
-            key=WIDGET.format(field="countries"),
-            on_change=_sync("countries"),
-            placeholder="All countries",
-            help=(
-                "Country names as they appear in the final table; historical teams have no "
-                "country row."
-            ),
-        )
+            countries = sorted(medals.loc[medals["name_common"] != "", "name_common"].unique())
+            values["countries"] = [country for country in values["countries"] if country in countries]
+            st.multiselect(
+                "Country",
+                options=countries,
+                default=values["countries"],
+                key=WIDGET.format(field="countries"),
+                on_change=_sync("countries"),
+                placeholder="All countries",
+                help=(
+                    "Country names as they appear in the final table; historical teams have no "
+                    "country row."
+                ),
+            )
 
-        _side_rule()
-        _side_group("Measure")
-        st.segmented_control(
-            "Medal type",
-            options=list(MEASURES),
-            format_func=_short_measure,
-            default=values["measure_label"],
-            key=WIDGET.format(field="measure"),
-            on_change=_sync("measure"),
-            required=True,
-            help="Totals use the project's total_calc column.",
-        )
+        with st.expander("Medal type", icon=":material/military_tech:", expanded=False):
+            st.segmented_control(
+                "Medal type",
+                options=list(MEASURES),
+                format_func=_short_measure,
+                default=values["measure_label"],
+                key=WIDGET.format(field="measure"),
+                on_change=_sync("measure"),
+                required=True,
+                help="Totals use the project's total_calc column.",
+            )
 
-        _side_rule()
-        _side_group("Options")
-        st.toggle(
-            "Historical teams",
-            value=values["include_historical"],
-            key=WIDGET.format(field="historical"),
-            on_change=_sync("historical"),
-            help=(
-                "Teams with no current country (Soviet Union, Czechoslovakia, Unified Team and "
-                "similar) have no indicator row. Off removes them from every chart and total."
-            ),
-        )
+        with st.expander("Advanced options", icon=":material/tune:", expanded=False):
+            st.toggle(
+                "Historical teams",
+                value=values["include_historical"],
+                key=WIDGET.format(field="historical"),
+                on_change=_sync("historical"),
+                help=(
+                    "Teams with no current country (Soviet Union, Czechoslovakia, Unified Team and "
+                    "similar) have no indicator row. Off removes them from every chart and total."
+                ),
+            )
 
-        st.number_input(
-            "Minimum population",
-            min_value=0,
-            max_value=2_000_000_000,
-            step=100_000,
-            value=int(values["min_population"]),
-            format="%d",
-            key=WIDGET.format(field="min_population"),
-            on_change=_sync("min_population"),
-            help=(
-                "Countries below this population are left out of the medals-per-million "
-                f"ranking. Default {default_min_population():,} comes from config.yaml "
-                "(thresholds.min_population_for_ranking)."
-            ),
-        )
+            st.number_input(
+                "Minimum population",
+                min_value=0,
+                max_value=2_000_000_000,
+                step=100_000,
+                value=int(values["min_population"]),
+                format="%d",
+                key=WIDGET.format(field="min_population"),
+                on_change=_sync("min_population"),
+                help=(
+                    "Countries below this population are left out of the medals-per-million "
+                    f"ranking. Default {default_min_population():,} comes from config.yaml "
+                    "(thresholds.min_population_for_ranking)."
+                ),
+            )
 
-        _side_rule()
         st.button("Reset filters", on_click=reset_filters, width="stretch")
 
         active = current(medals)
-        _active_filters(active, medals)
+        with summary:
+            _active_filters(active, medals)
 
     return active
 

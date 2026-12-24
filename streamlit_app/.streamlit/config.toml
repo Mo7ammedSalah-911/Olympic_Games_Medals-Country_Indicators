@@ -1,26 +1,18 @@
 [theme]
 base = "dark"
-primaryColor = "#6C8CFF"
-backgroundColor = "#080C18"
-secondaryBackgroundColor = "#121A2C"
-textColor = "#F5F7FF"
+primaryColor = "#2FBF8A"
+backgroundColor = "#0C1A17"
+secondaryBackgroundColor = "#12251F"
+textColor = "#F4F1E6"
 font = "sans serif"
-baseRadius = "12px"
-borderColor = "rgba(140, 160, 210, 0.16)"
-chartCategoricalColors = [
-    "#6C8CFF",
-    "#F4C95D",
-    "#5EEAD4",
-    "#A78BFA",
-    "#FB7185",
-    "#8FB8FF",
-    "#F0A868",
-    "#6EE7B7",
-]
+baseRadius = "14px"
+borderColor = "rgba(154, 164, 191, 0.16)"
+chartCategoricalColors = ["#2FBF8A", "#5AB4E5", "#B79CFF", "#E9B949", "#F0765F"]
 
 [server]
 headless = true
-# Serve streamlit_app/static/ at /app/static/ so the local photo and audio load.
+# Serve streamlit_app/static/ at /app/static/ so the local photo, music and
+# webfonts load. Without this the /app/static/... URLs below return 404.
 enableStaticServing = true
 
 [browser]

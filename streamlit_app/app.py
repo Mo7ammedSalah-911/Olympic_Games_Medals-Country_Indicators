@@ -55,7 +55,9 @@ pages = [
 
 # st.navigation draws the sidebar list itself; each page is titled explicitly
 # above, so the labels come from these titles rather than from file names.
-st.navigation(pages, position="hidden").run()
+page = st.navigation(pages, position="hidden")
+st.session_state["current_page"] = page.title
+page.run()
 
 # The sidebar can be dragged wider; the grip and the stored width are re-applied
 # after every rerun. The music control stays pinned where it can be found.
@@ -63,12 +65,12 @@ resizer.install()
 ambience_control.ambience()
 
 with st.sidebar:
-    st.divider()
-    st.caption(
-        "Source: Wikipedia medal tables, REST Countries and World Bank indicators, "
-        "all rebuilt by this project's pipeline. Figures are read from data/final "
-        "and reports, never typed in."
-    )
-    st.caption(
-        "Music: Generic Trailer Music by Emma_MA, CC0 1.0. Off until you press it."
-    )
+    with st.expander("About this dashboard", icon=":material/info:"):
+        st.caption(
+            "Source: Wikipedia medal tables, REST Countries and World Bank indicators, "
+            "all rebuilt by this project's pipeline. Figures are read from data/final "
+            "and reports, never typed in."
+        )
+        st.caption(
+            "Music: Generic Trailer Music by Emma_MA, CC0 1.0. Off until you press it."
+        )

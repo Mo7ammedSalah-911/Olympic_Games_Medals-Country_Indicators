@@ -23,5 +23,12 @@ NAV: list[tuple[str, str]] = [
 def render() -> None:
     """Draw the page links as one horizontal row."""
     with st.container(horizontal=True, vertical_alignment="center", gap="small", key="topnav"):
-        for path, label in NAV:
-            st.page_link(path, label=label)
+        current = st.session_state.get("current_page", "Overview")
+        for index, (path, label) in enumerate(NAV):
+            key = "nav_active" if label == current else f"nav_{index}"
+            with st.container(key=key, width="content"):
+                st.page_link(path, label=label)
+    st.markdown(
+        f'<div class="here"><i></i>You are here: <b>{current}</b></div>',
+        unsafe_allow_html=True,
+    )

@@ -1,13 +1,13 @@
 [theme]
 base = "dark"
-primaryColor = "#4F8CFF"
-backgroundColor = "#0B1020"
-secondaryBackgroundColor = "#141B2D"
-textColor = "#F4F6FB"
+primaryColor = "#2FBF8A"
+backgroundColor = "#0C1A17"
+secondaryBackgroundColor = "#12251F"
+textColor = "#F4F1E6"
 font = "sans serif"
 baseRadius = "14px"
 borderColor = "rgba(154, 164, 191, 0.16)"
-chartCategoricalColors = ["#4F8CFF", "#8FB4FF", "#C0C7D1", "#CD7F4A", "#F2C14E"]
+chartCategoricalColors = ["#2FBF8A", "#5AB4E5", "#B79CFF", "#E9B949", "#F0765F"]
 
 [server]
 headless = true
