@@ -627,8 +627,9 @@ def rate_bars(top: pd.DataFrame, measure_label: str, year: int) -> go.Figure:
             y=data["name_common"],
             orientation="h",
             marker=dict(
-                color=data["per_million"],
-                colorscale=[[0, ACCENT_DEEP], [1, GOLD]],
+                # the same ranked ramp the bar race uses: one accent, gold for the
+                # leader. A two-stop blue-to-gold scale went grey in the middle.
+                color=rank_colours(len(data)),
                 line=dict(width=0),
             ),
             text=[f"{value:,.2f}" for value in data["per_million"]],
