@@ -14,9 +14,11 @@ import streamlit as st  # noqa: E402
 import data as datalib  # noqa: E402
 from components import charts  # noqa: E402
 from components import filters as filter_bar  # noqa: E402
+from components import topnav  # noqa: E402
 from components.layout import inject_css, empty_state, finding, note, page_header, section  # noqa: E402
 
 inject_css()
+topnav.render()
 
 MAIN_MERGE = "medals_stacked_x_countries_api"
 

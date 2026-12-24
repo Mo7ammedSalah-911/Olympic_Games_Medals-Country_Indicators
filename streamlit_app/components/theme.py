@@ -16,23 +16,23 @@ from __future__ import annotations
 # --- Surfaces ---------------------------------------------------------------
 BG = "#0B1020"
 BG_DEEP = "#070B17"
-CARD = "#141B2D"
-CARD_2 = "#1A2440"
+CARD = "#151E33"
+CARD_2 = "#1D2A4A"
 
 # --- Type -------------------------------------------------------------------
 TEXT = "#F4F6FB"
 MUTED = "#9AA4BF"
 
 # --- Meaning ----------------------------------------------------------------
-ACCENT = "#4F8CFF"
-ACCENT_LIGHT = "#8FB4FF"
-ACCENT_DEEP = "#2B4C8C"  # the low end of the blue ramps
-ACCENT_STRONG = "#5B96FF"
-ACCENT_STRONG_2 = "#3E76E8"
+ACCENT = "#3D7BFF"
+ACCENT_LIGHT = "#9CC0FF"
+ACCENT_DEEP = "#1F3E7A"  # the low end of the blue ramps
+ACCENT_STRONG = "#4A8CFF"
+ACCENT_STRONG_2 = "#2E63D6"
 ON_ACCENT = "#FFFFFF"
 SECONDARY = "#C0C7D1"
-GOLD = "#F2C14E"
-BRONZE = "#CD7F4A"
+GOLD = "#FFC93C"
+BRONZE = "#D97A45"
 
 # --- Lines ------------------------------------------------------------------
 BORDER = "rgba(154, 164, 191, 0.16)"
@@ -61,6 +61,7 @@ CSS_TOKENS = {
     "--muted": MUTED,
     "--accent": ACCENT,
     "--accent-light": ACCENT_LIGHT,
+    "--accent-deep": ACCENT_DEEP,
     "--accent-strong": ACCENT_STRONG,
     "--accent-strong-2": ACCENT_STRONG_2,
     "--on-accent": ON_ACCENT,

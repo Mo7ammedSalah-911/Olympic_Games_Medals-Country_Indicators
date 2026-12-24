@@ -15,9 +15,11 @@ import data as datalib  # noqa: E402
 from components import charts  # noqa: E402
 from components import filters as filter_bar  # noqa: E402
 from components.cards import kpi_cards  # noqa: E402
+from components import topnav  # noqa: E402
 from components.layout import inject_css, empty_state, finding, note, page_header, section  # noqa: E402
 
 inject_css()
+topnav.render()
 
 medals = datalib.load_medals()
 filters = filter_bar.sidebar(medals)

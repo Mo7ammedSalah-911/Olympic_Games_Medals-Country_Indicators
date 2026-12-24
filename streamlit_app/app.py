@@ -29,6 +29,7 @@ for _stale in [name for name in sys.modules if name == "components" or name.star
 import streamlit as st  # noqa: E402  (import after the path fix on purpose)
 
 from components import filters as filter_bar  # noqa: E402
+from components import audio as ambience_control  # noqa: E402
 from components.layout import inject_css  # noqa: E402
 from data import load_medals  # noqa: E402
 
@@ -43,17 +44,20 @@ inject_css()
 
 pages = [
     st.Page("pages/Overview.py", title="Overview", url_path="overview", default=True),
-    st.Page("pages/Egypt case study.py", title="Egypt case study", url_path="egypt"),
-    st.Page("pages/Wealth and population.py", title="Wealth and population", url_path="wealth"),
-    st.Page("pages/Country comparison.py", title="Country comparison", url_path="compare"),
-    st.Page("pages/Explore the Games.py", title="Explore the Games", url_path="explore"),
+    st.Page("pages/Egypt case study.py", title="Egypt", url_path="egypt"),
+    st.Page("pages/Wealth and population.py", title="Wealth", url_path="wealth"),
+    st.Page("pages/Country comparison.py", title="Compare", url_path="compare"),
+    st.Page("pages/Explore the Games.py", title="Explore", url_path="explore"),
     st.Page("pages/Data quality.py", title="Data quality", url_path="quality"),
-    st.Page("pages/Data explorer.py", title="Data explorer", url_path="explorer"),
+    st.Page("pages/Data explorer.py", title="Explorer", url_path="explorer"),
 ]
 
 # st.navigation draws the sidebar list itself; each page is titled explicitly
 # above, so the labels come from these titles rather than from file names.
-st.navigation(pages).run()
+st.navigation(pages, position="hidden").run()
+
+# Compact music control, closing the main column on every page.
+ambience_control.ambience()
 
 with st.sidebar:
     st.divider()

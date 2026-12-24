@@ -14,7 +14,7 @@ from __future__ import annotations
 import pandas as pd
 import streamlit as st
 
-from components import audio as ambience_control
+
 
 
 from components.layout import chip
@@ -89,9 +89,6 @@ def sidebar(medals: pd.DataFrame) -> dict:
     years = game_years(medals)
 
     with st.sidebar:
-        # The music control sits at the very top: he could not find it at the
-        # bottom of a long sidebar.
-        ambience_control.ambience()
         st.markdown("### Filters")
         st.caption("These filters apply to every page and stay set when you switch pages.")
 

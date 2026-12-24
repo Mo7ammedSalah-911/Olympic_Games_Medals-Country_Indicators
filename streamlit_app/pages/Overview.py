@@ -15,6 +15,7 @@ import data as datalib  # noqa: E402
 from components import charts  # noqa: E402
 from components import filters as filter_bar  # noqa: E402
 from components.cards import kpi_cards  # noqa: E402
+from components import topnav  # noqa: E402
 from components.layout import (  # noqa: E402
     empty_state,
     finding,
@@ -24,6 +25,7 @@ from components.layout import (  # noqa: E402
 )
 
 inject_css()
+topnav.render()
 
 medals = datalib.load_medals()
 filters = filter_bar.sidebar(medals)
@@ -124,10 +126,17 @@ with right:
         config={"displayModeBar": False, "responsive": True},
         key="overview_map",
     )
-    finding(
-        f"{len(by_country)} countries can be placed on the map; the other {team_rows_without_country:,} "
-        "team rows have no current country, so they stay in the totals but not on the map."
-    )
+    if team_rows_without_country:
+        finding(
+            f"{len(by_country)} countries can be placed on the map; the other "
+            f"{team_rows_without_country:,} team rows have no current country, so they stay in the "
+            "totals but not on the map."
+        )
+    else:
+        finding(
+            f"Every one of the {len(by_country)} countries in view can be placed on the map; no team "
+            "rows in this selection lack a current country."
+        )
 
 note(
     "Countries are summed over the years in view, which is a count of medals, not of people: "
