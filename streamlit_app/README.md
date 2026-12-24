@@ -62,3 +62,14 @@ Streamlit reads `.streamlit/config.toml` from the working directory, so the them
 `streamlit_app/.streamlit/config.toml` for `streamlit run app.py` from this folder, and
 `.streamlit/config.toml` at the repository root for `streamlit run streamlit_app/app.py` from the root, which
 is how a host launches it. Keep the two copies identical.
+
+<h2><img src="../assets/readme/h-use.gif" width="100%" alt="Credits"></h2>
+
+The look uses two local files, so the app still needs no network:
+
+| File | What it is | Author | Licence | Source |
+|---|---|---|---|---|
+| `static/panathenaic-stadium.webp` | The Panathenaic Stadium in Athens at dusk, with the Olympic rings. Cropped, slightly darkened and compressed to 57 KB (WebP). Used as the band behind the Overview header only, with a dark gradient over it so the text and the charts stay readable. | Supplied by the project owner | Used with the owner's permission; the photo is not redistributed under an open licence | Provided as a JPEG with the request |
+| `static/crowd-applause.mp3` | Crowd applause, 6.3 s, mono 44.1 kHz, 76 KB, loopable, no vocals. Muted until the reader presses "Ambience" in the sidebar; nothing plays on load. | Sandermotions | CC0 1.0 Universal (public domain dedication), verified on the file page | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:277021_sandermotions_applause-2.wav) (original: [Freesound 277021](https://freesound.org/people/Sandermotions/sounds/277021/)) |
+
+No copyrighted recording is bundled. The World Cup anthem he asked about first cannot be redistributed in a course repository, so the app ships this CC0 crowd loop instead.

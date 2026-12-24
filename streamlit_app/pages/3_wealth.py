@@ -105,6 +105,25 @@ else:
         "cannot appear here."
     )
 
+section("Animated: medals and GDP across Games")
+
+st.plotly_chart(
+    charts.animated_bubble(countries, measure, measure_label),
+    width="stretch",
+    config={"displayModeBar": False, "responsive": True},
+    key="wealth_bubble",
+)
+bubble_years = int(countries["games_year"].nunique())
+finding(
+    f"Each frame is one Games: {bubble_years} editions from {int(countries['games_year'].min())} to "
+    f"{int(countries['games_year'].max())}. Press Play to watch the cloud move right and up as the "
+    "Games grow, or Pause on any year."
+)
+note(
+    "Bubble size is population for that Games. Only countries with a GDP value appear: the World Bank "
+    "series starts in 1960, so early frames are empty or thin."
+)
+
 section("Over and under performers")
 
 model = datalib.fit_wealth_model(one_games, measure)

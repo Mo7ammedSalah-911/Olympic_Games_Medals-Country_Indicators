@@ -28,6 +28,7 @@ page_header(
     "The Olympic medal table at a glance",
     "Every Summer Games from 1896 to 2024, joined to country codes, population and GDP. "
     "Use the sidebar to narrow the years, regions or countries.",
+    hero=True,
 )
 
 if frame.empty:

@@ -228,6 +228,75 @@ a {
   line-height: 1.6;
 }
 
+.page-header.hero {
+  position: relative;
+  min-height: 232px;
+  padding: 1.5rem 1.7rem 1.35rem 1.7rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background-size: cover;
+  background-position: center 38%;
+  overflow: hidden;
+  box-shadow: 0 22px 52px rgba(3, 6, 16, 0.6);
+  isolation: isolate;
+}
+
+.page-header.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(100deg, rgba(6, 9, 20, 0.94) 0%, rgba(6, 9, 20, 0.78) 46%, rgba(6, 9, 20, 0.32) 100%),
+    linear-gradient(180deg, rgba(6, 9, 20, 0.35), rgba(6, 9, 20, 0.7));
+}
+
+.page-header.hero::after {
+  display: none;
+}
+
+.page-header.hero .hero-copy {
+  max-width: 62ch;
+}
+
+.page-header.hero h1 {
+  font-size: 2.5rem;
+  margin: 0.4rem 0 0.5rem 0;
+  text-shadow: 0 2px 18px rgba(3, 6, 16, 0.6);
+}
+
+.page-header.hero p {
+  color: #cfd7ea;
+  text-shadow: 0 1px 12px rgba(3, 6, 16, 0.7);
+}
+
+@media (max-width: 900px) {
+  .page-header.hero {
+    min-height: 200px;
+    padding: 1.2rem 1.2rem 1.1rem 1.2rem;
+  }
+
+  .page-header.hero h1 {
+    font-size: 1.9rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-header.hero {
+    min-height: 176px;
+    padding: 1rem 0.95rem 0.9rem 0.95rem;
+    background-position: center 30%;
+  }
+
+  .page-header.hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .page-header.hero p {
+    font-size: 0.86rem;
+  }
+}
+
 .finding {
   display: flex;
   gap: 0.65rem;

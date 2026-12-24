@@ -14,11 +14,13 @@ def inject_css() -> None:
     st.html(ASSETS_DIR / "style.css")
 
 
-def page_header(eyebrow: str, title: str, subtitle: str) -> None:
-    """Consistent page header with a small eyebrow label."""
+def page_header(eyebrow: str, title: str, subtitle: str, hero: bool = False) -> None:
+    """Consistent page header; hero=True puts it on the stadium band."""
+    style = ' style="background-image:url(app/static/panathenaic-stadium.webp)"' if hero else ""
     st.markdown(
-        f'<div class="page-header"><div class="eyebrow">{html.escape(eyebrow)}</div>'
-        f"<h1>{html.escape(title)}</h1><p>{html.escape(subtitle)}</p></div>",
+        f'<div class="page-header{" hero" if hero else ""}"{style}>'
+        f'<div class="hero-copy"><div class="eyebrow">{html.escape(eyebrow)}</div>'
+        f"<h1>{html.escape(title)}</h1><p>{html.escape(subtitle)}</p></div></div>",
         unsafe_allow_html=True,
     )
 

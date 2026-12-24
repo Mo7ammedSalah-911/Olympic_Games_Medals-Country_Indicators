@@ -8,6 +8,9 @@
 streamlit==1.65.0
 plotly==6.5.0
 pandas==2.3.3
-numpy==2.2.6
+# numpy is a range on purpose: 2.2.6 has no wheel for Python 3.14, so a plain Windows
+# machine without a C compiler cannot install an exact 2.2.6 pin. Any 2.x works with the
+# pinned pandas; on Python 3.10 pip picks 2.2.6 and on 3.12+ it picks a newer 2.x wheel.
+numpy>=2.0,<3
 PyYAML==6.0.3
 pyarrow==22.0.0

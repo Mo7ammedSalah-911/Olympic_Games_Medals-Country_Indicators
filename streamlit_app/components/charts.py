@@ -125,72 +125,61 @@ def pad_year_axis(figure: go.Figure, years) -> None:
     figure.update_xaxes(range=[values[0] - span * 0.03, values[-1] + span * 0.05])
 
 
-def _animation_controls(years: list[int], frame_ms: int = 650, label: str = "Games year") -> dict:
-    """Play and pause buttons plus a year slider for a frame-based chart."""
-    buttons = [
-        dict(
-            label="Play",
-            method="animate",
-            args=[
-                None,
-                dict(
-                    frame=dict(duration=frame_ms, redraw=True),
-                    transition=dict(duration=250, easing="cubic-in-out"),
-                    fromcurrent=True,
-                ),
-            ],
-        ),
-        dict(
-            label="Pause",
-            method="animate",
-            args=[[None], dict(frame=dict(duration=0, redraw=False), mode="immediate", transition=dict(duration=0))],
-        ),
-    ]
-    steps = [
-        dict(
-            method="animate",
-            label=str(year),
-            args=[
-                [str(year)],
-                dict(frame=dict(duration=250, redraw=True), mode="immediate", transition=dict(duration=200)),
-            ],
-        )
-        for year in years
-    ]
-    return dict(
-        updatemenus=[
+def animation_buttons(frame_ms: int = 650) -> dict:
+    """Play and pause, in one row just above the plot area.
+
+    The controls live in the reserved top margin, not over the title and not over the
+    bars: paper coordinates scale with the plot, so controls placed inside the figure end
+    up on top of the data once the chart gets short.
+    """
+    return {
+        "updatemenus": [
             dict(
                 type="buttons",
                 direction="left",
                 showactive=False,
                 x=0,
-                y=1.30,
+                y=1.0,
                 xanchor="left",
-                yanchor="top",
-                pad=dict(r=6, t=2),
+                yanchor="bottom",
+                pad=dict(r=6, t=4, b=2),
                 bgcolor=CARD,
-                bordercolor="rgba(79,140,255,0.45)",
+                bordercolor="rgba(108,140,255,0.45)",
                 font=dict(color=TEXT, size=12),
-                buttons=buttons,
+                buttons=[
+                    dict(
+                        label="▶ Play",
+                        method="animate",
+                        args=[
+                            None,
+                            dict(
+                                frame=dict(duration=frame_ms, redraw=True),
+                                transition=dict(duration=260, easing="cubic-in-out"),
+                                fromcurrent=True,
+                            ),
+                        ],
+                    ),
+                    dict(
+                        label="❚❚ Pause",
+                        method="animate",
+                        args=[
+                            [None],
+                            dict(
+                                frame=dict(duration=0, redraw=False),
+                                mode="immediate",
+                                transition=dict(duration=0),
+                            ),
+                        ],
+                    ),
+                ],
             )
-        ],
-        sliders=[
-            dict(
-                active=0,
-                x=0.0,
-                len=1.0,
-                y=1.06,
-                xanchor="left",
-                yanchor="top",
-                currentvalue=dict(prefix=f"{label}: ", font=dict(color=TEXT, size=12)),
-                font=dict(color=MUTED, size=10),
-                bgcolor=CARD,
-                bordercolor="rgba(154,164,191,0.3)",
-                ticklen=3,
-                steps=steps,
-            )
-        ],
-    )
+        ]
+    }
+
+
+def _frame_layout(title: str) -> go.Layout:
+    """A frame layout that only changes the title, so the year is always readable."""
+    return go.Layout(title_text=title)
 
 
 # --------------------------------------------------------------------------- #
@@ -552,10 +541,12 @@ def residuals_bar(
 # Animated charts
 # --------------------------------------------------------------------------- #
 def bar_race(countries: pd.DataFrame, measure: str, measure_label: str, top_n: int = 12) -> go.Figure:
-    """Animated bar race of the leading countries, with Play and Pause."""
+    """Animated bar race of the leading countries, with Play and Pause above the plot."""
     years = sorted(int(year) for year in countries["games_year"].unique())
+    title = f"Bar race: top {top_n} countries per Games"
     if not years:
-        return finish(go.Figure(), "No Games in the current selection", None, None, height=420)
+        return finish(go.Figure(), title, None, None, height=520, margin_top=112)
+
     per_year = {
         year: countries.loc[countries["games_year"] == year].nlargest(top_n, measure)
         for year in years
@@ -586,18 +577,24 @@ def bar_race(countries: pd.DataFrame, measure: str, measure_label: str, top_n: i
             )
         ]
 
-    figure = go.Figure(data=bars(years[0]), frames=[go.Frame(name=str(year), data=bars(year)) for year in years])
-    figure.update_layout(**_animation_controls(years))
+    figure = go.Figure(
+        data=bars(years[0]),
+        frames=[
+            go.Frame(name=str(year), data=bars(year), layout=_frame_layout(f"{title} — {year}"))
+            for year in years
+        ],
+    )
+    figure.update_layout(**animation_buttons())
     figure.update_yaxes(showticklabels=False, showgrid=False, range=[-0.6, top_n - 0.4])
     figure.update_xaxes(range=[0, max_value * 1.28])
     return finish(
         figure,
-        f"Bar race: top {top_n} countries per Games",
+        f"{title} — {years[0]}",
         f"{measure_label} (count)",
         None,
-        height=520,
+        height=560,
         show_legend=False,
-        margin_top=150,
+        margin_top=118,
     )
 
 
@@ -606,65 +603,42 @@ def animated_bubble(countries: pd.DataFrame, measure: str, measure_label: str) -
     data = countries.dropna(subset=["gdp_usd", "population", measure])
     data = data.loc[(data["gdp_usd"] > 0) & (data["population"] > 0) & (data[measure] > 0)]
     years = sorted(int(year) for year in data["games_year"].unique())
+    title = "Bubble chart: medals and GDP by Games"
     if not years:
-        return finish(go.Figure(), "No Games with GDP and population data", None, None, height=420)
+        return finish(go.Figure(), title, None, None, height=560, margin_top=118)
 
-    def frame(year: int) -> go.Frame:
+    def points(year: int) -> go.Scatter:
         group = data.loc[data["games_year"] == year]
-        return go.Frame(
-            name=str(year),
-            data=[
-                go.Scatter(
-                    x=group["gdp_usd"],
-                    y=group[measure],
-                    mode="markers",
-                    marker=dict(
-                        size=np.sqrt(group["population"] / 1e6).clip(lower=4) * 2.6,
-                        sizemode="diameter",
-                        color=ACCENT,
-                        opacity=0.7,
-                        line=dict(color=BG, width=1),
-                    ),
-                    customdata=np.stack(
-                        [group["name_common"], group["population"], group[measure]], axis=-1
-                    ),
-                    hovertemplate=(
-                        "%{customdata[0]}<br>GDP: $%{x:,.0f}<br>"
-                        + measure_label
-                        + ": %{customdata[2]:,}<br>Population: %{customdata[1]:,.0f}<extra></extra>"
-                    ),
-                )
-            ],
+        return go.Scatter(
+            x=group["gdp_usd"],
+            y=group[measure],
+            mode="markers",
+            marker=dict(
+                size=np.sqrt(group["population"] / 1e6).clip(lower=4) * 2.6,
+                sizemode="diameter",
+                color=ACCENT,
+                opacity=0.72,
+                line=dict(color=BG, width=1),
+            ),
+            customdata=np.stack(
+                [group["name_common"], group["population"], group[measure]], axis=-1
+            ),
+            hovertemplate=(
+                "%{customdata[0]}<br>GDP: $%{x:,.0f}<br>"
+                + measure_label
+                + ": %{customdata[2]:,}<br>Population: %{customdata[1]:,.0f}<extra></extra>"
+            ),
+            showlegend=False,
         )
 
-    first = data.loc[data["games_year"] == years[0]]
     figure = go.Figure(
-        data=[
-            go.Scatter(
-                x=first["gdp_usd"],
-                y=first[measure],
-                mode="markers",
-                marker=dict(
-                    size=np.sqrt(first["population"] / 1e6).clip(lower=4) * 2.6,
-                    sizemode="diameter",
-                    color=ACCENT,
-                    opacity=0.7,
-                    line=dict(color=BG, width=1),
-                ),
-                customdata=np.stack(
-                    [first["name_common"], first["population"], first[measure]], axis=-1
-                ),
-                hovertemplate=(
-                    "%{customdata[0]}<br>GDP: $%{x:,.0f}<br>"
-                    + measure_label
-                    + ": %{customdata[2]:,}<br>Population: %{customdata[1]:,.0f}<extra></extra>"
-                ),
-                showlegend=False,
-            )
+        data=[points(years[0])],
+        frames=[
+            go.Frame(name=str(year), data=[points(year)], layout=_frame_layout(f"{title} — {year}"))
+            for year in years
         ],
-        frames=[frame(year) for year in years],
     )
-    figure.update_layout(**_animation_controls(years, frame_ms=750))
+    figure.update_layout(**animation_buttons(frame_ms=750))
     figure.update_xaxes(
         type="log",
         range=[np.log10(data["gdp_usd"].min() * 0.7), np.log10(data["gdp_usd"].max() * 1.6)],
@@ -678,7 +652,7 @@ def animated_bubble(countries: pd.DataFrame, measure: str, measure_label: str) -
         tickvals=MEDAL_LOG_TICKS,
     )
     return finish(
-        figure, "Bubble chart: medals and GDP by Games", None, None, height=520, show_legend=False, margin_top=150
+        figure, f"{title} — {years[0]}", None, None, height=560, show_legend=False, margin_top=118
     )
 
 
