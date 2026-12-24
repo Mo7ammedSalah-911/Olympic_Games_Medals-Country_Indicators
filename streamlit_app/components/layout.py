@@ -16,7 +16,8 @@ def inject_css() -> None:
     form the rules did not reach the page's cascade (measured: the page fell
     back to the default UI font and none of these rules applied).
     """
-    css = (ASSETS_DIR / "style.css").read_text(encoding="utf-8")
+    name = "style_light.css" if st.session_state.get("ui_theme") == "light" else "style.css"
+    css = (ASSETS_DIR / name).read_text(encoding="utf-8")
     st.html(f"<style>{css}</style>")
 
 

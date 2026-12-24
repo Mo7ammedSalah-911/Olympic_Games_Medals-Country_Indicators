@@ -1,0 +1,1166 @@
+/* ============================================================================
+   Olympic Games medals dashboard — one stylesheet for the whole system.
+
+   Rules of the house:
+   - One spacing rhythm (8px), one radius scale (cards 12, controls 8).
+   - Hairline borders instead of shadows; surfaces only where they hold content.
+   - One weight per job: 600 display, 600 section, 500 label, 400 body.
+   - Numbers are tabular everywhere, so columns of figures line up.
+   - Nothing below 12px, nothing that needs zooming in to read.
+
+   Colours come from :root below and are mirrored in components/theme.py;
+   tests/test_theme.py fails if the two ever disagree.
+   ========================================================================= */
+
+@font-face {
+  font-family: "Cairo";
+  src: url("/app/static/fonts/cairo-latin-var.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marcellus";
+  src: url("/app/static/fonts/marcellus-400.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans Arabic";
+  src: url("/app/static/fonts/noto-sans-arabic-arabic-var.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* surfaces */
+  --bg: #F6F4FD;
+  --bg-deep: #ECE8FA;
+  --card: #FFFFFF;
+  --card-2: #F1EEFC;
+
+  /* type */
+  --text: #1E1640;
+  --muted: #625B80;
+
+  /* meaning */
+  --accent: #5B3FD6;
+  --accent-light: #8C76EA;
+  --accent-deep: #C9BDF7;
+  --accent-strong: #6D52E3;
+  --accent-strong-2: #452CB5;
+  --on-accent: #FFFFFF;
+  --secondary: #8A93A6;
+  --gold: #A87400;
+  --bronze: #A85A32;
+
+  /* lines, shape, rhythm */
+  --hairline: rgba(30, 22, 64, 0.09);
+  --hairline-strong: rgba(30, 22, 64, 0.17);
+  --r-card: 12px;
+  --r-control: 8px;
+  --s1: 8px;
+  --s2: 16px;
+  --s3: 24px;
+  --s4: 32px;
+  --s5: 40px;
+  --s6: 56px;
+  --pad-x: 40px;
+
+  /* families */
+  --ui: "Cairo", "Noto Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --display: "Marcellus", "Iowan Old Style", Georgia, serif;
+}
+
+/* ---------------------------------------------------------------- base ---- */
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body,
+.stApp,
+[data-testid="stAppViewContainer"] {
+  font-family: "Cairo", "Noto Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "cv05" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* A faint photo of the stadium under the whole page, faded almost out: it
+   gives the ground some depth without becoming a plate behind anything. */
+.stApp::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(120% 80% at 8% -10%, rgba(91, 63, 214, 0.10), transparent 60%),
+    linear-gradient(180deg, rgba(246, 244, 253, 0.90) 0%, rgba(246, 244, 253, 0.97) 42%, var(--bg) 78%),
+    url("/app/static/panathenaic-bg.webp") center 30% / cover no-repeat;
+}
+
+[data-testid="stAppViewContainer"] {
+  position: relative;
+  z-index: 1;
+}
+
+[data-testid="stHeader"] {
+  background: transparent;
+  height: 0;
+  overflow: visible;
+  /* the header is empty here, but it still sits on top of the page: let every
+     click through to the nav underneath, and keep the sidebar's own button live */
+  pointer-events: none;
+}
+
+[data-testid="stHeader"] button,
+[data-testid="stSidebarCollapseButton"] {
+  pointer-events: auto;
+}
+
+/* Pinned to the corner of the page, so a collapsed sidebar can always be
+   opened again and the arrow never hides behind the header. */
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stExpandSidebarButton"] {
+  position: fixed !important;
+  top: 12px;
+  left: 12px;
+  z-index: 1000;
+}
+
+/* Streamlit keeps these controls invisible until the sidebar is hovered; the
+   arrow that closes the column has to be visible all the time. */
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stSidebarCollapsedControl"] button,
+[data-testid="stExpandSidebarButton"],
+[data-testid="stExpandSidebarButton"] button {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"] button,
+[data-testid="stExpandSidebarButton"],
+[data-testid="stExpandSidebarButton"] button {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  border: 1px solid var(--hairline-strong) !important;
+  border-radius: var(--r-control) !important;
+  background: rgba(30, 22, 64, 0.06) !important;
+  color: var(--text) !important;
+}
+
+[data-testid="stSidebarCollapseButton"] button svg,
+[data-testid="stSidebarCollapsedControl"] button svg,
+[data-testid="stExpandSidebarButton"] button svg {
+  color: var(--text) !important;
+  fill: currentColor;
+  width: 18px;
+  height: 18px;
+}
+
+[data-testid="stSidebarCollapseButton"] button:hover,
+[data-testid="stSidebarCollapsedControl"] button:hover,
+[data-testid="stExpandSidebarButton"] button:hover {
+  border-color: var(--accent) !important;
+  background: rgba(91, 63, 214, 0.18) !important;
+}
+
+/* The toolbar itself stays: it is where Streamlit puts the arrow that opens a
+   collapsed sidebar. Only the clutter inside it is hidden. */
+[data-testid="stToolbar"] {
+  background: transparent;
+  padding: 0;
+  min-height: 0;
+  height: auto;
+}
+
+[data-testid="stAppDeployButton"],
+[data-testid="stMainMenu"],
+[data-testid="stStatusWidget"],
+[data-testid="stDecoration"],
+[data-testid="stToolbarActions"] {
+  display: none !important;
+}
+
+/* ------------------------------------------------------------- layout ---- */
+
+[data-testid="stMainBlockContainer"],
+.block-container {
+  max-width: 1360px;
+  padding: var(--s3) var(--pad-x) var(--s6) var(--pad-x);
+}
+
+[data-testid="stVerticalBlock"] {
+  gap: var(--s2);
+}
+
+[data-testid="stHorizontalBlock"] {
+  gap: var(--s2);
+}
+
+[data-testid="stElementContainer"] {
+  scroll-margin-top: var(--s3);
+}
+
+/* --------------------------------------------------------- typography ---- */
+
+[data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3,
+[data-testid="stMarkdownContainer"] h4,
+h1, h2, h3, h4 {
+  font-family: "Cairo", "Noto Sans Arabic", sans-serif !important;
+  color: var(--text);
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+[data-testid="stMarkdownContainer"] h2,
+h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: var(--s3) 0 var(--s1);
+}
+
+[data-testid="stMarkdownContainer"] h3,
+h3 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: var(--s2) 0 var(--s1);
+}
+
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+[data-testid="stMarkdownContainer"] > p {
+  margin: 0;
+}
+
+small,
+[data-testid="stCaptionContainer"] p,
+[data-testid="stCaptionContainer"] {
+  font-size: 0.8125rem !important;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent-light);
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+strong {
+  font-weight: 600;
+  color: var(--text);
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.875em;
+  background: var(--card-2);
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  padding: 0.1em 0.36em;
+}
+
+::selection {
+  background: rgba(91, 63, 214, 0.32);
+}
+
+/* ------------------------------------------------------------ top nav ---- */
+
+.st-key-topnav {
+  /* the bar lines up with the content edges: the hero band is the only thing
+     that runs edge to edge */
+  border-bottom: 1px solid var(--hairline);
+  margin: 0 0 var(--s3) 0;
+  padding: 0;
+  gap: 0 !important;
+}
+
+.st-key-topnav [data-testid="stPageLink"] {
+  margin: 0;
+}
+
+.st-key-topnav [data-testid="stPageLink"] a,
+.st-key-topnav [data-testid="stPageLink-NavLink"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 2px;
+  margin-right: 30px;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  color: var(--muted);
+  font-family: "Cairo", sans-serif !important;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.st-key-topnav [data-testid="stPageLink"] a:hover,
+.st-key-topnav [data-testid="stPageLink-NavLink"]:hover {
+  color: var(--text);
+  background: none;
+}
+
+.st-key-topnav [data-testid="stPageLink"] a[aria-current="page"],
+.st-key-topnav [data-testid="stPageLink-NavLink"][aria-current="page"] {
+  color: var(--text);
+  font-weight: 600;
+  border-bottom-color: var(--accent);
+}
+
+.st-key-topnav [data-testid="stPageLink"] a p {
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+  margin: 0;
+}
+
+/* ------------------------------------------------------------- header ---- */
+
+.page-header {
+  position: relative;
+  padding: 0 0 var(--s3) 0;
+  margin: 0 0 var(--s4) 0;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.page-header .eyebrow {
+  font-family: "Cairo", sans-serif !important;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin: 0 0 var(--s1) 0;
+}
+
+.page-header h1 {
+  font-family: "Marcellus", Georgia, serif !important;
+  font-size: clamp(2rem, 2.7vw, 2.6rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.022em;
+  color: var(--text);
+  margin: 0 0 0.5rem 0;
+  max-width: 24ch;
+}
+
+.page-header p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--muted);
+  margin: 0;
+  max-width: 68ch;
+}
+
+/* Hero: the stadium photo, no plate. The photo runs edge to edge and fades
+   into the page ground at the bottom, so there is no seam where it ends. */
+.page-header.hero {
+  display: flex;
+  align-items: flex-end;
+  min-height: 340px;
+  margin: calc(-1 * var(--s3)) calc(-1 * var(--pad-x)) var(--s4) calc(-1 * var(--pad-x));
+  padding: var(--s6) var(--pad-x) var(--s5) var(--pad-x);
+  border-bottom: 0;
+  background-image:
+    linear-gradient(180deg,
+      var(--bg) 0%,
+      rgba(246, 244, 253, 0.72) 9%,
+      rgba(246, 244, 253, 0.34) 26%,
+      rgba(246, 244, 253, 0.20) 46%,
+      rgba(246, 244, 253, 0.66) 74%,
+      var(--bg) 96%),
+    linear-gradient(90deg, rgba(236, 232, 250, 0.90) 0%, rgba(236, 232, 250, 0.58) 42%, rgba(236, 232, 250, 0.18) 82%),
+    var(--hero-image, none);
+  background-size: cover, cover, cover;
+  background-position: center, center, center 45%;
+  background-repeat: no-repeat;
+}
+
+.page-header.hero .hero-copy {
+  max-width: 46rem;
+}
+
+.page-header.hero .eyebrow {
+  color: var(--gold);
+}
+
+.page-header.hero h1 {
+  font-size: clamp(2.2rem, 3.2vw, 3.1rem);
+  max-width: 20ch;
+}
+
+.page-header.hero p {
+  font-size: 1.0625rem;
+  color: #3A3260;
+}
+
+/* ------------------------------------------------- findings and notes ---- */
+
+.finding {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 var(--s1) 0;
+  padding: 0 0 0 14px;
+  border-left: 2px solid var(--accent);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.finding .finding-label {
+  flex: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+}
+
+.note {
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0 0 var(--s2) 0;
+  max-width: 96ch;
+}
+
+.section-title {
+  font-family: "Cairo", sans-serif !important;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  color: var(--text);
+  margin: var(--s3) 0 var(--s1) 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.empty-state {
+  border: 1px dashed var(--hairline-strong);
+  border-radius: var(--r-card);
+  padding: var(--s3);
+  color: var(--muted);
+  font-size: 0.9375rem;
+  background: rgba(30, 22, 64, 0.015);
+}
+
+.filter-chip {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 3px 9px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text);
+  background: rgba(30, 22, 64, 0.03);
+  line-height: 1.5;
+}
+
+.filter-chip.muted {
+  color: var(--muted);
+  border-style: dashed;
+  background: none;
+}
+
+/* ------------------------------------------------------------ sidebar ---- */
+
+[data-testid="stSidebar"] {
+  width: 312px !important;
+  min-width: 312px !important;
+  background: var(--bg-deep);
+  border-right: 1px solid var(--hairline);
+}
+
+[data-testid="stSidebar"] > div,
+[data-testid="stSidebarContent"] {
+  height: 100vh;
+  max-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(30, 22, 64, 0.16) transparent;
+}
+
+[data-testid="stSidebarContent"]::-webkit-scrollbar {
+  width: 8px;
+}
+
+[data-testid="stSidebarContent"]::-webkit-scrollbar-thumb {
+  background: rgba(30, 22, 64, 0.16);
+  border-radius: 8px;
+}
+
+[data-testid="stSidebarUserContent"] {
+  padding: var(--s3) 16px var(--s4) 16px;
+}
+
+[data-testid="stSidebarContent"] {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* the chip row owns the full column width, so four chips can share one line */
+[data-testid="stSidebar"] [data-testid="stElementContainer"]:has([data-testid="stButtonGroup"]),
+[data-testid="stSidebar"] [data-testid="stButtonGroup"] {
+  width: 100%;
+}
+
+[data-testid="stSidebarHeader"] {
+  padding: 10px 12px 0 12px;
+  min-height: 44px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
+  gap: 10px;
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNav"],
+[data-testid="stSidebarNav"] {
+  display: none !important;
+}
+
+/* group heading, divider and micro-copy inside the column */
+.side-head {
+  font-family: "Cairo", sans-serif !important;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+  padding: 0;
+}
+
+.side-intro {
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 2px 0 4px 0;
+}
+
+.side-group {
+  font-family: "Cairo", sans-serif !important;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 -2px 0;
+}
+
+.side-rule {
+  height: 1px;
+  background: var(--hairline);
+  margin: 8px 0 2px 0;
+}
+
+/* widget labels: text on the left, the help mark pushed to the far edge so it
+   never crowds the words */
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 20px;
+  margin-bottom: 2px;
+}
+
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] p {
+  font-family: "Cairo", sans-serif !important;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text);
+  margin: 0;
+}
+
+[data-testid="stTooltipIcon"] {
+  flex: none;
+  margin-left: auto;
+  color: var(--muted);
+  opacity: 0.55;
+}
+
+/* Only the little help mark gets the 32px target. A button that carries its own
+   help (a download button, for one) nests itself inside this wrapper, and must
+   keep its own size. */
+[data-testid="stTooltipIcon"] button:not([data-testid]),
+[data-testid="stTooltipHoverTarget"] button:not([data-testid]) {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  background: none !important;
+  border: 0 !important;
+}
+
+[data-testid="stTooltipIcon"] svg,
+[data-testid="stTooltipIcon"] svg * {
+  width: 14px;
+  height: 14px;
+}
+
+[data-testid="stTooltipIcon"]:hover {
+  opacity: 1;
+}
+
+[data-testid="stSidebar"] hr {
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  margin: var(--s2) 0 var(--s1) 0;
+}
+
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+  font-size: 0.75rem !important;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------ controls ---- */
+
+[data-baseweb="select"] > div,
+[data-baseweb="input"] > div,
+[data-testid="stNumberInputContainer"],
+[data-testid="stTextInput"] input {
+  background: rgba(30, 22, 64, 0.03) !important;
+  border: 1px solid var(--hairline) !important;
+  border-radius: var(--r-control) !important;
+  min-height: 40px;
+  font-size: 0.875rem;
+  color: var(--text) !important;
+  transition: border-color 0.15s ease;
+}
+
+[data-baseweb="select"] > div:hover,
+[data-baseweb="input"] > div:hover,
+[data-testid="stNumberInputContainer"]:hover {
+  border-color: var(--hairline-strong) !important;
+}
+
+[data-baseweb="select"] > div:focus-within,
+[data-baseweb="input"] > div:focus-within,
+[data-testid="stNumberInputContainer"]:focus-within {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(91, 63, 214, 0.16) !important;
+}
+
+[data-baseweb="select"] [data-testid="stSelectbox"] div,
+[data-baseweb="select"] span,
+[data-baseweb="input"] input,
+[data-testid="stNumberInput"] input {
+  font-size: 0.875rem !important;
+  color: var(--text) !important;
+}
+
+[data-baseweb="select"] svg {
+  color: var(--muted);
+}
+
+/* the clear-all and dropdown marks are real controls: give them a real target */
+[data-testid="stMultiSelect"] button,
+[data-baseweb="select"] button {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* multiselect tags read as tags, not as little cards */
+[data-baseweb="tag"] {
+  background: rgba(91, 63, 214, 0.14) !important;
+  border: 1px solid rgba(91, 63, 214, 0.34) !important;
+  border-radius: 6px !important;
+  color: var(--text) !important;
+  font-size: 0.8125rem !important;
+  min-height: 26px;
+}
+
+[data-baseweb="tag"] span {
+  font-size: 0.8125rem !important;
+  color: var(--text) !important;
+}
+
+/* slider: a thin track, a white handle with an accent ring, readable values */
+[data-testid="stSlider"] {
+  padding: 2px 0 6px 0;
+}
+
+[data-testid="stSlider"] [data-baseweb="slider"] > div > div {
+  height: 4px !important;
+  background: rgba(30, 22, 64, 0.12) !important;
+}
+
+[data-testid="stSlider"] [data-baseweb="slider"] [role="slider"] {
+  width: 32px !important;
+  height: 32px !important;
+  border: 0 !important;
+  background: radial-gradient(circle at center,
+      #FFFFFF 0 8px,
+      var(--accent) 8px 10px,
+      rgba(91, 63, 214, 0.18) 10px 16px,
+      transparent 16px) !important;
+  box-shadow: none !important;
+  cursor: grab;
+}
+
+[data-testid="stSlider"] [data-testid="stThumbValue"] {
+  font-family: "Cairo", sans-serif !important;
+  font-size: 0.8125rem !important;
+  font-weight: 600;
+  color: var(--text) !important;
+  background: var(--card-2);
+  border: 1px solid var(--hairline-strong);
+  border-radius: 6px;
+  padding: 1px 8px;
+  top: -26px;
+}
+
+/* segmented control */
+[data-testid="stButtonGroup"] {
+  gap: 4px !important;
+  border: 0;
+  padding: 0;
+  background: none;
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+[data-testid="stButtonGroup"] button,
+[data-baseweb="button-group"] button {
+  min-height: 34px;
+  min-width: 0;
+  flex: 1 1 auto;
+  border: 1px solid var(--hairline) !important;
+  border-radius: var(--r-control) !important;
+  background: transparent !important;
+  color: var(--muted) !important;
+  font-family: "Cairo", sans-serif !important;
+  font-size: 0.75rem !important;
+  font-weight: 500 !important;
+  padding: 4px 5px !important;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+[data-testid="stButtonGroup"] button p {
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+}
+
+[data-testid="stButtonGroup"] button:hover,
+[data-baseweb="button-group"] button:hover {
+  color: var(--text) !important;
+  background: rgba(30, 22, 64, 0.05) !important;
+}
+
+[data-testid="stButtonGroup"] button[aria-pressed="true"],
+[data-testid="stButtonGroup"] button[aria-checked="true"],
+[data-baseweb="button-group"] button[aria-pressed="true"] {
+  background: rgba(91, 63, 214, 0.20) !important;
+  color: var(--text) !important;
+  box-shadow: inset 0 0 0 1px rgba(91, 63, 214, 0.55);
+}
+
+[data-testid="stButtonGroup"] button[aria-pressed="true"] p,
+[data-testid="stButtonGroup"] button[aria-checked="true"] p {
+  color: var(--text) !important;
+  font-weight: 600 !important;
+}
+
+/* buttons */
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stBaseButton-secondary"],
+[data-testid="stBaseButton-primary"] {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--r-control);
+  background: rgba(30, 22, 64, 0.03);
+  color: var(--text);
+  font-family: "Cairo", sans-serif !important;
+  font-size: 0.875rem;
+  font-weight: 500;
+  box-shadow: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.stButton > button p,
+.stDownloadButton > button p {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+[data-testid="stBaseButton-secondary"]:hover,
+[data-testid="stBaseButton-primary"]:hover {
+  border-color: var(--accent);
+  background: rgba(91, 63, 214, 0.12);
+  color: var(--text);
+}
+
+.stButton > button:active,
+.stDownloadButton > button:active {
+  background: rgba(91, 63, 214, 0.20);
+}
+
+/* toggle */
+[data-testid="stToggle"] label {
+  min-height: 32px;
+  align-items: center;
+}
+
+[data-testid="stToggle"] [data-baseweb="checkbox"] div[role="checkbox"] {
+  background: rgba(30, 22, 64, 0.10);
+  width: 44px;
+  height: 24px;
+}
+
+[data-testid="stToggle"] [data-baseweb="checkbox"] div[role="checkbox"][aria-checked="true"] {
+  background: var(--accent);
+}
+
+[data-testid="stToggle"] label p {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+[data-testid="stCheckbox"] label p,
+[data-testid="stRadio"] label p {
+  font-size: 0.875rem;
+}
+
+/* -------------------------------------------------------------- charts ---- */
+
+[data-testid="stPlotlyChart"] {
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-card);
+  padding: 4px 0 0 0;
+  overflow: hidden;
+}
+
+[data-testid="stPlotlyChart"] .modebar {
+  display: none !important;
+}
+
+/* Streamlit's own element toolbar (fullscreen / save image) is a real control:
+   give its marks the same 32px target as everything else */
+[data-testid="stElementToolbarButton"] button,
+[data-testid="stBaseButton-elementToolbar"] {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+}
+
+[data-testid="stTable"],
+[data-testid="stDataFrame"],
+[data-testid="stDataFrameResizable"] {
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-card);
+  overflow: hidden;
+}
+
+[data-testid="stAlert"] {
+  border-radius: var(--r-card);
+  border: 1px solid var(--hairline);
+  background: rgba(30, 22, 64, 0.03);
+  font-size: 0.875rem;
+}
+
+[data-testid="stExpander"] {
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-card);
+  background: rgba(30, 22, 64, 0.015);
+}
+
+[data-testid="stExpander"] summary p {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* ------------------------------------------------------------- motion ---- */
+
+@keyframes page-fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-testid="stMainBlockContainer"] > div > [data-testid="stVerticalBlock"] {
+    animation: page-fade-in 0.35s ease both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ----------------------------------------------------------- responsive -- */
+
+@media (max-width: 1100px) {
+  :root {
+    --pad-x: 28px;
+  }
+
+  .page-header.hero {
+    min-height: 300px;
+    padding-top: var(--s5);
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --pad-x: 20px;
+  }
+
+  [data-testid="stSidebar"] {
+    width: 288px !important;
+    min-width: 288px !important;
+  }
+
+  .page-header.hero {
+    min-height: 260px;
+  }
+
+  .page-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .page-header.hero h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --pad-x: 16px;
+    --s4: 24px;
+    --s5: 28px;
+    --s6: 36px;
+  }
+
+  [data-testid="stMainBlockContainer"],
+  .block-container {
+    padding: var(--s2) var(--pad-x) var(--s5) var(--pad-x);
+  }
+
+  .page-header.hero {
+    min-height: 220px;
+    margin-top: calc(-1 * var(--s2));
+    padding-top: var(--s5);
+    padding-bottom: var(--s3);
+    /* on a phone a left-to-right scrim would black out the whole band: fade the
+       photo top to bottom instead, so it still reads behind the copy */
+    background-image:
+      linear-gradient(180deg,
+        var(--bg) 0%,
+        rgba(246, 244, 253, 0.62) 14%,
+        rgba(246, 244, 253, 0.52) 44%,
+        rgba(246, 244, 253, 0.78) 78%,
+        var(--bg) 100%),
+      var(--hero-image, none);
+    background-size: cover, cover;
+  }
+
+  .page-header.hero h1 {
+    font-size: 1.75rem;
+    max-width: none;
+  }
+
+  .page-header p,
+  .page-header.hero p {
+    font-size: 0.9375rem;
+  }
+
+  /* nav: two tidy rows rather than one cramped line */
+  .st-key-topnav [data-testid="stPageLink"] a,
+  .st-key-topnav [data-testid="stPageLink-NavLink"] {
+    min-height: 40px;
+    padding: 0 2px;
+    margin-right: 18px;
+    font-size: 0.875rem;
+  }
+
+  .finding {
+    display: block;
+    font-size: 0.875rem;
+  }
+
+  .finding .finding-label {
+    display: block;
+    margin-bottom: 2px;
+  }
+}
+
+
+/* --------------------------------------------------- sidebar resizer ---- */
+
+/* A thin grip on the sidebar's right edge. The width it sets is remembered in
+   localStorage by components/resizer.py and re-applied on every rerun. */
+.side-grip {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 10px;
+  margin-left: -5px;
+  cursor: col-resize;
+  z-index: 950;
+  background: transparent;
+  touch-action: none;
+}
+
+.side-grip::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 4px;
+  width: 2px;
+  height: 56px;
+  margin-top: -28px;
+  border-radius: 2px;
+  background: var(--hairline-strong);
+  transition: background 0.15s ease;
+}
+
+.side-grip:hover::after,
+.side-grip.dragging::after {
+  background: var(--accent);
+}
+
+body.side-dragging {
+  cursor: col-resize;
+  user-select: none;
+}
+
+/* Laurel theme: sidebar and navigation */
+[data-testid="stSidebar"] { background: linear-gradient(180deg, var(--card), var(--bg-deep)) !important;
+  border-right: 1px solid rgba(168, 116, 0,.28) !important; }
+.brand { padding: .2rem 0 .9rem; border-bottom: 3px double var(--gold); margin-bottom: .6rem; }
+.brand b { display:block; font: 400 1.55rem/1.2 "Marcellus", Georgia, serif; color: var(--text); }
+.brand span { color: var(--muted); font-size: .85rem; }
+[data-testid="stSidebar"] [data-testid="stExpander"] details { background: rgba(30, 22, 64,.035);
+  border: 1px solid var(--hairline); border-radius: var(--r-card); }
+[data-testid="stSidebar"] [data-testid="stExpander"] details[open] { border-color: rgba(91, 63, 214,.45); }
+[data-testid="stSidebar"] [data-testid="stExpander"] summary { font-weight: 700; padding: .65rem .8rem; }
+[data-testid="stSidebar"] [data-testid="stExpander"] summary:hover { color: var(--gold); }
+[data-testid="stSidebar"] .stButton button { border: 1px solid var(--gold); color: var(--gold); background: transparent; }
+[data-testid="stSidebar"] .stButton button:hover { background: var(--gold); color: var(--bg-deep); }
+.st-key-topnav { border-bottom: 1px solid var(--hairline); padding-bottom: .5rem; }
+.st-key-topnav a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--gold) !important; }
+h1, h2, h3, .section-title { font-family: "Marcellus", Georgia, serif !important; }
+
+/* Stage two: background, type, navigation, charts, motion */
+.stApp { background: radial-gradient(90% 60% at 100% 0%, rgba(168, 116, 0,.13), transparent 60%),
+  radial-gradient(80% 70% at 0% 35%, rgba(91, 63, 214,.16), transparent 65%),
+  linear-gradient(170deg, var(--bg), var(--bg-deep)) !important; background-attachment: fixed !important; }
+.stApp::after { content:""; position:fixed; right:-30px; bottom:20px; width:520px; height:260px; pointer-events:none; opacity:.07;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 290 142' fill='none' stroke='%235B3FD6' stroke-width='4'%3E%3Ccircle cx='50' cy='50' r='42'/%3E%3Ccircle cx='145' cy='50' r='42'/%3E%3Ccircle cx='240' cy='50' r='42'/%3E%3Ccircle cx='97' cy='92' r='42'/%3E%3Ccircle cx='192' cy='92' r='42'/%3E%3C/svg%3E") no-repeat center / contain; }
+[data-testid="stMain"] p, [data-testid="stMain"] li { font-size: 1.03rem; line-height: 1.75; }
+.page-header h1 { font-size: clamp(2.4rem, 4.6vw, 3.8rem) !important; text-shadow: 0 4px 24px var(--bg-deep); }
+.section-title { font-size: 1.7rem !important; padding-left: .8rem; border-left: 4px solid var(--gold); margin-top: 1.4rem; }
+.st-key-topnav a, .st-key-topnav [data-testid="stPageLink-NavLink"] { border-radius: 999px !important; }
+.st-key-nav_active a { background: var(--gold) !important; box-shadow: 0 6px 20px rgba(168, 116, 0,.35) !important; }
+.st-key-nav_active a p { color: var(--bg-deep) !important; font-weight: 800 !important; }
+.here { display:flex; align-items:center; gap:.55rem; color:var(--muted); font-size:.9rem; margin:.1rem 0 .6rem; }
+.here b { color: var(--gold); }
+.here i { width:9px; height:9px; border-radius:50%; background:var(--accent); }
+[data-testid="stPlotlyChart"] { background: linear-gradient(160deg, var(--card-2), var(--card)); border:1px solid var(--hairline);
+  border-top: 2px solid var(--gold); border-radius: 18px; padding: 14px; box-shadow: 0 18px 40px rgba(0, 0, 0,.32); overflow:hidden; }
+.finding { border-radius: 14px; background: rgba(91, 63, 214,.10); }
+@media (prefers-reduced-motion: no-preference) {
+  .page-header, [data-testid="stPlotlyChart"] { animation: rise .7s ease both; }
+  .here i { animation: pulse 1.8s ease-out infinite; }
+  [data-testid="stPlotlyChart"] { transition: transform .25s ease, border-color .25s ease; }
+  [data-testid="stPlotlyChart"]:hover { transform: translateY(-3px); border-color: var(--accent); }
+}
+@keyframes rise { from { opacity:0; transform: translateY(18px); } to { opacity:1; transform:none; } }
+@keyframes pulse { from { box-shadow:0 0 0 0 rgba(91, 63, 214,.7); } to { box-shadow:0 0 0 11px rgba(91, 63, 214,0); } }
+
+/* Fixes: chart surface, navigation pills, location line, hero */
+[data-testid="stPlotlyChart"] { background: var(--card) !important; padding: 8px !important; }
+[data-testid="stPlotlyChart"] .main-svg { background: transparent !important; }
+[data-testid="stPlotlyChart"] .main-svg .bg { fill-opacity: 0 !important; }
+.st-key-topnav { gap: 8px !important; }
+.st-key-topnav [data-testid="stPageLink"] a, .st-key-topnav [data-testid="stPageLink-NavLink"] {
+  margin: 0 !important; padding: 0 18px !important; min-height: 40px !important; justify-content: center;
+  border: 1px solid var(--hairline) !important; background: var(--card) !important; }
+.st-key-topnav [data-testid="stPageLink"] a:hover { border-color: var(--gold) !important; }
+.st-key-topnav .st-key-nav_active a { background: var(--gold) !important; border-color: var(--gold) !important; }
+.st-key-topnav .st-key-nav_active a p { color: var(--bg-deep) !important; }
+.here { position: relative; z-index: 5; width: fit-content; margin: .4rem 0 1rem !important; padding: .45rem 1rem;
+  background: var(--card); border: 1px solid var(--gold); border-radius: 999px; color: var(--text) !important; }
+.page-header.hero { margin: 0 0 var(--s4) 0 !important; padding: var(--s5) !important; border-radius: 22px;
+  border: 1px solid rgba(168, 116, 0,.35) !important; overflow: hidden; }
+
+/* Paris track: the photo hero stays dark so its text remains readable */
+.page-header.hero { --bg: #24155C; --text: #FFFFFF; --muted: #DDD6FA; --gold: #FFD166; }
+.page-header.hero h1, .page-header.hero p { color: #FFFFFF !important; }
+[data-testid="stPlotlyChart"], .kpi-card { box-shadow: 0 10px 28px rgba(30, 22, 64, .09) !important; }
+.page-header.hero { background-image: linear-gradient(90deg, #24155C 0%, rgba(36, 21, 92, .88) 50%, rgba(36, 21, 92, .45) 100%), var(--hero-image) !important; background-size: cover !important; background-position: center !important; }

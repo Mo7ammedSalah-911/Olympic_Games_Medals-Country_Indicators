@@ -41,6 +41,24 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+# Streamlit's own widgets and tables take their colours from the server config.
+# It is one setting for the whole server, so it follows the latest viewer.
+def sync_native_theme() -> None:
+    light = st.session_state.get("ui_theme") == "light"
+    wanted = {
+        "theme.base": "light" if light else "dark",
+        "theme.primaryColor": "#5B3FD6" if light else "#2FBF8A",
+        "theme.backgroundColor": "#F6F4FD" if light else "#0C1A17",
+        "theme.secondaryBackgroundColor": "#FFFFFF" if light else "#12251F",
+        "theme.textColor": "#1E1640" if light else "#F4F1E6",
+    }
+    if any(st.get_option(key) != value for key, value in wanted.items()):
+        for key, value in wanted.items():
+            st._config.set_option(key, value)
+        st.rerun()
+
+
+sync_native_theme()
 inject_css()
 
 pages = [

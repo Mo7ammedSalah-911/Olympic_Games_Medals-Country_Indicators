@@ -10,6 +10,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
+from components.theme import BORDER_STRONG
 
 from components.theme import (
     ACCENT,
@@ -103,7 +104,7 @@ def _template() -> go.layout.Template:
             ),
             hoverlabel=dict(
                 bgcolor=CARD_2,
-                bordercolor="rgba(255,255,255,0.16)",
+                bordercolor=BORDER_STRONG,
                 font=dict(color=TEXT, size=12.5, family=FONT_FAMILY),
                 align="left",
                 namelength=-1,
@@ -120,7 +121,7 @@ def _template() -> go.layout.Template:
                 showframe=False,
                 showcoastlines=False,
                 showcountries=True,
-                countrycolor="rgba(255,255,255,0.16)",
+                countrycolor=BORDER_STRONG,
                 landcolor=CARD_2,
                 oceancolor="rgba(0,0,0,0)",
                 lakecolor=BG,
@@ -281,7 +282,7 @@ def animation_buttons(frame_ms: int = 650) -> dict:
                 yanchor="bottom",
                 pad=dict(r=8, t=6, b=6),
                 bgcolor=CARD_2,
-                bordercolor="rgba(255,255,255,0.17)",
+                bordercolor=BORDER_STRONG,
                 font=dict(color=TEXT, size=12.5, family=FONT_FAMILY),
                 buttons=[
                     dict(
@@ -465,7 +466,7 @@ def egypt_medals(egypt: pd.DataFrame, measure: str, measure_label: str) -> go.Fi
             ax=42,
             ay=-42,
             font=dict(color=GOLD, size=12),
-            bgcolor="rgba(18,37,31,0.92)",
+            bgcolor=CARD,
             bordercolor=GOLD,
             borderwidth=1,
         )

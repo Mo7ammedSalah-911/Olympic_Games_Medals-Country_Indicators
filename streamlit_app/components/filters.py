@@ -113,6 +113,15 @@ def sidebar(medals: pd.DataFrame) -> dict:
 
     with st.sidebar:
         st.markdown('<div class="brand"><b>Olympic Atlas</b><span>Medals and country indicators</span></div>', unsafe_allow_html=True)
+        st.segmented_control(
+            "Theme",
+            options=["dark", "light"],
+            format_func={"dark": "🌙 Dark", "light": "☀️ Light"}.get,
+            default=st.session_state.get("ui_theme", "dark"),
+            key="theme_pick",
+            required=True,
+            on_change=lambda: st.session_state.update(ui_theme=st.session_state["theme_pick"]),
+        )
         summary = st.container()
 
         if values["years"][0] not in years or values["years"][1] not in years:
