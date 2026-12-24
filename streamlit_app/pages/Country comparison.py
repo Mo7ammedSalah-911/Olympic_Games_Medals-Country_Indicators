@@ -74,6 +74,7 @@ st.plotly_chart(
         measure,
         f"{measure_label} (count)",
         f"{measure_label} at each Games",
+        animate=True,
     ),
     width="stretch",
     config={"displayModeBar": False, "responsive": True},

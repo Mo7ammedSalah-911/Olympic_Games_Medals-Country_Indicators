@@ -212,11 +212,14 @@ def finish(
         and getattr(trace, "text", None) is not None
     ]
     if labelled:
+        # The label hangs off the tip of the bar, so the room it needs belongs to
+        # the axis that carries the value: x for horizontal bars, y for columns.
+        run = "x" if _bar_orientation(figure) == "h" else "y"
         try:
             values = [
                 float(value)
                 for trace in labelled
-                for value in (list(trace.x) if trace.x is not None else [])
+                for value in (list(getattr(trace, run)) if getattr(trace, run) is not None else [])
                 if value is not None
             ]
         except (TypeError, ValueError):
@@ -225,8 +228,10 @@ def finish(
         if values:
             low, high = min(0.0, min(values)), max(0.0, max(values))
             span = (high - low) or 1.0
-            figure.update_layout(margin=dict(r=64))
-            figure.update_xaxes(range=[low - span * 0.02, high + span * 0.32])
+            figure.update_layout(margin=dict(r=64 if run == "x" else 18))
+            figure.update_layout(
+                **{f"{run}axis": dict(range=[low - span * 0.04, high + span * 0.18])}
+            )
     return figure
 
 
@@ -256,10 +261,10 @@ def animation_buttons(frame_ms: int = 650) -> dict:
                 y=1.0,
                 xanchor="left",
                 yanchor="bottom",
-                pad=dict(r=6, t=4, b=2),
-                bgcolor=CARD,
-                bordercolor="rgba(108,140,255,0.45)",
-                font=dict(color=TEXT, size=12),
+                pad=dict(r=8, t=6, b=6),
+                bgcolor=CARD_2,
+                bordercolor="rgba(255,255,255,0.17)",
+                font=dict(color=TEXT, size=12.5, family=FONT_FAMILY),
                 buttons=[
                     dict(
                         label="▶ Play",
@@ -299,7 +304,7 @@ def _frame_layout(title: str) -> go.Layout:
 # --------------------------------------------------------------------------- #
 # Overview
 # --------------------------------------------------------------------------- #
-def medals_over_time(totals: pd.DataFrame, measure: str, measure_label: str) -> go.Figure:
+def medals_over_time(totals: pd.DataFrame, measure: str, measure_label: str, animate: bool = False) -> go.Figure:
     """Medals won at each Games, in the medals measure the sidebar selects."""
     figure = go.Figure()
     figure.add_trace(
@@ -322,6 +327,30 @@ def medals_over_time(totals: pd.DataFrame, measure: str, measure_label: str) -> 
     )
     figure.update_xaxes(tickmode="array", tickvals=year_ticks(totals["games_year"]))
     pad_year_axis(figure, totals["games_year"])
+    ordered = totals.sort_values("games_year")
+    if animate and len(ordered) > 1:
+        figure.frames = [
+            go.Frame(
+                name=str(int(year)),
+                data=[
+                    go.Scatter(
+                        x=ordered.loc[ordered["games_year"] <= year, "games_year"],
+                        y=ordered.loc[ordered["games_year"] <= year, measure],
+                    )
+                ],
+                layout=_frame_layout(f"{measure_label} awarded at each Summer Games — {year}"),
+            )
+            for year in ordered["games_year"]
+        ]
+        figure.update_layout(**animation_buttons(frame_ms=380))
+        return finish(
+            figure,
+            f"{measure_label} awarded at each Summer Games",
+            "Games year",
+            f"{measure_label} (count)",
+            height=400,
+            margin_top=118,
+        )
     return finish(
         figure,
         f"{measure_label} awarded at each Summer Games",
@@ -806,6 +835,7 @@ def compare_series(
     value_column: str,
     y_title: str,
     title: str,
+    animate: bool = False,
 ) -> go.Figure:
     """One line per selected country, each drawn only where its value exists."""
     figure = go.Figure()
@@ -826,6 +856,29 @@ def compare_series(
     years = sorted(int(year) for year in frame["games_year"].unique())
     figure.update_xaxes(tickmode="array", tickvals=year_ticks(years))
     pad_year_axis(figure, years)
+
+    if animate and len(years) > 1:
+        groups = [
+            (name, group.sort_values("games_year"))
+            for name, group in frame.groupby("name_common", sort=False)
+        ]
+        figure.frames = [
+            go.Frame(
+                name=str(year),
+                data=[
+                    go.Scatter(
+                        x=group.loc[group["games_year"] <= year, "games_year"],
+                        y=group.loc[group["games_year"] <= year, value_column],
+                    )
+                    for _, group in groups
+                ],
+                layout=_frame_layout(f"{title} — {year}"),
+            )
+            for year in years
+        ]
+        figure.update_layout(**animation_buttons(frame_ms=420))
+        return finish(figure, title, "Games year", y_title, height=400, margin_top=118)
+
     return finish(figure, title, "Games year", y_title, height=360)
 
 

@@ -126,6 +126,7 @@ body,
 [data-testid="stHeader"] {
   background: transparent;
   height: 0;
+  overflow: visible;
   /* the header is empty here, but it still sits on top of the page: let every
      click through to the nav underneath, and keep the sidebar's own button live */
   pointer-events: none;
@@ -136,17 +137,76 @@ body,
   pointer-events: auto;
 }
 
-[data-testid="stSidebarCollapseButton"] button {
+/* Pinned to the corner of the page, so a collapsed sidebar can always be
+   opened again and the arrow never hides behind the header. */
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stExpandSidebarButton"] {
+  position: fixed !important;
+  top: 12px;
+  left: 12px;
+  z-index: 1000;
+}
+
+/* Streamlit keeps these controls invisible until the sidebar is hovered; the
+   arrow that closes the column has to be visible all the time. */
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stSidebarCollapsedControl"] button,
+[data-testid="stExpandSidebarButton"],
+[data-testid="stExpandSidebarButton"] button {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"] button,
+[data-testid="stExpandSidebarButton"],
+[data-testid="stExpandSidebarButton"] button {
   width: 32px !important;
   height: 32px !important;
+  min-width: 32px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  padding: 0 !important;
+  border: 1px solid var(--hairline-strong) !important;
+  border-radius: var(--r-control) !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: var(--text) !important;
 }
 
-[data-testid="stToolbar"],
-[data-testid="stDecoration"] {
-  display: none;
+[data-testid="stSidebarCollapseButton"] button svg,
+[data-testid="stSidebarCollapsedControl"] button svg,
+[data-testid="stExpandSidebarButton"] button svg {
+  color: var(--text) !important;
+  fill: currentColor;
+  width: 18px;
+  height: 18px;
+}
+
+[data-testid="stSidebarCollapseButton"] button:hover,
+[data-testid="stSidebarCollapsedControl"] button:hover,
+[data-testid="stExpandSidebarButton"] button:hover {
+  border-color: var(--accent) !important;
+  background: rgba(76, 141, 255, 0.18) !important;
+}
+
+/* The toolbar itself stays: it is where Streamlit puts the arrow that opens a
+   collapsed sidebar. Only the clutter inside it is hidden. */
+[data-testid="stToolbar"] {
+  background: transparent;
+  padding: 0;
+  min-height: 0;
+  height: auto;
+}
+
+[data-testid="stAppDeployButton"],
+[data-testid="stMainMenu"],
+[data-testid="stStatusWidget"],
+[data-testid="stDecoration"],
+[data-testid="stToolbarActions"] {
+  display: none !important;
 }
 
 /* ------------------------------------------------------------- layout ---- */
@@ -480,12 +540,14 @@ code {
 }
 
 [data-testid="stSidebarUserContent"] {
-  padding: var(--s3) 20px var(--s4) 20px;
+  padding: var(--s3) 16px var(--s4) 16px;
 }
 
 [data-testid="stSidebarHeader"] {
-  padding: 0;
-  height: 0;
+  padding: 10px 12px 0 12px;
+  min-height: 44px;
+  display: flex;
+  justify-content: flex-end;
 }
 
 [data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
@@ -701,24 +763,28 @@ code {
 
 /* segmented control */
 [data-testid="stButtonGroup"] {
-  gap: 6px !important;
+  gap: 4px !important;
   border: 0;
   padding: 0;
   background: none;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  width: 100%;
 }
 
 [data-testid="stButtonGroup"] button,
 [data-baseweb="button-group"] button {
   min-height: 34px;
+  min-width: 0;
+  flex: 1 1 auto;
   border: 1px solid var(--hairline) !important;
   border-radius: var(--r-control) !important;
   background: transparent !important;
   color: var(--muted) !important;
   font-family: "Inter", sans-serif !important;
-  font-size: 0.8125rem !important;
+  font-size: 0.78125rem !important;
   font-weight: 500 !important;
-  padding: 4px 10px !important;
+  padding: 4px 6px !important;
+  white-space: nowrap;
   transition: background 0.15s ease, color 0.15s ease;
 }
 
@@ -988,4 +1054,44 @@ code {
     display: block;
     margin-bottom: 2px;
   }
+}
+
+
+/* --------------------------------------------------- sidebar resizer ---- */
+
+/* A thin grip on the sidebar's right edge. The width it sets is remembered in
+   localStorage by components/resizer.py and re-applied on every rerun. */
+.side-grip {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 10px;
+  margin-left: -5px;
+  cursor: col-resize;
+  z-index: 950;
+  background: transparent;
+  touch-action: none;
+}
+
+.side-grip::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 4px;
+  width: 2px;
+  height: 56px;
+  margin-top: -28px;
+  border-radius: 2px;
+  background: var(--hairline-strong);
+  transition: background 0.15s ease;
+}
+
+.side-grip:hover::after,
+.side-grip.dragging::after {
+  background: var(--accent);
+}
+
+body.side-dragging {
+  cursor: col-resize;
+  user-select: none;
 }

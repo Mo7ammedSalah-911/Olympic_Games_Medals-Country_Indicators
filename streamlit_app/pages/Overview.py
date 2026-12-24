@@ -81,7 +81,7 @@ kpi_cards(
 )
 
 st.plotly_chart(
-    charts.medals_over_time(totals, measure, measure_label),
+    charts.medals_over_time(totals, measure, measure_label, animate=True),
     width="stretch",
     config={"displayModeBar": False, "responsive": True},
     key="overview_time",

@@ -30,6 +30,7 @@ import streamlit as st  # noqa: E402  (import after the path fix on purpose)
 
 from components import filters as filter_bar  # noqa: E402
 from components import audio as ambience_control  # noqa: E402
+from components import resizer  # noqa: E402
 from components.layout import inject_css  # noqa: E402
 from data import load_medals  # noqa: E402
 
@@ -56,7 +57,9 @@ pages = [
 # above, so the labels come from these titles rather than from file names.
 st.navigation(pages, position="hidden").run()
 
-# Compact music control, closing the main column on every page.
+# The sidebar can be dragged wider; the grip and the stored width are re-applied
+# after every rerun. The music control stays pinned where it can be found.
+resizer.install()
 ambience_control.ambience()
 
 with st.sidebar:

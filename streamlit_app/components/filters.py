@@ -82,6 +82,11 @@ def _subregion_options(regions: list[str], medals: pd.DataFrame) -> list[str]:
     return sorted(frame["subregion"].unique())
 
 
+def _short_measure(label: str) -> str:
+    """The chip text: "Total" instead of "Total medals", so four chips fit one row."""
+    return "Total" if label == "Total medals" else label
+
+
 def _side_head(title: str, intro: str) -> None:
     """The column's own heading: uppercase, small, with one line of explanation."""
     st.markdown(
@@ -172,6 +177,7 @@ def sidebar(medals: pd.DataFrame) -> dict:
         st.segmented_control(
             "Medal type",
             options=list(MEASURES),
+            format_func=_short_measure,
             default=values["measure_label"],
             key=WIDGET.format(field="measure"),
             on_change=_sync("measure"),
@@ -182,7 +188,7 @@ def sidebar(medals: pd.DataFrame) -> dict:
         _side_rule()
         _side_group("Options")
         st.toggle(
-            "Include historical teams",
+            "Historical teams",
             value=values["include_historical"],
             key=WIDGET.format(field="historical"),
             on_change=_sync("historical"),
@@ -193,7 +199,7 @@ def sidebar(medals: pd.DataFrame) -> dict:
         )
 
         st.number_input(
-            "Minimum population for per-capita ranking",
+            "Minimum population",
             min_value=0,
             max_value=2_000_000_000,
             step=100_000,
@@ -202,7 +208,8 @@ def sidebar(medals: pd.DataFrame) -> dict:
             key=WIDGET.format(field="min_population"),
             on_change=_sync("min_population"),
             help=(
-                f"Default {default_min_population():,} comes from config.yaml "
+                "Countries below this population are left out of the medals-per-million "
+                f"ranking. Default {default_min_population():,} comes from config.yaml "
                 "(thresholds.min_population_for_ranking)."
             ),
         )

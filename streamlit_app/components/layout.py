@@ -20,8 +20,8 @@ def inject_css() -> None:
     st.html(f"<style>{css}</style>")
 
 
-def page_header(eyebrow: str, title: str, subtitle: str, hero: bool = False) -> None:
-    """Consistent page header; hero=True puts it on the stadium photo.
+def page_header(eyebrow: str, title: str, subtitle: str, hero: bool = True) -> None:
+    """Consistent page header. Every page sits on the stadium photo band.
 
     The photo is handed to the stylesheet as --hero-image and the stylesheet
     builds the scrim on top of it: the gradient fades into the page ground, so
